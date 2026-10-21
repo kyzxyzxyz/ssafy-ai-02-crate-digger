@@ -1,0 +1,560 @@
+{
+ "song_id": 2904579,
+ "full_title": "The Space Program by A Tribe Called Quest",
+ "queries": [
+  "The Space Program A Tribe Called Quest song",
+  "Gimme Some More The J.B.’s (Band) song",
+  "Thriller Michael Jackson song",
+  "Gimme Some More The J.B.'s song",
+  "We got it from Here... Thank You 4 Your service album",
+  "Q-Tip producer"
+ ],
+ "candidates": [
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Tribe Called Quest discography",
+   "url": "https://en.wikipedia.org/?curid=16801756",
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Space Program (song)",
+   "url": "https://en.wikipedia.org/?curid=64555418",
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Q-Tip (musician)",
+   "url": "https://en.wikipedia.org/?curid=538550",
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip production discography",
+   "url": "https://en.wikipedia.org/?curid=52563340",
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Some More (The J.B.'s song)",
+   "url": "https://en.wikipedia.org/?curid=38394036",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Gimme Some Truth",
+   "url": "https://en.wikipedia.org/?curid=8906023",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/?curid=1224845",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Shelter",
+   "url": "https://en.wikipedia.org/?curid=5762660",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Spike and the Gimme Gimmes",
+   "url": "https://en.wikipedia.org/?curid=592729",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thriller (song)",
+   "url": "https://en.wikipedia.org/?curid=1583716",
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Thriller (album)",
+   "url": "https://en.wikipedia.org/?curid=586836",
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson's Thriller (music video)",
+   "url": "https://en.wikipedia.org/?curid=2917280",
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Baby Be Mine (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=28872467",
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Some More (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=70142589",
+   "query": "Gimme Some More The J.B.'s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/?curid=52185576",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Thank You for Your Service",
+   "url": "https://en.wikipedia.org/?curid=70593523",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Dresses",
+   "url": "https://en.wikipedia.org/?curid=63795364",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Melatonin (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=79885749",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We the People.... (song)",
+   "url": "https://en.wikipedia.org/?curid=52575607",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip discography",
+   "url": "https://en.wikipedia.org/?curid=21368978",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Amplified (Q-Tip album)",
+   "url": "https://en.wikipedia.org/?curid=2767872",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cotton swab",
+   "url": "https://en.wikipedia.org/?curid=609096",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2904579",
+   "title": "The Space Program by A Tribe Called Quest — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-the-space-program-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Space Program” is the first song off ATCQ’s sixth and final studio album We Got It from Here… Thank You 4 Your Service. The song sets the tone for the rest of the politically-driven project.\n\nVerses from members Q-Tip, Jarobi, and the late Phife Dawg illustrate the struggles and harsh reality that the African American community continues to face.  Lyrics form a call-to-action as the group cites the oppression and ostracization of minorities.\n\nOn November 12, 2016, Tribe performed this track on Saturday Night Live and invited Busta Rhymes and Consequence to join them on the outro.\n\nIn the beginning of March 2018, Tribe teased a trailer for their “last video” which would late premiere on June 28th of the same year.\n\nhttps://www.youtube.com/watch?v=qTrqmNieVKI\n\nOn March 29, 2018, Tribe released their music video for “The Space Program”, exclusively through Apple Music. The 8 minute visual, directed by Warren Fu, features a host of past collaborators and long time friends of Tribe, performing Phife Dawg’s closing chorus, including; Consequence, Erykah Badu, Vince Staples, Pharrell Williams, Common, Alicia Keys, Rosario Dawson, Questlove and more.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3882",
+   "title": "Thriller by Michael Jackson — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Michael-jackson-thriller-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Thriller,” known for having what is arguably the most significant music video (and dance moves) in pop culture, is the seventh and final single from Michael Jackson’s Thriller album.\n\nThe original name for “Thriller,” composed by songwriter Rod Temperton, was “Starlight.” It was changed to “Thriller,” and the lyrics were rewritten shortly before re-recording. Rod had originally offered the song to his band, Heatwave, but they turned it down.\n\nOriginally, when I did my ‘Thriller’ demo, I called it ‘Starlight.’ Quincy said to me, ‘You managed to come up with a title for the last album, see what you can do for this album.’ I said, ‘Oh great,’ so I went back to the hotel, wrote two or three hundred titles, and came up with the title ‘Midnight Man.’ The next morning, I woke up, and I just said this word… Something in my head just said this is the title. You could visualize it on the top of the Billboard charts. You could see the merchandising for this one word, how it jumped off the page as ‘Thriller.’\n\n“Thriller” was another international hit, topping the pop charts in Belgium, France, Portugal, and Spain, while peaking at #4 on the US Billboard Hot 100 and #3 on the R&B chart. The single is certified Diamond in the US with more than 10 million sales, and it also achieved multi-platinum status in Australia and Mexico. The trailblazing music video for “Thriller” was named by MTV as the Greatest Music Video Ever Made and it was inducted into the Library of Congress' National Film Registry in 2009.\n\n“Thriller” is the song most strongly associated with the holiday of Halloween and often re-enters the Billboard Hot 100 pop chart annually during that time of year. It is one of only two songs to chart every year because of a holiday, the other being Mariah Carey’s “All I Want For Christmas is You”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d2780e4a-4758-4548-8fcb-626fccaeb376",
+   "title": "The Space Program by A Tribe Called Quest — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d2780e4a-4758-4548-8fcb-626fccaeb376",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Space Program (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Gimme Some More - The J.B.’s (Band): Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Thriller - Michael Jackson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, dance-pop, disco)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10814450",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10814450",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampled from the 1971 film Willy Wonka & the Chocolate Factory, the first few lines come from a particularly psychedelic and nightmarish scene where the titular character takes his terrified guests down the chocolate river on the Wonkatania.\n\n\n\nThis is followed by a sample from shortly after the boat ride scene as the families arrive at the next part of the factory—and also the iconic “Oompa, loompa” song. The “small step for mankind…” sample is an interpolation of Neil Armstrong’s famous first words spoken on the surface of the moon on July 20, 1969, two years before “Willy Wonka” would be released in theaters.\n\nThere are a number of interpretations that can be made from this combination of samples:\n\nA Tribe Called Quest may be referencing the political atmosphere found throughout the album, a result of the dangerous and tumultuous environment surrounding American life at the time of this recording. This ties directly into the next song, the cynicism-tinged “We the People”.\n\nAs this is the first track of the album, it can also be interpreted as a way to hype up the listener to the rest of the album, despite the fact that “the danger must be growing… the rowers keep on rowing.” Indeed, ATCQ have some things to say about the times they are living in.\n\n“A small step for mankind, but a giant step for us” is a quote that can be seen as fitting the tone of white privilege wherein the speaker refers to an undefined “us.” Considering the context of abandonment on a dying earth, we may be getting a glimpse of the makeup of people who made it off the planet to survive. Following a theme of economic disparity and racial discrimination, it can be taken into account that these lines are spoken by a white man.\n\nLastly, just like Willy Wonka and his chocolate factory, these lines may reference the factory itself as a symbol: a societal utopia which occasionally reveals dark undertones behind the sugar coated surface.\n\nOther notes:\n\nGene Wilder, the memorable first actor to bring Wonka to screen, passed away on August 29th, 2016—so the irony of this appearing on the album either suggests it was one of the last few songs to be completed and/or that this was added in memory of Mr. Wilder.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10820833",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10820833",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There are two major themes to this song which manifest in this hook. The phrase “the Space Program” has a double meaning in this song.\n\nThe first is that privatized space-exploration programs like SpaceX, which plans to reach Mars in the not so distant future, will not be taking African Americans to Mars. With the inevitability of climate change, mankind will be forced from this planet, and those who evacuate the planet on these privatized spaceships will not be black.\n\nThe second and more poignant meaning is that\nAfrican Americans in poor communities feel the worst of gentrification. Here, “the Space Program” refers to the policies around living space, which throughout America’s history have been skewed against African Americans. This theme is reinforced in the next verse where Q-Tip says “Move out your neighbourhood, did they find you a home? Nah cypher, probably no place to…”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10832543",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10832543",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “space program” serves as a metaphor for the underprivileged being left behind and/or excluded, specifically through gentrification, which leaves them with no space to inhabit. He alludes to the idea that if the metaphor were reality, the trend would merely play out in cycles – in repetition of the issues that take place on Earth.\n\nQ-Tip himself is Harlem-born – a neighborhood oft-cited as an example of gentrification.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10891570",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10891570",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A Tribe Called Quest wants so see an irreversible progressive change in the US that would benefit all communities regardless of age, sex, or gender. Though an NPR review calls this song “a treatise on black unity,” the need for unity that ATCQ is calling for extends far beyond just the Black community.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10874299",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10874299",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here “Tyson types” suggests icons such as champion heavyweight boxer Mike Tyson known for his first-round knock outs, and astrophysicist Neil deGrasse Tyson, known for his scientific research, public service, and social justice outreach. “Che figure” is a reference to Argentine symbolic leader of the Cuban Revolution Che Guevara whose image has become iconic in representing leftist class struggles against oppressive regimes.\n\nIn other words, Tyson types and Che figures are “those who fight hard and fight well,” and who, from a social perspective, push us into a more positive future.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10894242",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10894242",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://youtu.be/FyYMAFTmK8A?t=2m10s\n\nThis dialogue was sampled from a scene 11:30 minutes into the 1974 blaxploitation film Willie Dynamite. At a “Pimp Council” meeting the titular character Willie attends, the top New York pimp Bell explains that the best way to avoid “the heat” (or police) is for pimps to organize and split into specific territories rather than competing for turf.\n\nThe same speech is interpolated in the beginning of Method Man & Redman’s  “Father’s Day” from their 2009 album Blackout 2.\n\nAnother part of this speech is sampled on Wu-Tang Clan’s interlude “The Business” from 2011’s Legendary Weapons.\n\nAn interpretation for ATCQ’s use could be referencing the turbulent political atmosphere in 2016 and its continuing issues of police brutality and racial discrimination. The suggestion seems to be to unite and organize as a more effective front against the forces of oppression. This theme is reflected in the repeated ending refrain of “gotta get it together.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10873856",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10873856",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the left-right political spectrum, left indicates ideologies like progressivism, liberalism,\nsocialism, and, on the extreme, communism. Meanwhile, the right refers to ideologies like conservatism, monarchism, and, on the extreme, fascism.\n\nQ-Tip and Phife Dawg want to move left, away from what they see as divisive right-wing politics and towards left-wing politics that they see as promoting unity and equality.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815380",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815380",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While minorities and the poor suffer disproportionately in the money-maker that is the Prison-Industrial Complex, the affluent are free to ignore them and live out their most extravagant dreams in places the former are unwelcome.\n\nA similar sentiment to Gil Scott-Heron’s “Whitey on the Moon”:\n\nWas all that money I made last year\nFor whitey on the moon?\nHow come I ain’t got no money here?\nHmm! Whitey’s on the moon\n\nMultiple initiatives exist to make a visit to Mars a reality, including Elon Musk’s SpaceX program.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10817137",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10817137",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "At first glance, this line is simply stating that poor people are often left behind on the journey upwards, reincorporating the space theme of the track itself by saying that they are left off the Captain’s Log.\n\nBut the names left off that list can be seen two ways.\n\n\n(1) As common surnames for African Americans who were given the surnames shared by men who became presidents but not given the opportunity to ascend to similar heights.\n(2) Also as names of figures pictured on US currency bills, better known as dead presidents.\n\n\n\nNo Washingtons, Jeffersons, and Jacksons, most likely refers to how “the poorest persons” never seem to have enough money, which on American bills are the faces of George Washington ($1), Thomas Jefferson ($2), and Andrew Jackson ($20).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10818992",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10818992",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Brittany Newsome was arrested for climbing the flagpole outside the South Carolina statehouse to take down the Confederate flag.\n\n“Carolina nothing finer” may also reference the 1922 Gus Kahn standard from Broadway’s The Passing Show, “Carolina in the Morning,” both in lyric and in rhyme cadence, via the song’s refrain “Nothing could be finer than to be in Carolina In the morning…” Notable covers of this song include Al Jolson, Judy Garland, and Dean Martin, among others.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11800810",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11800810",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip begins his first verse on the album honoring his fallen brother, making it clear just what this whole album is about.\n\nThe colloquialism “Word” is a shortened form of “word is bond”, usually used in agreement or a positive understanding. Here it is a concise farewell in the language of their upbringing. He stays true to Phife, bonded by their word.\n\nBy saying “Word to Phife” at the start of the verse, it solidifies that all of the words that follow, from the first to the last, are for Phife.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12811076",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12811076",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the long history of ATCQ, this is the first time that Jarobi is heard rapping on one of the tracks. He did record for The Low End Theory, however he left the group to pursue cooking and his recordings were scrapped before the classic album’s release.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10863543",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10863543",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip boasts the Tribe’s prowess at putting on engaging and entertaining shows — such can be seen in their older music videos. Their last performances on tour were in 2013 as a support act for Kanye West’s Yeezus Tour, which were highly acclaimed.\n\n\n\nHe also talks about how shady advertisers approach the Tribe intent to make profit. By alluding to The Art of War by Sun Tzu, Tip implies that they consider such business a malicious act and resist, wanting no part in it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10877976",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10877976",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "People in power tend to want to stay in power. The government has historically been in favor of whatever the de facto ruling class is.\n\nThis has been shown as early in America’s history as the three-fifths compromise of 1787, and as recently as the trgically successful effort to roll back the Voting Rights Act in 2015. That latter piece of legislation leaves minority populations particularly vulnerable to having no hand in deciding the future of the country.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10822602",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10822602",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gentrification is the practice of pushing poorer people out of their homes and neighborhoods through tactics like mortgage discrimination or hyper-inflation of housing until only the rich upper class can afford to live there.\n\nThe result of these discriminatory practices is the creation of urban housing projects that were specifically designed to house minorities, primarily African Americans, in order to separate them from White communities who were averse to the idea of racially-integrated neighborhoods.\n\nHere is a list of 10 US Cities Where Gentrification Is Happening the Fastest.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11759500",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11759500",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is ATCQ trying to make everyone think about the situation that colored people, poor people and all the other groups and minorities facing discrimination and hardship because of absurd qualities such as skin color and how different that situation would be if more people or even everybody were colored etc.that this would rid the world of discrimination and to show that atrocities occur over such trivial things.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10879551",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10879551",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The distinction between the terms “nigga” and “nigger,” regarding the former being a familiar term of endearment versus the latter being a racial slur, has been argued to death. Here it appears the term is being used with its negative connotation, likely similar to Chris Rock’s distinction between the two: “I love Black people, but I hate niggas!”\n\nhttps://www.youtube.com/watch?v=f3PJF0YE-x4&feature=youtu.be&t=58s\n\nMany people—not just African-Americans—find the term offensive regardless of the intended connotation. It may, however, be worthwhile to review the whole song they did about the infamous N-word on their 1993 album Midnight Marauders.\n\nRegardless, Q-Tip expresses here that A Tribe Called Quest positions themselves above being written off as what anyone might consider inferior “niggas.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11564097",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11564097",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line is referring to how America and a large portion of the world in general systematically remove and oppress black people from various areas of society, a trend which, at this point, is now more obvious than ever. Larry Wilmore himself had a segment of his show dedicated to this “unblackening” leading up the presidential election of 2016.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10878008",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10878008",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There is a well-documented bias in America in favor of vilifying African-Americans. And though there have been compelling cases made for reparations, they aren’t likely to happen anytime soon. So it seems that if anything is going to help the Black community, it’s going to be the people in that community… or as it’s more commonly expressed,  “all we got is us.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10839137",
+   "title": "The Space Program by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10839137",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After the on-camera death of Eric Garner at the hands of an NYPD police officer where his last words were repeatedly gasping “I can’t breathe,” those words became a rallying cry against police brutality. The demonstrations reached far and wide with many NBA members wearing T-shirts emblazoned with the protest slogan during televised games.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-64555418",
+   "title": "The Space Program (song)",
+   "url": "https://en.wikipedia.org/wiki/The_Space_Program_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "The Space Program A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The Space Program\" is a song by American hip hop group A Tribe Called Quest, from their sixth and final album, We Got It from Here... Thank You 4 Your Service. Produced by Q-Tip and co-produced by Blair Wells, it is the opening track on the album, and includes posthumous vocals by group member Phife Dawg, who recorded the song with the group before his death in March 2016. Praised as the \"triumphant return of the Tribe\", it is a political hip hop song that addresses gentrification and racism in the United States.\n\n## Lyrics\nDescribed as \"a treatise on black unity\", the song is a metaphor for gentrification. It begins with Q-Tip and Phife Dawg stating, \"It's time to go left and not right\", indicating the side of the political spectrum that the group supports. Next, Q-Tip and Phife Dawg start chanting the chorus in unison, encouraging the listener to \"make something happen.\" After a short verse by Q-Tip, Jarobi White delivers a verse, followed by another short verse by Q-Tip. A longer verse is then delivered by Q-Tip, before Phife Dawg repeats the chorus for two minutes, followed by the outro. The song also contains vocal samples from the musical fantasy film, Willy Wonka and the Chocolate Factory, and the blaxploitation film, Willie Dynamite.\n\n## Critical reception\nRob Sheffield of Rolling Stone hailed the song as \"The triumphant return of the Tribe\", and interpreted that the lyrics were \"about the end of the world.\" Writing for Pitchfork, Kris Ex called the song \"quintessential Tribe\", also praising its \"sooty bottom heavy warmness, the uncluttered arrangements and bright instrumentation.\"\nAt the end of 2016, Rolling Stone ranked it the 30th best song of the year, and in The Village Voice's annual Pazz & Jop critics poll, it was tied for 66th best song of the year.\n\n## Short film\nA short film for \"The Space Program\", directed by Warren Fu, debuted on Apple Music on March 29, 2018. Billed as A Tribe Called Quest's final video, it features cameo appearances by Erykah Badu, Black Thought, Vince Staples, Pharrell Williams, Common, Talib Kweli, Questlove, Anderson .Paak, Alicia Keys, Rosario Dawson, Ta-Nehisi Coates, Kelly Rowland, Doug E. Fresh, Consequence, Janelle Monáe, and Ladybug Mecca. Rodney Carmichael of NPR stated that the video \"propels present-day phenomena — from the racially-charged displacement of inner-city gentrification to the police killings of unarmed African-Americans — into a grim Afrofuturist reality.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38394036",
+   "title": "Gimme Some More (The J.B.'s song)",
+   "url": "https://en.wikipedia.org/wiki/Gimme_Some_More_(The_J.B.%27s_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Gimme Some More\" is a 1971 song written by James Brown and recorded by his band, The J.B.'s. Released as a single on People Records, \"Gimme Some More\" also appeared on the 1972 album Food for Thought.\nA 1972 live performance of \"Gimme Some More\" is included on The J.B.'s' 1995 compilation album Funky Good Time: The Anthology. Additionally, the song was reworked by Brown into \"Happy For The Poor\" for the soundtrack of the 1973 blaxpoitation film Slaughter's Big Rip-off.\n\n## Background\nThe song's lyrics consist solely of the song title, chanted by the whole band throughout the record.\n\n## Personnel\nCredits per liner notes by Alan Leeds.\n\nJerone \"Jasaan\" Sanford, Russell Crimes, Isiah \"Ike\" Oakley – trumpet\nFred Wesley – trombone\nJimmy Parker, St. Clair Pinckney – tenor saxophone\nBobby Byrd – electric organ, tambourine\nRobert Coleman, Hearlon \"Cheese\" Martin – electric guitar\nFred Thomas – bass guitar\nJohn \"Jabo\" Starks – drums\nentire band – vocals\n\n## Chart performance\n\"Gimme Some More\" charted No. 11 R&B and No. 67 Pop in the US.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1583716",
+   "title": "Thriller (song)",
+   "url": "https://en.wikipedia.org/wiki/Thriller_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Thriller Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Thriller\" is a song by the American singer Michael Jackson. It was released by Epic Records on November 11, 1983, in the UK and on January 23, 1984, in the US, as the seventh and final single from his sixth album of the same name (1982).\n\"Thriller\" is a disco song featuring a synthesizer bassline, lyrics, and sound effects evoking horror films. It includes a spoken-word sequence performed by the horror actor Vincent Price. It was produced by Quincy Jones and written by Rod Temperton, who wanted to write a theatrical song to suit Jackson's love of film.\nThe \"Thriller\" music video, directed by John Landis, depicts Jackson dancing with a horde of zombies. It has been named the greatest music video of all time by various publications and readers' polls, and doubled sales of Thriller, helping it become the best-selling album in history.\nJackson decided to release \"Thriller\" as a single after Thriller left the top of the Billboard 200 chart. It became the seventh Thriller single to enter the top ten of the Billboard Hot 100, reaching number four, and  reached number one in Flanders, France, Portugal, and Spain, and the top ten in many other countries. In the week of Jackson's death in 2009, it was Jackson's best-selling track in the United States, with sales of 167,000 copies on the Billboard Hot Digital Tracks chart. It entered the Billboard Hot Digital Singles Chart at number two, and remained in the charts' top ten for three weeks. It appears on several of Jackson's greatest-hits albums. \"Thriller\" is one of the best-selling singles of all time and is certified diamond in the US. It has returned to the Billboard Hot 100 chart multiple times due to its popularity around Halloween.\n\n## Composition\n\"Thriller\" is a disco-funk song. It was written by the English songwriter Rod Temperton, who had previously written \"Rock with You\" and \"Off the Wall\" for Jackson's 1979 album Off the Wall. Temperton wanted to write something theatrical to suit Jackson's love of film. He improvised with bass and drum patterns until he developed the bassline that runs through the song, then wrote a chord progression that built to a climax. He recalled: \"I wanted it to build and build–a bit like stretching an elastic band throughout the tune to heighten suspense.\" According to Hooktheory.com, \"Thriller\" is in the key of C♯ Dorian (the second mode of the B major scale, in which C♯ is used as the tonic) with a moderate tempo of 118 beats per minute. Classic Pop likened the bassline to that of \"Give It to Me Baby\" by Rick James (1981) and the synth stabs to \"1999\" (1982) by Prince.\nTemperton's first version was titled \"Starlight\", with the chorus lyric: \"Give me some starlight / Starlight sun\". The production team, led by Quincy Jones, believed the song should be the title track, but they thought that \"Starlight\" was not a strong album title. Instead, they wanted something \"mysterious\" to match Jackson's \"evolving persona\". Temperton considered several titles, including \"Midnight Man\", which Jones felt was \"going in the right direction\". Finally, he conceived \"Thriller\", but worried that it was \"a crap word to sing ... It sounded terrible! However, we got Michael to spit it into the microphone a few times and it worked.\"\nWith the title decided, Temperton wrote lyrics within \"a couple of hours\". The intro features sound effects such as a creaking door, thunder, footsteps, winds, and howling wolves. For the ending, Temperton envisioned a spoken-word sequence, but did not know what form it should take. It was decided to have a famous voice from the horror genre perform it, and Jones's then-wife, Peggy Lipton, suggested her friend Vincent Price. Temperton composed the words for Price's part in a taxi on the way to the studio on the day of recording.\n\n## Recording\nAlong with the rest of the album, \"Thriller\" was recorded over eight weeks in 1982. It was recorded at Westlake Recording Studios on Santa Monica Boulevard in Los Angeles, California. The engineer Bruce Swedien had Jackson record his vocals in different approaches, doubling takes and recording at different distances from the microphone. Some background vocals were recorded in the studio's shower stall.\nAccording to the synthesizer programmer, Anthony Marinelli, the bassline was performed on an ARP 2600 synthesizer, and the verse pads were performed on a Roland Jupiter-8 layered with a Prophet-5. The percussion was created with a LinnDrum drum machine modified with sound chips from two other drum machines: a snare, hi-hat and congas from an LM-1 and a clap from a TR-808. The Rhodes piano was performed by Greg Phillinganes and the guitar by David Williams.\nTo record the howls, Swedien set up tape recorders around his dog in a barn overnight, but it never howled. Instead, Jackson recorded the wolf howls himself, combined with sound library effects. For the creaking doors, Swedien rented doors designed for sound effects from the Universal Studios Lot and recorded the hinges. Vincent Price recorded his part in two takes; Jones, acknowledging that doing a voice-over for a song is difficult, praised Price and described his takes as \"fabulous\".\n\n## Release\nThe album Thriller was released in November 1982 on Epic Records and spent months at the top of the Billboard 200. \"Thriller\" was not initially planned for release as a single, as Epic saw it as a novelty song. The Epic executive Walter Yetnikoff asked: \"Who wants a single about monsters?\"\nBy mid-1983, sales of the album had begun to decline. Jackson, who was \"obsessive\" about his sales figures, urged Yetnikoff and another Epic executive, Larry Stessel, to help conceive a plan to return the album to the top of the charts. Jackson's manager Frank DiLeo suggested releasing \"Thriller\", backed by a new music video. It was the final single from the album, released in the US in January 1984. Alternative versions of \"Thriller\", including the \"Starlight\" demo, were released on the 2022 anniversary reissue Thriller 40. The 2025 song \"Wake Me Up\" by the Canadian singer the Weeknd and French electronic duo Justice contains an interpolation of \"Thriller\".\n\n## Music video\nThe music video for \"Thriller\" was directed by John Landis. It references numerous horror films and stars Jackson performing a dance routine with a horde of the undead. Jackson contacted Landis after seeing An American Werewolf in London (1981). They conceived a 13-minute short film with a budget much larger than previous music videos. Jackson's record company refused to finance it, believing Thriller had peaked, so a making-of documentary, Making Michael Jackson's Thriller, was produced to receive financing from television networks.\nMichael Jackson's Thriller premiered on MTV on December 2, 1983. It was launched to great anticipation and played regularly on MTV.  It doubled sales of Thriller, and the documentary sold over a million copies, becoming the best-selling videotape at the time. It is credited for transforming music videos into a serious art form, breaking down racial barriers in popular entertainment, and popularizing the making-of documentary format.\nMany elements have had a lasting impact on popular culture, such as the zombie dance and Jackson's Thriller jacket, designed by Landis's wife Deborah Nadoolman Landis. The zombie dance, choreographed by Michael Peters for the music video, is re-enacted worldwide by fans and remains popular on YouTube. The Library of Congress described it as \"the most famous music video of all time\". In 2009, it became the first music video inducted into the National Film Registry as \"culturally, historically or aesthetically\" significant. In September 2024, Michael Jackson's Thriller became the fourth Jackson video to reach one billion YouTube views.\n\n## Chart performance\n\"Thriller\" entered the Billboard Hot 100 charts at number 20. It reached number seven the following week, number five the next, and peaked the next week at number four, where it stayed for two weeks. It finished at number 78 on the Hot 100's year-end chart for 1984. \"Thriller\" reached number 19 on the Billboard Hot Black Singles chart. On March 10, 1984, it reached its peak at number 3. \"Thriller\" debuted on the UK singles chart on November 19, 1983, at number 24, and the following week peaked at number ten; it appeared on the chart for 52 weeks. From February 5, 1984, \"Thriller\" was at number one on the French Singles Chart for four weeks. It also topped the Belgian VRT Top 30 Chart for two weeks in January 1984.\nFollowing Jackson's death in 2009, his music surged in popularity. In the week of his death, \"Thriller\" was Jackson's best-selling track in the US, with sales of 167,000 copies on the Billboard Hot Digital Singles Chart. On July 11, \"Thriller\" reached number two on the Billboard Hot Digital Singles Chart and remained in the top ten for three consecutive weeks. In the United Kingdom, it reached number 23 the week of Jackson's death and climbed to number 12 the following week. On July 12, \"Thriller\" reached number two on the Italian Singles Chart and was later certified gold by the Federation of the Italian Music Industry. \"Thriller\" reached at number three on the Australian ARIA Chart and Swiss Singles Chart and topped the Spanish Singles Charts for one week. It reached number nine on the German Singles Chart, seven on the Norwegian Singles Chart, eight on the Irish Singles Chart, and 25 on the Danish Singles Chart. In the third week of July, \"Thriller\" reached number 11 in Finland.\n\"Thriller\" has returned to the Billboard Hot 100 chart multiple times due to its popularity around Halloween. It re-entered the Billboard Hot 100 in October 2013 at number 42, number 31 in November 2018, and number 19 in November 2021, its highest placement since 1984. This gave Jackson at least one top-20 hit across seven consecutive decades from 1969 on the Billboard Hot 100. In 2025, the single returned to the top ten at number 10. The song's placement made Michael Jackson the first artist to chart in the top ten in six consecutive decades.\n\"Thriller\" was certified platinum by the Recording Industry Association of America on December 4, 1989, for sales of over one million physical units in the US As of August 2016, the song had sold 4,024,398 copies in the US. The song was later certified Diamond by RIAA for sales over 10 million equivalent-units. \"Thriller\" reached number one on the Billboard R&B/Hip-Hop Streaming Songs, R&B Streaming Songs and R&B Digital Song Sales charts the week of November 8, 2023, more than a decade after Jackson's death. On the week of November 9, 2024, \"Thriller\" topped a Billboard multimetric chart for the first time, reaching the top spot on Hot R&B Songs. \"Thriller\" achieved its highest position in the UK singles chart in November 2025, reaching number nine. It also peaked at number ten on the US Billboard 100 chart in November 2025, making Jackson the only artist  to enter the top 10 in six different decades, discounting his top ten entry as a member of the Jackson 5 in 1969 with \"I Want You Back\".\n\n## Critical reception\nAshley Lasimone, of AOL's Spinner.com, noted that it \"became a signature for Jackson\" and described \"the groove of its bassline, paired with Michael's killer vocals and sleek moves\" as having \"produced a frighteningly great single.\" Jon Pareles of The New York Times noted that \"'Billie Jean', 'Beat It', 'Wanna Be Startin' Somethin' ' and \"the movie in the song 'Thriller'\", were the songs, unlike the \"fluff\" \"P.Y.T.\", that were \"the hits that made Thriller a world-beater; along with Mr. Jackson's stage and video presence, listeners must have identified with his willingness to admit terror.\" Ann Powers of the Los Angeles Times described \"Thriller\" as \"adequately groovy\" with a \"funked-out beat\" and lyrics \"seemingly lifted from some little kid's 'scary storybook'\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52185576",
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/wiki/We_Got_It_from_Here..._Thank_You_4_Your_Service",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Got It from Here... Thank You 4 Your Service (stylized as We got it from Here... Thank You 4 Your service) is the sixth and final studio album by American hip-hop group A Tribe Called Quest. It was released on November 11, 2016, by Epic Records.\nWe Got It from Here... Thank You 4 Your Service is an East Coast hip-hop and jazz rap album influenced by conscious rap. Lyrically, the album features political commentary.\nThe album's first track, \"The Space Program\", is a metaphor for gentrification, with calls for unity among minorities.\nWe Got It from Here… Thank You 4 Your Service was released by Epic Records on November 11, 2016. The following day, A Tribe Called Quest appeared as the musical guest on the sketch comedy show Saturday Night Live, where they performed \"We the People....\" and \"The Space Program\". On November 20, the album debuted at number one on the Billboard 200, earning 135,000 album-equivalent units, with 112,000 of that figure being pure album sales. It became A Tribe Called Quest's second number one album, and their first since 1996, marking the longest time between number one albums for a hip-hop act. On May 22, 2017, it was certified Gold by the Recording Industry Association of America (RIAA), indicating sales of at least 500,000 album-equivalent units. With this, all of the group's studio albums have received an RIAA certification.\nWe Got It from Here... Thank You 4 Your Service was met with widespread critical acclaim. At Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream publications, the album received an average score of 91, based on 26 reviews; it was the year's best-reviewed hip-hop album and fourth best-reviewed album overall, according to the website.\n\"The Space Program\" contains samples from the films Willie Dynamite and Willy Wonka and the Chocolate Factory",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

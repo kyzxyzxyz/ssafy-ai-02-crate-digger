@@ -1,0 +1,328 @@
+{
+ "song_id": 5365124,
+ "full_title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo)",
+ "queries": [
+  "Running Red Lights The Avalanches song",
+  "Toymaker The Association song",
+  "We Will Always Love You The Avalanches album",
+  "Robbie Chater",
+  "The Avalanches sample clearance",
+  "The Avalanches copyright disputes"
+ ],
+ "candidates": [
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Light-emitting diode",
+   "url": "https://en.wikipedia.org/?curid=18290",
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Angelyne",
+   "url": "https://en.wikipedia.org/?curid=295256",
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Birthday (Association album)",
+   "url": "https://en.wikipedia.org/?curid=10429091",
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Chitty Chitty Bang Bang",
+   "url": "https://en.wikipedia.org/?curid=3917873",
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Just a Dream (Nelly song)",
+   "url": "https://en.wikipedia.org/?curid=28322661",
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Carmen Silvera",
+   "url": "https://en.wikipedia.org/?curid=1220320",
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Babes in Toyland (operetta)",
+   "url": "https://en.wikipedia.org/?curid=1230818",
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Will Always Love You (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=23295357",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frontier Psychiatrist",
+   "url": "https://en.wikipedia.org/?curid=3617548",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You (song)",
+   "url": "https://en.wikipedia.org/?curid=12915908",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/?curid=597684",
+   "query": "The Avalanches sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pat Shannahan",
+   "url": "https://en.wikipedia.org/?curid=52454265",
+   "query": "The Avalanches sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "GENIUS Act",
+   "url": "https://en.wikipedia.org/?curid=80378796",
+   "query": "The Avalanches copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scrat",
+   "url": "https://en.wikipedia.org/?curid=4769601",
+   "query": "The Avalanches copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shiva Ayyadurai",
+   "url": "https://en.wikipedia.org/?curid=33253259",
+   "query": "The Avalanches copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Smiley",
+   "url": "https://en.wikipedia.org/?curid=26752",
+   "query": "The Avalanches copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tanya Grotter",
+   "url": "https://en.wikipedia.org/?curid=262696",
+   "query": "The Avalanches copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5365124",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-running-red-lights-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “Running Red Lights” video, directed by Greg Brunkalla, is released in David Berman’s memory. It features dancing from Erik Cavanaugh and an appearance by LA icon Angelyne.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4562443",
+   "title": "Darkness and Cold by Purple Mountains — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Purple-mountains-darkness-and-cold-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In an interview about this album, David Berman discussed his wife and him drifting apart, and revealed that writing this song was a way of dealing with the painful prospect of her moving on romantically:\n\nI knew that I was gonna have to deal with that some day, with her being with someone else, and I found that idea excruciating. And so I wrote about it, to experience it first, through this song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-c8158c29-3497-4b75-a206-4d009fc15009",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/c8158c29-3497-4b75-a206-4d009fc15009",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Running Red Lights (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: Toymaker - The Association: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, sunshine pop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19333120",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19333120",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Pink Siifu changes Berman’s lyric from “I sleep three feet above the street, In a Band-Aid pink Chevette” to repeat “pink champagne Corvette” from the first line. It’s a more hopeful and less downbeat line than what Berman sang.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19327750",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19327750",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hans and Liesel being an allusion to Hans Hubermann and Liesel Meminger—two main characters of the historical novel: The Book Thief. Hans is Liesel’s older foster parent and he dies in an allied bombing that she survives.\n\nThus, the implication of this line is presumably related to Hans searching for Liesel from the afterlife. Notably, the book is narrated by Death, who insists that it “most definitely can be cheerful.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19447813",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19447813",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This most likely refers to Erwin Schrödinger, a physicist who is known for his work in quantum theory but most notably, the Schrödinger’s cat thought experiment.\n\nThis experiment was supposed to illustrate the problem with the Copenhagen interpretation of quantum mechanics when applied to regular things.\n\nThis famously illustrated that a cat in a box with a contraption that would have a 50% chance of killing it at random, would result in the cat being simultaneously dead and alive, as it must exist in both states according to the Copenhagen interpretation.\n\nHowever, once you open the box to look at the cat, your observation would “force” it into a state by collapsing the wave function.\n\nI believe the lyric stresses the delicate nature of the lyricists own feelings. Being at the edge of uncertainty, ready to collapse with the slightest observation, being “ready to burst”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19447901",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19447901",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While there are a few notable “Union Squares” in The United States, based off other lyrics (“California life is alright with me”) this could either refer to the one in San Francisco, which is a central shopping district, or could be about Rivers' time attending Harvard in the mid-90s and living in Union Square, Somerville.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19350594",
+   "title": "Running Red Lights by The Avalanches (Ft. Pink Siifu & Rivers Cuomo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19350594",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The bridge is a tribute to the Purple Mountains' song “Darkness and Cold”.\n\nhttps://genius.com/Purple-mountains-darkness-and-cold-lyrics\n\nThe Avalanches previously worked on two other tracks with David Berman, the demo “A Cowboy Overflow Of The Heart” and the Wildflower track “Saturday Night Inside Out” featuring Father John Misty.\n\nhttps://genius.com/The-avalanches-saturday-night-inside-out-lyrics",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-556552",
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/wiki/The_Avalanches",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Avalanches are an Australian electronic music group formed in Melbourne in 1997. They have released four studio albums, Since I Left You (2000), Wildflower (2016), We Will Always Love You (2020), and No Bad Memories (2026). They perform a hybrid live show that also incorporates elements of DJing. The group currently consists of co-founding members Robbie Chater and Tony Di Blasi, as well as multi-instrumentalist Andy Szekeres. \n## 2020–2024: We Will Always Love You\nOn 20 February 2020, the Avalanches released a single, \"We Will Always Love You\" featuring Blood Orange. With this release, they also confirmed their third studio album. On 18 March, they released another single, \"Running Red Lights\" featuring Pink Siifu and Rivers Cuomo from Weezer. The song is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold\".\nThe album, entitled We Will Always Love You was released on 11 December 2020 and features contributions from Denzel Curry, Tricky and Jamie xx.\nFollowing the conclusion of touring in support for We Will Always Love You, the Avalanches began dropping cryptic hints regarding a fourth studio album. Early teasers appeared in as early as 2021 and  again in 2023, with the band sharing social media posts labeled \"Album #4.\" In late 2025 and 2026, the group increased their activity by wiping their Instagram profile and debuting a new logo.\nWe Will Always Love You (2020)\nWe Will Always Love You Tour (2020-2021)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63171301",
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/wiki/We_Will_Always_Love_You",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Running Red Lights The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Will Always Love You is the third studio album from Australian electronic group The Avalanches, released on 11 December 2020 through Modular Recordings.\nWe Will Always Love You is built on sampling, but is less of a plunderphonics record than the band's previous material. Chater explained that making sample-based music is time-consuming. According to Chater, Since I Left You had 900 samples, and We Will Always Love You \"still contains hundreds and hundreds of samples [...] fragmented across the record.\" The group set out to use samples as the basis of songs, but added instrumentation to build out the sound they wanted to achieve more easily and quickly. The Avalanches brought in musician and friend Andrew Szekeres to help push production along in this manner. They also brought in guest vocalists because doing so took less time than searching for samples for months, although Chater still compared finding the right vocalist to searching for a sample.\nOne of the first songs recorded for the album was \"Reflecting Light,\" which samples \"Glow Worms\" from the 1970 English folk record Just Another Diamond Day by Vashti Bunyan. The title track \"We Will Always Love You\" features vocals from Blood Orange and samples from \"Hammond Song\" by the Roches and \"I'll Take You Any Way That You Come\" by Smokey Robinson and the Miracles. \"Running Red Lights\" is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold.\" It features vocalists Pink Siifu and Rivers Cuomo. \"Music Makes Me High\" is a stylistic throwback to older house music, like that found on the label Crydamoure or Basement Jaxx's debut album Remedy (1999). The lead sample from Salty Miller reminded Chater of \"Red Alert.\" \"Take Care in Your Dreaming\" features vocalists Denzel Curry, Sampa the Great, and Tricky. Curry's verse was recorded in 2019, and the others in 2020.\nThe first two singles released were \"We Will Always Love You\" on 20 February and \"Running Red Lights\" on 18 March 2020. The group originally only planned to release those two singles and then the album in May, but because the COVID-19 pandemic delayed CD and vinyl pressings, management delayed the release. The vinyl plants in the United States shut down, leaving the group to use a plant in Eastern Europe, which could not deliver the record until December. The album was not officially announced until 9 September 2020. On 22 July, the group released the double-A-sided single \"Wherever You Go\" / \"Reflecting Light\". Accompanying these singles were music video visualizers directed by Jonathan Zawada. Another double-A-sided single, \"Music Makes Me High\" / \"Take Care in Your Dreaming\", was released on 14 September. The fifth single was \"Interstellar Love\" released on 30 October. A live performance of the song was recorded for The Sound and aired on 15 November 2020. On 11 December 2020, the band released \"The Divine Chord\" with Johnny Marr and MGMT, alongside its music video.\nWe Will Always Love You received widespread acclaim from music critics. It carries a \"universal acclaim\" rating on Metacritic with an average rating of 86/100 and was included in their list of 2020's best albums. The ABC hailed the album as a \"genuine masterpiece,\" and Clash said that it was \"arguably the best of The Avalanches' trio of releases thus far.\" Several reviews remarked favourably on the quality of the sampling on the album and its mature sound and themes. Mark Beaumont in The Independent noted that the group had \"tempered their youthful party vibe to contemplate themes of the afterlife and cosmic profundity.\" At the same time, Julien A. Luebbers in The Spokesman-Review similarly remarked on the album's thematic sophistication, calling the album \"a soaring testimony to spirituality and being part of something greater than ourselves\" and \"a piece of true artistic brilliance.\" On the other hand, PopMatters gave the sole review of the album marked \"mixed\" by Metacritic, criticising both the multiple guest appearances on the album and the \"polemical\" nature of its themes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10429091",
+   "title": "Birthday (Association album)",
+   "url": "https://en.wikipedia.org/wiki/Birthday_(Association_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Toymaker The Association song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Birthday is the fourth studio album by the American band the Association. The album featured two hit singles, \"Everything That Touches You\", which hit number 10 in the charts, and \"Time for Livin'\", which reached number 39. This was the last LP by the group that spawned Top 40 hits. It peaked at number 23 in the Billboard charts.\n\n## MacArthur Park\nThe song \"MacArthur Park\", which was first recorded by Richard Harris, was originally offered to the Association for inclusion on this album. Producer Bones Howes challenged Jimmy Webb to write a pop song that incorporated classical instrumentation and an odd time signature, which he planned to have the Association record.  The song was rumored to be intended as a centerpiece for a twenty-four-minute cantata that would occupy one side of the record. This rumor was later debunked by Webb himself, who claimed there was only one composition. Nonetheless, the song was excluded because the group, being able songwriters themselves, were not willing to give up two to three of their songs for the sake of Webb's project.\nTerry Kirkman on the Discogropheties podcast (recorded just prior to his death) stated that they were offered MacArthur Park only two or three days before a tour.  There was no time to arrange or record it, and the album was mostly completed anyway.\nWhen Harris, who had just performed a slew of musical numbers for the film adaptation of Camelot, contacted Webb for a possible collaboration, this was among the compositions that were in consideration. The Harris recording became lead single for his pop record debut, A Tramp Shining, and made its way onto the Billboard Hot 100 at number 79 on May 11, 1968, peaking at number 2 on June 22, 1968 behind Herb Alpert's \"This Guy's in Love with You\".\n\n## Singles\n\"Everything That Touches You\" b/w \"We Love Us\" (Warner Bros. 7163) January 8, 1968 (US #10)\n\"Time for Livin'\" b/w \"Birthday Morning\" (Warner Bros. 7195) April 24, 1968 (US #39)\n\n## The Association\nTerry Kirkman – wind instruments, vocals, percussion\nLarry Ramos – lead guitar, vocals\nRuss Giguere – rhythm guitar, vocals, percussion\nBrian Cole – bass, vocals, woodwinds\nTed Bluechel, Jr. – drums, vocals, rhythm guitar, bass\nJim Yester – rhythm guitar, vocals, keyboards\n\n## Additional musicians\nAccording to the 2010 deluxe mono edition:\n\nHal Blaine – drums\nJoe Osborn, Ray Pohlman – bass\nJim Yester, Tommy Tedesco, Russ Giguere, David Bennett Cohen, Mike Deasy, Dennis Budimir, Al Casey – guitars\nLarry Knechtel – piano, keyboards\nMilt Holland, Dale Anderson, Gene Estes, Larry Bunker – vibes, various percussion\nRed Callender – double bass, tuba\nJames Decker, Arthur Maebe, William Hinshaw, David Duke – French horn\nEmanuel Klein, Jimmy Zito, Buddy Childers, Tony Terran, Bobby Bryant – trumpet\nLew McCreary, David Wells – trombone\nJames Decker, William Hinshaw – French horn\nJohn Johnson – saxophone\nPaulo Alencar, Arnold Belnick, Henry Ferber, Jacques Gasselin, Jerome Reisler, Ralph Schaeffer, Sidney Sharp, William Weiss, Shari Zippert – strings\n\n## Technical\nBones Howe – producer, engineer\nEd Thrasher – art direction\nWayne Kimbell – design\nGeorge Rodriguez – photography",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

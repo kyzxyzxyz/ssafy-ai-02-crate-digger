@@ -1,0 +1,605 @@
+{
+ "song_id": 177832,
+ "full_title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake)",
+ "queries": [
+  "Holy Grail JAŸ-Z song",
+  "Smells Like Teen Spirit Nirvana song",
+  "How I’m Comin’ LL COOL J song",
+  "Magna Carta... Holy Grail album",
+  "Timbaland",
+  "Jay-Z copyright lawsuits"
+ ],
+ "candidates": [
+  {
+   "title": "Holy Grail (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=39856824",
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Magna Carta Holy Grail",
+   "url": "https://en.wikipedia.org/?curid=39696085",
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Holy Grail (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=13282223",
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Oceans (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=40003237",
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Smells Like Teen Spirit",
+   "url": "https://en.wikipedia.org/?curid=59993",
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Smells Like Nirvana",
+   "url": "https://en.wikipedia.org/?curid=1955961",
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nirvana (band)",
+   "url": "https://en.wikipedia.org/?curid=21231",
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nevermind",
+   "url": "https://en.wikipedia.org/?curid=143294",
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Teen Spirit (deodorant)",
+   "url": "https://en.wikipedia.org/?curid=5807920",
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "LL Cool J discography",
+   "url": "https://en.wikipedia.org/?curid=11422204",
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "LL Cool J",
+   "url": "https://en.wikipedia.org/?curid=170459",
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How I'm Comin'",
+   "url": "https://en.wikipedia.org/?curid=7652888",
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "14 Shots to the Dome",
+   "url": "https://en.wikipedia.org/?curid=3633965",
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Why Me Baby?",
+   "url": "https://en.wikipedia.org/?curid=76272661",
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tom Ford (song)",
+   "url": "https://en.wikipedia.org/?curid=40172196",
+   "query": "Magna Carta... Holy Grail album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Magna Carta (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=3007312",
+   "query": "Magna Carta... Holy Grail album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Magna Carter World Tour",
+   "url": "https://en.wikipedia.org/?curid=40077210",
+   "query": "Magna Carta... Holy Grail album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland",
+   "url": "https://en.wikipedia.org/?curid=401017",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Justin Timberlake",
+   "url": "https://en.wikipedia.org/?curid=69323",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland discography",
+   "url": "https://en.wikipedia.org/?curid=3104358",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shock Value (Timbaland album)",
+   "url": "https://en.wikipedia.org/?curid=8248330",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland production discography",
+   "url": "https://en.wikipedia.org/?curid=13604065",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Izzo (H.O.V.A.)",
+   "url": "https://en.wikipedia.org/?curid=6361747",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Decoded (memoir)",
+   "url": "https://en.wikipedia.org/?curid=37122323",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Joy (song)",
+   "url": "https://en.wikipedia.org/?curid=79940844",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alex Spiro",
+   "url": "https://en.wikipedia.org/?curid=58237124",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Big Pimpin'",
+   "url": "https://en.wikipedia.org/?curid=10498905",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-177832",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-holy-grail-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The first track released from Magna Carta… Holy Grail deals with the love/hate affair that Jay Z and Justin Timberlake have with fame.\n\nAs part of what Hov dubs the #newrules, Samsung users were able to download the Magna Carta app to preview the lyrics for “Holy Grail” which featured his then-forthcoming Legends Of The Summer tour mate Justin Timberlake.\n\nhttps://twitter.com/S_C_/status/346682205168357377\n\nJay breaks down the track with Zane Lowe on BBC Radio 1 below:\n\nhttps://www.youtube.com/watch?&v=2XKRykuZH-I",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-52968",
+   "title": "Smells Like Teen Spirit by Nirvana — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Nirvana-smells-like-teen-spirit-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Considered by many to be the ultimate grunge anthem, “Smells Like Teen Spirit” was the lead single for Nirvana’s second studio album and major label debut, September 1991’s Nevermind. The song’s success and omnipresence in the early ‘90s brought the band unrivaled popularity. Eventually, Kurt Cobain grew tired of it and removed it from their live set as often as possible.\n\nRock history recalls Kathleen Hanna from Bikini Kill scrawling the phrase “Kurt Smells Like Teen Spirit” in spray paint on a wall, from which Kurt took the title. Some say Kurt took it as a call for a revolution, in reference to the Bikini Kill-led riot grrl movement; but according to producer Butch Vig, Kurt just thought the phrase “was stupid,” and it didn’t really mean anything at all. However, it was later revealed that Hanna was referring to the brand of deodorant worn by Kurt’s then-girlfriend and Hanna’s then-bandmate Tobi Vail.\n\nIn a 1994 interview with Rolling Stone, Cobain said:\n\nI was trying to write the ultimate pop song. I was basically trying to rip off the Pixies. I have to admit it. When I heard [them] for the first time, I connected with that band so heavily I should have been in that band—or at least in a Pixies cover band. We used their sense of dynamics, being soft and quiet and then loud and hard.\n\nIt was one of the last tracks written and recorded for the album, and the final version is comprised of the second take out of just three takes, according to Montage of Heck and other sources.\n\n“Smells Like Teen Spirit” was voted #9 on Rolling Stone’s list of the 500 Greatest Songs of All Time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3121360",
+   "title": "2U (SING OFF vs. Olly Murs) by Conor Maynard — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Conor-maynard-2u-sing-off-vs-olly-murs-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://m.youtube.com/watch?v=fspeBQf-4pg",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-1cc2c1fa-1e8d-47ed-9d39-2d897708e9f6",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/1cc2c1fa-1e8d-47ed-9d39-2d897708e9f6",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Holy Grail (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Smells Like Teen Spirit - Nirvana: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: alternative rock, rock)\n- 샘플링: How I’m Comin’ - LL COOL J: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop, rap)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1904208",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1904208",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "What happens is, and a lot of people, you know, we as people, we’re forced, we’re conditioned to take everything literally. So you put a child against that word and it’s like ‘Oh, wait a minute, you talk like that in front of your child?!’ But I’m a writer, so literally I’m saying the birth of my child gave me this new energy and focus. So ‘Blue told me remind you’ is the focus and the energy she gave me. She obviously can’t say ‘Fuck that shit y'all talking 'bout, my Dad’s the one!’ She’s seventeen months. She’s amazing, but I mean, c'mon. So I’m using a metaphor to say that just her energy and her presence gave me the focus again to remind you exactly who I am.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902437",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902437",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Justin’s bridge is an interpolation of the hit Nirvana song “Smells Like Teen Spirit”:\n\nWith the lights out, it’s less dangerous\nHere we are now, entertain us\nI feel stupid and contagious\nHere we are now, entertain us\n\nThe lines circle the fame theme of the song, indicating that at the end of the day JT and Hov are bound by their entertainment value.\n\nIn an interview with the Huffington Post, Courtney Love, widow of Nirvana lead singer Kurt Cobain, announced that she had given Hova the clearance to use these lyrics.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5054958",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 아티스트 검증 주석 (The-Dream)",
+   "url": "https://genius.com/5054958",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: The-Dream (Genius 검증 아티스트, 본인 설명)\nI got back to America, and this Watch the Throne album is almost finished. I asked Jay if I could start on his stuff, and he said “Sure, whatever you want to do.” Then a day after that, I went into the studio and started this piano part which would become “Holy Grail.” I remember hitting him up, and saying “This one’s crazy. It’s called ‘Holy Grail.’” I sent him the track, and he said, “OK, this is amazing.” So he’s sitting there with his Watch the Throne album about done, and he has “Holy Grail” for an album that’s not anywhere near done.\n\nI’m in Pelican Hill, working, just me and my engineer. I get this strange call from my friend and engineer who says that they need me in New York. There’s a golf course in Pelican Hill, and I’m writing great songs. I don’t want to leave. They were saying, “We need another ‘Holy Grail,’” and I’m like “Hm, another? Like I’m gonna pop the trunk and get one out and send it over. Why do you need another ‘Holy Grail’?”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902904",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902904",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to the biblical phrase “my cup runneth over” from Psalm 23:5.\n\nThou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\n\nMetaphorically, Holy Grail refers to something as the absolute most sought after. In this case, the Grail is fame. Jay-Z has used this biblical line previously.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902615",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902615",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kurt Cobain, whose Nirvana song is interpolated in the following bridge, committed suicide by gunshot in 1994. Hova talked about Cobain’s suicide in his autobiography, Decoded:\n\nKurt Cobain OD’d on heroin before committing suicide, but he also OD’d on fame. Cobain was like Basquiat: They both wanted to be famous, and were brilliant enough to make it happen. But then what? Drug addicts kill themselves trying to get that feeling they got from their first high, looking for an experience they’ll never get again. In his suicide note, Cobain asked himself, “Why don’t you just enjoy it?” and then answered, “I don’t know!” It’s amazing how much of a mindfuck success can be.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902897",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902897",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song focuses on Justin & Jay’s relationship with fame. As The-Dream explained about what he wrote for Justin:\n\n“Holy Grail” isn’t about the holy grail, it’s more so about how fame is and about how it treats you and how today they love you, and then tomorrow they pissing on you…For me I wanted to write a record about my personal experience about [how] it’s just funny how you can be this one day, and depending on how that person wakes up the next day, that’s how you are to them.\n\nThis metaphor illustrates the sacrifices made to keep fame, and highlights the fickle nature of the music industry.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902353",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902353",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While Jay previously claimed he was ill on “Illest Motherfucker Alive” off Watch The Throne, the second brag equates himself with the highest-selling album of all time – one that sold a whopping 29 million certified copies.\n\nJay previously called Thriller the ‘greatest album of all time’ in Decoded while recalling a conversation he had with Quincy Jones, the album’s producer.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902376",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902376",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rapper MC Hammer, known for the song “U Can’t Touch This,” quickly lost the money he amassed in the late 80’s and early 90’s after his popularity waned. Hammer was notorious for having a huge entourage of up to 40 people and a staff of 200, spending $500,000 a month on his acolytes and employees.\n\nJay-Z has referenced MC Hammer before; the following line about his financial situation actually provoked a diss track from Hammer:\n\nAnd Hammer went broke so you know I’m more focused / I lost 30 mil, so I spent another 30\nCause unlike Hammer, thirty million can’t hurt me\n\nIn his autobiography, Jay-Z: Decoded, Jay claimed he has no plans to retaliate on record. If so, what would we call this?\n\n\n\nThere’s also a very subtle and quiet MC Hammer sample in the background of this part.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902888",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902888",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Navigating the twists and turns of his own career is as challenging as a labyrinth. However, Jay has previously stated that he made it out of the maze. From Rick Ross’s “Free Mason”:\n\nIt’s amazing, that I made it through the maze that I was in\nLord forgive me, I never would’ve made it without sin\nHoly water, my face in the basin\nDiamonds in my Rosary shows he forgave him\n\n\n\n“Crack your code” may be an allusion to Jay’s 2010 memoir Decoded.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902892",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902892",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The extended fame metaphor of the song is prevalent in the hook, here addressing the fickle nature of the music industry and its fans. Jay and Justin, in particular, have both previously retired and gone on long hiatuses.\n\nKingdom Come is considered Jay’s worst solo album; released in 2006, it served as a comeback album following his three-year hiatus.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902867",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902867",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z and Justin Timberlake previously collaborated on JT’s comeback single “Suit & Tie” from his third studio album The 20/20 Experience. The song itself was produced by Jay-Z and Timberlake’s mutual friend, Timbaland.\n\nThey even embarked on a world tour together. The-Dream, who wrote the hook for JT, explains it below:\n\nhttp://www.youtube.com/watch?v=_uV-ebDhur0#at=100",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902638",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902638",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "With money comes fairweather friends. As long as you are wealthy, people are going to be friendly with you, but they would just as easily leave you when you lose it all. Groupies are commonly known as birds in the rap community i.e. pigeons.\n\nMike Tyson is a noted fan of pigeons, and has compared women to pigeons various times in his interviews – he even broke up with one of them for eating one of his pigeons!\n\n\n\nJay specifically uses Tyson’s favorite birds to symbolize the loss of things a person may love when they go broke.\n\nPROPOSED SUGGESTION:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1903850",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1903850",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In his interview on The Breakfast Club, Hova specifically mentions this line:\n\nThat whole song is about fame and the way fame is fleeting…so that whole first verse is me complaining about it. The fame, she cheats on me. She hangs out with Kanye and Drake and J. Cole. What I do, I took her back, you know so when it’s my turn I take her back",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2192525",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2192525",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Though he acknowledges the allure of fame, Jay also notes its pitfalls using former professional boxer Mike Tyson as an example.\n\nTyson has been convicted for rape, filed for bankruptcy, dealt with drug addiction, divorced Robin Givens, and dealt with the deaths of both his four year old daughter and trainer Cus D'Amato.\n\n\n\nAs a fellow Brooklynite, Jay noted in an interview that he was so devastated when a then-undefeated Tyson lost his 1990 fight to Buster Douglas in Tokyo, he felt “physically hurt” himself.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1904059",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1904059",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lines are similar to Mr. Hudson’s chorus on the Jay-Z and Kanye West track “Why I Love You” from Watch The Throne.\n\nI love you so\nBut why I love you, I’ll never know\n\nIn that song, they detail the difficulty understanding the love they have for fame. Many other songs similarly personify fame as a dysfunctional relationship, including Common’s “Used to Love H.E.R”, Nas & Scarface’s “Hip Hop”, Eminem’s “25 to Life”, and Wale’s “Love/Hate Thing”.\n\nThe “Thanks for warnin' me” snippet is taken from the 1947 comedy “Christmas Eve,” starring George Raft. An FBI agent snooping around the gambling club run by Raft’s character Mario Torio informs Raft that he never drinks when he’s working, to which Raft dryly responds: “Thanks for warnin' me!”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1903481",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1903481",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tabloids are always writing gossip about his personal business. Whether it be dirty or “clean”, the press is always eager for information about celebrities.\n\n\n\nJustin has had some highly publicised issues with the paparazzi:\n\nhttps://twitter.com/jtimberlake/statuses/205038514482577408",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1903307",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1903307",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The beginning of this verse notes some of the inherent difficulties of celebrity: haters, crazy groupies, bad press, haters, and the constant paparazzi intrusion that makes even a quick grocery run with his daughter a tiring affair.\n\n\n\nOther than his and Beyonce’s matching “IV” tattoos on their ring fingers, Jay Z is conspicuously un-inked in the heavily tattooed rap industry. Because of this, it seems that the tattoos here could be referring to metaphorical fame-induced scars.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2019181",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2019181",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tyson’s biggest payday was an astounding $30 million in one night. He earned this twice – in 1997 for his fight against Evander Holyfield and 2002 against Lennox Lewis.\n\n\n\nIn the early stages of his career, Hova took advantage of Tyson’s fight to earn some extra cash:\n\nI’m taking wages down in Vegas just in case Tyson / Have a major night off, that’s clean money\n\nNow that he’s richer, he understands how Mike felt at the time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1942693",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1942693",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Like any vice, fame can have an addictive quality itself, despite being ultimately bad for you in many cases.\n\nThe examples listed in the song – MC Hammer, Mike Tyson, Kurt Cobain, Michael Jackson – are just the tip of the iceberg in terms of celebrities who were crippled by fame in their own ways, evoking haunting imagery in fame’s murderous characterization.\n\nIf stabbed, it’s actually better to leave a protruding blade inside your body until you receive medical attention because removing it causes more blood flow and quicker death from bleeding out.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1944682",
+   "title": "Holy Grail by JAŸ-Z (Ft. Justin Timberlake) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1944682",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Alluding to the English phrase “fool me once, shame on you, fool me twice, shame on me,” Jay notes that his return to fame on Kingdom Come – following his post-The Black Album retirement – was self-inflicted.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-39856824",
+   "title": "Holy Grail (Jay-Z song)",
+   "url": "https://en.wikipedia.org/wiki/Holy_Grail_(Jay-Z_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Holy Grail\" is a song by American rapper Jay-Z from his twelfth studio album Magna Carta Holy Grail. It features vocals from American singer Justin Timberlake and serves as the album's lead single. It was produced by The-Dream, Timbaland, and J-Roc, with additional production from No I.D. and contains elements of Nirvana's 1991 single \"Smells Like Teen Spirit\". Lyrically, \"Holy Grail\" finds both performers discussing the hardships of fame.\nFollowing the release of the album, the song debuted at number eight on the Billboard Hot 100, where it peaked at number four the following week. In other regions, it peaked at number seven on the UK Singles Chart. \"Holy Grail\" had sold over 3.4 million copies in the United States as of 2018. It won Best Rap/Sung Collaboration at the 56th Annual Grammy Awards. In 2014, Billboard placed it at number 25 on their list of Top 100 Hot Rap Songs of all time.\n\n## Recording and composition\n\"Holy Grail\", along with another track from Magna Carta Holy Grail called \"Oceans\", was recorded in 2011 during the recording sessions for Jay-Z's collaborative album with Kanye West, Watch the Throne. West wanted the two songs to appear on Watch the Throne, but Jay-Z chose to keep them for his upcoming studio album and they were replaced with \"No Church in the Wild\" and \"Made in America\". The early version of the instrumental was created in 2011 by The-Dream. When the recording sessions for MCHG started, Timbaland, together with fellow producer J-Roc, rearranged the instrumental to create the final track.\n\"Holy Grail\" is composed in a D minor key, and is in common time at a tempo of 72 beats per minute. The vocals range from the note of G3 to C6. Jay-Z lyrically sampled rock group Nirvana's single \"Smells Like Teen Spirit\" after receiving permission from Courtney Love, who owns the rights to the original song. In an interview with BBC Radio 1, Jay-Z stated that \"Holy Grail\" was \"the map for the album\" and that it set the tone for the rest of MCHG. When the song was first recorded for Watch the Throne, Jay-Z thought it would get lost on the album and decided to keep it as the \"center piece\" for his next album. The song's lyrics can be interpreted as Jay-Z's and Timberlake's love-hate relationship with fame.\n\n## Music video\nOn August 2, 2013, Jay-Z revealed to Power 106 that he and fellow tour mate Justin Timberlake had begun shooting the music video for \"Holy Grail\". The music video was directed by Anthony Mandler and was released on August 29, 2013, on Facebook, making social media history as the first time a clip from major artists debuted exclusively on the site. Dubbed a \"visual\" rather than a \"music video\", the piece is a remixed version of the original album version, featuring pitch shifted vocals and a change in the song structure.\nThe visual was critically acclaimed for both its imagery and remixed vocals. It was photographed by cinematographer David Devlin. Kyle Anderson from Entertainment Weekly praised the piece's imagery, describing its nightmarish sequences as \"arresting\", and complimented the remixed video version of the song as \"miles beyond the album version\".\n\n## Reception\nAndy Gill of The Independent described the song as \"smooth and mellifluous,\" while Rolling Stone's Simon Vozick called it a \"surprisingly moody opener.\" DJ Booth praised the track as an \"appropriately bombastic intro to an epic LP.\" In Billboard, Adelle Platon noted the song \"features Timberlake's vocals in raw, heart-wrenching form as he sings of the pitfalls of fame.\" Criticizing the song as \"laughably overblown\", Ian Cohen of Pitchfork Media writes that Timberlake \"cycles through every tortured artist cliché short of a crucifixion metaphor.\" Cohen further stated that the \"Smells Like Teen Spirit\" interpolation \"becomes just another forgettable status symbol\" and commented: \"Where Kurt Cobain felt compromised by his fame, Jay and Timberlake are doing everything in their power not to offend the money people—whether it's Samsung, Target, or someone dropping $250 to see them at the Rose Bowl.\"\n\"Holy Grail\" had a hot-shot debut on many charts upon the release of the album, despite not being released as an official single. It debuted at number eight on the US Billboard Hot 100, being at the time the second-highest debut of the year 2013 on that chart. It peaked at number four and remained in the top 10 for 16 weeks. It has sold over 3.4 million copies in the US as of 2018. After entering at number 24, \"Holy Grail\" peaked at number seven on the UK Singles Chart. In 2013, \"Holy Grail\" was ranked as the 22nd most popular song of the year on the Billboard Hot 100.\n\n## Live performances\nJustin Timberlake and Jay-Z performed \"Holy Grail\" together during their co-headlining tour Legends of the Summer. They also performed the song live at the Wireless Festival in London on July 14, 2013. During the concert at Barclays Center as part of Timberlake's The 20/20 Experience World Tour on December 14, 2014, Jay-Z joined him on stage to perform the song.\n\"Holy Grail\" was also performed during the On the Run Tour (2014) and as the opening number on On the Run II Tour (2018), a co-headlining tour by Beyoncé and Jay-Z. During the performance of the song, Beyoncé sang Justin Timberlake's parts. Consequence's Alex Young chose the song as one of the particular highlights of the show.\n\n## Personnel\nCredits are adapted from Tidal.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-39696085",
+   "title": "Magna Carta Holy Grail",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta_Holy_Grail",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Holy Grail JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Magna Carta Holy Grail (alternatively written and stylized as Magna Carta... Holy Grail) is the twelfth studio album by American rapper Jay-Z. It was made available at first for free digital download for Samsung customers via the Jay-Z Magna Carta app on July 4, 2013. It was released for retail sale on July 8, 2013 by Roc Nation, Roc-A-Fella, Island Def Jam, and Universal Music Distribution, as well as the final release by Roc-A-Fella before the label was shuttered. The album features guest appearances by Justin Timberlake, Nas, Rick Ross, Frank Ocean and Beyoncé. Most of the album was produced by Timbaland and Jerome \"J-Roc\" Harmon, while other producers included Boi-1da, Mike Will Made It, Hit-Boy, Mike Dean, No I.D., The-Dream, Swizz Beatz, and Pharrell Williams among others. The album was promoted through various commercials presented by Samsung and was not preceded by any retail singles.\nThe album spawned three successful singles, \"Holy Grail\", \"Tom Ford\" and \"Part II (On the Run)\" featuring Beyoncé. Multiple other songs on the album achieved chart success including, \"FuckWithMeYouKnowIGotIt\", \"Oceans\", \"Heaven\" and \"Picasso Baby\". Additionally, the album was supported by three concert tours: Legends of the Summer (co-headlined with Justin Timberlake), Magna Carter World Tour and On the Run Tour (co-headlined with his wife Beyoncé).\nUpon its release, Magna Carta... Holy Grail was met with mixed reviews from music critics. Some complimented the album's production and composition, while others were disappointed with its overall theme and found many songs repetitive. It debuted at number one on the US Billboard 200, selling 528,000 copies in its first week, making it Jay-Z's 13th consecutive studio album to top the chart. On September 2, 2013, it was announced that the album was certified double platinum by the RIAA, for shipments of two million copies. At the 56th Annual Grammy Awards, the album was nominated in six categories, winning the award for Best Rap/Sung Collaboration for \"Holy Grail\" featuring Justin Timberlake.\nIn late 2011, it was confirmed three songs had been recorded and one of which featured Frank Ocean which would end up being \"Oceans\", the oldest song that appeared on the album. The recording for \"Oceans\" and production for \"Holy Grail\" were completed in 2011, during the recording sessions for Jay's collaborative album with Kanye West, Watch the Throne. West wanted the two songs to appear on Watch the Throne, however Jay-Z chose to keep them for Magna Carta Holy Grail. After Watch the Throne was released, Jay-Z chose to go on a worldwide concert tour instead of devoting more time for the album. Following the end of the tour, the main bulk of recording sessions for Magna Carta Holy Grail took place at Alicia Keys and Swizz Beatz' Jungle City Studios in New York, where Justin Timberlake and Beyoncé Knowles were also working on their albums at the time. Jay-Z described the recording process as having a \"minimalist approach\" to give Magna Carta Holy Grail a \"1990s feel\".\nWhile working on Beyoncé's fifth studio album, frequent collaborator Timbaland played Jay-Z the instrumental for what would become \"Picasso Baby\". According to Jay-Z, that song built the sound of the album. Jay-Z and Timbaland had grown apart after they worked on The Blueprint 3, but reunited for this album. Timbaland ended up handling the majority of the production on Magna Carta Holy Grail. In an interview with BBC Radio 1, Jay-Z stated that while the two have recorded many songs in the past, it was not until Magna Carta Holy Grail that they got the chemistry to collaborate for a whole project. Producer J-Roc described \"Picasso Baby\" as \"just New York\". He told XXL that he and Timbaland \"were really just feeling the city, the energy that it gives out\" and were inspired by the \"numerous different cultures and different dialects or sounds.\"\nIn 2012, Jay-Z contacted GOOD Music producer Hit-Boy about working together on Magna Carta Holy Grail. Hit-Boy created the instrumental for \"Somewhereinamerica\", a song that was initially supposed to appear on the debut album of Grand Hustle artist Travis Scott. While in the studio with Jay-Z, Scott played the instrumental for him and Jay-Z instantly liked it. The instrumental for the song \"Crown\" was made by 16-year-old Canadian producer WondaGurl. She had collaborated with Travis Scott on his Owl Pharaoh mixtape and went on to produce another track for his upcoming album. Scott liked the instrumental and started to build upon it with Mike Dean. The two then gave it to Jay-Z who recorded \"Crown\" over it.\nOverall, Jay-Z worked extensively on the album's production with producers such as Swizz Beatz, Timbaland and Pharrell Williams who were also featured in the Samsung commercials promoting Magna Carta Holy Grail. He had also worked on the album's production with Jahlil Beats, Boi-1da, Mike Dean, Kanye West and Mike Will Made It, among others. He had also been seen in the studio with vari",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-59993",
+   "title": "Smells Like Teen Spirit",
+   "url": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Smells Like Teen Spirit Nirvana song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Smells Like Teen Spirit\" is a song by the American rock band Nirvana. It is the opening track and lead single from Nirvana's second album, Nevermind (1991), released on DGC Records. Having sold over 13 million copies worldwide, it is one of the best-selling songs of all time. The success propelled Nevermind to the top of several albums charts and is often marked as the point when grunge entered the mainstream. It was Nirvana's biggest hit, charting high on music industry charts around the world in 1991 and 1992, and was number one on the charts in Belgium, France, New Zealand and Spain.\nThe guitarist and singer, Kurt Cobain, described \"Smells Like Teen Spirit\" as an attempt to write \"the ultimate pop song\", inspired by the soft-and-loud dynamics of the Pixies. The title derives from a phrase written by his friend Kathleen Hanna, the singer of the riot grrrl band Bikini Kill: \"Kurt smells like Teen Spirit.\" Hanna was referencing the deodorant Teen Spirit, but Cobain misinterpreted it as a revolutionary slogan.\nThe music video depicts a high school pep rally which ends in chaos, inspired by Jonathan Kaplan's 1979 film Over the Edge and the Ramones' film Rock 'n' Roll High School. It won two MTV Video Music Awards, and was in heavy rotation on MTV during the 1990s. Amy Finnerty, formerly of MTV's programming department, said the video \"changed the entire look of MTV\" by giving the channel \"a whole new generation to sell to\". In 2000, the Guinness World Records named \"Smells Like Teen Spirit\" the most played video on MTV Europe.\n\"Smells Like Teen Spirit\" was met with acclaim and described as an \"anthem for apathetic kids\" of Generation X. It was included in the Rock and Roll Hall of Fame's list of \"The Songs That Shaped Rock and Roll\". In 2001, the Recording Industry Association of America ranked it number 80 on their \"Songs of the Century\" list. In 2002, NME named it the second-greatest single, and in 2013 Kerrang! ranked it the greatest. In 2021, Rolling Stone ranked \"Smells Like Teen Spirit\" fifth on its list of \"the 500 Greatest Songs of All Time\". In 2017, it was inducted into the Grammy Hall of Fame.\n\n## Writing and recording\n\"Smells Like Teen Spirit\" was one of several songs written following Nirvana's first recording sessions with producer Butch Vig in 1990. Lead singer and guitarist Kurt Cobain began writing it a few weeks before recording their second album, Nevermind, in 1991. He said it was an attempt to write a song in the style of the Pixies, a band he admired:\n\nI was trying to write the ultimate pop song. I was basically trying to rip off the Pixies. I have to admit it. When I heard the Pixies for the first time, I connected with that band so heavily that I should have been in that band—or at least a Pixies cover band. We used their sense of dynamics, being soft and quiet and then loud and hard.\nWhen Cobain presented the song to his bandmates, it comprised just the main guitar riff and the chorus vocal melody. Cobain said the riff was \"clichéd\", similar to a riff by Boston or the Richard Berry song \"Louie Louie\". Bassist Krist Novoselic dismissed it as \"ridiculous\"; in response, Cobain made the band play it for an hour and a half. Eventually, Novoselic began playing it more slowly, inspiring drummer Dave Grohl to create the drum beat, which drew from disco artists such as the Gap Band. As a result, it is the only song on Nevermind to credit all three band members as writers.\nThe title derives from a phrase coined by Cobain's friend Kathleen Hanna, singer of the riot grrrl band Bikini Kill: \"Kurt smells like Teen Spirit.\" Hanna and Tobi Vail, Cobain's then-girlfriend, had been at a grocery store earlier in the day, discovered Teen Spirit deodorant, thought the name was funny and joked that various things \"smelled like Teen Spirit\". Later on, Hanna wrote the phrase in sharpie on Cobain's wall. Cobain said that he was unaware of the deodorant until months after the single was released, and had interpreted it as a revolutionary slogan, as they had been discussing anarchism and punk rock.\nPrior to the album recording, the band sent Vig demos for songs including \"Teen Spirit\". While the sound was distorted due to the band playing at a high volume, Vig felt it had promise. Vig and the band recorded \"Smells Like Teen Spirit\" at Sound City Studios in the Los Angeles, California neighborhood of Van Nuys in May 1991. Vig suggested changes to the arrangement, including moving a guitar ad lib to the chorus and shortening the chorus. The band recorded the basic track in three takes, and used the second take. Vig corrected some timing errors created by Cobain switching between his guitar effects pedals. Cobain recorded only three vocal takes; according to Vig, \"I was lucky to ever get Kurt to do four takes.\"\n\n## Music\n\"Smells Like Teen Spirit\" is a grunge and alternative rock song. It was recorded in the original key of F minor and follows a F5-B♭5-A♭5-D♭5 chord progression, with the main guitar riff constructed from four power chords played in a syncopated sixteenth note strum by Cobain. The guitar chords were double tracked to create a \"more powerful\" sound. The chords occasionally lapse into suspended chord voicings as a result of Cobain playing the bottom four strings of the guitar for the thickness of sound. The riff resembles that of Boston's 1976 hit \"More Than a Feeling\", although it is not identical; the band would sometimes play a fragment of that song as an introduction. During the verses, Cobain used a Small Clone effect pedal to add a chorus effect.\n\"Smells Like Teen Spirit\" uses a \"somewhat conventional formal structure\" consisting of four-, eight-, and twelve-bar sections, including an eight-bar verse, an eight-bar pre-chorus, a twelve-bar chorus and a post-chorus. Musicologist Graeme Downes, who led the band the Verlaines, says that \"Smells Like Teen Spirit\" illustrates developing variation. Elements of the structure are marked with shifts in volume and dynamics, moving from quiet to loud several times. This structure of \"quiet verses with wobbly, chorused guitar, followed by big, loud hardcore-inspired choruses\" became an alternative rock template.\nDuring the verses, the band maintains the same chord progression as the chorus. Cobain plays a two-note guitar line over Novoselic's root-note eighth note bassline, which outlines the chord progression. In the pre-chorus, Cobain begins to play the same two notes on every beat of the measure and repeats the word \"Hello\". In the post-chorus, Cobain simultaneously sings the word \"Yay\" and performs a unison bend on his guitar. After the second chorus, Cobain plays a 16-bar guitar solo restating his vocal melody from the verse and pre-chorus. During the outro, Cobain sings \"A denial\" repeatedly; his voice becomes strained from the force of yelling.\n\n## Lyrics and interpretation\nThe lyrics to \"Smells Like Teen Spirit\" were often difficult for listeners to decipher, both due to their nonsensicality and because of Cobain's slurred, guttural singing voice. This problem was compounded by the fact that the Nevermind album liner notes did not include any lyrics for the songs aside from selected lyrical fragments. This incomprehensibility contributed to the early resistance from radio stations towards adding the song to their playlists; one Geffen promoter recalled that people from rock radio told her, \"We can't play this. I can't understand what the guy is saying.\" MTV went as far as to prepare a version of the video that included the lyrics running across the bottom of the screen, which they aired when the video was added to their heavy rotation schedule. The lyrics for the album—and some from earlier or alternate versions of the songs—were later released with the liner notes of the \"Lithium\" single in 1992. American rock critic Dave Marsh noted comments by disc jockeys of the time that the song was \"the 'Louie Louie' of the nineties\" and wrote, \"Like 'Louie', only more so, 'Teen Spirit' reveals its secrets reluctantly and then often incoherently.\" Marsh, trying to decipher the lyrics, felt after reading the correct lyrics from the song's sheet music that \"what I imagined was quite a bit better (at least, more gratifying) than what Nirvana actually sang\", and added, \"Worst of all, I'm not sure that I know more about [the meaning of] 'Smells Like Teen Spirit' now than before I plunked down for the official version of the facts.\"\nThe book Teen Spirit: The Stories Behind Every Nirvana Song describes \"Teen Spirit\" as \"a typically murky Cobain exploration of meaning and meaninglessness\". Azerrad plays upon the juxtaposition of Cobain's contradictory lyrics (such as \"It's fun to lose and to pretend\") and states \"the point that emerges isn't just the conflict of two opposing ideas, but the confusion and anger that the conflict produces in the narrator—he's angry that he's confused\". Azerrad's conclusion is that the song is \"alternately a sarcastic reaction to the idea of actually having a revolution, yet it also embraces the idea\". Additionally, the \"famously obscure couplet\" in the chorus—\"A mulatto, an albino / A mosquito, my libido\"—is, according to Azerrad, \"nothing more than two pairs of opposites, a funny way of saying the narrator is very horny\". In Heavier Than Heaven, Charles R. Cross' biography of Cobain, Cross argues that the song is a reference to Cobain's relationship with ex-girlfriend Tobi Vail. Cross cites the line \"She's over-bored and self-assured\" and states the song \"could not have been about anyone else\". Cross backs up his argument with lyrics which were present in earlier drafts, such as \"Who will be the King & Queen of the outcasted [sic] teens\".\n\"Teen Spirit\" is widely interpreted as a teen revolution anthem, an interpretation reinforced by the music video. In an interview conducted the day Nevermind was released, Cobain stated the song was about his friends, explaining, \"We still feel as if we're teenagers because we don't follow the guidelines of what's expected of us to be adults ... It also has kind of a teen revolutionary theme.\" In Michael Azerrad's biography Come as You Are: The Story of Nirvana, Cobain said he felt a duty \"to describe what I felt about my surroundings and my generation and people my age\". He also said, \"The entire song is made up of contradictory ideas ... It's just making fun of the thought of having a revolution. But it's a nice thought.\" As Cobain did more interviews, he changed his explanation of the song and rarely gave specifics about the meaning. Grohl stated he does not believe the song has any message, and said, \"Just seeing Kurt write the lyrics to a song five minutes before he first sings them, you just kind of find it a little bit hard to believe that the song has a lot to say about something. You need syllables to fill up this space or you need something that rhymes.\"\n\n## Release and reception\n\"Smells Like Teen Spirit\" was released to radio on August 27, 1991. On September 10, it was released as the lead single from Nevermind, Nirvana's major label debut on DGC Records. The song did not initially chart, and it sold well only in regions of the United States with an established Nirvana fanbase.\nThe single was intended to be a base-building alternative rock cut from the album, and was not expected to be a hit; the follow-up \"Come as You Are\" was planned as the single that could cross over to mainstream radio formats. However, campus and modern rock radio stations placed \"Smells Like Teen Spirit\" on heavy rotation. Danny Goldberg of Nirvana's management firm Gold Mountain said: \"None of us heard it as a crossover song, but the public heard it and it was instantaneous ... They heard it on alternative radio, and then they rushed out like lemmings to buy it.\"\nThe video received its world premiere on MTV's late-night alternative rock program 120 Minutes on September 29, and proved so popular that the channel began to air it during its regular daytime rotation. MTV added the video to its \"Buzz Bin\" selection in October, where it stayed until mid-December. By the end of the year, the song, music video, and the Nevermind album had become hits. \"Smells Like Teen Spirit\" and Nevermind became a rare cross-format phenomenon, reaching all the major rock radio formats including modern rock, hard rock, album rock, and college radio.\n\"Smells Like Teen Spirit\" was also a critical and commercial success. It topped the 1991 Village Voice \"Pazz & Jop\" and Melody Maker year-end polls and reached number two on Rolling Stone's list of best singles of the year. The single peaked at number six on the Billboard Hot 100 singles chart the same week that Nevermind reached number one on the albums chart. \"Teen Spirit\" hit number one on the Modern Rock Tracks chart and in April 1992 it was certified Platinum (one million copies shipped) by the Recording Industry Association of America. However, many American Top 40 stations were reluctant to play the song in regular rotation and restricted it to night-time play.\nThe single was also successful in other countries. In the United Kingdom, \"Smells Like Teen Spirit\" was released on November 18, 1991, reaching number seven on the UK Singles Chart and charting for 184 weeks. The song was nominated for two Grammy Awards: Best Hard Rock Performance with Vocal and Best Rock Song. Entertainment Weekly would later name Nirvana's loss to Eric Clapton in the Best Rock Song category as one of the 10 biggest upsets in Grammy history. Outside the United States, the song topped the charts of Belgium, France, New Zealand, and Spain. It charted within the top five of several European countries and reached number five in Australia. In Israel, it was voted in at number 2 on the IBA's \"Voice of Israel\" singles chart. It appeared on several year-end charts, including number 10 in New Zealand, number 17 in Belgium and Germany, and number 32 on the Billboard Hot 100 Year-End Chart.\nIn the wake of Nirvana's success, Michael Azerrad wrote in a 1992 Rolling Stone article: \"'Smells Like Teen Spirit' is an anthem for (or is it against?) the 'Why Ask Why?' generation. Just don't call Cobain a spokesman for a generation.\" Nevertheless, the music press awarded the song an \"anthem-of-a-generation\" status, placing Cobain as a reluctant spokesman for Generation X. The New York Times wrote that \"'Smells Like Teen Spirit' could be this generation's version of the Sex Pistols' 1976 single, 'Anarchy in the U.K.', if it weren't for the bitter irony that pervades its title ... as Nirvana knows only too well, teen spirit is routinely bottled, shrink-wrapped and sold\".\nNirvana grew uncomfortable with the song's success and, in later concerts, often excluded it from the set list. Prior to the release of the band's 1993 follow-up album In Utero, Novoselic remarked, \"If it wasn't for 'Teen Spirit' I don't know how Nevermind would have done ... There are no 'Teen Spirits' on In Utero.\" Cobain said in 1994, \"I still like playing 'Teen Spirit'",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7652888",
+   "title": "How I'm Comin'",
+   "url": "https://en.wikipedia.org/wiki/How_I%27m_Comin%27",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "How I’m Comin’ LL COOL J song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"How I'm Comin'\" is a song by LL Cool J, released as the first single from his fifth album, 14 Shots to the Dome.  It was released on February 15, 1993 for Def Jam Recordings and featured production from Marley Marl, QDIII and LL Cool J. The drum loop in the song is sampled from \"The Humpty Dance\" by Digital Underground.\n\"How I'm Comin'\" proved to be a minor success, making it to 1 on the Billboard Rap Tracks charts, 57 on the Billboard Hot 100. The song peaked at number 101 in Australia.\n\n## A-side\n\"How I'm Comin'\" (LP Version)- 5:04\n\"How I'm Comin'\" (Instrumental)- 52\n\n## B-side\n\"Buckin' Em Down\" (LP Version)- 4:04\n\"Buckin' Em Down\" (Instrumental)- 4:04",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

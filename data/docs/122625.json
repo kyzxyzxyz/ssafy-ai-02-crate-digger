@@ -1,0 +1,257 @@
+{
+ "song_id": 122625,
+ "full_title": "Superheroes by Daft Punk",
+ "queries": [
+  "Superheroes Daft Punk song",
+  "Who’s Been Sleeping in My Bed? Barry Manilow song",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Alive 1997 Daft Punk album",
+  "Daft Punk"
+ ],
+ "candidates": [
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Human After All (song)",
+   "url": "https://en.wikipedia.org/?curid=3162728",
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 2007",
+   "url": "https://en.wikipedia.org/?curid=12977010",
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "One Voice (Barry Manilow album)",
+   "url": "https://en.wikipedia.org/?curid=4128027",
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Barry Live in Britain",
+   "url": "https://en.wikipedia.org/?curid=4129392",
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Sinatra",
+   "url": "https://en.wikipedia.org/?curid=11181",
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2 Nights Live!",
+   "url": "https://en.wikipedia.org/?curid=4132109",
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fantasia (singer)",
+   "url": "https://en.wikipedia.org/?curid=467400",
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Discovery Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/?curid=1145348",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-122625",
+   "title": "Superheroes by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-superheroes-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A song built from a vocal sample of Barry Manilow’s “Who’s Been Sleeping In My Bed?”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1569862",
+   "title": "Who’s Been Sleeping in My Bed? by Barry Manilow — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Barry-manilow-whos-been-sleeping-in-my-bed-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Who’s Been Sleeping in My Bed?” is an upbeat song by Manilow that captures the sense of paranoia felt by a lover who suspects they are being cheated on.\n\nThe song is well known for being sampled in the Daft Punk song Superheroes. The French duo cleverly warps a second-long snippet of “thing’s in the air” into “hands in the air.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-8a98614f-0533-44ef-890a-639cab407a2d",
+   "title": "Superheroes by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/8a98614f-0533-44ef-890a-639cab407a2d",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Superheroes (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Who’s Been Sleeping in My Bed? - Barry Manilow: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, soft rock, jazz)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2584233",
+   "title": "Superheroes by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2584233",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Superheroes” interpolates Barry Manilow’s “Who’s Been Sleeping in My Bed” to describe the aura and enigma of a superhero.\n\nhttp://www.youtube.com/watch?v=szE5UA96fJg#t=50",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Superheroes Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4128027",
+   "title": "One Voice (Barry Manilow album)",
+   "url": "https://en.wikipedia.org/wiki/One_Voice_(Barry_Manilow_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Who’s Been Sleeping in My Bed? Barry Manilow song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "One Voice is the sixth studio album by singer/songwriter Barry Manilow, released in 1979. It was recorded at United Western Studios and Allen Zentz Recording in Hollywood. The album peaked at #9 on the Billboard 200 chart and was certified double platinum by RIAA. The album contained three top-40 singles, \"Ships\" which peaked at #9, \"When I Wanted You\" at #20 and \"I Don't Want to Walk Without You\" which hit #36 on the Billboard Hot 100.\nThe title track was featured in a lengthy segment in an episode of the British comedy show Only Fools and Horses, \"Fatal Extraction\", where the show's central character Del Boy (David Jason) starts singing the song outside a block of flats late at night after he's been drinking, starting a riot.\nThe song \"Who's Been Sleeping in My Bed?\" was sampled in the song \"Superheroes\" by Daft Punk on the album Discovery.\n\n## Side one\n\"One Voice\" - 3:01\n\"(Why Don't We Try) A Slow Dance\" (lyrics: Bruce Sussman and Jack Feldman) - 4:16\n\"Rain\" (lyrics: Adrienne Anderson) - 4:48\n\"Ships\" (Ian Hunter) - 4:06\n\"You Could Show Me\" (lyrics: Bruce Sussman and Jack Feldman) - 1:45\n\"I Don't Want to Walk Without You\" (music: Jule Styne; lyrics: Frank Loesser) - 3:54\n\n## Side two\n\"Who's Been Sleeping in My Bed?\" (lyrics: Marty Panzer) - 4:36\n\"Where Are They Now\" (music: Richard Kerr; lyrics: John Bettis) - 3:59\n\"Bobbie Lee\" (lyrics: Enoch Anderson)  - 3:32\n\"When I Wanted You\" (Gino Cunico) - 3:31\n\"Sunday Father\" (lyrics: Enoch Anderson) - 2:51\n\n## CD bonus tracks\n\"They Gave In to the Blues\" (non-LP B-side of \"Ships\") (Included on 1998 and 2006 remasters) - 2:59\n\"Learning to Live Without You\" (Demo - Included on 2006 remaster) - 3:46\n\"Where I Want to Be\" (Demo - Included on 2006 remaster) - 2:57\n\"I Let Myself Believe\" (Demo - Included on 2006 remaster) - 3:38\n\n## Personnel\nBarry Manilow – vocals, acoustic piano, backing vocals (1–4, 6–10), rhythm track arrangements\nBill Mays – keyboards\nJai Winding – keyboards (2)\nMichael Boddicker – synthesizers\nIan Underwood – synthesizers (4, 7)\nMitch Holder – guitars\nWill Lee – bass (1, 3, 5–7, 9, 10)\nDavid Hungate – bass (2)\nDennis Belfield – bass (4, 8)\nEd Greene – drums (1, 3–10)\nJim Gordon – drums (2)\nAlan Estes – percussion\nJim Horn – saxophone (9)\nArtie Butler – orchestration\nJimmie Haskell – horn and string orchestration (2)\nShaun Harris – contractor\nSid Sharp – concertmaster\nRon Dante – backing vocals (2–4, 6–10)\nMonica Burruss – backing vocals (3, 7)\nMuffy Hendrix – backing vocals (3, 7)\nReparata (Lorraine Mazzola) – backing vocals (3, 7)\n\n## Production\nBarry Manilow – producer\nRon Dante – producer\nMichael DeLugg – engineer\nDonn Davenport – art direction\nVictor Skrebneski – photography\nReissue credits\n\nSteve Berkowitz – A&R\nAl Quaglieri – producer\nAndreas Meyer – additional engineer\nMark Wilder – remastering\nJeremy Holiday – A&R coordinator\nZac Profera – A&R coordinator\nJessica Lizzio – project coordinator\nMadana Eidgah – project director\nHoward Fritzon – art direction\nMichael Boland – design\nSabeen Ahmad – photo research\nElizabeth Reilly – photo research\nDavid Wild – fan notes",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1145348",
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/wiki/Alive_1997",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Alive 1997 is the first live album by French electronic music duo Daft Punk, released on 1 October 2001 by Virgin Records. It contains a 45-minute excerpt of a live performance recorded during Daftendirektour at Birmingham's Que Club on 8 November 1997. It was later followed by Alive 2007.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

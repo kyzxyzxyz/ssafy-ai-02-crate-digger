@@ -1,0 +1,265 @@
+{
+ "song_id": 547927,
+ "full_title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL))",
+ "queries": [
+  "Amor Fati EPIK HIGH (에픽하이) song",
+  "Tomorrow TABLO song",
+  "Amor Fati Epik High song",
+  "Shoebox Epik High album",
+  "Tablo music producer",
+  "Epik High discography"
+ ],
+ "candidates": [
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "Amor Fati EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "Amor Fati EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shoebox (album)",
+   "url": "https://en.wikipedia.org/?curid=44155904",
+   "query": "Amor Fati EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of King of Mask Singer episodes (2021)",
+   "url": "https://en.wikipedia.org/?curid=66210664",
+   "query": "Amor Fati EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Tablo discography",
+   "url": "https://en.wikipedia.org/?curid=60006287",
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fever's End",
+   "url": "https://en.wikipedia.org/?curid=83539560",
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "KiiiKiii",
+   "url": "https://en.wikipedia.org/?curid=79245313",
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Anycall",
+   "url": "https://en.wikipedia.org/?curid=2821751",
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Amor Fati",
+   "url": "https://en.wikipedia.org/?curid=22493370",
+   "query": "Amor Fati Epik High song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "List of DoReMi Market episodes",
+   "url": "https://en.wikipedia.org/?curid=65966153",
+   "query": "Amor Fati Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "99 (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=37353783",
+   "query": "Shoebox Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Born Hater",
+   "url": "https://en.wikipedia.org/?curid=45288947",
+   "query": "Shoebox Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Tukutz",
+   "url": "https://en.wikipedia.org/?curid=17653448",
+   "query": "Tablo music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "RM (musician)",
+   "url": "https://en.wikipedia.org/?curid=47324020",
+   "query": "Tablo music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High Is Here",
+   "url": "https://en.wikipedia.org/?curid=70351344",
+   "query": "Epik High discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "신발장",
+   "url": "https://ko.wikipedia.org/?curid=1177170",
+   "query": "에픽하이 Amor Fati",
+   "lang": "ko",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "SHOEBOX -Japan Edition-",
+   "url": "https://ko.wikipedia.org/?curid=1323826",
+   "query": "에픽하이 Amor Fati",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "musicbrainz-490c9250-8888-4779-8492-3c4159ec4b8b",
+   "title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL)) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/490c9250-8888-4779-8492-3c4159ec4b8b",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Amor Fati (EPIK HIGH (에픽하이))의 샘플링 관계를 확인한 결과.\n- 샘플링: Tomorrow - TABLO: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4242730",
+   "title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4242730",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "서로 어울리지 않는 양극의 속성들. 칸예 웨스트의 “Lost in the World” 가사를 떠올리게 한다.\n\nYou’re my devil, you’re my angel\nYou’re my heaven, you’re my hell\nYou’re my now, you’re my forever\nYou’re my freedom, you’re my jail\nYou’re my lies, you’re my truth",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4222439",
+   "title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4222439",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "기독교를 예로 들어보자.\n\n기독교는 크게 카톨릭, 개신교, 동방 기독교로 나뉘고 거기서 또 여러 종파로 갈린다. 심지어 교회마다도 전파하는 내용이 다르고는 하다.\n\n각자의 종교 아래 자신의 진리를 주장하지만 결국엔 고놈이 고놈이란 얘기.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4242979",
+   "title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4242979",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "삶의 문제를 해결하기 위해 신을 찾지만 되려 종교로 인해 문제가 늘어나게 된다.\n\n동시에 회가 날로 먹는 음식이라는 점을 이용한 말장난.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4235298",
+   "title": "Amor Fati by EPIK HIGH (에픽하이) (Ft. Kim Jong Wan (김종완) (NELL)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4235298",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "타: 멤버들이 저한테 “이건 별로야”라고 말하면 그냥 지워요. 어서 다음 단계에 집중할 수 있게. 예를 들어 “Amor Fati” 같은 곡… 원래 1절이 빽빽이 채워진 벌스였는데, 투컷이 “1절 날리고 다르게 하자…”라고 해서 바로 지웠어요. 굉장히 열심히 쓴, 잘 짜인 랩과 가사였는데. (웃음)\n\n투: 프리스타일로 해보자고 했죠. 그랬더니 부스에 들어가서, “God doesn’t love me, 나 털어놓을 게 많아.” 그냥 생각나는 대로 하더라고요.\n\n출처: 힙합엘이 인터뷰",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-22493370",
+   "title": "Amor Fati",
+   "url": "https://en.wikipedia.org/wiki/Amor_Fati",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Amor Fati Epik High song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Amor fati is a Latin expression meaning 'love of fate', and refers to seeing everything that happens, including suffering and loss, as good or necessary.\nAmor Fati may also refer to:\n\n## Music\nAmor Fati (Peccatum album), 2000\nAmor Fati, an album by Sarasara, 2016\nAmor Fati, an album by Guerilla Poubelle, 2013\nAmor Fati, an album by Mich Gerber that featured Imogen Heap\nAmor fati, album by Bertrand Cantat, 2017\n\"Amor Fati\", a 1996 song by Gary Lachman\n\"Amor Fati\", a song by Washed Out from the 2011 album Within and Without\n\"Amor Fati\", a song by Epik High from the 2014 album Shoebox\n\"Amor Fati\", a song from the soundtrack of Ms. Hammurabi\n\"Amor Fati\", a song from the film Blood & Chocolate\n\"Amor fati\", the theme song of South Korean TV show Miss Trot\n\"Amor fati\", an orchestral music composition by Giorgos Koumendakis, 2007\n\n## Other uses\nAmor fati, a 1946 collection of essays on life in Bergen-Belsen by Abel Herzberg\n\"The Sixth Extinction II: Amor Fati\", a 1999 episode of The X-Files\nAmor Fati, a 2003 art work by sculptor Michael Warren\nAmor Fati (film), a 2005 short film featuring Predrag Bjelac\nAmor Fati #1, a 2013 art work by Shane Guffogg\nAmor Fati (TV series), a 2021 South Korean TV series\n\"Amor Fati\" (The White Lotus), a 2025 episode of The White Lotus",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-1177170",
+   "title": "신발장",
+   "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%B0%9C%EC%9E%A5",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "에픽하이 Amor Fati",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "《신발장》은 대한민국의 힙합 그룹 에픽하이의 정규 8집 음반으로, 2014년 10월 22일 디지털 음원이 발매되었고, 10월 23일에 음반이 발매되었다. 1 CD 구성이며, 12곡이 수록되어 있다. 음반에는 코멘터리 CD도 포함되어 있다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-17241270",
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/wiki/Tablo",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Tomorrow TABLO song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Daniel Seonwoong Lee (Korean: 대니얼 선웅 리; born July 22, 1980), better known by his stage name Tablo (타블로), is a Canadian rapper, songwriter and record producer based in South Korea. Tablo is best known as the leader and producer of South Korean hip-hop group Epik High, and the founder of independent music label Highgrnd, which housed bands Hyukoh and The Black Skirts.\nTablo became employed as a lyricist while still in high school. Under the supervision of Tobias Wolff, Tablo graduated from Stanford University with honors in English literature and creative writing. He then moved to South Korea, where, in 2001, he formed Epik High alongside DJ Tukutz and Mithra Jin. The group has since released 10 full-length albums and 1 EP, with Tablo having produced and co-written all the songs. His debut solo album, Fever's End, was released in 2011.\nOutside of Epik High, Tablo is a record producer and songwriter for other artists and involved in collaborative projects such as Borderline, Eternal Morning, and Anyband. His music incorporates numerous styles, ranging from trance, trip hop, to rock. Tablo is also the author of the best-selling book Pieces of You, published in both English and Korean, and Blonote. He made his film debut acting in Nonstop (2005). In 2016, Tablo left his radio show, MBC FM4U's Tablo's Dreaming Radio, after eleven years to focus on YG's music sub-label Highgrnd.\n\n## 1980–2003: Early life and career beginnings\nTablo moved to Jakarta, Indonesia in 1980 shortly after his birth. Due to his father's work, he spent around 3 years living in Jakarta before his family relocated again several times to Switzerland and Hong Kong for his father's career until Tablo was six, when they returned to South Korea briefly. His family moved again to Canada when he was eight, and he gained Canadian citizenship at age 12. Tablo attended St. George's School in Vancouver, British Columbia. He then transferred to Seoul International School. As a coterminal student at Stanford University, Tablo simultaneously attained a Bachelor's Degree in English literature and a Master's Degree in creative writing in four years.\nTablo started playing piano at the age of six but later switched to violin, which he played for 10 years. His music teacher, who had been a pupil of Isaac Stern, used to lecture him saying: \"Music is communism, but you're playing democracy\". Tablo wrote the lyrics to legendary singer Kim Gun-mo's song \"Rainy Christmas\" when he was sixteen years old, as Kim took an interest in Tablo after reading a poem of his.\nDuring his early life, Tablo suffered from bouts of depression. Whenever he faced hardship, hip hop music served as an outlet. However, Tablo's father disapproved of his career choice, so as a teenager, he frequently ran away from home. Ostensibly, Tablo asked a friend to live out his dream, but when that friend died of cancer, it became an impetus for him to re-enter the music industry. Tablo later admitted his family forced him to enroll in Stanford, and even after the release of his second album, was still persuading him to return to the United States to attend Law School. While he was at Stanford, Tablo associated with an underground hip hop group, 4n Objectz.\n\n## 2003–10: Success with Epik High and Pieces of You\nTablo met future bandmates Mithra Jin and DJ Tukutz while active in the underground hip-hop scene. The three came together to form Epik High, with Tablo as their leader. Under the tutelage of Movement crew members, especially the trio CB Mass, they attempted to record their first studio album alongside hip-hop duo and close friends TBNY (composed of Yankie and TopBob); however, CB Mass member Curbin allegedly embezzled Epik High and TBNY's funds for the album, effectively causing the disbandment of CB Mass (and the creation of Dynamic Duo without Curbin). Tablo and Epik High were finally signed by Woollim Entertainment, which at the time focused on underground hip hop and modern rock, and the group officially debuted in 2003. The group's first album, Map of the Human Soul, was released on October 21 of that year; however, due to hip hop's lack of popularity in South Korea at the time, the album was a commercial failure. It wasn't until the release of their second album, High Society, that the group started to gain popularity. Epik High's third album, Swan Songs, was originally intended to be their last album; however, upon release, the album reached the top of numerous charts, and swept the year-end hip-hop awards. One of the lead singles from the album, \"Fly\", was featured on the soundtrack of the video game FIFA 07. Due to the numerous offers to remake \"Fly\", as well as \"Paris\", the second single from the album, a CD sampler was released in Japan.\n\nIn 2007, the group released their fourth studio album, Remapping the Human Soul, and managed to push Epik High to the number one spot for best upcoming artist after selling almost 90,000 copies in the first month of release. The album ended up becoming South Korea's third best-selling album of 2007. However, many songs from the album were banned from several TV channels, and the album buying age was restricted to 19+ due to some songs dealing with issues the Ministry of Culture and Tourism in South Korea deemed inappropriate for younger listeners. The group later went on to release their next album, Pieces, Part One, which was also a commercial success.\nIn late 2008, Tablo published a book entitled Pieces of You. Although the stories were originally written in English, the book was first published in Korean. The Korean translation sold 50,000 copies in its first week of release and topped the bestseller's list in Korea. The original English version was released in February 2009 and also met with moderate success. The book garnered a positive reception from critics, with Tablo's writing praised for a first-time author. After the group's contract with Woolim Entertainment expired in 2008, Tablo, alongside his group members, founded their own independent label, Map the Soul, and went on to release an album of the same name. Through their independent label, the group went on to release two more albums; [e] in 2009, and Epilogue in 2010. In November 2013, Tablo revealed in his interview with HiphopLE that \"Map the Soul\" was shut down due to one of its executive member embezzling the label's funds.\n\n## 2010–11: Musical hiatus and Stanford\nIn 2010, it was announced that Epik High would go on hiatus after DJ Tukutz enlisted in his mandatory military service, whilst Tablo and Mithra would be working on solo careers until DJ Tukutz's return. However, in mid-2010, a group of Internet users raised doubts about the academic background of Tablo, who majored in English and Creative Writing at Stanford University. Led by two fan sites, most notably \"We Demand the Truth from Tablo\" (Korean: 타블로에게 진실을 요구합니다), some netizens claimed that Tablo could not have graduated from Stanford University with both a bachelor's degree and master's degree in English and Creative Writing, respectively, in just three and a half years.\nIt became front-page news in South Korea in June 2010 when one of the fansite's managers, who went by the username \"whatbecomes\", claimed that Tablo's academic record was \"not making any sense\" and showed what he believed to be inconsistencies in Tablo's transcripts. Even though Tablo posted his official transcript and other legal documents online, many netizens refused to believe him, and called for other documents such as his immigration statement and diploma to be released. Tablo visited Stanford University in late August to disprove these allegations by having the university registrar re-print his documents on camera, and many of Tablo's acquaintances and former professors from Stanford attested to the validity of his academic background on camera. The documentary was shown in two parts: Tablo Goes to Stanford and Tablo and South Korea Online, which aired on MBC October 1 and 8. However, despite the documentary and Stanford's administration clearly siding with Tablo, membership at \"We Demand the Truth from Tablo\" increased to as many as 190,000 within a few days, as numerous netizens refused to believe Tablo or the documentary. Tablo and members of his family received death threats and he became a virtual recluse. Tablo ultimately left Woollim Entertainment during the Tajinyo incident, not wanting to spread harm to the agency or to Infinite, who had only recently debuted when the controversy broke out.\nOn October 9, however, police confirmed that Tablo had indeed graduated from Stanford, having requested information beyond what Tablo had already provided, directly from Stanford University. South Korean police filed an arrest warrant domestically and with Interpol for the arrest of \"whatbecomes\", who was revealed to be a 57-year-old Korean-American named Eungsuk Kim living in the United States. In addition, twenty-two netizens received summons indicating they had been sued by Tablo for criminal defamation. The fansite was shut down soon after by its host site, Naver, following the results of the investigation, which also revealed that whatbecomes had fraudulently used a friend's ID number to create the website, violating Naver's terms of service. However, many members of the fansite joined another community called \"We Demand the Truth from Tablo 2\" (타블로에게 진실을 요구합니다2), which has a membership of over 33,000 netizens despite proof provided by both the university and the police that Tablo did indeed graduate from Stanford University.\n\n## 2011–present: Return, solo career and Epik High comeback\nOn September 27, 2011, YG Entertainment announced that Tablo would be signing a 4-year contract with them and that his first solo album would be released on November 1. Although Tablo signed as a solo singer under YG Entertainment, he indicated that it did not mean that Epik High disbanded, nor that they would necessarily sign with YG as a group. On October 14, 2011, Tablo released the song \"Airbag\" from his new upcoming album. On October 21, 2011, YG announced that the new album, titled Fever's End (열꽃), had been split into two parts. The first part was released along with the recent announcement, and the second part was released on the planned release date.\nOn September 27, 2012, YG officially announced through yg-life.com that Epik High would have their comeback in October 2012, after a three-year hiatus as a group. Their first single, \"춥다\" (\"It's Cold\"), featured SBS's K-pop Star finalist Lee Hi and was released on October 9, while their comeback album, titled 99, was released on the 19th. On December 30, 2012, during the SBS Gayo Daejun, Tablo joined fellow Epik High bandmate Mithra Jin, Dynamic Duo and Simon D for Cypher 2012, a remix of popular hip hop tracks of the year, to much acclaim.\nIn October 2013, Tablo joined KBS variety show The Return of Superman with his daughter Haru.\nOn April 21, 2014, Tablo returned as radio DJ. His show's name is Tablo's Dreaming Radio. He was the DJ for this same program until 2016.\nIn March 2014, Tablo carried out a collaboration with China's top female singer Bibi Zhou.\nOn October 18, 2014, Epik High released their music video for \"Born Hater\", after the video was delayed by YG due to the Pangyo Techno Valley Festival Tragedy. The track is from their eighth album, Shoebox, and features a myriad of hip hop artists including Beenzino, Verbal Jint, Mino of Winner, along with B.I and Bobby of iKon.\n\nOn August 31, 2015, Tablo released a teaser clip for a collaboration track with American rapper and co-founder of Pro Era, Joey Badass. Their collaborated song, \"Hood,\" was released September 5, 2015.\nOn January 26, 2017, he collaborated with Gallant and Eric Nam on the single release of \"Cave Me In\", and music video which was shot in Hong Kong. \"Cave Me In\" premiered worldwide on Zane Lowe's Beats 1 Radio Show and was trending globally on YouTube and Facebook for over 72 hours upon releasing.\nIn 2021, he was featured in B.I's song \"STAY\".\nIn September 2022, he collaborated with Jackson Wang for a new track \"Imagine\" on the hip-pop competition series, Rap Of China.\n\n## Personal life\nTablo married Korean actress Kang Hye-jung on October 26, 2009. Their daughter Haru was born in May 2010.  Tablo has an older sister, Lee Sun-joo, who graduated from Cornell University and an older brother, Lee Sun-Min, who graduated from Brown University and Columbia University.\n\n## Musical style\nTablo has been a long-time fan of hip hop music, citing an almost lifelong affair with the culture itself. While listening to hip hop at an early age through artists such as Run-D.M.C. and acquiring Cold Crush tapes, he concurrently gained recognition as a rhymer. His major and enduring love affair with making hip hop music was sparked later in life, however; after hearing Drunken Tiger rapping, the group Epik High was formed in 2000 at an early time in the culture's local evolution. Tablo has since claimed to be the first emcee to have used the \"rhyming rifle\" technique. With the hip hop scene in Korea and Korean emcees being known for their fickle tendencies, Tablo has through the years kept alive his legacy and career through numerous shows, appearances on influential overseas (American most notably) hip hop artists work, such as EPMD.\n\n## Writing\nIn 2008, Tablo published a collection of short stories he had written, titled Pieces of You. The English translation was published in 2009. In 2016, his second book \"BloNote\" was published in Korea with a pink book cover. The English version, translated by Tablo himself and with a black cover, was published on December 21, 2016.\n\n## Podcast\nOn June 8, 2019, Tablo posted on his personal Instagram posing the question: \"What if Tablo had an English-language podcast?\". The podcast premiered with the release of three episodes on August 8, 2019. The Tablo Podcast is produced by Dive Studios. The last episode of The Tablo Podcast aired on September 4, 2020, though two follow-up episodes were released in 2021 to promote the release of Epik High Is Here. \nFive years later, Tablo launched a new podcast called \"Hey Tablo\". Its first episode premiered on January 13, 2026.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

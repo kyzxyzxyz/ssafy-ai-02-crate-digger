@@ -1,0 +1,517 @@
+{
+ "song_id": 9409,
+ "full_title": "The New Style by Beastie Boys (Ft. DJ Hurricane)",
+ "queries": [
+  "The New Style Beastie Boys song",
+  "Drop The Bomb Trouble Funk song",
+  "Flick of the Switch AC/DC song",
+  "2, 3 Break The B Boys song",
+  "Licensed to Ill album",
+  "Rick Rubin"
+ ],
+ "candidates": [
+  {
+   "title": "The New Style (song)",
+   "url": "https://en.wikipedia.org/?curid=22821731",
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ad-Rock",
+   "url": "https://en.wikipedia.org/?curid=1262555",
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The New Style",
+   "url": "https://en.wikipedia.org/?curid=10394786",
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trouble Funk",
+   "url": "https://en.wikipedia.org/?curid=7478198",
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Drop the Bomb",
+   "url": "https://en.wikipedia.org/?curid=51559549",
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Seconds (song)",
+   "url": "https://en.wikipedia.org/?curid=5349804",
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Go-go",
+   "url": "https://en.wikipedia.org/?curid=209812",
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Move Somethin' (album)",
+   "url": "https://en.wikipedia.org/?curid=13509012",
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Flick of the Switch",
+   "url": "https://en.wikipedia.org/?curid=752313",
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Flick of the Switch (song)",
+   "url": "https://en.wikipedia.org/?curid=6663689",
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dirty Deeds Done Dirt Cheap",
+   "url": "https://en.wikipedia.org/?curid=9327283",
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "AC/DC discography",
+   "url": "https://en.wikipedia.org/?curid=4354534",
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "AC/DC",
+   "url": "https://en.wikipedia.org/?curid=149225",
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Backstreet Boys (1996 album)",
+   "url": "https://en.wikipedia.org/?curid=5436408",
+   "query": "2, 3 Break The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Heart Break",
+   "url": "https://en.wikipedia.org/?curid=7867079",
+   "query": "2, 3 Break The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sloop John B",
+   "url": "https://en.wikipedia.org/?curid=4665692",
+   "query": "2, 3 Break The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fat Boys",
+   "url": "https://en.wikipedia.org/?curid=1835337",
+   "query": "2, 3 Break The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Kool Herc",
+   "url": "https://en.wikipedia.org/?curid=16833384",
+   "query": "2, 3 Break The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/?curid=197557",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Brass Monkey (song)",
+   "url": "https://en.wikipedia.org/?curid=8393081",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunny Bak",
+   "url": "https://en.wikipedia.org/?curid=27050219",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rap rock",
+   "url": "https://en.wikipedia.org/?curid=1069359",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin",
+   "url": "https://en.wikipedia.org/?curid=399397",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin production discography",
+   "url": "https://en.wikipedia.org/?curid=21538085",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Balloonerism",
+   "url": "https://en.wikipedia.org/?curid=78385416",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Metallica",
+   "url": "https://en.wikipedia.org/?curid=18787",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rob Bisel",
+   "url": "https://en.wikipedia.org/?curid=75097599",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-9409",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-the-new-style-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the second single — and Track #2 — from Beastie Boys' debut full-length album, Licensed To Ill.  The record was released on 6.6.1986 by Def Jam Recordings, a division of CBS/Columbia Records.  The track was co-produced by Beastie Boys, engineered by Steve Ett, and mastered by Howie Weinberg.\n\nSamples include:\n\n\n“Drop the Bomb“ by Trouble Funk from the album, Drop the Bomb (1982)\n“Peter Piper“ by Run-DMC from the album, Raising Hell, (1986)\n“2-3 Break“ by The B-Boys from the album 2-3 Break (1983)\n\n\n\n\n\nBeastiemania reports that “The New Style” has been performed in 71 known concerts.\n\n\n1st Known Performance: 12.26.1986 — The Ritz, New York, US\nhttp://www.youtube.com/watch?v=WKT86RBUCYY\nhttp://www.youtube.com/watch?v=aTdoYUAQvls\nhttps://www.youtube.com/watch?v=Rt-WvHQB22w\nhttps://www.youtube.com/watch?feature=player_embedded&v=gl7H8xr1dIc\n\nLast Known Performance: 8.20.2007 — Greek Theatre, Los Angeles, CA, US\n\n\n\n\nHere’s a rendition from Black Thought feat. Yasiin Bey (Mos Def) from the Lyricist Lounge 20th Anniversary on 6.23.2012.\nhttp://www.youtube.com/watch?v=oulPDZGV0Sw&feature=related\n\n\n\n source: hiphopcollector",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-136792",
+   "title": "Flick of the Switch by AC/DC — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Ac-dc-flick-of-the-switch-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Flick Of The Switch” was released as the second single off of Flick Of The Switch (albeit only in certain territories).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3151905",
+   "title": "No Limit by G-Eazy (Ft. A$AP Rocky & Cardi B) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/G-eazy-no-limit-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“No Limit” is the first single released from rapper G-Eazy’s third studio album The Beautiful & Damned.\n \nOn the post-chorus, Cardi B’s borrows her flow from the hook of Tear Da Club Up Thugs' 1999 song “Slob On My Knob.” G included Cardi’s verse after her recent hit “Bodak Yellow”. She took to Instagram to say people weren’t “ready” for this track.\n \nGerald spent time promoting his album with this song throughout the summer of 2017. During his summer festival stops worldwide, G would usually play “No Limit” along with “Pray For Me” and “The Plan”.  Cardi B’s verse was first publicly previewed during G’s Bud Light Dive Bar Tour Stop in New Orleans.\n \nThis song was reportedly going to be released on September 1st, but for unknown reasons, it was released one week later on September 8th.\n\nThe second G-Eazy verse was only found on Spotify when this single was first released, while those with Itunes/Apple Music,  Soundcloud or YouTube only heard up to Cardi B’s verse. The verse was removed from Spotify but was later re-added as they moved closer to The Beautiful And The Damned’s release.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3876992",
+   "title": "CAROUSEL by Travis Scott (Ft. Frank Ocean) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Travis-scott-carousel-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“CAROUSEL,” presents Travis Scott and Frank Ocean dictating their experience during a day under the influence of a variety of drugs and alcohol.\n\nBig Tuck not only lends his endorsement in the song’s intro but also the sample from his song “Not A Stain On Me,” originally from “The New Style” by Beastie Boys. It can be heard as the hollering sound panning throughout the song.\n\nFrank Ocean demonstrates his range on the song, featured on the hook as well as his own verse. He slips in and out of the song in a graceful auto-tuned falsetto, but can be heard using his normal unaffected singing voice on the chorus and verse.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1385",
+   "title": "Intergalactic by Beastie Boys — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Beastie-boys-intergalactic-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Intergalactic\" is track #7 on Beastie Boys 5th (full-length) studio album, Hello Nasty, released 7.14.1998.  In addition to producing, Mario Caldato, Jr. shares a writing credit with the Boys.  It was dropped as a single on 5.12.1998, the group’s 3rd Top 40 single, hitting #28 on the Billboard Hot 100 charts and #5 on the UK Singles Chart — the Beasties' biggest hit in that country.  “Intergalactic\" received the Grammy Award for Best Rap Performance by a Duo or Group in 1999.\n\n\n\nSource: typophile\n\nSamples include:\n\n\n“Prelude C# Minor“ composed by Rachmaninoff and performed by Lex Baxter\n“Love is Blue“ by The Jazz Crusaders, on their album, Powerhouse (1969)\n“The New Style” from Beastie Boys’ Licensed to Ill (1986)\n\n\n\n\n\n Source: eil\n\nBeastiemania reports the song has been performed in 189 known Concerts.\n\n\n1st Known Performance: 6.10.1998 — Electric Factory, Philadelphia, PA, US\nhttp://www.youtube.com/watch?v=kCGNWdrN3yw\nhttps://www.youtube.com/watch?feature=player_detailpage&v=X8vsLWonkpQ#t=174s\nhttp://www.youtube.com/watch?v=0Hxv1QfQlnU\nhttp://www.youtube.com/watch?v=LBxfGG0OVgU\n\nLast Known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-9819810",
+   "title": "LIFESTYLE by ¥$, Kanye West & Ty Dolla $ign & Lil Wayne — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-and-ty-dolla-sign-and-lil-wayne-lifestyle-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song was played on an Instagram livestream on December 15, 2023. This song would have an interpolation of “Love Is Gone” by Nico Baran.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1819258",
+   "title": "Check Yo Self by Ice Cube (Ft. Das EFX) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Ice-cube-check-yo-self-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The remix contains two lyrical changes within two different verses:\n\nVerse 1:\n\n\n\nVerse 3:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-f14de46f-7973-4f7c-81f9-6081d4f38f32",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/f14de46f-7973-4f7c-81f9-6081d4f38f32",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The New Style (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Drop The Bomb - Trouble Funk: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: funk, rap, r&b)\n- 샘플링: Flick of the Switch - AC/DC: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hard rock, rock, blues rock)\n- 샘플링: 2, 3 Break - The B Boys: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Peter Piper - Run–DMC: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-779767",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/779767",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Guitar Virtuoso, Jimmy Page, of Led Zeppelin…\n\n\n\nreportedly had a year-and-a-half long affair with a teenager named Lori Maddox.\n\n\n\nLines like these should be considered in the context of the Beasties' more serious, later works.  And based on the artists' commentary on the album, these lyrics were meant to satirize ignorant, frat boy, thuggish lifestyles.\n\n\n\nAbove: D performs at the NYC Family Festival Street Fair during the 2010 Tribeca Film Festival on 5.1.2010.\nsource: zimbio\n\nThe Jimmy Page/Beastie Boys connection is strong, as the group sampled Led Zeppelin several times throughout their career, including a sample of “When the Levee Breaks” on the preceding track “Rhymin & Stealin.” Further examples of Led Zeppelin samples on the album include sampling “The Ocean” on “She’s Crafty” and “Custard Pie” on “Time to Get Ill.” This link leads to an Ultimate Classic Rock article about said sampling and Zep’s influence on the Beastie Boys.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-600231",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/600231",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampled from Run-D.M.C.’s Raising Hell track, “Peter Piper.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20224711",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20224711",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Episode 51 of Broken Record, Rick Rubin recounts that this line was an inside joke regarding LL Cool J’s demo tape that Ad-Rock found in Rubin’s dorm room. Story starts at 58:00.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-30959942",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/30959942",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Secaucus, New Jersey is only 6 miles from Manhattan – but it is quite a different environment. Secaucus is quite suburban in nature, while Manhattan is the dense heart of New York City.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13863573",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13863573",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Juice: Respect and credability on the street\n\nPablo Picasso was a Spanish painter, sculptor, printmaker, ceramicist, stage designer, poet and playwright. Regarded as one of the most influential artists of the 20th century.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-779094",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/779094",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Fatburger is fast food chain, using the slogan: The Last Great Hamburger Stand.  Unlike most of its competitors, the food is cooked and made to order and Fatburger has a liquor license.  Bonus!  In 1952, Lovie Yancey opened the first Fatburger on Western Ave. in Los Angeles. Until the late 1990s, Fatburger remained predominantly a California chain.  The brand became a touchstone in West Coast hip-hop, appearing in Ice Cube’s “It Was A Good Day.“  But East Coast rappers loved the Fatburger, too, with Notorious B.I.G. dedicating a line in ”Going back to Cali.  Since the late 90s, Fatburger has been expanding throughout North America and beyond.\n\n\n\nsource: etsy.com",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14440972",
+   "title": "The New Style by Beastie Boys (Ft. DJ Hurricane) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14440972",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line was later interpolated into the song “Summer Girls” by LFO, rhyming this time with the line “Summertime girls are the kind I like.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-22821731",
+   "title": "The New Style (song)",
+   "url": "https://en.wikipedia.org/wiki/The_New_Style_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "The New Style Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The New Style\" (also known as \"It's the New Style\") is a song by American rap rock group the Beastie Boys, released as the third single from their debut album, Licensed to Ill, on November 6, 1986.\nStevie Chick of The Guardian ranked \"The New Style\" as the Beastie Boys' eleventh-best song, saying that it \"still sounds like the future\".\nThe song was prominently sampled in The Pharcyde's 1995 song \"Drop\", the music video for which contains cameos from Beastie Boys members Mike D and Ad-Rock. The song was produced by J Dilla, who also sampled \"The New Style\" on multiple songs on his 2006 album Donuts. \"The New Style\" was also sampled by the Beastie Boys themselves on their 1998 song \"Intergalactic\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7478198",
+   "title": "Trouble Funk",
+   "url": "https://en.wikipedia.org/wiki/Trouble_Funk",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Trouble Funk is an American R&B and funk band from Washington, D.C. The group helped to popularize funk and the subgenre go-go in the Washington metropolitan area. Among the band's well-known songs is the go-go anthem \"Hey, Fellas\". They released several studio albums including Drop the Bomb, In Times of Trouble, Live, and Trouble Over Here Trouble Over There (UK No. 54), and two live albums, Trouble Funk: Straight Up Go-Go Style and Saturday Night Live. In 1982, they released a single \"So Early in the Morning\" on D.E.T.T Records, later reissued on diverse labels as 2.13.61 and Tuff City. Trouble Funk sometimes shared the stage with hardcore punk bands of the day such as Minor Threat and the Big Boys.\nTrouble Funk's song \"Pump Me Up\" was sampled by many other artists, including Dimples D.'s \"Sucker DJ\", which went to No. 1 in Australia, Public Enemy's \"Fight the Power\", Kurtis Blow's song \"If I Ruled the World\" and MARRS's song \"Pump Up the Volume\". The song is also featured in the film Style Wars and on the fictional old-school hip-hop radio station Wildstyle in the game, Grand Theft Auto: Vice City (2002).\nKeyboard player Robert \"Syke Dyke\" Reed died at the age of 50 on April 13, 2008, from pancreatic cancer.\nTrouble Funk remains active in the Washington, D.C. area live-music scene.\n\n## Albums\nLive (also titled as Straight Up Funk Go Go Style) (Jamtu Records, 1981)\nDrop the Bomb (Sugar Hill, 1982)\nIn Times of Trouble (D.E.T.T. Records, 1983)\nSaturday Night Live (Island Records, 1983)\nSay What! (Island, 1986)\nTrouble Over Here (Island, 1987)\nEarly Singles (Infinite Zero, 1997)\nDroppin' Bombs (Harmless, 1998)\nE Flat Boogie (Funky Delicacies, 2000)\nThe Complete Collection of Trouble Funk (TF Records, 2015)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-51559549",
+   "title": "Drop the Bomb",
+   "url": "https://en.wikipedia.org/wiki/Drop_the_Bomb",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Drop The Bomb Trouble Funk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Drop the Bomb is a studio album released in 1982 by the Washington, D.C.–based go-go band Trouble Funk. The album included the songs \"Drop the Bomb\" and \"Pump Me Up\" which have been sampled numerous times by many hip hop artists.\n\n## Personnel\nChester \"T-Bone\" Davis – electric guitar\nTony Fisher – lead vocals, bass guitar\nEmmett Nixon – drums\nJames Avery – keyboards\nRobert Reed – keyboards\nMack Carey – percussion, congas\nTimothy \"T-Bone\" David – percussion, vocals\nDavid Rudd – saxophone\nGerald Reed – trombone\nTaylor Reed – trombone, trumpet",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-752313",
+   "title": "Flick of the Switch",
+   "url": "https://en.wikipedia.org/wiki/Flick_of_the_Switch",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Flick of the Switch AC/DC song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Flick of the Switch is the ninth studio album by Australian hard rock band AC/DC. The album was deemed a commercial disappointment after it failed to match the sales figures of the band's two previous releases, 1980's Back in Black and 1981's For Those About to Rock, and its release represented the beginning of the band's commercial decline. The third AC/DC album to feature lead vocalist Brian Johnson, the album is also the last to feature drummer Phil Rudd before his return on Ballbreaker (1995). The album was re-released in 2003 as part of the AC/DC Remasters series.\n\n## Recording\nAC/DC returned to Compass Point Studios in the Bahamas to record their ninth album, the same studio where they had recorded Back in Black with Robert John \"Mutt\" Lange in 1980. Lange had produced AC/DC's three previous releases but this time the band chose to produce themselves. On the recorded commentary on the album for the Live at Donington DVD, the band members state that the album was an attempt to make the band raw again, and were happy with the result. In the book AC/DC: Maximum Rock & Roll, AC/DC engineer Tony Platt recalls:\n\nThere was a genuine desire to get back to the basics with Flick of the Switch. There was a general kind of consensus that we needed to find some way of moving on a little bit. You know the Johnny Winter version of Muddy Waters' 'Mannish Boy?' Where they're all shouting in the background? Basically what Mal had said was that he wanted to try and get that feeling of being in a room with it all happening. I don't think it really worked entirely.\nThe album is notable for its \"dry\" sound, with very little of the polish that is evident on their previous effort For Those About to Rock We Salute You. In a 1984 interview, Angus Young said of the LP, \"We wanted this one as raw as possible. We wanted a natural, but big, sound for the guitars. We didn't want echoes and reverb going everywhere and noise eliminators and noise extractors.\"\nHowever, the album's birth was a troubled one; after having problems with Malcolm as well as drugs and alcohol, drummer Phil Rudd was fired midway through the album's recording sessions, although he had completed his drum parts. According to Murray Engleheart's band memoir AC/DC: Maximum Rock & Roll, Rudd had been struggling for some time; tour manager Ian Jeffrey recalls getting a phone call from a strung-out Rudd at four in the morning when the band was playing in Nebraska on the Back in Black tour and finding the drummer in his hotel room in a state of disorientated agitation. Eventually Rudd broke down crying and begged Jeffrey, \"Don't tell Malcolm.\"  Jeffrey also reveals that Malcolm punched the drummer after he showed up two hours late for the band's show at Long Island's Nassau Coliseum and was unable to play the last song of the encore. \"It was an absolutely stupid thing that finished it, but it had been brewing for a long, long time,\" Jeffrey remembers. \"He got into drugs and got burned out,\" Malcolm later explained to KNAC.com in August 2000. Former Procol Harum drummer B.J. Wilson was hired to help complete the recording if needed, but his contributions were not used. Platt later recalled to band biographer Jesse Fink, \"It wasn't a happiest of albums. There were all sorts of tensions within the band. They were all pretty knackered by that point. It was the album that copped the backlash, really.\" The drum position was eventually filled by future Dio drummer Simon Wright after more than 700 auditions were held in the US and UK. Simon Kirke of Free and Bad Company fame, and Paul Thompson of Roxy Music were two of the drummers auditioned. Wright appeared in the videos for \"Flick of the Switch\", \"Nervous Shakedown\", and \"Guns for Hire\". A second video for \"Nervous Shakedown\" was also shot at a pre-show rehearsal at Joe Louis Arena in Detroit. He also toured for the album, and is seen in the pro-shot video recordings from that period.\nThe songs on Flick of the Switch contain much of the outlaw bravado (\"Guns for Hire\", \"Badlands\") and sexual innuendo (\"Rising Power\", \"Deep in the Hole\") that fans had come to expect from the Australian rockers. The song \"Bedlam in Belgium\" was inspired by the band's appearance at Kontich when a riot nearly broke out when police tried to close down the show after the band allegedly ignored a strict 11 p.m. curfew. On tour in support of the album, \"Guns for Hire\" was the set opener. The tour resulted in more upheaval in the band's inner circle when Malcolm, frustrated by mixed reviews for Flick of the Switch and dwindling audience numbers in certain cities, fired tour manager Ian Jeffrey. In his Bon Scott memoir Highway to Hell, author Clinton Walker observes:\n\n...when the band reemerged in August 1983, with the album Flick of the Switch, they found they weren't able to just pick up where they'd left off. The production credit the album bore, to Malcolm and Angus themselves, was merely the tip of the iceberg of a purging the pair had effected throughout the entire band and its infrastructure. It's a classic syndrome: the successful campaigner who fears his own troops. But Malcolm and Angus never trusted anyone anyway. They sacked practically everybody: Mutt Lange, who had artistically engineered their breakthrough; drummer Phil Rudd; Peter Mensch, who had himself usurped Michael Browning, even de-facto photographer Robert Ellis was ousted. The replacement of Rudd by Englishman Simon Wright meant that there wasn't an Australian-born member left in the band.\n\n## Album cover\nThe Flick of the Switch cover is a simple, pencil-drawn picture of Angus Young hanging from a giant power switch, illustrated by artist Brent Richardson, that Young had sketched out to reflect the simple, raw approach of the album. Atlantic Records hated it. Angus had wanted the album graphics to be embossed the same way that Back in Black had been but, according to Ian Jeffrey, Atlantic did not want to spend the money because they believed the album contained no hit singles.\n\n## Reception\nRecorded shortly after their 1982 European tour at the beginning of 1983, the album was originally released with little promotion in the US on 19 August 1983. The album reached No. 4 in UK and No. 15 in the US, and has been certified platinum by the RIAA. In his original Rolling Stone review, David Fricke noted, \"Produced by the band, Flick of the Switch isn't quite the monster blowout that 1980's Back in Black was, and the Youngs' retooling of old riffs for new hits also teeters on self-plagiarism at times.\" Canadian journalist Martin Popoff considered the album \"the blinding furious peak of the Brian Johnson era\", where AC/DC recaptured \"the raw edge lost during the Mutt Lange years... even if the songs were starting to relive past glories\". Steve Huey of AllMusic was of the same opinion, writing that \"as perhaps indicated by the record's idiotic original title, the utterly generic I Like to Rock, AC/DC seemed to be running out of ideas at an alarming rate, and their record sales began to reflect that fact.\" Malcolm Young later said of the LP, \"It was thrown together real quick. I wouldn't say it's a great album...\"\nCash Box said of the title track that it \"blasts off in suitable fashion with a basic hard rock guitar riff from Angus Young followed by Brian Johnson’s just-as-basic hard rock squeals\" and the rest of the song follows in kind, consistent with the song's lyrics that \"with a flick of the switch she’ll blow you sky high.\"\n\n## Personnel\nAC/DC\nBrian Johnson – lead vocals\nAngus Young – lead guitar\nMalcolm Young – rhythm guitar, backing vocals\nCliff Williams – bass guitar, backing vocals\nPhil Rudd – drums\nProduction\nAC/DC – production, cover design\nTony Platt – engineering, mixing\nBarry Harris, Benjamin Armbrister, Gary Helman – assistant engineers\nBob Ludwig – mastering at Masterdisk, New York",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197557",
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Licensed to Ill is the debut studio album by the American hip-hop group Beastie Boys, released on November 15, 1986, by Def Jam and Columbia Records. The album became the first rap LP to top the Billboard 200 chart, and was the second rap album to be certified Platinum by the Recording Industry Association of America (RIAA). It is one of Columbia Records' fastest-selling debut records to date and was certified Diamond by the RIAA in 2015 for shipping over ten million copies in the United States. The album received critical acclaim for its unique musical style, chemistry between the group members, and their stylized rapping. Since its release, Licensed to Ill has been ranked by critics as one of the greatest hip-hop and debut albums of all time.\nCBS/Fox Video released a video album of the five Licensed to Ill videos, plus \"She's on It\" in 1987 to capitalize on the album's success. A laserdisc version was also released in Japan. All versions of the CBS/Fox release are currently out of print because the rights to the album passed from Columbia and Sony Music to Universal Music Group, and also because of the acrimonious nature of the band's departure from Def Jam Records. Until the 2005 release of the CD/DVD Solid Gold Hits, none of the Def Jam-era videos had been included on any subsequent Beastie Boys video compilations. The Solid Gold Hits DVD includes the videos for \"Fight for Your Right\" and \"No Sleep Till Brooklyn\", as well as a live version of \"Brass Monkey\" from a 2004 concert.\nLicensed to Ill was met with critical acclaim. In 1998, the album was selected as one of The Source's 100 Best Rap Albums. It is the only album by a Jewish hip-hop act to receive 5 mics from The Source. In 2003, the album was ranked number 217 on Rolling Stone magazine's list of the 500 greatest albums of all time, 219 in a 2012 revised list, and 192 in a 2020 revised list. In 2013 the magazine named it the 48th best debut album of all time. Vibe included it in Vibe's 100 Essential Albums of the 20th Century. Q gave the album four out of five stars, saying \"Licensed to Ill remains the world's only punk rock rap album, arguably superior to Never Mind the Bollocks ... knowing that apathy and slovenliness were just around the corner.\" Melody Maker gave the album a positive review, saying \"There's lots of self-reverential bragging, more tenuous rhymes than are usually permitted by law and, most importantly of all, an unshakably glorious celebration of being alive ... A surprisingly enduring classic.\" In 2002, Pitchfork ranked the album at number 41 on its list of the \"Top 100 Albums of the 1980s\", despite their prior unflattering review of the album. In the 2018 edition of the \"Top 200 Albums of the 1980s\", the album placed number 103.\nThe album was certified Platinum by the Recording Industry Association of America (RIAA) on February 2, 1987 and eventually was certified Diamond on March 4, 2015. The single \"Brass Monkey\" was certified Gold for shipment of 500,000+ sales. In 2012, in the week following Adam Yauch's death, which subsequently resulted in a surge in sales of Beastie Boys albums, Licensed to Ill reached number 1 on Billboard's Catalog Albums chart. The album also re-entered the Billboard 200 chart at number 18.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

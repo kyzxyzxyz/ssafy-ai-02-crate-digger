@@ -1,0 +1,415 @@
+{
+ "song_id": 6132,
+ "full_title": "Rhymin & Stealin by Beastie Boys",
+ "queries": [
+  "Rhymin & Stealin Beastie Boys song",
+  "I Fought the Law The Clash song",
+  "When the Levee Breaks Led Zeppelin song",
+  "Sweet Leaf Black Sabbath song",
+  "Licensed to Ill album",
+  "Rick Rubin"
+ ],
+ "candidates": [
+  {
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/?curid=197557",
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin",
+   "url": "https://en.wikipedia.org/?curid=399397",
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sweet Leaf",
+   "url": "https://en.wikipedia.org/?curid=1981393",
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "I Fought the Law",
+   "url": "https://en.wikipedia.org/?curid=921038",
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Clash discography",
+   "url": "https://en.wikipedia.org/?curid=2930748",
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Clash (album)",
+   "url": "https://en.wikipedia.org/?curid=407614",
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Clash",
+   "url": "https://en.wikipedia.org/?curid=30423",
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "London Calling (song)",
+   "url": "https://en.wikipedia.org/?curid=1124749",
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "When the Levee Breaks",
+   "url": "https://en.wikipedia.org/?curid=268773",
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Led Zeppelin IV",
+   "url": "https://en.wikipedia.org/?curid=50242",
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Led Zeppelin (album)",
+   "url": "https://en.wikipedia.org/?curid=44640",
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Led Zeppelin II",
+   "url": "https://en.wikipedia.org/?curid=50239",
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Led Zeppelin discography",
+   "url": "https://en.wikipedia.org/?curid=2485928",
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Sabbath (song)",
+   "url": "https://en.wikipedia.org/?curid=1981162",
+   "query": "Sweet Leaf Black Sabbath song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "13 (Black Sabbath album)",
+   "url": "https://en.wikipedia.org/?curid=38210730",
+   "query": "Sweet Leaf Black Sabbath song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Master of Reality",
+   "url": "https://en.wikipedia.org/?curid=199416",
+   "query": "Sweet Leaf Black Sabbath song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paranoid (Black Sabbath song)",
+   "url": "https://en.wikipedia.org/?curid=1307682",
+   "query": "Sweet Leaf Black Sabbath song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brass Monkey (song)",
+   "url": "https://en.wikipedia.org/?curid=8393081",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunny Bak",
+   "url": "https://en.wikipedia.org/?curid=27050219",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rap rock",
+   "url": "https://en.wikipedia.org/?curid=1069359",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin production discography",
+   "url": "https://en.wikipedia.org/?curid=21538085",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Balloonerism",
+   "url": "https://en.wikipedia.org/?curid=78385416",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Metallica",
+   "url": "https://en.wikipedia.org/?curid=18787",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rob Bisel",
+   "url": "https://en.wikipedia.org/?curid=75097599",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-6132",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-rhymin-and-stealin-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Rhymin’ and Stealin’” is Track #1 from the Beastie Boys' debut LP, License to Ill — released on 6.6.1986 by Def Jam Recordings, a division of CBS/Columbia Records.  The track was co-produced by Beastie Boys, engineered by Steve Ett, and mastered by Howie Weinberg.\n\nSamples include:\n\n\n“When the Levee Breaks“ by Led Zeppelin, from the album, Led Zeppelin IV (1971)\n“Sweet Leaf” by Black Sabbath, from the album, Master of Reality (1971)\n“I Fought the Law“ by The Clash, from the EP, The Cost of Living (1979)\n\n\n\nBeastiemania has documented 77 concerts in which “Rhymin’ and Stealin’” was played.\n\n\n1st Known Performance: 12.26.1986 — The Ritz, New York, US\nhttps://www.youtube.com/watch?v=g6T-5BKBnso\nhttps://www.youtube.com/watch?v=WlasLhuVKM8\n\nLast Known Performance: 3.8.2008 — Centro Dinamico Pegaso, Mexico City, Mexico",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-88712",
+   "title": "When the Levee Breaks by Led Zeppelin — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Led-zeppelin-when-the-levee-breaks-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track is a rework of the 1929 song “When the Levee Breaks,” a blues tune by the couple Kansas Joe McCoy and Memphis Minnie. It was written about the Great Mississippi Flood of 1927, the most destructive river flooding in United States history.\n\nThe track was recorded in the Headley Grange, a house in Hampshire, England that is rumored to be haunted. In addition, the instrumental was slowed down to give it a heavy effect, so vocalist Robert Plant is the only person performing in normal speed.\n\nThe song has been sampled in numerous pieces, including Beastie Boys' “Rhymin' and Stealin'” and Eminem’s “Kim.” The track was also used during the end credits for the 2015 film The Big Short.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-124107",
+   "title": "Sweet Leaf by Black Sabbath — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Black-sabbath-sweet-leaf-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This love song addressed to cannabis is an early and quintessential song in the stoner rock genre which Black Sabbath helped innovate. According to lead singer Ozzy Osbourne:\n\nSongs like “Sweet Leaf” and “Paranoid” talked openly about drug experiences.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4830326",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4830326",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nFor the most part, with Licensed To Ill, I did the majority of the music, and we all brought in lyrics. Usually, we’d be hanging out all night at Danceteria looking at girls, trying to make each other laugh with lines and writing them down. We were there every single night.\n\nI remember a time when I couldn’t get in.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-167937",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/167937",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the stories from 1001 Nights.\n\n\n\nCan also be seen as a double entendre. It refers to the story yes, but also the beastie boys like to steal forties-their preferred quantity of beer.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-763110",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/763110",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampled from a song by punk band, The Clash. Titled “I Fought the Law.”\nhttp://www.youtube.com/watch?v=16u0wwCfoJ4\nUsually the song goes “I fought the law and the law won.” A play on the words, attesting to how bad-ass the Beastie Boys are.\n\n\n\n source: peaches-bee",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-167930",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/167930",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A play on the Dead Man’s Chest rhyme from Robert Louis Stevenson’s novel Treasure Island: “Fifteen men on the dead man’s chest…Yo-ho-ho, and a bottle of rum! Drink and the devil had done for the rest…Yo-ho-ho, and a bottle of rum!”\n\nAccording to legend, Blackbeard would punish a mutinous crew by stranding them on Dead Chest Island. It was 250 square yards, surrounded by high cliffs and lacking water or safe places to land.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-791018",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/791018",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mantra of The Three Musketeers, an 1844 novel by Alexandre Dumas.  From the Latin phrase, “Unus pro omnibus, omnes pro uno.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-167929",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/167929",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Historical event commemorated by a famed 1935 Clark Gable movie, where the British naval crew of the HMS Bounty, led by Fletcher Christian successfully rebelled against the tyrannical Captain William Bligh and took the ship for themselves.\n\n\n\nThe naval/pirates theme in this verse is extended to their rapping skills.\n\n\n\n source: Jerome Rigaud via causeyoucantyouwontandyoudontstop",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20193890",
+   "title": "Rhymin & Stealin by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20193890",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is another reference to seafaring culture, as pirates are often depicted as having talking pet parrots, modeled after Long John Silver from Treasure Island (1883).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197557",
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Licensed to Ill is the debut studio album by the American hip-hop group Beastie Boys, released on November 15, 1986, by Def Jam and Columbia Records. The album became the first rap LP to top the Billboard 200 chart, and was the second rap album to be certified Platinum by the Recording Industry Association of America (RIAA). It is one of Columbia Records' fastest-selling debut records to date and was certified Diamond by the RIAA in 2015 for shipping over ten million copies in the United States. The album received critical acclaim for its unique musical style, chemistry between the group members, and their stylized rapping. Since its release, Licensed to Ill has been ranked by critics as one of the greatest hip-hop and debut albums of all time.\nCBS/Fox Video released a video album of the five Licensed to Ill videos, plus \"She's on It\" in 1987 to capitalize on the album's success. A laserdisc version was also released in Japan. All versions of the CBS/Fox release are currently out of print because the rights to the album passed from Columbia and Sony Music to Universal Music Group, and also because of the acrimonious nature of the band's departure from Def Jam Records. Until the 2005 release of the CD/DVD Solid Gold Hits, none of the Def Jam-era videos had been included on any subsequent Beastie Boys video compilations. The Solid Gold Hits DVD includes the videos for \"Fight for Your Right\" and \"No Sleep Till Brooklyn\", as well as a live version of \"Brass Monkey\" from a 2004 concert.\nLicensed to Ill was met with critical acclaim. In 1998, the album was selected as one of The Source's 100 Best Rap Albums. It is the only album by a Jewish hip-hop act to receive 5 mics from The Source. In 2003, the album was ranked number 217 on Rolling Stone magazine's list of the 500 greatest albums of all time, 219 in a 2012 revised list, and 192 in a 2020 revised list. In 2013 the magazine named it the 48th best debut album of all time. Vibe included it in Vibe's 100 Essential Albums of the 20th Century. Q gave the album four out of five stars, saying \"Licensed to Ill remains the world's only punk rock rap album, arguably superior to Never Mind the Bollocks ... knowing that apathy and slovenliness were just around the corner.\" Melody Maker gave the album a positive review, saying \"There's lots of self-reverential bragging, more tenuous rhymes than are usually permitted by law and, most importantly of all, an unshakably glorious celebration of being alive ... A surprisingly enduring classic.\" In 2002, Pitchfork ranked the album at number 41 on its list of the \"Top 100 Albums of the 1980s\", despite their prior unflattering review of the album. In the 2018 edition of the \"Top 200 Albums of the 1980s\", the album placed number 103.\nThe album was certified Platinum by the Recording Industry Association of America (RIAA) on February 2, 1987 and eventually was certified Diamond on March 4, 2015. The single \"Brass Monkey\" was certified Gold for shipment of 500,000+ sales. In 2012, in the week following Adam Yauch's death, which subsequently resulted in a surge in sales of Beastie Boys albums, Licensed to Ill reached number 1 on Billboard's Catalog Albums chart. The album also re-entered the Billboard 200 chart at number 18.\n\"Rhymin and Stealin\" samples the drums from \"When the Levee Breaks\" by Led Zeppelin, the guitar riff from \"Sweet Leaf\" by Black Sabbath, and a part from The Clash's cover of \"I Fought The Law\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1981393",
+   "title": "Sweet Leaf",
+   "url": "https://en.wikipedia.org/wiki/Sweet_Leaf",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rhymin & Stealin Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Sweet Leaf\" is a song by the English heavy metal band Black Sabbath from their third album Master of Reality, released in August 1971. The song was released as a single in the Philippines and was later included on their 1976 greatest hits compilation We Sold Our Soul for Rock 'n' Roll. A Rolling Stone reader's poll listed it as one of the band's best songs.\n\n## Background and recording\nThe song begins with a tape loop of guitarist Tony Iommi coughing from a joint he was smoking with bandmate Ozzy Osbourne, which Revolver called \"maybe the most epic smoke sesh in the history of epic metal smoke seshes.\" The song's subject is cannabis, which the band was using frequently at that time; the band was under the influence of marijuana while recording the track. Bassist Geezer Butler recalls coming up with the song title while opening a pack of Sweet Afton cigarettes he got from Dublin and seeing \"The Sweetest Leaf You Can Buy!\" on the lid.\n\n## Legacy\n\"Sweet Leaf\" and the Master of Reality album as a whole are a primary influence on the emergence of stoner rock and stoner metal. A compilation album of covers of Black Sabbath songs by stoner rock bands, also titled Sweet Leaf, was released by Deadline Music in 2015.\nBilly Corgan has cited the significance of 'Sweet Leaf' as an influence on the sound of The Smashing Pumpkins, noting that he first heard the song from his uncle's copy of Master of Reality when he was 8 years old and thought \"this is what God sounds like\".\n\n## Samples and covers\nThe main guitar riff, paired with a loop of a drum sample from Led Zeppelin's \"When the Levee Breaks\", is the instrumental basis of the Beastie Boys' song \"Rhymin & Stealin\", the first track on their 1986 debut album Licensed to Ill.\nThe Butthole Surfers reworked the song as \"Sweat Loaf\" on Locust Abortion Technician. \nThe Red Hot Chili Peppers play the riff as the outro to their hit song \"Give It Away\" (1991).\nAnthrax plays the riff as the outro to their cover of another Black Sabbath song, \"Sabbath Bloody Sabbath\" on the album I'm the Man (1987).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-921038",
+   "title": "I Fought the Law",
+   "url": "https://en.wikipedia.org/wiki/I_Fought_the_Law",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Fought the Law The Clash song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"I Fought the Law\" is a song written by Sonny Curtis of the Crickets and popularized by a cover by the Bobby Fuller Four, becoming a top-ten hit for the band in 1966. Their version of the song was ranked No. 175 on the Rolling Stone list of The 500 Greatest Songs of All Time in 2004, and the same year was named one of the 500 \"Songs that Shaped Rock\" by the Rock and Roll Hall of Fame.\nThere are several notable covers of the song. A version by Sam Neely charted in 1975. The song was also recorded by the Clash in 1979. A version with different lyrics was recorded by the Dead Kennedys in 1978.\n\n## Original song\nThe song was written in 1958 by Sonny Curtis, and recorded in 1959 when he joined the Crickets, taking the place of Buddy Holly on guitar. Joe B. Mauldin and Jerry Allison continued their positions on the stand-up bass and drums, respectively, while Earl Sinks filled the role for vocals. The song was included on their 1960 album In Style with the Crickets, and the following year appeared as the B-side of their single \"A Sweet Love\". The song received very little airplay.\nMilwaukee's Paul Stefen and the Royal Lancers covered the song in 1962; it provided them with a local hit, but it did not make the national charts. In 1964, Sammy Masters recorded his cover of the song. That same year, the song was recorded by Bobby Fuller and his band on his own Exeter label in El Paso, which solidified the band's popularity in the West Texas area with one of his biggest local hits.\n\n## Bobby Fuller Four version\nAfter enjoying regional success in Texas, Bobby Fuller and his band decided to switch to a major label—Del-Fi Records under Mustang Records—and they became known as the Bobby Fuller Four. While producing minor hits, the band broke the national top ten when they re-recorded \"I Fought the Law\" in 1965 with Bobby Fuller (vocals, guitar), Randy Fuller (backing vocals, bass guitar), Jim Reese (backing vocals, guitar), and DeWayne Quirico (drums).\nJust six months after the song made its first appearance on the Billboard Top 100 chart, Fuller was found dead from asphyxiation in his mother's car in a parking lot near his Los Angeles apartment. The police declared the death an apparent suicide, but others believe that he was murdered.\nThe mono and stereo mixes differ in both Fuller's vocals and the guitar riffs.\nIn 2015, the Bobby Fuller Four version of the song was inducted into the Grammy Hall of Fame.\n\n## The Clash version\nIn mid-1978, the Clash were working on their second studio album, Give 'Em Enough Rope. Singer Joe Strummer and guitarist Mick Jones flew to San Francisco to record overdubs in September–October at the Automatt studio. The owner of the Automatt kept his collection of classic jukeboxes distributed around the various rooms of the studio complex. Strummer and Jones heard the Bobby Fuller version of \"I Fought the Law\" for the first time on one of the jukeboxes. Their version first appeared on the EP The Cost of Living in May 1979 in the UK, and later that year was made part of the American edition of the Clash's album The Clash. This cover version helped gain the Clash their first taste of airplay in the States. A live recording of the song, performed at the Lyceum Theatre, West End, London, on December 28, 1978, features as the last piece of the 1980 film Rude Boy, directed by Jack Hazan and David Mingay. The Clash were dressed all in black for that gig, and the song, at that stage, was considered the film's title song. On July 26, 1979, \"I Fought the Law\" was the first single by the band to be released in the United States.\nIn 1988, CBS Records re-issued the single (catalog number) in CD, 12-inch and 7-inch vinyl formats, with \"City of the Dead\" (2:24) and \"1977\" (1:40) as its 7-inch B-side.\nIn 1989, during Operation Just Cause, the U.S. military surrounded the Apostolic Nunciature in Panama while trying to capture Manuel Noriega, the strongman of Panama. U.S. forces blasted loud rock music—including \"I Fought the Law\" by the Clash—to put pressure on Noriega to give himself up.\nIn 2007, the Clash's version of the song was released as a downloadable track for the music video game series Rock Band.\nThe 2014 film RoboCop and the 2026 film Coyote vs. Acme both feature the Clash's version of \"I Fought the Law\" during the end credits.\nThe 2026 film Super Troopers 3 feature the Clash's version of \"I Fought the Law\" in its official trailer and TV spots.\n\n## Recording\nSome of the percussive noises on the record were made by hitting the pipes on a urinal. Jones told Uncut magazine in 2015, \"Yeah, we went into the toilets and banged on the pipes with hammers to make it sound like a chain gang. Y'know, that 'clang! clang!' at the end? And then at the very end you can hear a 'sssszzhhh!' That's it flushing!\"\n\n## Personnel\nJoe Strummer⁣ – lead vocals and backing vocals, rhythm guitar\nMick Jones⁣ – lead guitar and backing vocals\nPaul Simonon⁣ – bass and backing vocals\nTopper Headon⁣ – drums\n\n## Other versions\nHank Williams Jr. recorded a version of the song in 1978, which was released on Family Tradition (1979). Released as the album's first single, it was a moderate hit and peaked at number 15 on Billboard's Hot Country Singles & Tracks chart, giving Williams his first Top 15 single in four years.\nDead Kennedys adapted \"I Fought the Law\" shortly after San Francisco politician Dan White murdered city Supervisor Harvey Milk and Mayor George Moscone in November 1978. Most of the lyrics were re-written so the song was from White's point of view; the chorus was changed to \"I fought the law, and I won\", with the final line in the final chorus changed to \"I am the law, so I won.\" The song portrays White as someone who got away with first-degree premeditated murder and is unrepentant about it and specifically cites his use of the diminished responsibility defense. It also makes use of the reference \"Twinkie defense\", where lead singer Jello Biafra sings \"Twinkies are the best friend I ever had\". During Biafra's campaign for the office of Mayor of San Francisco, he proposed erecting statues of Dan White around the city and allowing the parks department to sell eggs and tomatoes with which people could pelt the statues.\nSam Neely's version of the song went to No. 54 on the Billboard pop charts and No. 61 on the country charts in 1975. Another country version by the Nitty Gritty Dirt Band went to No. 66 in 1992.\nBob Rivers released a parody version titled I Fought the Lawn in 2002.\nGreen Day's version of the song was used in 2004 for a Pepsi/iTunes commercial that premiered during Super Bowl XXXVIII.\n\"I Fought the Lloyds\" was a comedy version released in 2008 by British band Oystar in support of the campaign by Lloyds TSB customers mounting legal challenges to get their charges refunded. In this version, lyrics were changed; the key line became \"I fought the Lloyds and Lloyds lost\". It reached No. 25 on the UK Singles Chart.\nColin Farrell recorded a version in 2003 for the Irish black comedy crime film Intermission directed by John Crowley and written by Mark O'Rowe.\nStatus Quo did a cover version of the song for the 2003 studio album Riffs.\nGrateful Dead performed the song over thirty times between 1993 and 1995.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-268773",
+   "title": "When the Levee Breaks",
+   "url": "https://en.wikipedia.org/wiki/When_the_Levee_Breaks",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "When the Levee Breaks Led Zeppelin song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"When the Levee Breaks\" is a country blues song written and first recorded by  Kansas Joe McCoy and Memphis Minnie in 1929. The lyrics reflect experiences during the upheaval caused by the Great Mississippi Flood of 1927. In 2026 it was inducted into the Blues Hall of Fame in the 'Singles/album tracks' category.\n\"When the Levee Breaks\" was re-worked by English rock group Led Zeppelin and became the final song on their untitled fourth album. Singer Robert Plant used many of the original lyrics. The songwriting is credited to Memphis Minnie and the individual members of Led Zeppelin.  Many other artists have performed and recorded versions of the song.\n\n## Background and lyrics\nWhen blues musical duo Kansas Joe McCoy and Memphis Minnie wrote \"When the Levee Breaks\", the Great Mississippi Flood of 1927 was still fresh in people's memories.  The flooding affected 26,000 square miles of the Mississippi Delta. Hundreds were killed and hundreds of thousands of residents were forced to evacuate.  The event is the subject of several blues songs, such as \"Mississippi Heavy Water Blues\" by Barbecue Bob (1928).\nEthel Douglas, Minnie's sister-in-law, recalled that Minnie was living with her family near Walls, Mississippi, when the levee broke in 1927.  The song's lyrics recount the story of a man who lost his home and his family.  Despite the tragedy, biographers also see in it a statement of rebirth.\n\n## Recording and release\nMcCoy and Minnie recorded \"When the Levee Breaks\" during their first session for Columbia Records in New York City on June 18, 1929. The song features McCoy on vocals and rhythm guitar.  Minnie, the more accomplished guitarist of the two, provided the embellishments using a finger-picked style in a Spanish or open G tuning.  Music journalist Charles Shaar Murray identified Joe McCoy as the actual songwriter but, as with all their Columbia releases, regardless of who sang the song the record labels list the artist as \"Kansas Joe and Memphis Minnie\".\nColumbia issued the song on the then-standard 78 rpm phonograph record in August or June 1929 with \"That Will Be Alright\", another vocal performance by McCoy, on the flip-side. The record was released before record industry publications, such as Billboard began tracking so-called race records, but it has been called a moderate hit.  \"When the Levee Breaks\" has been included on several Memphis Minnie compilation albums, and blues roots albums featuring various artists.\n\n## Led Zeppelin version\nLed Zeppelin recorded \"When the Levee Breaks\" for inclusion on their 1971 untitled fourth album. When considering material for the group to record, singer Robert Plant had suggested the Kansas Joe McCoy and Memphis Minnie song. Jimmy Page said that while Plant's lyrics followed the style of the original, he had developed a new guitar riff that set their version apart. John Bonham's drumming is usually noted as the defining feature of the song.\n\n## Recording\nBefore the released version appeared, Led Zeppelin attempted the song twice. They recorded an early version of the song in December 1970 at Headley Grange, using the Rolling Stones Mobile Studio. This was later released as \"If It Keeps On Raining\" on the 2015 reissue of Coda. Before relocating to Headley Grange, they tried unsuccessfully to record the song at Island Studios at the beginning of the recording sessions for their fourth album.\nAlthough Page and John Paul Jones based their guitar and bass lines on the original song, they did not follow its twelve-bar blues I–IV–V–I structure, but instead used a one-chord or modal approach to create a droning sound. Plant used many of the original lyrics, but with a different melodic approach. He also added a harmonica part. During mixing, a reverse echo effect was created, in which the echo was heard ahead of the source.\nJohn Bonham's drumming, on a Ludwig kit, was recorded in the lobby of Headley Grange using two Beyerdynamic M 160 microphones which were suspended above a flight of stairs. Output from these was passed to a pair of Helios F760 compressor/limiters which were set aggressively to create a breathing effect. A Binson Echorec, a delay effects unit, was also used.\nParts of the song were recorded at a different tempo and then slowed down, causing a \"sludgy\" sound, particularly on the harmonica and guitar solos. It was the only song on the album that was mixed at Sunset Sound in Hollywood, California; the rest were remixed in London. Page said the panning at the song's ending was one of his favourite mixes, \"when everything starts moving around except for the voice, which remains stationary\". The song was difficult to recreate live and the band played it only a few times, in the early stages of their 1975 U.S. Tour.\n\n## Critical reception\nMusic critic Robert Christgau said Led Zeppelin's version of \"When the Levee Breaks\" was the greatest achievement of their fourth album. He argued that, because it played like an authentic blues song and had \"the grandeur of a symphonic crescendo\", their version of the song transcended and dignified \"the quasi-parodic overstatement and oddly cerebral mood\" of their past blues songs. Mick Wall called it a \"hypnotic, blues rock mantra\".  AllMusic critic Stephen Thomas Erlewine, in a retrospective review, commented that the song was the only piece on their fourth album equal to \"Stairway to Heaven\" and called it \"an apocalyptic slice of urban blues ... as forceful and frightening as Zeppelin ever got, and its seismic rhythms and layered dynamics illustrate why none of their imitators could ever equal them.\" In The Rolling Stone Album Guide (2004), Greg Kot wrote that the song showed the band's \"hard-rock blues\" at their most \"momentous\".  However, group biographer Keith Shadwick noted that the song suffered from \"too few ideas added to the ingredients as the minutes tick by, compared with 'Black Dog'\" and other songs on the first side of the album.\n\n## Other releases\nA second version of the song was released in 2014 on the second disc of the remastered two-disc deluxe edition of Led Zeppelin IV. This version, known as \"When The Levee Breaks (Alternate UK Mix in Progress)\", was recorded on May 19, 1971, at the Rolling Stones Mobile Studio at Headley Grange. This mix runs 7:09, while the original runs 7:08.\n\n## Other versions and sampling\nRobert Plant performed the song with Alison Krauss on their 2022 tour. One concert reviewer described Plant's vocal as \"astonishing, channeling every flood he had seen in his 74 years into the emotional resonance of his voice\".\nBonham's drum beat is one of the most widely sampled in popular music, notably in Beyoncé's \"Don't Hurt Yourself\". According to Esquire magazine's Miles Raymer:\n\nThe two-bar break that opens \"When the Levee Breaks\" is one of the most monumental pieces of rock drumming ever recorded, and one of the most widely sampled pieces of music ever, having appeared in songs by everyone from Eminem and Dr. Dre to Mike Oldfield and Sophie B. Hawkins.\n\n## Honor\nThe original version as recorded by Kansas Joe McCoy and Memphis Minnie in 1929 was inducted into the Blues Hall of Fame in 2026, in the 'Singles/album tracks' category.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

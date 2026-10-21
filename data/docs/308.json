@@ -1,0 +1,602 @@
+{
+ "song_id": 308,
+ "full_title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem)",
+ "queries": [
+  "Dead Wrong The Notorious B.I.G. song",
+  "Now You’re Mine Gang Starr song",
+  "I’m Glad You’re Mine Al Green song",
+  "She’s Mine Barrington Levy song",
+  "Born Again The Notorious B.I.G. album",
+  "Easy Mo Bee"
+ ],
+ "candidates": [
+  {
+   "title": "Dead Wrong (song)",
+   "url": "https://en.wikipedia.org/?curid=6979320",
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Notorious B.I.G. (song)",
+   "url": "https://en.wikipedia.org/?curid=7433792",
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G. discography",
+   "url": "https://en.wikipedia.org/?curid=8246717",
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=142510",
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dead Wrong",
+   "url": "https://en.wikipedia.org/?curid=19976043",
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gang Starr discography",
+   "url": "https://en.wikipedia.org/?curid=32404699",
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Full Clip: A Decade of Gang Starr",
+   "url": "https://en.wikipedia.org/?curid=6366278",
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mass Appeal: the Best of Gang Starr",
+   "url": "https://en.wikipedia.org/?curid=8358485",
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hard to Earn",
+   "url": "https://en.wikipedia.org/?curid=4939185",
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ringo Starr & His All-Starr Band",
+   "url": "https://en.wikipedia.org/?curid=11153172",
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I'm Still in Love with You (Al Green album)",
+   "url": "https://en.wikipedia.org/?curid=4605839",
+   "query": "I’m Glad You’re Mine Al Green song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Here I Am (Come and Take Me)",
+   "url": "https://en.wikipedia.org/?curid=28567798",
+   "query": "I’m Glad You’re Mine Al Green song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Tages",
+   "url": "https://en.wikipedia.org/?curid=80624483",
+   "query": "I’m Glad You’re Mine Al Green song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life After Death",
+   "url": "https://en.wikipedia.org/?curid=195803",
+   "query": "I’m Glad You’re Mine Al Green song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Back (album)",
+   "url": "https://en.wikipedia.org/?curid=254426",
+   "query": "She’s Mine Barrington Levy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Robbin' the Hood",
+   "url": "https://en.wikipedia.org/?curid=1424541",
+   "query": "She’s Mine Barrington Levy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mini Bus (On the Telephone)",
+   "url": "https://en.wikipedia.org/?curid=26948716",
+   "query": "She’s Mine Barrington Levy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Glastonbury Festival 2023",
+   "url": "https://en.wikipedia.org/?curid=73936253",
+   "query": "She’s Mine Barrington Levy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=49628307",
+   "query": "She’s Mine Barrington Levy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Born Again (The Notorious B.I.G. album)",
+   "url": "https://en.wikipedia.org/?curid=1712362",
+   "query": "Born Again The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Born Again",
+   "url": "https://en.wikipedia.org/?curid=175580",
+   "query": "Born Again The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Easy Mo Bee",
+   "url": "https://en.wikipedia.org/?curid=47787572",
+   "query": "Easy Mo Bee",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Easy Mo Bee production discography",
+   "url": "https://en.wikipedia.org/?curid=62785103",
+   "query": "Easy Mo Bee",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Doo-Bop",
+   "url": "https://en.wikipedia.org/?curid=3512632",
+   "query": "Easy Mo Bee",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Balance (Masta Killa album)",
+   "url": "https://en.wikipedia.org/?curid=80465368",
+   "query": "Easy Mo Bee",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E-mu SP-1200",
+   "url": "https://en.wikipedia.org/?curid=7394057",
+   "query": "Easy Mo Bee",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-308",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 곡 설명",
+   "url": "https://genius.com/The-notorious-big-dead-wrong-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A posthumous Biggie song about rape, murder, and pedophilia—perfect for an Eminem feature, which he discussed in his autobiography The Way I Am:\n\nI rapped on a remix of The Notorious B.I.G. song ‘Dead Wrong.’ I remember writing this, literally, in 10 minutes. What Biggie was saying was so up my alley, and the beat was just so crazy. When I get one of those beats, and I get on a subject I know about, it’s just nonstop.\n\nThe original version of “Dead Wrong” was produced by Easy Mo Bee in 1993, possibly around the time he also produced Biggie’s debut single “Party and Bullshit” for the Who’s the Man? soundtrack while he was still recording for Uptown Records.\n\nThe drums used on this track from Al Green’s “I’m Glad You’re Mine” is the same drum sample used on Biggie’s “I Got a Story to Tell” and “What’s Beef?.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-21330",
+   "title": "Now You're Mine by Gang Starr — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Gang-starr-now-youre-mine-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Guru wrote this track the day after him and Premier had a huge fight. Here’s Premiers anology:\n\n\nMe and Guru had a big fist fight. A big one. You see these two marks right here? [Points to his knuckles]. That’s his teeth marks from biting into my fist. And they never went away. It was a very bloody fight, but we had already gotten money from the label [to do the song for White Men Can’t Jump]. He was like, ‘I’m not speaking to you, I don’t want to ever work with you again.’ It was over something very serious, which I won’t get into.\n\nI remember he came [to the studio], and he had bandages on his head. He had cuts from us going back and forth fighting. White Men Can’t Jump is about basketball, so all the lyrics are about basketball. ‘Down the lane,’ ‘in your eye,’ ‘360 dunk in your face.’ All that was about me. He looked me in the eye the whole time in the booth, and I looked at him, and he did that verse in one take. Then he said, ‘Is it good?’ And I was like, ‘Yeah.’ And he goes, ‘Fuck you!’ And he walked out the room. It was the first fight we ever had in our lives. But a dope record came out of it.\n\n\n(Source)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1268019",
+   "title": "Break Up to Make Up by The Stylistics — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-stylistics-break-up-to-make-up-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song reached #5 on both Billboard’s Hot 100 and R&B charts. Its deliberate rhythms suit the tenor of a song about someone working through a troubled patch in a relationship and choosing his words carefully.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-11056848",
+   "title": "Gunz N Smoke by Snoop Dogg, Dr. Dre, 50 Cent & Eminem — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Snoop-dogg-dr-dre-50-cent-and-eminem-gunz-n-smoke-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gunz N Smoke marks the first collab between Snoop, Eminem and 50 Cent. Each has worked with another before (e.g. Snoop and Eminem first on Bitch Please 2, Snoop and 50 Cent first on P.I.M.P. Remix and Eminem and 50 Cent first on Patiently Waiting), but this is the first time all three have been on one track.\n\nThe track itself samples The Notorious B.I.G.’s Dead Wrong which was posthumously released with an Eminem feature.\n\nFinally, it’s interesting that the track about smoke immediately follows the track named ‘Fire’.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-50255",
+   "title": "Dead Wrong by Nicki Minaj — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Nicki-minaj-dead-wrong-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this mixtape track, Nicki raps over the beat for The Notorious B.I.G’s song of the same name.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2251169",
+   "title": "Бигги (Biggie) by ЛСП (LSP) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lsp-biggie-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Неожиданнейшим образом из стрекота модных хэтов и автонюнового воя выплывает тень отца Бигги — трибьют Notorious B.I.G., обнажающий почву, из которой растут цветы Олега. Казалось бы, что общего у легенды гэнгста-рэпа и ЛСП, звучание которого (казалось бы!) идеологически противоположно стилю классического Нью-Йорка 1990-х? Но Олег полностью отбрасывает любые клише и абсолютно гармонично встраивает трек, посвящённый Бигги, в ткань альбома: финальной композицией разрушая стены стриптиз-клуба Magic City будто экскаватором из «Левиафана» — вот уж и правда неожиданный финал. Манящие отражения стриптизёрш в расширенных от экстази зрачках инфантильного героя, закрытые «мониторами-дисплеями как повязками», взрываются «слепой яростью» рифм Олега: «и я готов сдохнуть, прям как Бигги, чтоб жить после смерти, как жив Бигги».\n\n© Даня Башта",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-5a0f780d-b43b-4a56-9cf6-64a99fff533f",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/5a0f780d-b43b-4a56-9cf6-64a99fff533f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Dead Wrong (The Notorious B.I.G.)의 샘플링 관계를 확인한 결과.\n- 샘플링: Now You’re Mine - Gang Starr: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, east coast hip hop)\n- 샘플링: I’m Glad You’re Mine - Al Green: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, smooth soul, gospel)\n- 샘플링: She’s Mine - Barrington Levy: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: reggae, dancehall, classic pop and rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13056",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13056",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Some people think that Royce Da 5'9\"s first verse on Renegade (original version) served as the base for Eminem’s verse on this song but it is actually the other way around as Eminem recorded this song before Royce and Em recorded Renegade.\n\nRoyce has stated that he was hanging with Em when he recorded this track. Recently Royce, in an interview with Complex, explained the story of the two verses:\n\nAs soon as he was done making the beat, I took it home. I wrote some stuff to it, then took it back to his house the next day. When I got there he already had his first verse and the first half of the hook done. I went in and did the second half of the hook, laid my verse, and then we finished it from there. I did that after Em did ‘Dead Wrong,’ so I [used the same flow he used] because I was on a song with him. It was a pretty easy breezy session.\n\nEminem wrote about this verse in his 2008 autobiography, The Way I Am, stating:\n\nI remember writing this, literally, in 10 minutes. What Biggie was saying was so up my alley, and the beat was just so crazy. When I get one of those beats, and I get on a subject I know about, it’s just nonstop.\n\n\n\nPictured: Paper the verse was written on (taken from the aforementioned autobiography.)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12159",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12159",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Big is not talking about robbing the Virgin Mary – although he does talk about raping her and killing her on the “Deadly Combination Remix” with one of his hardest lines ever:\n\nHail Mary? Fuck her, I never knew her\nIf I did, I’d probably screw her and dump her body in the sewer\n\nRather, Biggie is forcing his victim to say prayers at gunpoint, then thuggishly smacking her after she’s said one line.\n\nAll that said, Big had a tattoo on his right forearm which read: “The Lord is My Light and my Salvation …”\n\nThis also may be a 2Pac diss. He and Biggie have been involved in what could be considered the biggest east coast / west coast war ever. 2Pac had a hit song called ‘Hail Mary’.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17374",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17374",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sounds like Prince Humperdink’s plan from The Princess Bride:\n\nI hired Vizzini to have her murdered on our engagement day, I thought that was clever. But it’s going to be so much more moving when I strangle her on our wedding night\n\n“Met on the second” means they didn’t meet on the first date (maybe a subtle allusion to date rape).\n\nIt’s also a play on the English Solomon Grundy Rhyme (Solomon Grundy, Born on a Monday, Christened on Tuesday, Married on Wednesday, etc.)\n\nAlso note the internal rhymes: met on the second, wed on the third, then she’s dead on the fourth.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-709665",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/709665",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is about things which are “dead wrong,” and  pedophilia is obviously dead wrong!\n\nBiggie is saying he likes prepubescent virgins (“green” referring to their lack of experience), who don’t yet have pubic hair (“hair in between”).\n\nHowever, this also refers to fresh marijuana.\n\n“Young, fresh and green” is a reference to the Barrington Levy song “She’s Mine”.\n\n\n\nThis is also a tricolon, one of Biggie’s favourite techniques:\n\nGoing back to Cali, strictly for the weather\nWomen and the weed – sticky green",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16710",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16710",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "An interpellation of Prince’s song, “1999”:\n\nI got a lion in my pocket\nAnd baby he’s ready to roar, yeah, yeah",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3445664",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3445664",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track ventures into a world of seemingly unrealistic violence, exaggerations that are used to poke fun at critics who actually believe that these rappers do everything they say in their songs. This line in particular focuses on several traits that foundations such as the Parents Music Resource Center (PMRC) constantly place on artists, traits that are all shared with a demonic, hooker-killer:\n\n\nSadistic: Rappers are seen as more than just thugs; they are thought to enjoy the violence and suffering they bring up in their songs.\nSexist: Domestic violence and violence towards women in general is thought of as a defining characteristic of a rapper.\nPossessed: The extra-horrific topics of songs like this are meant to be seen as humorous, yet they are frequently misconstrued as the work of Satan.\n\n\n\nBiggie jokingly confirms that all of the aforementioned traits are true with this line, to intimidate groups like the PMRC and confirm their fears: he is not just a “thug,” he is the devil.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3049840",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3049840",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is an iconic Biggie line that has become quite a meme among hip-hop listeners. It has been used in countless fan arts and t-shirt designs. The interesting thing about this line is that why would the self proclaimed “King of New York”  want to be the mayor of New York City?",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16782",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16782",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie is much more dangerous and intimidating than Satan himself\n\nHe has a similar line on “What’s Beef?:”\n\nA first class ticket to Lucifer, real name Christopher",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17364",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17364",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "House of Pain was a one-hit wonder Irish-themed rap group (they sang “Jump Around”)\n\n\n\nBobby Brown – Whitney Houston’s crackhead husband – sang a 90s R&B song called “Humpin' Around,” celebrating the promiscuity of the Modern Age\n\n\n\nBiggie is “humping around” (i.e. raping your mother) and then “jumping around” (i.e. escaping out the window)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16726",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16726",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Possibly a reference to the ‘Turning Japanese’ one-hit wonder The Vapors\n\nHe’s out of here just like a now-gone failed music group (vanished into thin air, like.. errm.. vapors!)\n\n\n\nMore likely, a reference to ‘The Vapors’ by Biz Markie (and covered by Snoop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16728",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16728",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Gimme the Loot,” Puffy decided it was best if they censor “pregnant” in the following line:\n\nI wouldn’t give a fuck if you’re pregnant\ngive me the baby rings and the ‘#1 Mom’ pendant",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16727",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16727",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "70s soul/R&B group The Stylistics sang a song called “Break Up To Make Up”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12160",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12160",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie has “swift fists” like boxer Hector ‘Macho’ Camacho\n\nBut he’s not talking about throwing punches; Biggie uses his fists to snatch handbags (and maybe fire a gun if necessary)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-631155",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/631155",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mustard is usually spread across hot dogs in such a crazy fashion the moment the buyer requests it. Funny that he compares spreading blood like “mustard” when spreading blood would look a lot more like ketchup.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-709668",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/709668",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Stab ya ‘till you’re gushy” is a double entendre: referring both to being stabbing to death (until the blood starts flowing) and being raped (until your body sexually responds) – the latter interpretation relates to the following line.\n\n“Don’t push me” was also the iconic refrain of the song “The Message” by Grandmaster Flash.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16970",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16970",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A play on the slang phrase “rain on you” which means to shoot/rap very precipitantly\n\nRain corrodes metals, and BIG will leave you only a part of the man you started.\n\n“Hardcore Rain” should also be viewed as “Hardcore Reign.” Notice how immediately the next line follows with lucifer. He begins to diss on Satan as if he can rule hell more effectively.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11138242",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11138242",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie has always been non Christian in his songs.\nAnd here depicts “Mary” as a human, robbing her,  snatching her Gucci bag & North Face Jacket, giving her a mordern woman like personification. In the 1990s North Face became a famous brand http://www.complex.com/style/2013/02/the-50-best-brands-of-the-90s/the-north-face",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12605028",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12605028",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Dead Wrong” samples the drums from Al Green’s “I’m Glad You’re Mine.”\n\nSample origin\n\nSample usage\n\nInterestingly, this wasn’t the first time Biggie spat over the “I’m Glad You’re Mine” drum sample, which was originally sampled for this track by Easy Mo Bee. Two years prior on 1997’s Life After Death, Biggie’s “What’s Beef?” and Biggie’s “I Got a Story to Tell” sampled those same drums.\n\nThere is further connection through Chucky Thompson’s production on another track: Nas‘ “Getting Married,” a track with a very different vibe than “Dead Wrong,” but with the same drum sample.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-403353",
+   "title": "Dead Wrong by The Notorious B.I.G. (Ft. Eminem) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/403353",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “honcho” is a person in charge of some group or of some function, usually a male person. A Japanese word, often mistakenly thought to be of Spanish origin. In Japanese it’s a term for a small-time yakuza gangster in charge of just a few underlings. But Biggie considered himself much more than that.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6979320",
+   "title": "Dead Wrong (song)",
+   "url": "https://en.wikipedia.org/wiki/Dead_Wrong_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Dead Wrong The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Dead Wrong\" is a song by American rapper The Notorious B.I.G. featuring fellow American rapper Eminem, taken from the former's third overall album, Born Again. The song features background vocals from Diddy and was released as a single posthumously in 1999. The song is built around a drum sample from Al Green's \"I'm Glad You're Mine\".\n\n## Critical reception\nIt was received positively by music critics. Reviewing the Born Again album, Rolling Stone wrote a positive overview: \"The only real find here is the awesome 'Dead Wrong', which shows B.I.G. in his prime.\" A.V. Club wrote that Eminem is a highlight. However, Eminem's approach on the song was received negatively by Steve Juon of RapReviews,of which he stated that the posthumous album should've not been \"insulted\" with a whole version replacing the original track.\nIn 2024, Rolling Stone ranked \"Dead Wrong\" at number seven on their list of \"The 50 Greatest Eminem Songs\".\n\n## Commercial performance\nCommercially, \"Dead Wrong\" made its debut on the US Hot R&B/Hip-Hop Songs chart on the week of October 30, 1999, and made its peak at number 39 on the week of November 20. The single remained on the chart for fourteen weeks. In addition, it debuted and peaked at number fifteen on the US Bubbling Under Hot 100 chart on the week of November 13, 1999, remaining for three weeks.\n\n## Music video\nThe video was set out in a similar manner to Tupac Shakur's song \"Changes\", which was released in 1998, in the fact that it features clips of Biggie performing live, in interviews, clips of his music videos and showing pictures of him. Eminem appears in the video in a separate clip, rapping his lyrics in the style of a freestyle video submission.\n\n## Sampling and other uses\n\"Dead Wrong\" song was mashed up with Led Zeppelin's \"Whole Lotta Love\" from the 2006 mixtape Rock Phenomenon, produced by DJ Vlad and Roc Raida, and hosted by Linkin Park's Mike Shinoda. The line \"relax and take notes\" was sampled in the song \"Relax and Take Notes\" by 8Ball & MJG featuring Project Pat, from their 2007 album Ridin High. On July 11, 2014, right before bringing out Dr. Dre, Eminem performed \"Dead Wrong\" at Wembley Stadium in London.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1712362",
+   "title": "Born Again (The Notorious B.I.G. album)",
+   "url": "https://en.wikipedia.org/wiki/Born_Again_(The_Notorious_B.I.G._album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Born Again The Notorious B.I.G. album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Born Again is the first posthumous compilation album by American rapper the Notorious B.I.G., released by Bad Boy Records and Arista Records on December 7, 1999, two years after his death. It is composed primarily of early recorded verses with remixed beats and newly recorded guest vocals.\nThe album debuted at number one on the Billboard 200 chart with 485,000 albums sold in the first week, and was certified 2× Platinum by the RIAA on January 14, 2000 and has sold over 2,350,000 copies in the United States. Born Again received generally mixed reviews from music critics.\nThe album generally received mixed reviews from critics. In a contemporary review for Rolling Stone, Touré wrote that the \"album won't damage his legacy. But Born Again won't improve that legacy much, either.\" Rob Sheffield later wrote in The Rolling Stone Album Guide, \"the posthumous Born Again proved Biggie was still dead, but his place in the MCs Hall of Fame remains untouchable.\" Robert Christgau, who gave the release a \"dud\" rating, later wrote, \"Remember that posthumous outtakes CD Bad Boy attributed to Biggie? No? Good then—it was foul, not just ill shit but stupid ill shit.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-32404699",
+   "title": "Gang Starr discography",
+   "url": "https://en.wikipedia.org/wiki/Gang_Starr_discography",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Now You’re Mine Gang Starr song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "American hip hop duo Gang Starr have released seven studio albums, two compilation albums, thirty-one singles, one promotional single and nine music videos.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

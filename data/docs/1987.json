@@ -1,0 +1,589 @@
+{
+ "song_id": 1987,
+ "full_title": "Sure Shot by Beastie Boys",
+ "queries": [
+  "Sure Shot Beastie Boys song",
+  "Howlin’ for Judy Jeremy Steig song",
+  "Rock the House Run–DMC song",
+  "Hip Hop Sampler 1994 album",
+  "Mike D",
+  "Mario Caldato Jr."
+ ],
+ "candidates": [
+  {
+   "title": "Sure Shot",
+   "url": "https://en.wikipedia.org/?curid=3152356",
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Jeremy Steig",
+   "url": "https://en.wikipedia.org/?curid=351206",
+   "query": "Howlin’ for Judy Jeremy Steig song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Legwork (album)",
+   "url": "https://en.wikipedia.org/?curid=57160845",
+   "query": "Howlin’ for Judy Jeremy Steig song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Run-DMC",
+   "url": "https://en.wikipedia.org/?curid=47567077",
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Down with the King (song)",
+   "url": "https://en.wikipedia.org/?curid=20638755",
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Run's House",
+   "url": "https://en.wikipedia.org/?curid=3029540",
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "King of Rock",
+   "url": "https://en.wikipedia.org/?curid=3573758",
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mary, Mary (song)",
+   "url": "https://en.wikipedia.org/?curid=20673577",
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "West Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171290",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Golden age hip-hop",
+   "url": "https://en.wikipedia.org/?curid=3586970",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampler (musical instrument)",
+   "url": "https://en.wikipedia.org/?curid=317597",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pinoy hip-hop",
+   "url": "https://en.wikipedia.org/?curid=559420",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike D",
+   "url": "https://en.wikipedia.org/?curid=1195797",
+   "query": "Mike D",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike D Vecchio",
+   "url": "https://en.wikipedia.org/?curid=78141396",
+   "query": "Mike D",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bank Independent Stadium",
+   "url": "https://en.wikipedia.org/?curid=75582085",
+   "query": "Mike D",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thank You (Mike D album)",
+   "url": "https://en.wikipedia.org/?curid=83397857",
+   "query": "Mike D",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Rogers (Alabama politician)",
+   "url": "https://en.wikipedia.org/?curid=407888",
+   "query": "Mike D",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mario Caldato Jr.",
+   "url": "https://en.wikipedia.org/?curid=3342407",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/?curid=374136",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1987",
+   "title": "Sure Shot by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-sure-shot-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the first song on the Ill Communication LP, and 3rd single, released a few days after the album, on May 31, 1994.  Songwriting credit is shared by Beastie Boys, Wendell Fite (DJ Hurricane) and producer, Mario Caldato, Jr.  It was recorded and mixed at G-Son Studios, Atwater Village, CA and Tin Pan Alley, New York, NY. In the UK, “Sure Shot” reached #27 in late 1994.\n\nSeveral remixes of this song were released:\n\n\nPrunes — “Sure Shot (European B-Boy Mix)”\nLarge Professor — “Sure Shot (Large Professor Remix)”\nMike Nardone & Dred Scott — “Sure Shot (Nardone Remix)”\n\n\n\nSamples include:\n\n\n“Howlin' for Judy“ by Jeremy Steig from the album, Legwork (1970)\nThe Funny Sides of Moms Mabley by Moms Mabley (1964)\n“Rock the House“ by Run-DMC from the album, King of Rock (1985)\n\n\n\nBeastiemania reports that “Sure Shot” has been performed in 262 known concerts.\n\n\n1st Known Performance: 4.29.1994 — California State University, Dominguez Hills, US\nhttp://vimeo.com/25493253\nhttp://www.youtube.com/watch?v=wFQXDUKtb6o&feature=player_detailpage\nhttps://www.youtube.com/watch?v=8ebG_lJwKx0\nhttps://www.youtube.com/watch?v=NtlRU_xSKZI&feature=player_detailpage\nhttps://www.youtube.com/watch?feature=player_embedded&v=nyQbQ4xRPA0\nhttps://www.youtube.com/watch?feature=player_embedded&v=latvvKZ2yG4\nhttps://www.youtube.com/watch?feature=player_embedded&v=-IAAPkk_32w\n\nLast Known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-43687",
+   "title": "Spoonin Rap (A Drive Down The Street I Was Spanking And Freaking) by Spoonie Gee — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Spoonie-gee-spoonin-rap-a-drive-down-the-street-i-was-spanking-and-freaking-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Spoonie Gee’s mother died when he was 12 years old and he moved in with his uncle who was a record producer by the name of Bobby Robinson.\n\nSpoonie Gee began practicing rapping with his uncle and soon released “Spoonin Rap” in 1979. The flow and the lyrics were incredibly far ahead of his time, Spoonie Gee is considered one of the founding fathers of gangster rap because of this song.\n\nThere are two versions of this song, both released in the same single: the one listed here is the A-side, in the original vinyl subtitled “A Drive Down The Street I Was Spanking And Freaking”. The B-side version is in turn, subtitled as “I Don’t Drink Smoke Or Gamble Neither I’m The Cold Crushing Lover”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3114846",
+   "title": "40 Years of Hip-Hop by The Hood Internet — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-hood-internet-40-years-of-hip-hop-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“40 Years of Hip Hop” is a rhyming mashup of classic songs from Hip Hop’s first 40 years. It features some pioneering tracks from back in the day and newer material that is popular with the modern listener. Every Hip Hop fan will recognize some of these songs, but hopefully you’ll learn some new ones also.\n\nHere is a Spotify playlist with almost all of the songs:\nhttps://open.spotify.com/user/21mabsvdo6qgdvtuxunfsupcq/playlist/1E8Gbc2PDibFdxt6nQJfJT?si=A3_yJr6JRcaUQObw6it53A",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-fb1b8dc8-ae23-4d41-9fcf-de7c0af585d2",
+   "title": "Sure Shot by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/fb1b8dc8-ae23-4d41-9fcf-de7c0af585d2",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Sure Shot (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Howlin’ for Judy - Jeremy Steig: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, jazz rock, jazz fusion)\n- 샘플링: Rock the House - Run–DMC: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-99842",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/99842",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Beastie Boys were some young, white Jews at a time when the rap game was almost 100% black.  Rod Carew was just about the most famous black person ever to marry a white Jewish woman and raise his kids Jewish, so it’s no wonder that the Beasties are giving him props.  Carew showed you could mix Black and Jewish culture.\n\nA Hall Of Fame second baseman, Rod Carew’s career stretched from 1967 to 1985.  During long runs with the Minnesota Twins and the California Angels, Carew finished his career with 3,053 hits and a lifetime batting average of .328. (Both teams retired his number.)\n\n\n\nHere is an image of Rod Carew — done by HaringDMC — and signed by both Carew and Mike D.  Carew wrote, “I’ve got mad hits!”, in reference to the line.\nhttp://www.flickr.com/photos/66530616@N08/8389441327/in/photostreamv=SxqOR_sldks&feature=player_embedded",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2165615",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2165615",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Each hook was delivered by DJ Hurricane over the phone from his bed in the middle of the night.\n\n\n\nsource: Tammytha Akers \n\n\n\nsource: olsonomics\n\n\n\nsource: whitetrashlucha",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55706",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55706",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In reference to Dr. John, a legendary New Orleans musician, and his song “Zu Zu Mamou”.\n\n\n\nFor those unenlightened, this man was the inspiration for Dr. Teeth from the Muppets.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-23857595",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/23857595",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "By 1994, Compact Discs were the most popular medium for music listening. They’d surpassed sales of vinyl records (or ‘wax’) back in the 1980s.\n\n\n\nIn 2021 records outsold CDs for the first time in over 30 years. But sales of physical music media is much less in the 2020s than it was in the late 20th century, as streaming has become the most popular way to listen to music.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-110153",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/110153",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The collection of communication systems around the country that made up the Bell Telephone Company (named after Alexander Graham Bell) were known collectively as “Mother Bell” or “Ma Bell”.\n\nBell Telephone (later as AT&T) was broken up into eight separate companies in 1984 because it was considered a monopoly.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55722",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55722",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Theo Kojak, the lead character in the CBS television show Kojak, which ran from 1973 to 1978.  Kojak is famous for three things – he’s bald, he’s a detective, he’s a stone cold pimp.\n\n\n\nsource: insidetherockposterframe; image by Mark Arminski.\n\nKojak is well known to mysteriously nab a parking spot precisely where he needs to get out. Henceforth, nailing a spot right in front of the place you need to be has been colloquially known as “Kojaking”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26510942",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26510942",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample of a dog saying “I love you” comes from a 1993 Little Caesar’s commercial.\n\nhttps://youtu.be/guCeEZiLYfY",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26411452",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26411452",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Beastie Boys’s breakthrough album, Licensed To Ill, featured the group members playing over-the-top evil fratboy characters, an idea suggested to them by Rick Rubin – who was inspired by professional wrestling heels. The album is filled with smarmy 80s rap-rock samples and ludicrous sexism against “girlies”, intended to parody the attitudes of idiots. Social conservatives and feminists failed to get the joke, leading to a moral panic about their supposedly corrosive lyrics. The UK tabloids revelled in the details of their Licensed To Ill Tour set, which featured:\n\ngigantic Budweiser cans, barely clad female go-go dancers grinding away in cages, and the pièce de résistance, a twenty-foot-high hydraulic pink phallus that sprang open like a crude jack-in-the-box at the climax of the show.\n\nWhile the Beasties always insisted it was satirical and that they identify as feminists in real life, playing these characters offstage as well as on led to them getting somewhat lost in their sexist personas, and they were horrified to find out how many of their fans were not in on the joke. In response to this, they eventually dropped the ironic sexism from their songs and refused to play certain songs live. Ad-Rock later married Bikini Kill frontwoman Kathleen Hanna, and used his MTV VMAs speech to ask members of the industry to plan music events to protect women and girls – a response to the mass rapes, sexual assaults and sexual abuse that occurred during Woodstock ‘99 due to event mismanagement.\n\nThis verse shows MCA breaking character to apologise for any hurt their antics caused.\n\n\n\n\nFrom The Beastie Boys Book (2018):\n\nMike D:\n\nI remember taking note of those lines. In terms of our evolution, I’m proud that they stick out. On Paul’s Boutique, our style changed a lot from Licensed to Ill, but lyrically we were in kind of the same place. On Check Your Head, we started to realize the effect of the things we were saying. Ill Communication was the next step, where we felt empowered to make a change and comment on things we had done.\n\nMCA:\n\nWe never had a conversation about that specific line, but I’m sure Yauch was referencing himself or us as a band. Or men in rap, or men in general. We said some stupid stuff when we were younger, and it’s nice to know that now, in a way, we’re looked upon as men who can actually change and learn from mistakes. I hope that’s part of what that line means to people.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-188789",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/188789",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring to Mike D’s marriage to Tamra Davis, director of Billy Madison.\n\n\n\n [Half Baked] & [CB4]",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14534847",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14534847",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To create the distorted aesthetic he wanted, Mario Caldato Jr. bought a bunch of low-quality cheap mics for the Check Your Head recording sessions. The Beasties continued with this sound throughout Ill Communication.\n\nThe signature mic used was a $29 Sony Variety karaoke mic.\n\n\n\nCaldato in Sound On Sound magazine:\n\nI don’t think I ever used condenser mics with those guys. They used hand-held SM58s and MD421s, as well as cheap karaoke mics.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55739",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55739",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "source: 12amkid\n\nVaughn Bodē (7.22.1941—7.18.1975) was an underground comic artist and Cheech Wizard was one of his most famous characters. Vaughn was inducted into the Will Eisner Award Hall of Fame for comics artists in 2006.\n\n\n\nsource: KOKORONIN",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4109123",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4109123",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael Diamond (Mike D) is the founding member and drummer for the Beastie Boys.  This beat is a “sure shot” – with Mike D rocking rhymes on it, it’s sure to be a success.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1062667",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1062667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mario Caldato, Jr. was the producer and sound man for the Beastie Boys in studio and on tour during this period. The boards mean the mixing desk…\n\n\n\n source: Red Bull",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55716",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55716",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Taking of Pelham 123 was a 1973 book by John Godey (the pen name of Morton Freedgood). In it, a New York City subway train leaving from Pelham Bay Park Station at 1:23pm is hijacked and the passengers held for ransom. It was later adapted into multiple films…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-110125",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/110125",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “soapbox” is a raised platform used to deliver a political speech–so called for the original practice of speakers elevating themselves by standing on an actual box used to ship soap.\n\n\n\nHere’s Mike D, interviewed by David Fricke for the\nMay 23, 2012 issue of Rolling Stone, discussing MCA’s use of the soapbox:\n\nRS: Did his personality change after he became a Buddhist?\nMike D: He abandoned the band for months in the winter to go snowboarding, on this very serious level. Then it wasn’t snowboarding. He would disappear for two months of teaching by his Holiness the Dalai Lama in Dharamsala. He gradually incorporated that into the music. He was the first to realize we had this soapbox, and we needed to do something with it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-75511",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/75511",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Vocalists sometimes use material such as pantyhose as a screen for the mic. This helps reduce the edge of “hard sounds” like ‘p’ and ‘b’ and other sounds that can distort a vocal recording.  MCA is no prima donna in the studio or on stage.  He embraces a hard edge on his vocals…\n\n\n\n Also, MCA uses a handheld mic, rather than a mic stand adorned with decorative hosery – popular at the time amongst vocalists such as Aerosmith’s Steven Tyler.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55727",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55727",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "John Woo (b. 10.1946) is a film director, writer, and producer from Hong Kong. Regarded as a major force in action cinema, Woo is famous for highly chaotic action sequences, Mexican standoffs, and use of slow-motion.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-55712",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/55712",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A 1960’s New Orleans-based soul and R&B star, Lee Dorsey is best known for his hit, “Working In The Coal Mine.”  Much of his work was produced with instrumental backing provided by the Meters, another Beastie favorite…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-761057",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/761057",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Some debate on this one…\n\n\n\n\nFrench writer Honore de Balzak’s family name, which sounds an awful lot like the “ballsack“ that you been riding, holmes.\nBozak – The company started by Rudy Bozak in the 1950’s, originally known for making some of the world’s best speaker systems; Concert Grand speakers sold for the modern equivalent of $23,000.00.  After Mr. Bozak’s passing, the company sadly stopped manufacturing speakers, but they are still traded in the vintage audio market.  Bozak made the first DJ mixers, and today it puts out some of the best-known mixers and deejay-ing equipment in the business.\n\n\n\n\n\n source: hifiengine",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-188790",
+   "title": "Sure Shot by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/188790",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "‘Doodoo rhymes’ is how Adrock refers to his nonsensical brand of lyrics — “the d-double-o d-double-o style.”\n\n\n\nSource: BeastieBoysGallery",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3152356",
+   "title": "Sure Shot",
+   "url": "https://en.wikipedia.org/wiki/Sure_Shot",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Sure Shot\" is a song by American hip-hop group Beastie Boys, released by Grand Royal and Capitol as the third single from their fourth album, Ill Communication (1994), in November 1994. The song was co-written by the group with Mario Caldato Jr., who also co-produced it with them. It features a looped sample of jazz flautist Jeremy Steig's song \"Howlin' for Judy\" from the 1970 album Legwork. The brief vocal sample after the second verse (\"Oh yes indeed, it's fun time\") was taken from a comedy record by Moms Mabley.\n\n## Release\nThe CD and cassette maxi single (with a total of 7 tracks) features three remixes of the title track, by Large Professor, Mike Nardone and Dred Scott, and the Prunes, respectively.\nIt also features 3 new songs, \"Mullet Head\" (a punk-rock-style song whose title references the much-ridiculed mullet hair-style), \"Son of Neckbone\" (an instrumental track) and \"The Vibes\", a more traditional rap song akin to \"Sure Shot\". \"Mullet Head\" was also featured on the 1994 EP Pretzel Nugget.\n\n## Critical reception\nUpon the release, Larry Flick from Billboard magazine wrote, \"It's in there. The kooky trio rarely misfires, having become experts at their hybrid of frat-rap and rock. Ever aware of the old school, the Beasties shout, scratch, and sample a frantic masterpiece of twisted flutes, barking dogs, and juvenile lyrics. Ill and real.\" Pan-European magazine Music & Media noted, \"Coming to you with a screen saver for your PC, the Brooklyn scumbags have singled out one of the purest hip-hop tracks from their \"media rehabilitation\" album, III Communication.\"\nAccording to various publications, the song is noteworthy for including the verse: \n\n“I want to say a little something that’s long overdue/The disrespect to women has got to be through/To all the mothers and sisters and wives and friends/I wanna offer my love and respect to the end.”\nThe verse is widely considered to be a contrition for the group's early lyrics and demeanor which are perceived by some as misogynous.\n\n## Music video\nDirected by American filmmaker, actor, musician, and photographer Spike Jonze, the music video for \"Sure Shot\" features the group, along with DJ Hurricane, performing, skating, and wearing suits while attending a party.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1150698",
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/wiki/Ill_Communication",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Sure Shot Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Ill Communication is the fourth studio album by the American hip-hop group Beastie Boys, released on May 23, 1994, by Grand Royal and Capitol Records. Co-produced by Beastie Boys and Mario Caldato, Jr., it is among the band's most varied releases, drawing from hip-hop, punk rock, jazz, and funk, and continues their trend away from sampling and towards live instruments, which began with their previous release, Check Your Head (1992). The album features musical contributions from Money Mark, Eric Bobo and Amery \"AWOL\" Smith, and vocal contributions from Q-Tip and Biz Markie. Beastie Boys were influenced by Miles Davis's jazz rock albums On the Corner (1972) and Agharta (1975) while recording Ill Communication.\n\"Sure Shot\" features a sample taken from jazz flautist Jeremy Steig's song \"Howlin' For Judy\" from the 1970 album Legwork as the main instrumental part of the song, and was released as a single in November 1994. The album's fourth single, \"Root Down\", was released in May 1995 as its own EP.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-351206",
+   "title": "Jeremy Steig",
+   "url": "https://en.wikipedia.org/wiki/Jeremy_Steig",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Howlin’ for Judy Jeremy Steig song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Jeremy Steig (September 23, 1942 – April 13, 2016) was an American jazz flutist.\n\n## Biography\nSteig was born in Manhattan, the son of Jewish New Yorker cartoonist William Steig and Elizabeth (Mead) Steig, head of the fine arts department at Lesley College. Steig was a maternal nephew of Margaret Mead and Leo Rosten, and was also the cousin of Mary Catherine Bateson.\nSteig began flute studies from age 11. He was taught by Page Brooks of the New York Philharmonic. By the age of 15, he was playing jazz professionally in Greenwich Village coffee houses. He came to the attention of music producer and critic John Henry Hammond, a Greenwich resident who would go on to produce Steig's debut album, Flute Fever (Steig consequently created the album's cover art).\nIn 1962, Steig was involved in a motorcycle accident which left his face paralyzed with loss of hearing in one ear. Despite an operation, the right side of his face was still partially paralyzed leaving him unable to play flute. He took up drawing and contemplated becoming a muralist where he could make a steady living. According to Steig, he took one \"tortured\" week to decide whether to be musician again.\nUpon deciding to become a musician full-time, he crafted a \"blinder-like\" mouthpiece which he inserted into his mouth to blow air. He relied on this device in order to play flute.\nSteig also composed the music for animated film adaptations of his father's books for Weston Woods, including The Amazing Bone, Brave Irene and Sylvester and the Magic Pebble.\nHis song \"Howlin' For Judy\", from his 1970 album Legwork, was sampled in the Beastie Boys' 1994 single \"Sure Shot\", providing the main instrumental part of the song.\nSteig performed the role of \"The Pied Piper\", exclusively on flute, in the film Shrek Forever After, based on the character created by his father.\nHe lived in Japan with his wife Asako. He died in Yokohama from cancer on April 13, 2016. Four years after his death, Byroad Press published his memoir, Get Me Out of Here, fulfilling his final wish. The book is illustrated with Jeremy's ink drawings and, at his request, contains three final chapters and an epilogue by Asako.\n\n## As leader\n1963: Flute Fever (Columbia) Quartet with Denny Zeitlin\n1968: Jeremy & The Satyrs (Reprise)\n1969: What’s New (Verve) with Bill Evans Trio\n1969: This Is Jeremy Steig (Solid State)\n1970: Legwork (Solid State)\n1970: Wayfaring Stranger (Blue Note)\n1970: Energy (Capitol)\n1971: An Open Heart - Warriors Of The Rainbow (Akashic Records) with Fantazzi & Friends; a limited edition-private pressing release.\n1974: Monium (Columbia) with Eddie Gómez\n1975: Temple of Birth (Columbia) with Richard Beirach and Johnny Winter\n1976: Leaving (Trio [Japan] Records; reissued on Storyville in 1988) with Richard Beirach\n1976: Outlaws [live] (Enja) with Eddie Gómez\n1977: Firefly (CTI)\n1978: Lend Me Your Ears (Creative Music Productions/CMP) with Eddie Gómez and Joe Chambers\n1979: Music for Flute & Double-Bass (CMP) with Eddie Gómez\n1980: Rain Forest (CMP) with Eddie Gómez\n1992: Jigsaw (Triloka)\n2002: What's New at F (Tokuma [Japan] Records) with Eddie Gómez Quartet\n2003: Jam (Steig-Gomez Records) with Eddie Gómez\n2004: Improvised (Moonbeams Records)\n2005: Flute On The Edge (Steig Music Company)\n2007: Pterodactyl (Steig Music Company)\n2021: Liberty (Steig Music Company)\n\n## Compilations and other appearances\n1969: Jazz Wave, Ltd. - On Tour [live] (Blue Note) 2-LP set; various artists\n1971: Portrait (United Artists) 2LP compilation of the albums: This Is Jeremy Steig, Legwork and Wayfaring Stranger.\n1972: Fusion (Groove Merchant) 2-LP set; reissue of Energy, with a second album (=7 tracks) of previously unreleased material.\n1973: Mama Kuku [live] (MPS/BASF Records) with Association P.C.\n1974: Flute Summit - Jamming At Donaueschingen Music Festival (Atlantic) with James Moody, Sahib Shihab, Chris Hinze\n2008: Howlin' For Judy (Blue Note's \"Rare Grooves\" series) CD compilation of the albums: Legwork and Wayfaring Stranger.\n\n## As sideman\nWith Walter Davis Jr. Trio\n\nIllumination (Denon [Japan] Records, 1977)\nWith Tommy Bolin\n\nFrom The Archives - Vol. 1 (Rhino Records, 1996) a collection of \"grade-A\" previously unreleased \"rock-jazz-fusion\" material.\nFrom The Archives - Volume 2 (Zebra Records, 1998) another collection of previously unreleased material; even better than the first volume.\nWith Hank Crawford\n\nHank Crawford's Back (Kudu, 1976)\nTico Rico (Kudu/CTI, 1977)\nWith Art Farmer\n\nCrawl Space (CTI, 1977)\nWith Urbie Green\n\nThe Fox (CTI, 1976)\nWith Mike Mainieri\n\nJourney Thru an Electric Tube (Solid State, 1968)\nWith Idris Muhammad\n\nTurn This Mutha Out (Kudu/CTI, 1977)\nBoogie To The Top (Kudu/CTI, 1978)\nWith Lalo Schifrin\n\nTowering Toccata (CTI, 1976)\nWith Peter Walker\n\nRainy Day Raga (Vanguard, 1966)\nWith Johnny Winter\n\nStill Alive and Well (Columbia, 1973)\nSaints & Sinners (Columbia, 1974) note: Jeremy plays on \"Dirty\", a previously unreleased instrumental track recorded for but left-off the original album release; it is included on the CD reissue.\nWith Paul Winter Sextet\n\nJazz Meets The Folk Song (Columbia, 1964)\nWith Montreal\n\nA Summer's Night (Stormy Forest, 1970)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47567077",
+   "title": "Run-DMC",
+   "url": "https://en.wikipedia.org/wiki/Run-DMC",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rock the House Run–DMC song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Run-DMC (also formatted Run-D.M.C., RUN DMC, or some combination thereof) was an American hip-hop group formed in Hollis, Queens, New York City in 1983 by Joseph Simmons, Darryl McDaniels, and Jason Mizell. Run-DMC is regarded as one of the most influential acts in the history of hip-hop culture and especially one of the most famous hip-hop acts of the 1980s. Along with Beastie Boys, LL Cool J, DJ Jazzy Jeff & the Fresh Prince, and Public Enemy, the group pioneered new-school hip-hop music and helped usher in golden age hip-hop. The group was among the first to popularize the MC and DJ relationship.\nWith the release of Run-D.M.C. (1984), Run-DMC became the first hip-hop group to achieve a Gold record. Run-D.M.C. was followed with the certified Platinum record King of Rock (1985), making Run-DMC the first hip-hop group to go platinum. Raising Hell (1986) became the first multi-platinum hip-hop record. Run-DMC's cover of \"Walk This Way\", featuring the group Aerosmith, charted higher on the Billboard Hot 100 than Aerosmith's original version, peaking at number four. It became one of the best-known songs in both hip-hop and rock. Run-DMC was the first hip-hop act to have their music videos broadcast on MTV, appear on American Bandstand, be on the cover of Rolling Stone, perform at Live Aid, and be nominated for a Grammy Award.\nIn 2004, Rolling Stone ranked Run-DMC at number 48 in its list of the 100 Greatest Artists of All Time. In 2007, they were named The Greatest Hip-Hop Group of All Time by MTV and Greatest Hip-Hop Artist of All Time by VH1. In 2009, Run-DMC became the second hip-hop group (after Grandmaster Flash & the Furious Five, 2007) to be inducted into the Rock and Roll Hall of Fame. In 2016, the group received a Grammy Lifetime Achievement Award. In 2018, Raising Hell was inducted into the National Recording Registry by the Library of Congress as being \"culturally, historically, or aesthetically significant\".\n\n## Early career\nThe three members of Run-DMC grew up in Hollis, Queens. As a teenager, Joseph Simmons was recruited into hip-hop by his older brother, Russell, who was then an up-and-coming hip-hop promoter. Simmons appeared onstage as a DJ for solo rapper Kurtis Blow, who was managed by Russell. Known as \"DJ Run, Son of Kurtis Blow\", Simmons soon began performing with Blow. Previously, McDaniels had been more focused on athletics than music, but soon began to DJ after purchasing a set of turntables. Simmons convinced McDaniels to start rapping, and though McDaniels would not perform in public, he soon began writing rhymes and was known as \"Easy D\".\nSimmons and McDaniels started hanging around Two-Fifths Park in Hollis in the late 1970s, hoping to rap for the local DJs who performed and competed there; the most popular one known to frequent the park was Jason Mizell, then known as \"Jazzy Jase\". Mizell was known for his flashy wardrobe and d-boy attitude, which led to minor legal troubles as a teen. Thereafter, he decided to pursue music fame and began entertaining in the park soon after. Eventually, Simmons and McDaniels rapped in front of Mizell at the park, and the three became friends. Following Russell's success managing Kurtis Blow, he helped Run record his first single, a song called \"Street Kid\". The song went unnoticed, but despite the single's failure, Run's enthusiasm for hip-hop was growing. Simmons soon wanted to record again—-this time with McDaniels, but Russell refused, citing a dislike for D's rhyming style. After they graduated from high school and started college in 1982, Simmons and McDaniels finally convinced Russell to let them record as a duo, and they recruited Mizell (who was now known as Jam Master Jay) to be their official DJ. The following year, in 1983, Russell agreed to help them record a new single and land a record deal, and marketed the group as \"Run-D.M.C.\", a name that the group hated at first. DMC said later, \"We wanted to be the Dynamic Two, the Treacherous Two — when we heard that shit we was like, 'We're gonna be ruined!'\"\nThe group's name used Joseph Simmons's DJ name, DJ Run. It was combined with several letters from Darryl McDaniel's name. (DMC can also stand for \"Devastating Mic Controller\" and in one instance, Darryl rapped in King of Rock \"People always ask, 'DMC, what does it mean?' D's for never dirty, MC for mostly clean.\")\n\nAfter signing with Profile Records, Run-DMC released their debut single \"It's Like That/Sucker MCs\" in late 1983. The single was well received, peaking at No. 15 on the R&B charts. The trio performed the single on the New York Hot Tracks video show in 1983. Emboldened by their success, Run-DMC released their eponymous debut album Run-D.M.C. in 1984. Hit singles such as \"Jam-Master Jay\" and \"Hard Times\" proved that the group were more than a one-hit wonder, and the landmark single \"Rock Box\" was a groundbreaking fusion of raw hip-hop and hard rock that would become a cornerstone of the group's sound and paved the way for the rap rock-subgenre movement of the 1990s.\nRun-DMC's swift ascension to the forefront of rap with a new sound and style meant that old-school hip-hop artists were becoming outdated. Along with pushing rap into a new direction musically, Run-DMC changed the entire aesthetic of hip-hop music and culture. Old school rappers like Afrika Bambaataa and Melle Mel of Grandmaster Flash and the Furious Five tended to dress in the flashy attire that was commonly attributed to glam rock and disco acts of the era: tight leather, chest-baring shirts, gloves and hats with rhinestones and spikes, leather boots, etc. Run-DMC discarded the more glam aspects of early hip-hop fashion (which were later readopted in 1990 by more \"pop\" rappers like MC Hammer and Vanilla Ice) and incorporated a more \"street\" sense of style such as Kangol hats, Cazal glasses, leather jackets, and unlaced Adidas shoes. The group's look had been heavily influenced by Mizell's own personal style. When Russell Simmons saw Jay's flashy, yet street b-boy style; he insisted the entire group follow suit. Run said later:\n\nThere were guys that wore hats like those and sneakers with no shoestrings. It was a very street thing to wear, extremely rough. They couldn't wear shoelaces in jail and we took it as a fashion statement. The reason they couldn't have shoelaces in jail was that they might hang themselves. That's why DMC says \"My Adidas only bring good news and they are not used as felon shoes\".\nThat embrace of the look and style of the street would heavily influence the next 25 years of hip-hop fashion.\nDespite not receiving as much recognition as McDaniels and Simmons, Jason \"Jam Master Jay\" Mizell had greater behind-the-scenes influence with Run-DMC than widely assumed, and  gave the group their street credential image. Mizell, who discovered 50 Cent, has also been credited with taking the hip hop genre to a wider worldwide audience. Mizell in fact developed the sound on most Run-DMC songs, with The Guardian describing him in 2012 as being the Run-DMC member who \"created almost every sound that Run and DMC would rap over.\"\n\n## King of Rock, Raising Hell and mainstream success\nAfter the success of their first album, Run-DMC looked to branch out on their follow-up. The release of King of Rock in 1985 saw the group furthering their rap rock fusion on songs like \"Can You Rock It Like This\" and the title track; while \"Roots, Rap, Reggae\" was one of the first rap/dancehall hybrids. The music video for the single \"Rock Box\" was the first ever hip-hop music video to be broadcast on MTV and received heavy rotation from the channel. The song was the group's most popular hit at that point and the album was certified platinum. Run-DMC performed at the legendary Live Aid benefit shortly after Rock Box was released.\nIn late-1985, Run-DMC were featured in the hip-hop film Krush Groove, a fictionalized retelling of Russell Simmons' rise as a hip-hop entrepreneur and his struggles to get his own label, Def Jam Recordings, off the ground. The film featured a young Blair Underwood as Russell, along with appearances by old-school legend Kurtis Blow, the Fat Boys, teen pop act New Edition, LL Cool J, Prince protegee Sheila E., and hip-hop's first successful White rap group, the Beastie Boys, who were signed to Simmons' Def Jam label. The film was a hit in cinemas and was further proof of hip-hop's continued mainstream visibility.\nReturning to the studio in 1986, the group teamed with producer Rick Rubin for their third album. Rubin had just produced LL Cool J's debut album Radio. They later released their third album, titled Raising Hell, which became the group's most successful album and one of the best-selling rap albums of all time. The album was certified double-platinum and peaked at number three on the charts.\n\nThey were almost done with the album, but Rubin thought that it needed an element that would appeal to rock fans as well. This spurred the lead single \"Walk This Way\", a collaboration with the group Aerosmith, who years earlier had done their original version of the classic hard rock song on their album Toys in the Attic.  The original intention was to just rap over a sample of the song, but Rubin and Jay insisted on doing a complete cover version. Members of the group Aerosmith (including Steven Tyler and Joe Perry) were called to join Run-DMC in the studio to add their vocals and guitars. The song and video became one of the biggest hits of the 1980s, reaching No. 4 on the Hot 100, and cemented Run-DMC's crossover status. It also resurrected Aerosmith's career. The single \"My Adidas\" led to the group signing a $1,600,000 endorsement deal with athletic apparel brand Adidas. Adidas formed a long-term relationship with Run-DMC and hip-hop. This has been described as the \"beginning of what we have come to know as hip-hop fashion\".\nThe success of Raising Hell is often credited with kick-starting hip-hop's golden age, when rap music's visibility, variety, and commercial viability exploded onto the national stage and became a global phenomenon. Their success paved the way for acts like LL Cool J and the Beastie Boys. The group toured in the wake of the album's success, but the Raising Hell Tour was marred by violence, particularly fights between rival street gangs in places like Los Angeles. Though Run-DMC's lyrics had been angry, confrontational and aggressive, they typically denounced crime and ignorance, but the media began to blame the group for the incidents. In the wake of the violence, Run-DMC would call for a day of peace between the gangs in Los Angeles.\nIn 1987, following on from the Raising Hell Tour, Run-DMC embarked on the Together Forever Tour with the Beastie Boys.\n\n## Tougher Than Leather, changing times\nAfter spending 1987 on tour supporting Raising Hell, Run-DMC released Tougher Than Leather in 1988. The album saw the group discarding much of their rap rock leanings for a grittier, more sample-heavy sound. Despite not selling as well as its predecessor, the album boasted several strong singles, including: \"Run's House\", \"Beats to the Rhyme\", and \"Mary Mary\". Though at the time considered a disappointing follow-up to the blockbuster Raising Hell, the album has grown in stature. In the 2000 liner notes for the album's re-release, Chuck D of Public Enemy would call the album \"...a spectacular performance against all odds and expectations\".\nLater in 1988, the group made their second film appearance in Tougher Than Leather, a would-be crime caper that was directed by Rick Rubin and featured special guest performances by the Beastie Boys and Slick Rick. The film bombed at the box office, but strengthened the indirect relationship between Run-DMC and the Def Jam label which led to the common misconception that the group was signed to the label. They were, however, managed by Russell Simmons, produced by Rick Rubin (who founded Def Jam, along with Simmons), and often shared concert tour spotlight with acts on the label's roster.\nAmidst the changing times and sliding sales, Run-DMC released Back from Hell in 1990. The album was the worst-reviewed of their career, as the group tried to re-create itself musically with ill-advised forays into new jack swing (a then-popular style of production that sonically merged hip-hop and contemporary R&B) and sometimes-preachy lyrical content. The two singles released, the anti-drug, anti-crime song \"Pause\" and street narrative \"The Ave\", had little success, and the group began to look outdated. Reeling from their first taste of failure, personal problems began to surface for the trio. McDaniels, who had been a heavy drinker in recent years, was losing control to alcoholism. Jay was involved in a life-threatening car accident and survived two gunshot wounds after an incident in 1990. In 1991, Simmons was charged with raping a college student in Ohio, though the charges were later dropped.\nWith so much personal chaos and professional uncertainty, the members turned to faith to try to steady their lives. Both Simmons and McDaniels joined the church, with Run becoming especially devoted following his legal troubles and the toll it took on his finances.\nAfter a three-year hiatus that seemingly saw rap music move on without them, the rejuvenated Run-DMC returned in 1993 with Down with the King. Building on the gritty sound of Tougher Than Leather, and adding some subtle religious references, the album featured guest appearances and production by several hip-hop notables (including Pete Rock & CL Smooth and Q-Tip of A Tribe Called Quest). Buoyed by the title track and first single, the album entered the charts at No. 1 and No. 7 on the pop charts.\nEven though the album went platinum, the song proved to be their last hit. Jam Master Jay also found success on his own; he had founded his own label JMJ Records, and discovered and produced the group Onyx, which had tremendous success in 1993 following the release of their hit single, \"Slam\". Later that same year, Run became an ordained minister, and in 1995 the iconic group appeared in The Show, a Def Jam-produced documentary that featured several of hip-hop's biggest acts discussing the lifestyle and sacrifices of the industry.\n\n## Later years, Mizell's murder and breakup\nOver the next few years, the group did very little recording. Mizell produced and mentored up-and-coming artists, including Onyx and 50 Cent, whom he eventually signed to the JMJ label. Simmons got divorced, remarried, and began to focus on his spiritual and philanthropic endeavors by becoming a reverend. He also wrote a book alongside his brother Russell. McDaniels made an appearance on the Notorious B.I.G.'s 1997 double-album Life After Death, and during the same time, married, and focused on raising his family.\n\nThough the group continued to tour around the world, over a decade of living a rap superstar lifestyle was beginning to take a toll on McDaniels. He was beginning to tire of Run-DMC, and there was increased fr",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

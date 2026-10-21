@@ -1,0 +1,495 @@
+{
+ "song_id": 4655071,
+ "full_title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey)",
+ "queries": [
+  "Education Freddie Gibbs song",
+  "Dance Music R.D. Burman song",
+  "Education Freddie Gibbs & Madlib song",
+  "Bandana Freddie Gibbs & Madlib album",
+  "Madlib",
+  "Copyright infringement in music"
+ ],
+ "candidates": [
+  {
+   "title": "Soul Sold Separately",
+   "url": "https://en.wikipedia.org/?curid=68220988",
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bandana (album)",
+   "url": "https://en.wikipedia.org/?curid=51853528",
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Freddie Stroma",
+   "url": "https://en.wikipedia.org/?curid=23613490",
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dana Williams (singer)",
+   "url": "https://en.wikipedia.org/?curid=49945157",
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby Sessions",
+   "url": "https://en.wikipedia.org/?curid=71610685",
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "R. D. Burman",
+   "url": "https://en.wikipedia.org/?curid=571542",
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "S. D. Burman",
+   "url": "https://en.wikipedia.org/?curid=39497451",
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Piya Tu Ab To Aja",
+   "url": "https://en.wikipedia.org/?curid=31201032",
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hindi film music",
+   "url": "https://en.wikipedia.org/?curid=5508131",
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rocky (1981 film)",
+   "url": "https://en.wikipedia.org/?curid=10645970",
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chris Brown",
+   "url": "https://en.wikipedia.org/?curid=2627820",
+   "query": "Education Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Yasiin Bey",
+   "url": "https://en.wikipedia.org/?curid=142540",
+   "query": "Education Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Indigo (Chris Brown album)",
+   "url": "https://en.wikipedia.org/?curid=60957814",
+   "query": "Education Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib",
+   "url": "https://en.wikipedia.org/?curid=1629703",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs discography",
+   "url": "https://en.wikipedia.org/?curid=45474081",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib discography",
+   "url": "https://en.wikipedia.org/?curid=10569769",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/?curid=49893925",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Madlib Medicine Show",
+   "url": "https://en.wikipedia.org/?curid=27131840",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madvillainy 2: The Madlib Remix",
+   "url": "https://en.wikipedia.org/?curid=18395955",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cox Communications, Inc. v. Sony Music Entertainment",
+   "url": "https://en.wikipedia.org/?curid=80361366",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement and social media",
+   "url": "https://en.wikipedia.org/?curid=74839346",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-4655071",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 곡 설명",
+   "url": "https://genius.com/Freddie-gibbs-and-madlib-education-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Education” is a soulful cut on which Gibbs gives  short history of the suffering of African-Americans, and their struggles with imperialism and being institutionalized. It is Gibbs first collaboration with Yasiin Bey, and Madlib’s first collaboration with Black Thought. since the Strong Arm Steady’s Clean Up in 2007\n\nThe track was first introduced in a brief snippet in a 2013 Interview. https://youtu.be/2-WGB7_SfqQ?t=179",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3461895",
+   "title": "Big Bad Wolf by Lil Wayne — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Lil-wayne-big-bad-wolf-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Big Bad Wolf”, Wayne puts his own twist on  Blac Youngsta and Lil Yachty’s “Hip Hopper.”\n\nWith some classic Tunechi punchlines and quotables, the second track released from Dedication 6: Reloaded takes a look at the power Lil Wayne has accumulated throughout his career. Whether it’s women or street life, Wayne truly is the “Big Bad Wolf.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-92aafe71-3ef4-481d-b772-7ee4a5880099",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/92aafe71-3ef4-481d-b772-7ee4a5880099",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Education (Freddie Gibbs)의 샘플링 관계를 확인한 결과.\n- 샘플링: Dance Music - R.D. Burman: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Mukti Theme (instrumental) - Rahul Dev Burman: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17482391",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17482391",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is Hindi for, “Ooh, my Lord, this is the first time you’ve said something useful.” Shakti is a concept in Hinduism, but the expression ‘Maa Shakti’ [Mother Shakti] has a similar meaning to ‘My God / My Lord’ or ‘Heavens Above’.\n\nThe sample came from the famous Bollywood composer, R.D. Burman.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17483094",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17483094",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here Yasiin Bey references the classic Billie Holiday record “Strange Fruit.” The song was made in protest of Whites lynching of African Americans. It is inextricably linked to the Civil Rights movement and a major part of Black history hence it’s inclusion in the song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17488603",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17488603",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gibbs makes a reference to Amber Rose’s annual Slut Walk.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17483163",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17483163",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line is a nod to the school-to-prison pipeline, or SPP, which targets and institutionalizes Black students from a young age. Due to stringent and unforgiving judicial policies set by schools and surrounding municipalities, students of disadvantaged and sub-poverty backgrounds often end up imprisoned at an early age.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17513565",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17513565",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Conspicuous consumption is a term describing the act of consuming and buying things just for the sake of showing off your acquisitive power and status. This practice is not exclusive to the wealthy upper class, but also to the middle and lower class.\n\nThis line could be a nod to the braggadocious and over-the-top materialist culture in the current state of hip-hop, where artists spend huge amounts of money on clothes, jewelry, cars and such.\n\nSimultaneously, it can also reference all those people who look up to these artists and their wealth, and try to imitate them by also consuming conspicuously and buying equally expensive items, while neglecting other aspects where this money could be better spent.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26799170",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26799170",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gibbs later titled an entire album after this line, 2022’s $oul $old $eparately.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17487381",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17487381",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the movie South Central, it was common to use a potato as a suppressor for a gun. The film’s main character, “OG Bobby Johnson”, was also referenced in a 2013 song by Que.\n\nFreddie is saying that even though he’s gotten more religious and slowed down on selling drugs, he’ll still do you like Bobby Johnson and shoot you with the potato attached and all.\n\n\n\nThe same reference is made on “Bomb”, a song from Freddie and Madlib’s previous 2014 album Piñata:\n\nBitch I’m mobbing like OG Bobby Johnson, split your potato:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17766856",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17766856",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Deebo is a fictional character from the movies Friday and Next Friday played by Tom Lister Jr.. Deebo is a 6 foot 6 muscular intimidating force of nature.\n\nThis character was so impactful that his name become a slang term for theft under the threat of violence.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17497152",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17497152",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A bird is a brick of cocaine\n\n\n\nAs soon as he was acquitted of sexual assault charges in Austria in September 2016, Freddie went right back to making and selling coke.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17717078",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17717078",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Conspicuous displays of wealth such as diamond jewelry (“ice”) can attract unwanted attention and pressure.  It’s possible that the “heat” the speaker feels is coming from profiling police, or from the ravenous criminal associates mentioned in the previous line.\n\nAlternatively, “the heat” referred to here could be a firearm the speaker feels he needs to carry to defend the jewelry he wears.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-25740575",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/25740575",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This alludes to a line from Malcolm X’s famous “Ballot or the Bullet” speech, given in Washington Heights, NY, on March 29, 1964.  Malcolm said,\n\nWe are Africans, and we happen to be in America. We are not Americans. We are a people who formerly were Africans who were kidnaped and brought to America. Our forefathers weren’t the Pilgrims. We didn’t land on Plymouth Rock; the rock was landed on us. We were brought here against our will; we were not brought here to be made citizens. We were not brought here to enjoy the constitutional gifts that they speak so beautifully about today. Because we weren’t brought here to be made citizens–today, now that we’ve become awakened to some degree, and we begin to ask for those things which they say are supposedly for all Americans, they look upon us with a hostility and unfriendliness.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20991016",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20991016",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Melvin Douglas “Little Melvin” Williams (December 14, 1941 – December 3, 2015) was a Baltimore drug dealer-turned-actor known for influencing and appearing in the iconic HBO crime drama series The Wire.  After making what he claimed was over “a couple hundred million” dollars trafficking heroin in the 1970s and 80s, Williams became the subject of an investigation that involved investigator Ed Burns, who would later become a writer and use him as inspiration for the Wire character Avon Barksdale, along with his partner David Simon, who had written articles about Williams as a journalist.  In addition to playing the Deacon on The Wire, Williams played himself in American Gangster.\n\n\n\nThe Genoveses are one of New York’s 5 Mafia Families, along with the Columbo, Gambino, Lucchese and Bonanno families.  While many rappers have referenced and emulated Italian gangsters, Gibbs seems to be bucking that trend in favor of Black kingpins like Williams.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20560926",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20560926",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to Pimp C’s highly praised verse on JAY-Z’s hit single, “Big Pimpin',” where he rapped:\n\nAll my car got leather and wood\nIn my hood we call it “buck”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20735646",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20735646",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here, Freddie takes a swipe at Donald Trump’s infamous Twitter feed.\n\nLil Wayne used this punchline a little before Freddie (on “Big Bad Wolf” on 2018’s Dedication 6):\n\nKeep that shit on Twitter, y'all ain’t lit, y'all litter\nKeep that shit in your shitter, or eat that shit, don’t spit up, rrr!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-24942159",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/24942159",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Continuing on with the Friday reference from the previous line, “pop’s stinky load” is a likely reference to the notoriously stinky shit that the protagonist Craig’s pops is famous for forcing his son to smell while he lectures him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26799249",
+   "title": "Education by Freddie Gibbs & Madlib (Ft. Black Thought & Yasiin Bey) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26799249",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Because of the “heat” mentioned in the previous line, the speaker’s need to defend his reputation trumps even family bonds.  Even his own cousin can’t be allowed to take advantage of him, and is targeted by the beam of a laser sight.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-51853528",
+   "title": "Bandana (album)",
+   "url": "https://en.wikipedia.org/wiki/Bandana_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Education Freddie Gibbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Bandana is the second collaborative studio album by American rapper Freddie Gibbs and record producer Madlib. It was released on June 28, 2019, by ESGN, Keep Cool Records, Madlib Invazion, and RCA Records. Entirely produced by Madlib, it is the follow-up to their critically acclaimed 2014 album Piñata, and their sixth overall project as a duo. The album features guest appearances from Pusha T, Killer Mike, Anderson .Paak, Yasiin Bey, and Black Thought.\nDuring Madlib's talk with Red Bull Music Academy on May 7, 2016, he announced that he and Freddie Gibbs will be releasing a second collaborative studio album called Bandana. On May 11, 2019, Freddie Gibbs and Madlib announced that Bandana will be the second installment of a planned trilogy, following Piñata, and that the third project will be called Montana.\nThe day after the album's release, Madlib tweeted that he made all the beats for Bandana on his iPad.\nGibbs and Madlib released the lead single \"Flat Tummy Tea\" on February 20, 2019. A titular non-album single, \"Bandana\" featuring the dancehall artist Assassin, was released on March 5, 2019.\nOn May 28, 2019, the official album cover was revealed, featuring Madlib's animated alter-ego Quasimoto wearing a bandana around his neck and sitting on a zebra as they watch buildings in Hollywood being set on fire. On May 30, the second single \"Crime Pays\" was released along with the album's release date being confirmed for June 28.\nBandana was met with widespread critical acclaim. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 88, based on 23 reviews. Aggregator AnyDecentMusic? gave it 8.1 out of 10, based on their assessment of the critical consensus.\nAccompanied by a perfect score, Dean Van Nguyen of The Guardian described the album as \"unvarnished and utterly dazzling hip-hop\", highlighting Gibbs's performance and the production and direction of Madlib. Thomas Hobbs of NME labelled Bandana the \"best rap album of 2019\", praising Gibbs's improved lyricism compared to Piñata and Madlib's inventive use of samples: \"On Bandana, Gibbs hits another level as a lyricist. He still makes an art out of violent imagery (on the potent \"Flat Tummy Tea\" he threatens to stab \"white Jesus\" with a sword), but now has developed much more of a philosophical edge, too. Gibbs' bars, with which he triumphantly talks about going from food stamps to making millions, are inspiring and have a real resilience about them.\" Hobbs concluded: \"The chemistry between Madlib and Gibbs is perfect and there's a timelessness to these songs that will make you think of raw black cinematic worlds such as Super Fly or Truck Turner. Gibbs is basically Isaac Hayes if he could spit a hot 16, his union with Madlib proves opposites really do attract.\" Christopher Thiessen of Consequence saying \"From beginning to end, Bandana is a perfectly-paced album. Madlib never lingers on a single musical idea as he chops samples and switches beats, often midway through songs. Meanwhile, Gibbs, an expert in flows and rhythms, glues each song together with his undaunted, straightforward performances, which offer an illusion of effortlessness\".\nKyle Mullin of Exclaim! concluded that Bandana \"stands on its own as one of the very best rap albums of 2019, or any other year in recent memory\", praising the album's guest appearances and production. Jack Bray of The Line of Best Fit stated: \"It is an exceptional modern hip-hop album unafraid of exploring the darker sides of the modern rap persona, all whilst creating a rich, textured sonic environment within which it can be best ingested.\" Clayton Purdom of The A.V. Club said, \"The first record was a grower, gradually establishing itself as one of the great producer-emcee efforts of the young millennium, but Bandana seems designed to dazzle, to assert a joint legacy\". Pitchfork's critic Stephen Kearse said, \"For Bandana, the pair taps into that heritage and allow themselves to be shaped by its highs and lows, its heroes and villains. Finding themselves within that slipstream of black thought and life, they plot their course on their terms. Bandana is tradition and transgression: one rapper, one producer, no limitations\".\nBandana debuted on number 21 on the US Billboard 200 and number 13 on the Top R&B/Hip-Hop Albums chart, with 18,000 album-equivalent units in its first week.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571542",
+   "title": "R. D. Burman",
+   "url": "https://en.wikipedia.org/wiki/R._D._Burman",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Dance Music R.D. Burman song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Rahul Dev Burman (; 27 June 1939 – 4 January 1994) was an Indian music director and singer, who is considered to be one of the greatest and most successful music directors of the Hindi film music and Bengali cinema industry. From the 1960s to the 1990s, Burman composed musical scores for 331 films, bringing a new level of music ensemble with his compositions. Burman did his major work with legendary singers Kishore Kumar, Lata Mangeshkar, Asha Bhosle and Mohammed Rafi. He also worked extensively with lyricists like Majrooh Sultanpuri, Anand Bakshi and Gulzar, with whom he created some of the most memorable numbers in his career. Nicknamed Pancham, he was the only son of the composer Sachin Dev Burman and his Bengali lyricist wife Meera Dev Burman.\nHe was mainly active in the Hindi film industry as a composer, and also provided vocals for a few compositions. He influenced the next generation of Indian music directors, and his songs remain popular in India and overseas. Many years after his death, his songs continued to inspire new singers and composers.\n\n## Early life and career beginnings\nBurman was born to the Bengali and Hindi film composer and singer, Sachin Dev Burman, and his lyricist wife Meera Dev Burman (née Dasgupta), in Calcutta. Initially, he was nicknamed Tublu by his maternal grandmother, although he later became known by the nickname Pancham. According to some stories, he was nicknamed Pancham because, as a child, whenever he cried, it sounded in the fifth note (Pa), G note on c major scale, of music notation; in Hindustani Classical Music, Pancham is the name of the fifth scale degree: (IAST: Ṣaḍja, Ṛṣabha, Gandhāra, Madhyama, Pañcama, Dhaivata, Niṣāda). Another theory says that the baby was nicknamed Pancham because he could cry in five different notes. Yet another version is that when the veteran Indian actor Ashok Kumar saw a newborn Rahul uttering the syllable Pa repeatedly, he nicknamed the boy Pancham.\nBurman received his early education in West Bengal from Ballygunge Government High School in Kolkata. His father S. D. Burman was a noted music director in Hindi-language films, the Mumbai-based Hindi film industry. When he was seventeen years old, R. D. Burman composed his first song, \"Aye Meri Topi Palat Ke Aa\", which his father used in the film Funtoosh (1956). The tune of the song \"Sar Jo Tera Chakraaye\" was also composed by him as a child and his father included it in the soundtrack of Guru Dutt's Pyaasa (1957).\nIn Mumbai, Burman was trained by Ustad Ali Akbar Khan (sarod) and Samta Prasad (tabla). He also considered Salil Chowdhury his guru. He served as an assistant to his father and often played harmonica in his orchestras.\nSome of the notable films in which Burman is credited as the music assistant include Chalti Ka Naam Gaadi (1958), Kaagaz Ke Phool (1959), Tere Ghar Ke Samne (1963), Bandini (1963), Ziddi (1964), Guide (1965) and Teen Devian (1965). Burman also played mouth organ for his father's hit composition \"Hai Apna Dil To Aawara\", which was featured in the film Solva Saal, and sung by Hemanta Mukhopadhyay.\nIn 1959, Burman signed up as a music director for the film Raaz, directed by Guru Dutt's assistant Niranjan. However, the film was never completed. The lyrics of this Guru Dutt and Waheeda Rehman-starrer film were written by Shailendra. Burman recorded two songs for the film before it was shelved. The first song was sung by Geeta Dutt and Asha Bhosle, and the second one had vocals by Shamshad Begum.\nBurman's first released film as an independent music director was Chhote Nawab (1961). When the noted Hindi film comedian Mehmood decided to produce Chhote Nawab, he first approached Burman's father Sachin Dev Burman for the music. However, S. D. Burman declined the offer, advising he was unavailable. At this meeting, Mehmood noticed Rahul playing tabla, and signed him as the music director for Chhote Nawab. Burman later developed a close association with Mehmood, and made a cameo appearance in Mehmood's film Bhoot Bungla (1965).\n\n## 1961–1975: Early career and rise to prominence\nR. D. Burman began his career as a music director with the 1961 film Chhote Nawab, which proved to be a lukewarm success and so were his next three ventures, Bhoot Bungla (1965), Teesra Kaun (1965) and Pati Patni (1966). He established himself with Vijay Anand's musical mystery film Teesri Manzil (1966), which starred Shammi Kapoor and Asha Parekh in the lead. It went on to become a huge success at the box office which was attributed to its superhit songs, \"O Haseena Zulfonwali Jane Jahan\", \"O Mere Sona Re Sona\", \"Aaja Aaja Main Hoon Pyar Tera\", \"Deewana Mujhsa Nahin\" and \"Tumne Mujhe Dekha Hokar Meherban\", all of which were featured in the year-end annual list of Binaca Geetmala. In addition, the soundtrack of Teesri Manzil proved to be the seventh best-selling Hindi film album of the 1960s.\nBurman's other notable work of the decade was the soundtrack of the musical comedy Padosan (1968), whose songs like \"Ek Chatur Naar\", \"Mere Samne Wali Khidki Mein\", \"Mere Bhole Balam\" and \"Kehna Hai Kehna Hai\" remain popular to date and played a major part in making the film a commercial success. In 1969, he composed music for two hit films, Waris and Pyar Ka Mausam and, while working as an assistant to his father in Shakti Samanta's Aradhana, he played an instrumental role in making Kishore Kumar the playback voice of Rajesh Khanna, who became a superstar with the film's blockbuster success. Even Kumar's singing career was boosted, and he became the leading playback singer of Hindi cinema and remained at that position till his death in 1987.\nBurman emerged as the leading music director of Hindi cinema in the year 1970 with Shakti Samanta's musical romantic drama Kati Patang, starring Rajesh Khanna and Asha Parekh. At the box office, it went on to become a blockbuster, while almost all of its songs, such as \"Yeh Shaam Mastani\", \"Pyaar Deewana Hota Hai\", \"Yeh Jo Mohabbat Hai\", and \"Jis Gali Mein Tera Ghar\", proving to be chartbusters and playing an important role in the box office success of the film. Its soundtrack became one of the highest-selling Bollywood soundtracks of the 1970s. The same year, he also delivered music in another Rajesh Khanna hit The Train, which had the popular songs \"Gulabi Aankhen\", a solo by Mohammed Rafi and \"Kis Liye Maine Pyar Kiya\", a solo by Lata Mangeshkar.\nFor the next three years, he worked in top-grossing films, such as Haré Rama Haré Krishna (1971), Caravan (1971), Mela (1971), Amar Prem (1972), Mere Jeevan Saathi (1972), Apna Desh (1972), Jawani Diwani (1972), Raampur Ka Lakshman (1972), Parichay (1972), Seeta Aur Geeta (1972), Do Chor (1972), Samadhi (1972), Anamika (1973), Aa Gale Lag Jaa (1973), Yaadon Ki Baaraat (1973) and Namak Haraam (1973), all of which had superhit songs like \"Chadti Jawani Meri Chaal Mastani\", \"Piya Tu Ab To Aaja\" and \"Kitna Pyara Wada Hai\" (Caravan), \"Dum Maro Dum\", \"Phoolon Ka Taron Ka\" and \"Kanchi Re Kanchi\" (Hare Rama Hare Krishna), \"Rut Hai Milan Ki Sathi Mera Aa Re\" and \"Gori Ke Haath Mein Jaise Ye Challa\" (Mela), \"Raina Beeti Jaye\", \"Chingari Koi Bhadke\", \"Kuchh Toh Log Kahenge\" and \"Yeh Kya Hua\" (Amar Prem), \"O Mere Dil Ke Chain\", \"Chala Jaata Hoon\" and \"Aao Na, Gale Laga Lo Na\" (Mere Jeevan Saathi), \"Duniya Mein Logon Ko\", \"Kajra Lagake Gajra Sajake\" and \"Ro Na Kabhi Nahin Rona\" (Apna Desh), \"Samne Yeh Kaun Aaya\", \"Yeh Jawani Hai Deewani\" and \"Jaan-E-Jaan Dhoondta Phir Raha Hoon Tumhe Raat Din\" (Jawani Diwani), \"Gum Hai Kisi Ke Pyar Mein Dil Subah Sham\" and \"Rampur Ka Vasi Hoon\" (Raampur Ka Lakshman), \"Musafir Hoon Yaaron\" and \"Sa Re Ke Sa Re\" (Parichay), \"O Saathi Chal\" and \"Koi Ladki Mujhe Kal Raat\" (Seeta Aur Geeta), \"Chahe Raho Door, Chahe Raho Paas\" and \"Meri Jaan, Meri Jaan Kehna Mano\" (Do Chor), \"Kaanta Laga\", \"Jab Tak Rahe\" and \"Jaan-E-Jaana Jao\" (Samadhi), \"Meri Bheegi Bheegi Si\" and \"Bahon Mein Chale Aao\" (Anamika), \"Vaada Karo\" and \"Tera Mujhse Hain Pehle Ka Nata Koi\" (Aa Gale Lag Jaa), \"Yaadon Ki Baaraat Nikli Hai Aaj Dil Ke Dwaare\", \"Chura Liya Hai Tumne Jo Dil Ko, Nazar Nahin Churana Sanam\", \"Lekar Hum Deewana Dil, Phirte Hai Manzil Manzil\" and \"Meri Soni, Meri Tamanna, Jhuth Nahin Hai Mera Pyar\" (Yaadon Ki Baaraat), \"Diye Jalte Hain Phool Khilte Hain\" and \"Main Shair Badnaam\" (Namak Haraam). The soundtrack of Caravan proved to be one of the best-selling Hindi film albums of the 1970s while that of Yaadon Ki Baaraat emerged as the second best-selling Hindi film album of the decade. For Caravan, Amar Prem and Yaadon Ki Baaraat, Burman received three consecutive nominations at Filmfare for Best Music Direction. In 1974, his notable ventures, included Aap Ki Kasam, Khote Sikkay, Ajanabee and Phir Kab Milogi, all of which had evergreen songs like \"Karvatein Badalte Rahe\", \"Jai Jai Shiv Shankar\", \"Suno Kaho Kaha Suna\", \"Zindagi Ke Safar Mein, \"Jeevan Mein Tu Darna Nahin\", \"Ek Ajanabee Haseena Se\", \"Hum Dono Do Premi\", \"Bheegi Bheegi Raaton Mein\" and \"Kahin Karti Hogi\". Burman's peak came in 1975 when he scored music for Sholay, Deewaar, Khel Khel Mein, Warrant, Aandhi, Khushboo and Dharam Karam, all of which were hugely successful at the box office, especially Sholay which emerged as an All Time Blockbuster and remains the biggest hit in the history of Indian cinema. Its songs \"Mehbooba Mehbooba\", \"Yeh Dosti Hum Nahin\", \"Haa Jab Tak Hai Jaan\", \"Koi Haseena\" topped the year-end annual list of Binaca Geetmala and made its soundtrack one of the best-selling Hindi film albums of the 1970s along with winning Burman another nomination in the Best Music Director category at Filmfare. Other notable songs composed by him that year were – \"Kehdoon Tumhe Ya Chup Rahoon\" (Deewaar), \"Humne Tumko Dekha\", \"Ek Main Aur Ek Tu, Dono Mile Is Tarah\", \"Khullam Khulla Pyar Karenge Hum Dono\" (Khel Khel Mein), \"Sun Bhai Baarati\", \"Ruk Jana O Jana Humse\" (Warrant), \"Tere Bina Zindagi Se Koi\" (adapted from \"Jete Jete Pathe Holo Deri\"), \"Tum Aa Gaye Ho Noor Aa Gaya\", \"Is Mod Se Jate Hain\" (Aandhi), \"O Majhi Re Apna Kinara\" (Khushboo), \"Ek Din Bik Jayega Mati Ke Mol\", \"Tere Humsafar Geet Hain Tere\" (Dharam Karam).\n\n## 1976–1983: Setback and return to success\nWith Rajesh Khanna losing superstardom and change of box office equation from romantic musicals to action oriented multi-starrers, Burman saw a career slump in the latter-half of the 1970s.\nIn 1976, most of his releases did not do well commercially, with notable exceptions being Nehle Pe Dehla, Balika Badhu and Mehbooba, all three of which were profitable ventures with hit songs, such as \"Sawan Ka Mahina Aa Gaya\", \"Bade Achhe Lagte Hain\" and \"Mere Naina Sawan Bhadon\", respectively. His prospects improved, the following year, with Nasir Hussain's musical blockbuster Hum Kisise Kum Naheen, which had a number of runaway hits, including \"Bachna Ae Haseeno\", \"Mil Gaya, Hum Ko Saathi Mil Gaya\", \"Hai Agar Dushman Zamana, Gham Nahin\", \"Yeh Ladka Haay Allah Kaisa Hai Deewana\", \"Kya Hua Tera Vaada, Woh Kasam, Woh Iraada\", \"Chand Mera Dil, Chandni Ho Tum\" and \"Tum Kya Jaano Mohabbat Kya Hai\". Also its soundtrack proved to be the fourth-best selling Hindi film album of the decade. His only other notable film that year was Gulzar's directional venture Kinara, which had memorable songs like \"Naam Hum Jayega\" and \"Ek Hi Khwab\". In 1978, Burman composed for Amitabh Bachchan starrer Kasme Vaade and Dharmendra starrer Azaad, both of which were major box office successes with their songs \"Kasme Vaade Nibhayenge Hum\", \"Aati Rahengi Baharen\" in the former and \"Raju Chal Raju\", \"Jaan Ki Kasam\" in the latter proving to be very popular, though his other big-budget venture Shalimar proved to be a box office bomb despite having melodious songs, such as \"Hum Bewafa Hargiz Na The\" and \"Mera Pyaar Shalimar\", sung by Kishore Kumar and Asha Bhosle, respectively. He concluded the decade with a hit in Gol Maal and a couple of moderately successful films, The Great Gambler, Jhoota Kahin Ka, Jurmana and Nauker. The songs from these films \"Aanewala Pal\" (Gol Maal), \"Do Lafzon Ki Hai Dil Ki Kahani\" (The Great Gambler), \"Jeevan Ke Har Mod\" (Jhoota Kahin Ka), \"Sawan Ke Jhoole Pade Hai\" (Jurmana), \"Pallo Latke Re Mharo Pallo Latke (Nauker) found a spot in the year-end annual list of Binaca Geetmala. \nThe early-1980s saw Burman's rise to top once again with the blockbusters, Love Story (1981) and Betaab (1983), both of which emerged two of the best selling soundtrack albums of the decade with songs that remain evergreen, such as \"Kaisa Tera Pyaar\", \"Dekho Maine Dekha Hai Ek Sapna\", \"Teri Yaad Aa Rahi Hai\" in the former and \"Jab Hum Jawan Honge\", \"Teri Tasveer Milgayi\", \"Badal Yun Garajta Hai\" in the latter. This phase also saw him getting consecutive Best Music Director awards at Filmfare for Sanam Teri Kasam (1982), which had melodies like \"Kitne Bhi Tu Karle Sitam\" and \"Dekhta Hoon Koi Ladki\" was again one of the best-selling albums of the 1980s and Masoom (1983), whose songs \"Tujhse Naraz Nahin Zindagi\", \"Lakdi Ki Kathi\", \"Do Naina Aur Ek Kahaani\" received immense critical acclaim.\nHis other popular numbers during this period in notable box office successes, included - \"Piya Bawri, Piya Bawri\" and \"Sun Sun Sun Didi\" (Khubsoorat), \"Yamma Yamma\" and \"Jaanu Meri Jaan\" (Shaan), \"Khatouba Khatouba\" and \"Qayamat Qayamat\" (Alibaba Aur 40 Chor), \"Apne Pyar Ke\" and \"Manchali O Manchali\" (Barsaat Ki Ek Raat), \"Jahan Teri Yeh Nazar Hai\" and \"Tum Saath Ho Jab Apne\" (Kaalia), \"Kya Yehi Pyar Hai\" and \"Aa Dekhen Zara\" (Rocky), \"Preetam Aan Milo\" and \"Hothon Pe Beeti Baat\" (Angoor), \"Dilbar Mere\" and \"Dukki Pe Dukki Ho\" (Satte Pe Satta), \"Yeh Zameen Gaa Rahi Hai\" and \"Kya Hua Ek Baat Par\" (Teri Kasam), \"Jane Kaise Kab Kahan\" and \"Hamne Sanam Ko Khat Likha\" (Shakti), \"Agar Tum Na Hote\" and \"Dheere Dheere Zara Zara\" (Agar Tum Na Hote).\n\n## 1984–1994: Later career\nIn 1984, none of Burman's films worked, but some of his songs in these films like \"Hai Mubarak Aaj Ka Din\" (Boxer), \"Jaane Kya Baat Hai\" (Sunny), \"Kaisi Lag Rahi Hoon Main\" (Jhutha Sach), \"Aaj Ki Raat\" (Jagir) and \"Maine Dil Diya\" (Zameen Aasman) were well-received. The following year too, almost all his films sank without a trace with two exceptions being Ramesh Sippy's romantic musical Saagar (1985) and Rahul Rawail's actioner Arjun (1985), both of which did well at the box office and had memorable songs like \"Chehra Hai Ya Chand Khila Hai\" and \"Saagar Kinare\" (Saagar), \"Mammaiya Kero Mamma\" and \"Dhadkan Pal Pal Badhti Jaaye\" (Arjun), all of which were written by Javed Akhtar. Also the music of Saagar proved to be one of the highest-selling Bollywood albums of the decade and got him a nomination in the Best Music Director category at 33rd Filmfare Awards.\nIn the latter-half of the 1980s, Burman's notable ventures, included Gulzar's romantic drama Ijaazat (1987) and Vidhu Vinod Chopra's crime thriller Parinda (1989). Both the films opened to widespread acclaim for their direction, story and songs, such as",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49893925",
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/wiki/Freddie_Gibbs_%26_Madlib",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Freddie Gibbs & Madlib, sometimes known as MadGibbs, is an American hip-hop duo formed in San Francisco, California, in 2011. The duo is composed of Gary, Indiana native Freddie Gibbs rapping and Oxnard, California native Madlib producing. The duo has released two studio albums, Piñata in 2014 and Bandana in 2019. They have also released five extended plays (EPs) together.\nDuring Madlib's talk with Red Bull Music Academy on May 7, 2016, he announced that he and Freddie Gibbs will be releasing a second collaborative studio album called Bandana. Madlib also mentioned that many of the rejected beats he auditioned for Kanye West's The Life of Pablo would appear on the new project. Freddie Gibbs confirmed this on Twitter while his manager tweeted a teaser picture of Madlib beats.\nOn February 7, 2019, Madlib posted an Instagram picture of his cartoon alter-ego Quasimoto with the cryptic caption \"we are clearing samples ...\", alluding to Bandana having finished being recorded. On February 12, Gibbs shared a clip of himself with Madlib further teasing the project and stating that they \"Might put some shit out. Might. Thinking about it. We thinking about it.\" The next day, on February 13, Gibbs continued to tease upcoming music and wrote on his Instagram story that the \"Album is done. Finished. Finito.\" On February 20, Gibbs and Madlib released the single \"Flat Tummy Tea\" and announced that Bandana was set to be released in 2019 by Keep Cool Records, RCA Records, Madlib Invazion and ESGN. A second single, the title track \"Bandana\", featuring the dancehall artist Assassin, was released on March 5, 2019. On May 11, 2019, Gibbs and Madlib announced that Bandana would be the second installment of a planned trilogy, following Piñata, and that the third would be called Montana. On May 28, 2019, the official album cover was revealed, showing Madlib's animated alter-ego Quasimoto wearing a bandana around his neck and sitting on a zebra as they watch buildings in Hollywood being set on fire. On May 30, the single \"Crime Pays\" was released and Bandana was later released June 28 to commercial and critical success.\nIn December 2019, Gibbs and Madlib recorded a concert for NPR's Tiny Desk Concerts series, performing four tracks from Bandana. Abby O'Neill of NPR called it \"the best Tiny Desk of the year.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

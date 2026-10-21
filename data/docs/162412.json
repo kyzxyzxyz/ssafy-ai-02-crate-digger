@@ -1,0 +1,236 @@
+{
+ "song_id": 162412,
+ "full_title": "High Life by Daft Punk",
+ "queries": [
+  "High Life Daft Punk song",
+  "Break Down for Love Tavares song",
+  "Daft Punk",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Alive 1997 Daft Punk album"
+ ],
+ "candidates": [
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daryl Hall",
+   "url": "https://en.wikipedia.org/?curid=606878",
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by SZA",
+   "url": "https://en.wikipedia.org/?curid=78200567",
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lola Falana",
+   "url": "https://en.wikipedia.org/?curid=1780545",
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "It Only Takes a Minute",
+   "url": "https://en.wikipedia.org/?curid=7822660",
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of songs recorded by Jennifer Lopez",
+   "url": "https://en.wikipedia.org/?curid=33697749",
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Discovery Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/?curid=1145348",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Alive 2007",
+   "url": "https://en.wikipedia.org/?curid=12977010",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-162412",
+   "title": "High Life by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-high-life-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Instrumental track from Daft Punk’s Discovery.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-07b720fc-0d6f-4342-a6df-876d1749de0b",
+   "title": "High Life by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/07b720fc-0d6f-4342-a6df-876d1749de0b",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 High Life (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Break Down for Love - Tavares: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, r&b, disco)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1841863",
+   "title": "High Life by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1841863",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song was the subject of a mass debate on the Internet over what was the sample used in the song, as Daft Punk did not credit the sample used in the song amongst other samples used on Discovery.\n\nAfter much speculation it was discovered (ayyyy get it?) to be Tavares‘ “Break Down for Love” that was utilised:\n\nhttp://www.youtube.com/watch?v=qxcllTz9DSI&t=0m31s\n\nThe title alludes to the High Life, an extravagant social life as enjoyed by the wealthy, perhaps describing the protaganists band in the Crescendolls. It also aludes to a music genre that originated in Ghana at the turn of the 20th century and incorporated the traditional harmonic 9th, as well as melodic and the main rhythmic structures in traditional Akan music, and married them with Western instruments and ideas.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "High Life Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1145348",
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/wiki/Alive_1997",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Alive 1997 is the first live album by French electronic music duo Daft Punk, released on 1 October 2001 by Virgin Records. It contains a 45-minute excerpt of a live performance recorded during Daftendirektour at Birmingham's Que Club on 8 November 1997. It was later followed by Alive 2007.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7822660",
+   "title": "It Only Takes a Minute",
+   "url": "https://en.wikipedia.org/wiki/It_Only_Takes_a_Minute",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Break Down for Love Tavares song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"It Only Takes a Minute\" is a 1975 song by American soul/R&B group Tavares, released as the first single from their third album, In the City (1975). The song was the group's only top-10 pop hit in the United States, peaking at number 10, and their second number one song on the American soul charts. On the US Disco chart, \"It Only Takes a Minute\" spent five weeks at number two and was the first of four entries on the chart. The song was subsequently covered by Jonathan King performing as 100 Ton and a Feather in 1976 and by boy band Take That in 1992.\nA remastered version of the Tavares' original is featured in the soundtrack of Konami's dancing game Dance Dance Revolution 3rd Mix released in 1999. While a later remix from European producer X-Treme was also featured in DDRMAX2: Dance Dance Revolution 7th MIX released in 2002.\n\n## Take That version\nEnglish boyband Take That recorded a cover of \"It Only Takes a Minute\" and released it as a single on May 25, 1992, by RCA Records, as the fourth single from the band's debut album, Take That & Party (1992). It was produced by Nigel Wright and became the band's first top-10 single, charting at number seven on the UK Singles Chart. The song was performed in conjunction with \"Do What U Like\" in the Take That Hometown Tour which featured Mini Take That. Robbie Williams has a solo section in the last chorus, although he is uncredited.\n\"It Only Takes a Minute\" was the group's first single released in Canada in February 1993. The song was one of three by Take That nominated for British Single at the Brit Awards in 1993 but lost to their version of \"Could It Be Magic\". In the UK, the song has sold 146,000 copies as of March 2017.\n\n## Critical reception\nLarry Flick from Billboard magazine declared Take That's version of the song as a \"light and fluffy rendition of the Tavares disco nugget.\" He noted further, \"Layers of warm harmonies are complemented by reedy horns and an easy-going dance beat. A sugary treat...\" Melody Maker felt that \"they do for house what their American counterparts [ NKOTB ] did for hip hop.\" Dave Piccioni from Music Week's RM Dance Update complimented the \"very handy\" Tommy Musto remix of the song as \"a useful DJ tool that's flying out of the shops.\" Simon Williams from NME wrote, \"'It Only Takes A Minute' took Take That's cunning annexation of the gay club scene into the realm of the anthemic, not to mention hysterical with the line, If you get a 'flu attack/For 30 days you're on your back!.\" Tom Doyle from Smash Hits gave it three out of five, noting that \"this sounds exactly like The Village People\". He also named it \"one of the That's best tunes\". A writer for Sunday World stated that this \"should be the song which finally breaks Take That\".\n\n## Music video\nA music video was produced to promote the single. It involves the band singing and performing the song at a boxing ring with members Howard Donald, Jason Orange and Mark Owen breakdancing whilst Robbie Williams and Gary Barlow chase after a girl.\n\n## Personnel\nGary Barlow – lead vocals\nHoward Donald – backing vocals\nJason Orange – backing vocals\nMark Owen – backing vocals\nRobbie Williams – backing vocals",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

@@ -1,0 +1,610 @@
+{
+ "song_id": 217270,
+ "full_title": "From Time by Drake (Ft. Jhené Aiko)",
+ "queries": [
+  "From Time Drake song",
+  "Belong to the City PARTYNEXTDOOR song",
+  "Nothing Was the Same album",
+  "40 record producer",
+  "From Time Drake sample",
+  "From Time Drake copyright"
+ ],
+ "candidates": [
+  {
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/?curid=48982820",
+   "query": "From Time Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "What a Time to Be Alive",
+   "url": "https://en.wikipedia.org/?curid=47863261",
+   "query": "From Time Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dark Lane Demo Tapes",
+   "url": "https://en.wikipedia.org/?curid=63821513",
+   "query": "From Time Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From Time",
+   "url": "https://en.wikipedia.org/?curid=40648848",
+   "query": "From Time Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Thank Me Later",
+   "url": "https://en.wikipedia.org/?curid=23031540",
+   "query": "From Time Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "PartyNextDoor discography",
+   "url": "https://en.wikipedia.org/?curid=49950678",
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Some Sexy Songs 4 U",
+   "url": "https://en.wikipedia.org/?curid=77544217",
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "PartyNextDoor Two",
+   "url": "https://en.wikipedia.org/?curid=43360361",
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Calvin Harris",
+   "url": "https://en.wikipedia.org/?curid=9424472",
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about Toronto",
+   "url": "https://en.wikipedia.org/?curid=11072315",
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nothing Was the Same",
+   "url": "https://en.wikipedia.org/?curid=38484036",
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Money for Nothing (album)",
+   "url": "https://en.wikipedia.org/?curid=5353879",
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Nothing",
+   "url": "https://en.wikipedia.org/?curid=61149920",
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nothing Remains the Same",
+   "url": "https://en.wikipedia.org/?curid=4047996",
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Without You I'm Nothing (Placebo album)",
+   "url": "https://en.wikipedia.org/?curid=7376948",
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 (music producer)",
+   "url": "https://en.wikipedia.org/?curid=25499788",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "MK (record producer)",
+   "url": "https://en.wikipedia.org/?curid=2183856",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cirkut",
+   "url": "https://en.wikipedia.org/?curid=35771162",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40",
+   "url": "https://en.wikipedia.org/?curid=38345637",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 production discography",
+   "url": "https://en.wikipedia.org/?curid=28683058",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=84550949",
+   "query": "From Time Drake sample",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "From Time Drake sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "From Time Drake sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jessica Drake",
+   "url": "https://en.wikipedia.org/?curid=2037897",
+   "query": "From Time Drake copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "John Rox",
+   "url": "https://en.wikipedia.org/?curid=74644735",
+   "query": "From Time Drake copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Best I Ever Had",
+   "url": "https://en.wikipedia.org/?curid=22656177",
+   "query": "From Time Drake copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Heart on My Sleeve (Ghostwriter977 song)",
+   "url": "https://en.wikipedia.org/?curid=73593929",
+   "query": "From Time Drake copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-217270",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 곡 설명",
+   "url": "https://genius.com/Drake-from-time-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“From Time” is penned as a conversation between Drake and an old flame.\n\nThe song features vocals from Jhene Aiko, production from 40, and piano harmonies from Chilly Gonzales.\n\nOne of the album’s many standouts, and seems to be Drizzy’s personal favorite.\n\nhttps://twitter.com/Drake/status/365627434328014850",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-478460",
+   "title": "Belong to the City by PARTYNEXTDOOR — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Partynextdoor-belong-to-the-city-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Track 5 on PARTYNEXTDOOR 2 is titled “Belong to the City”\n\nIronically, Track 5 on The Weeknd’s album Kiss Land released back in September 2013 is called “Belong to the World”.\n\nPerhaps this is just a coincidence, but many are wondering if this subtle jab at The Weeknd sparked the rumored beef between the OVO and XO crews.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4015215",
+   "title": "Lil Tjay | Funk Flex | #Freestyle108 by Lil Tjay — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lil-tjay-lil-tjay-funk-flex-freestyle108-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "lil tjay isn’t a freestyle rapper but Flex brought him onto the show and made him freestyle",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-7519226",
+   "title": "Hollywood Gangsta by Nas — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Nas-hollywood-gangsta-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Hollywood Gangsta” is the fifth track off Nas' 14th studio album, Magic.\n\nThis song gave a nod to younger rap generation, touched family dynamics and detailed about Nasir’s lifestyle.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-7411897",
+   "title": "DZISIAJ by Jan-rapowanie — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jan-rapowanie-dzisiaj-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Pierwsza solowa piosenka Jana Rapowanie po niespełna dwuletniej przerwie. Jak sam wspomina, dzień swoich dwudziestych trzecich urodzin uznał za odpowiedni, aby podzielić się ze słuchaczami tym, co przygotował na nadchodzący rok. DZISIAJ jest swoistym podsumowaniem dotychczasowej drogi muzycznej artysty i pewnego rodzaju zaproszeniem odbiorców za kulisy.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-b6439936-6357-478d-b1fe-bcdb7edab9eb",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/b6439936-6357-478d-b1fe-bcdb7edab9eb",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 From Time (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Belong to the City - PARTYNEXTDOOR: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: r&b, contemporary r&b, soul)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2214363",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 아티스트 검증 주석 (Jhené Aiko)",
+   "url": "https://genius.com/2214363",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Jhené Aiko (Genius 검증 아티스트, 본인 설명)\nI love myself enough to know what love actually is … I’m not concerned with you loving me or not…. that has nothing to do with the love I have for you. I am so full of love that i can love you and me… at the same damn time .",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2214359",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 아티스트 검증 주석 (Jhené Aiko)",
+   "url": "https://genius.com/2214359",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Jhené Aiko (Genius 검증 아티스트, 본인 설명)\nhello …. we haven’t seen each other in a while … you’ve probably been hanging out with woman who couldn’t possibly understand you like i can .",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213466",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213466",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake’s biggest weakness. So big, its the fuel for all his albums, mixtapes, label deals, popularity, and lyrical content.\n\nShe asks him about this fear and reminds him that love is a mutual commitment.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2214699",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2214699",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Baka Not Nice is a friend of Drake, representing Scarborough since he could remember. But he’s sick of the wannabes saying they have been ‘bout it and saying they have been there since the start when they haven’t. They need to check themselves.\n\n\n\n“Wasteman” is a Jamaican slang term used to refer to people who are a waste of anyone’s time",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213312",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/2213312",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "She has enough confidence that she doesn’t need Drake’s attention 24/7 to up her self esteem.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213618",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213618",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Trey Songz‘ last album has sold 238,400 copies domestically so far, while Take Care has topped two million",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213143",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213143",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake appreciates the direct message of the song’s hook, as opposed to the constant game-playing and one-upmanship of electronic communication.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213509",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213509",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake’s dad says the hip-hop star was destined to be a mega talent even BEFORE the rapper was born … for one very specific reason – him\n\n\n\nDrizzy has been thinking a lot about his relationship with his father lately:\n\n“There have been dark times,” Drake admitted. “At the end of the day, my dad knows I love him and that he’s a great friend of mine, but as far as being a father goes, I look forward to being a better father for the children that I have. But at the end of the day, he is a great man and I love him very much.”\n\nThose “dark times” could mean that his father is an alcoholic, but when he’s not drinking he’s a great person\n\nClever wordplay with “time that we wasted” and “put that bottle down”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2214509",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2214509",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "You mean this Hooters? It didn’t take long until people managed to track down and find pictures of Courtney Janell who had our boy Drake floating on cloud nine at one time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2214873",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2214873",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake realizes that with the large scope his art has, he can take it anywhere he chooses. He’d rather talk about/think like the younger Drake who lived in the basement (as seen on Degrassi Unscripted: Drake) than focus on money, pussy, and vacation. He hopes to be a good influence on his listeners\n\n\n\nThe artwork of Nothing Was the Same is the perfect example of Drake’s attitude towards music. He has stated that he wanted to give his fans a true piece of art, instead of a standard rap album cover. The artwork is an oil painting by Kadir Nelson, who also did the artwork for Michael Jackson’s posthumous album, Michael.\n\nThe line I want to take it deeper than money, pussy, vacation is one of the many lines Drake includes throughout Nothing Was the Same that subtly tells the listener that he’s growing apart from Lil Wayne.\n\nRecently, Lil Wayne has taken to rapping, as Drake says, mainly about money, girls and vacation – constantly mentioning 2 of them in the same line. Drake does not want to end up making music as shallow and disposable as his mentor. The reader should also note that Lil Wayne does not feature on any of the songs on Nothing Was the Same.\n\nRather, Drake references Lupe Fiasco’s Strange Fruition\n\nMan, they so impatient with the stations that they have",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3003012",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3003012",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "It might be easy to miss, but the second verse marks a turning point in the song.\n\nIn the first verse, the beat moves forward in time and Drake talks about the current problems he has with a girl.\n\nIn this second verse, though, the beat’s harmonizing goes backwards (like in Tuscan Leather). This is because Drake is looking backwards at the troubles he had with girls before he was famous. (Although nothing was the same, I guess some things don’t change, eh?)\n\n\n\nThis forward/backward conflict happens all over the album. In NWTS, when Drake stares into his past his past stares back at him. Those two Drakes are in constant dialog, and this is just one example of their conversation.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2216183",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2216183",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake and his dad pop open Corona’s and smoke a little to get relaxed to vent and talk about relationships.\n\nThe extended weed metaphor is a well thought out couple of lines. Drake rolls white papers into joints and smokes them with his dad.  He then says they should hash it out like a couple of grown-ups. Hash has two meanings: it is a product of cannabis, and it can also be used to mean talk it out it in this situation.\n\n\n\nDrake hits his dad up for relationship advice, just before asking his mom",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2216610",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2216610",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Flower child” is a synonym for “hippie” or one who holds an ideology similar to that of a hippie (e.g. someone who deeply values peace and the environment). In the ‘70s there were a lot of hippies\n\n\n\nShe has a very classic beauty which is rare in the type of girls Drake is used to dealing with.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2241798",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2241798",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Back in March of 2013 rumors surfaced that Drake and his Toronto peer The Weeknd had a falling out because The Weeknd decided not to sign to Drake’s own label. In July of 2013 Drake posted pics of himself and the Weeknd in the studio working together to shut down the rumors.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2216134",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2216134",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake has to deal with the regret and result of being selfish, losing out on another “piece to complete him.” However, he hopes that his exes can see how he’s living so they can understand why he made those decisions.\n\nThis also refers to the fact that most girls think that Drake only has a few main girls. When they find out he’s having multiple partners in a week they feel some type of way. The line from Marvin’s Room “I’ve had sex 4 times this week let me explain”. He has dealt with the themes expressed in this verse before.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213031",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213031",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Treasures is a popular strip club in Houston.  And we all know about strippers named “Porscha”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213298",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213298",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "People have wondered if this Summer is Summer P. Walker—now ex-wife of DJ Drama. Drake shouts her out again in “I’m the Plug.”\n\n\n\nMichael Kors is a fashion designer. Products with the name Kors on them sell for hundreds or even thousands of dollars, so buying one for a girl you like might impress her. Using your moms debit card to do buy it however isn’t a smart move.\n\nDecisions like this may be why Drake and his mother were always fighting",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2240474",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2240474",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake and his girl are trying to fix the problems in front of a very luxurious hotel. This could indicate that they are talking while Drake is touring, which could stress the relationship even more.\n\n\n\nWouldn’t read in to this line too much, but the Ritz Carlton is next door to the Hooters on Peachtree.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2215916",
+   "title": "From Time by Drake (Ft. Jhené Aiko) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2215916",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Galleria is the largest mall in Houston, and is frequented by celebrities due to the upscale selection and clientele.\n\nRetail therapy is done with the purpose of improving one’s mood or disposition, so it only makes sense for Drake to make his “comfort buys” at the most exclusive mall Houston has to offer.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40648848",
+   "title": "From Time",
+   "url": "https://en.wikipedia.org/wiki/From_Time",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "From Time Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"From Time\" is a song recorded by Canadian recording artist Drake for his third studio album, Nothing Was the Same (2013). The song was written by Drake and its producers Chilly Gonzales and Noah \"40\" Shebib, while American singer-songwriter Jhené Aiko provided additional vocals and writing. \"From Time\" is the second collaboration between Drake and Aiko, during which she wrote to the music Drake provided for her.\nThe resulting production is a slow R&B song, accompanied by a light piano, during which Drake addresses his past relationships with women and his father. \"From Time\" received critical acclaim from contemporary music critics, who lauded Aiko's guest feature, the song's lyrical content and production. Upon the release of Nothing Was the Same, the song charted in the lower regions of singles charts in France, the United Kingdom and the United States.\n\n## Background\nOn June 1, 2013, Drake confirmed the first guest appearance on the album as singer Jhené Aiko. Aiko and Drake had previously collaborated on Aiko's \"July\" for her mixtape Sailing Soul(s) (2011). However, their recording sessions took place at different locations. Drake and Aiko went into the studio to record and he played some beats for Aiko. Enthused by one of the beats, Aiko took it home with her to work on the lyrics to it. She said \"I actually wrote like a different song to it. I had it for like a month. And then one day, it was super-specific to me, so I was like \"I don't know if he's gonna like... you know I don't know what he would be able to do with that. So... I gave it one more shot and I just sorta like free-styled my whole like, my hook and my verse.\" Despite initial speculation that the song title would be \"Momentous Occasions\", Drake denied the title on Twitter, adding \"That's a terrible title\".\n\"From Time\" was written by Drake, Jhené Aiko, Noah Shebib, and Jason Beck. Production for the song was handled by Shebib under his production moniker \"40\", who also served as the recording engineer and main instrumentalist. Background vocals were provided by Travis Savoury Baka while the piano featured was played by Chilly Gonzales. The song was mixed by Noel \"Gadget\" Campbell at Studio 305 in Toronto, Ontario. Recording sessions for the song were orchestrated by Shebib and Noel Cadastre at Metalworks Studios (Mississauga, Ontario) and The Yolo Estate (Hidden Hills, California), with assistance from Travis Sewchan. Aiko's vocals were recorded by Brian Warfield and Christian Plata at Fisticuffs Gym (Culver City, California).\n\n## Composition\n\"From Time\" is a slow downtempo R&B song that is composed of finger-snap beats and a piano, the latter provided by Chilly Gonzales. The sound, according to Jesal \"Jay Soul\" Padania of RapReviews, mirrors the soundscape of Drake's previous album, Take Care (2011). The song's lyrical content has been described as reflective and confessional as it delves into different parts of Drake's life. It begins with Aiko's verse, which towards the end she sings \"I love me, I love me enough for the both of us/That's why you trust me, I know you been through more than most of us/So what are you? What are you, what are you so afraid of?/Darling you, you give but you cannot take love\", which becomes the hook for the entire track. The song deals with Drake's past relationships with other women. According to Aaron Matthews of Exclaim!, the song \"Jhene Aiko deflates Drake's ego while he meditates on selfishness, immaturity and arrogance in past relationships over sumptuous keys.\" \"From Time\" also features a reference to a woman named \"Courtney from Hooters\", who was later discovered to be a waitress at the restaurant and a model. Katie Hasty of HitFix was critical of the mention of his former relationships on the song, calling it petty and accused him \"intentionally inflicting his exes and with the same spotlight that so alienates him.\" It also discusses his fractured relationship with his father, during which he laments about asking for his advice while smoking marijuana and drinking Corona beer.\n\n## Critical reception\n\"From Time\" received critical acclaim, with critics lauding it as one of Drake's best tracks. Greg Kot of the Chicago Tribune lauded the song's lyrics and production as a \"perfect marriage of words and sonics\", while Aaron Matthews of Exclaim! commended the song's writing as the strongest on the album. Nick Cartucci of Entertainment Weekly called the song \"real talk of the highest order\" and further applauded it as \"why no one else can touch him — long as he might for the company.\" Randall Roberts of Los Angeles Times praised the song's lyrical content as \"smart and touching\" and classified its production as \"liquid.\" Eric Diep of XXL called \"From Time\" and \"Worst Behaviour\" \"direct\", while Nick Henderson of Tiny Mix Tapes  and Jim Carroll of Irish Times labelled \"From Time\" as a standout track on the album.\nElysa Gardner of USA Today listed it among the tracks to download while stating the song was enhanced by Aiko's soft vocals. James Reed of The Boston Globe wrote that Aiko adds an \"airy sophistication\" to the track. Jesse Cataldo of Slant Magazine praised Jhené Aiko for enlivening the song while also dismissing the lyrics as \"weird' and \"robotic\". Mike Diver of Clash Music lauded Aiko's vocals, while noting that the song and \"Hold On, We're Going Home\" provide an \"essential contrast\" to the album's overall hip-hop soundscape. Andrew Unterburger of Popdust rated \"From Time\" three and a half stars out of five, praising it a necessary touch of \"sweet and sentimental\" while lauding Aiko's vocals as a \"most welcome sound.\" Drew Malmuth of Pretty Much Amazing express an opinion similar to Diver's, commenting \"The personal details and specific pieces of imagery are welcome in an album that can veer into the overly abstract.\"\nJesal \"Jay Soul\" Padania of RapReviews noted its similarities to Drake's previous album Take Care (2011) in terms of sonics and called it \"beautifully subdued.\" Jordan Mainzer of musicOMH said the song \"shows not only Drake’s emotional improvement but his lyrical dexterity.\" Jake Jenkins of Absolute Punk commented that \"From Time\" and \"Worst Behavior\" display unforced confidence and vulnerability. Jenkins further wrote that Drake is \"painting himself as a complex character with many sides to who he is, which is why the album comes across as such a varied project.\" American journalist Jody Rosen, writing for New York Magazine's blog Vulture, noted how Drake's lyrics about \"money and pussy and vacation\" try not to sound boastful by rapping \"about his feelings about money and pussy and vacation.\" Will Lavin of Gigwise dubbed the song the \"perfect reminiscent record\" while praising the song's setting and chemistry between the artists. Andrew Barker of Variety called the lyrics \"incisive\" and commented \"Drake may tackle more universal themes than many of rap's earlier superstars, but on moments like these he's about as relatable as Kool Keith.\"\n\n## Credits and personnel\nLocations\nRecorded at Metalworks Studios in Mississauga, Ontario and The Yolo Estate in Hidden Hills, California\nJhené's vocals recorded at Fisticuffs Gym in Culver City, California\nMixed at Studio 305 in Toronto, Ontario\nPersonnel\n\nCredits adapted from the liner notes of Nothing Was the Same, OVO Sound, Young Money Entertainment, Cash Money Records, Republic Records.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49950678",
+   "title": "PartyNextDoor discography",
+   "url": "https://en.wikipedia.org/wiki/PartyNextDoor_discography",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Belong to the City PARTYNEXTDOOR song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Canadian singer PartyNextDoor has released four studio albums, one collaborative album, one mixtape, four extended plays, and twenty-five singles (including nine as a featured artist).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38484036",
+   "title": "Nothing Was the Same",
+   "url": "https://en.wikipedia.org/wiki/Nothing_Was_the_Same",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Nothing Was the Same album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Nothing Was the Same is the third studio album by the Canadian rapper Drake. It was released on September 24, 2013, through OVO Sound, Young Money Entertainment, Cash Money Records, and Republic Records. Work on the record began in 2012 and continued through 2013. As an executive producer, Drake enlisted collaborators such as 2 Chainz, Big Sean, Majid Jordan, Jay-Z, Jhené Aiko and Sampha for guest appearances on the album. The album's production was primarily handled by 40 and other OVO Sound producers; including Boi-1da, Mike Zombie, Nineteen85 and Detail.\nNothing Was the Same received generally positive reviews, and was named as one of the best albums of 2013 by multiple publications. The album was a commercial success, debuting at number one on the US Billboard 200 with 658,000 copies sold in its first week of release. Within three months of its release, the album became the seventh best-selling album of 2013 in the United States. It also debuted at number one in Canada and Denmark, and number two in Australia and the United Kingdom. The album was nominated for Best Rap Album at the 2014 Grammy Awards.\nOn February 10, 2013, the same night Drake won a Grammy Award for Best Rap Album at the 55th Grammy Awards, he announced the title of his third album would be Nothing Was the Same. During an interview with Ryan Seacrest on the red carpet, Drake told E!, \"I think music, it's a process we all go through,\" he said. \"It's an evolution. You're constantly figuring out what works for you.\" He explained the difference between Nothing Was the Same and Take Care to XXL saying, Take Care was about connecting with my city and connecting with my past and sort of still feeling guilty that I'm not in love with one of these girls that cared about me from back in the day. Now, I'm 26, I'm with my friends, I'm making jobs for people, I'm making memories for people that will last a lifetime. I don't need to be in love right now. I don't need these things that I maybe once thought that I needed to feel normal and feel righteous about myself. I think for the first time in an album I'm content—not satisfied—but proud of where I'm at as a person.\nDrake also stated that Marvin Gaye's 1978 double album Here, My Dear had been a big influence on his current musical direction to ballads rather than \"straight rap\" and he had been doing recording in Gaye's old studio Marvin's Room. He later told MTV, \"This album is not some straight rap album, I'll never do a straight rap album. That's not how I came into this and that's never what I'll do. I make songs for the people.\" He also spoke of Marvin Gaye again saying, \"I have aspirations to be Marvin Gaye in the back of my head. So I just want to sing the world's triumphs and problems on one record.\" In the same interview he explained more about the differences between Nothing Was the Same and Take Care saying; \"The music I'm making is more concise, more clear, I've been able to get my thoughts across a lot better on this album. Take Care is a great album but I listened to it and realized where I could do better and I think I've done better on this album.\" Drake stated in a Vibe magazine interview in 2014 that he had intended for the album's deluxe edition to be in reverse order, but didn't due to \"some iTunes [issue] or something like that\"\nOn June 18, 2013, Drake announced that he would be going on tour, in support of Nothing Was the Same, starting September 25, 2013, in Portland, Oregon. The tour, titled Would You Like a Tour?, featured supporting acts by singers Future, Miguel and OVO Sound's PartyNextDoor. In the months leading up to the album's release, Drake was featured on the covers of various magazines, such as Billboard, GQ and the 150th issue special of XXL. On September 20, 2013, Drake revealed that he had rescheduled the Would You Like A Tour? due to \"an intense rehearsal schedule and technical production requirements that will be part of the show.\" The tour was rescheduled to begin on October 19, and the first leg ran until December 16, 2013.\nDrake premiered a song from Nothing Was the Same, titled \"All Me\", via SoundCloud on August 1, 2013. The song features guest appearances from rappers 2 Chainz and Big Sean, and was produced by Key Wane. On the album's US release date of September 24, 2013, Drake sent \"All Me\" to urban contemporary radio as the album's third single. The song peaked at number 20 on the Billboard Hot 100.\nOn September 12, 2013, Drake released the previously announced track, titled \"Wu-Tang Forever\", as the album's second promotional single, along with the pre-order of Nothing Was the Same on iTunes. The song is a reference to the Wu-Tang Clan and their critically acclaimed double album Wu-Tang Forever (1997). The track also samples their song, \"It's Yourz\". After the song's release, Wu-Tang Clan member U-God told Vibe, that Wu-Tang Clan members, including himself and Method Man among others, has recorded a remix to the track.\nNothing Was the Same was met wit",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-84550949",
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Drake_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "From Time Drake sample",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout his career, Canadian rapper Drake has incorporated samples and interpolations of other artists' music into his songs, from the mixtape Comeback Season (2007) to the 2026 albums Iceman, Maid of Honour and Habibti. In 2015, Complex wrote that Drake is \"by no means known as a sample-based rapper\", but credited his producers Noah \"40\" Shebib and Boi-1da with finding obscure sample loops and reworking popular songs into new instrumentals.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

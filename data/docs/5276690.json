@@ -1,0 +1,239 @@
+{
+ "song_id": 5276690,
+ "full_title": "We Will Always Love You by The Avalanches (Ft. Blood Orange)",
+ "queries": [
+  "We Will Always Love You The Avalanches song",
+  "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+  "Hammond Song The Roches song",
+  "We Will Always Love You The Avalanches album",
+  "Robbie Chater",
+  "The Avalanches sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Will Always Love You (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=23295357",
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Miracles",
+   "url": "https://en.wikipedia.org/?curid=434399",
+   "query": "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Miracles discography",
+   "url": "https://en.wikipedia.org/?curid=2759403",
+   "query": "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Supremes",
+   "url": "https://en.wikipedia.org/?curid=147591",
+   "query": "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Temptations",
+   "url": "https://en.wikipedia.org/?curid=147645",
+   "query": "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Roches",
+   "url": "https://en.wikipedia.org/?curid=314873",
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Roches (album)",
+   "url": "https://en.wikipedia.org/?curid=3316891",
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rain (SWV song)",
+   "url": "https://en.wikipedia.org/?curid=23282112",
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hammond, Louisiana",
+   "url": "https://en.wikipedia.org/?curid=115786",
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wild Mountain Thyme",
+   "url": "https://en.wikipedia.org/?curid=7567437",
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frontier Psychiatrist",
+   "url": "https://en.wikipedia.org/?curid=3617548",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You (song)",
+   "url": "https://en.wikipedia.org/?curid=12915908",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/?curid=597684",
+   "query": "The Avalanches sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pat Shannahan",
+   "url": "https://en.wikipedia.org/?curid=52454265",
+   "query": "The Avalanches sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5276690",
+   "title": "We Will Always Love You by The Avalanches (Ft. Blood Orange) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-we-will-always-love-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The ethereal “We Will Always Love You” is the comeback single for Australian band The Avalanches, kicking off an album cycle four years after the release of their 2016 album, Wildflower. It features vocals from Devonté Hynes, credited as Blood Orange, and samples both “I’ll Take You Anywhere That You Come” by Smokey Robinson & the Miracles, as well as “Hammond Song” by the Roches.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-342885",
+   "title": "Hammond Song by The Roches — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-roches-hammond-song-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The narrators are trying to convince someone they care about not to relocate to Hammond, a small town in Louisiana, believing it a life-ruining mistake. The song was inspired by one of the sister’s elopement with a man she met while on tour but seems to have been generalized into a tale about following one’s passion and love regardless of the consequences.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d7bbde7d-7397-402c-b602-31f43d06ea5f",
+   "title": "We Will Always Love You by The Avalanches (Ft. Blood Orange) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d7bbde7d-7397-402c-b602-31f43d06ea5f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 We Will Always Love You (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: I’ll Take You Any Way That You Come - Smokey Robinson & The Miracles: Genius와 MusicBrainz 모두 기록\n- 샘플링: Hammond Song - The Roches: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: rock, folk, contemporary folk)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63171301",
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/wiki/We_Will_Always_Love_You",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "We Will Always Love You The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Will Always Love You is the third studio album from Australian electronic group The Avalanches, released on 11 December 2020 through Modular Recordings.\n\n## Background\nThe Avalanches (Robbie Chater and Tony Di Blasi) released their second studio album, Wildflower, in 2016. As the album came 16 years after their debut, Since I Left You, the group felt they now had a clean slate to work on new material. While on tour for Wildflower in early 2017, Chater left the tour to battle his alcoholism at a detox facility. Di Blasi continued the tour with a full backing band. After the tour was completed, they began work on a new album. Before production began, Chater sold most of his collection of 7,000 records to nurture a fresh start.\n\n## Production\nWe Will Always Love You is built on sampling, but is less of a plunderphonics record than the band's previous material. Chater explained that making sample-based music is time-consuming. According to Chater, Since I Left You had 900 samples, and We Will Always Love You \"still contains hundreds and hundreds of samples [...] fragmented across the record.\" The group set out to use samples as the basis of songs, but added instrumentation to build out the sound they wanted to achieve more easily and quickly. The Avalanches brought in musician and friend Andrew Szekeres to help push production along in this manner. They also brought in guest vocalists because doing so took less time than searching for samples for months, although Chater still compared finding the right vocalist to searching for a sample.\nOne of the first songs recorded for the album was \"Reflecting Light,\" which samples \"Glow Worms\" from the 1970 English folk record Just Another Diamond Day by Vashti Bunyan. The title track \"We Will Always Love You\" features vocals from Blood Orange and samples from \"Hammond Song\" by the Roches and \"I'll Take You Any Way That You Come\" by Smokey Robinson and the Miracles. \"Running Red Lights\" is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold.\" It features vocalists Pink Siifu and Rivers Cuomo. \"Music Makes Me High\" is a stylistic throwback to older house music, like that found on the label Crydamoure or Basement Jaxx's debut album Remedy (1999). The lead sample from Salty Miller reminded Chater of \"Red Alert.\" \"Take Care in Your Dreaming\" features vocalists Denzel Curry, Sampa the Great, and Tricky. Curry's verse was recorded in 2019, and the others in 2020.\nThe album features many collaborators: Sananda Maitreya, Vashti Bunyan, Blood Orange, Rivers Cuomo, Pink Siifu, Denzel Curry, Tricky, Sampa the Great, Leon Bridges, Johnny Marr, MGMT, Clypso, Neneh Cherry, Jamie xx, Kelly Moran, Cornelius, Karen O, Kurt Vile, Mick Jones, Cola Boyy, Perry Farrell, Wayne Coyne, and Orono.\n\n## Concept and artwork\nThe album's concept is rooted in \"death, the afterlife, the stars, celestial beings and everything that's out there\" in the context of their tendency to sample music from artists who have died. Chater explains:\n\n\"When we're sampling very, very old recorded music, the singer may have long passed so it's almost like summoning spirits [...] If we sample a record from the 40s, someone else has owned that record for maybe 50 years and played it a million times, and so they've added to the crackles on the vinyl. Then that record came into my life, and we sampled it and made a song out of it. [...] It's just a beautiful flow of energy that we're only a small part of, so the album reflects all those sorts of processes.\"\nThe cover art features an image of Ann Druyan, creative director of the Voyager Golden Record project. The image, modified from the photo taken by Bettina Cirone around 1980, was run through a spectrograph, turned into sound, then processed back into an image. The group wanted to work with her after hearing that the sound of her heartbeat captured for the Golden Record was recorded the day after Carl Sagan proposed to her. They booked studio time to record her voice for the album, but she canceled it. She still permitted them to use her image on the cover.\nThe album was almost titled Pink Champagne with cover art of a pink galaxy, but they thought it sounded too much like Drake.\n\n## Release and promotion\nOn 11 February 2020, the Avalanches posted a photo of a promotional billboard in Melbourne advertising a website. On the website, a video containing several faint voices was played, followed by a Morse code message stating 'WWALY'. On 14 February, the website was updated with a second video containing another morse code message, this time spelling \"20 FEB.\" Two days later, on 16 February, the Avalanches posted a photo of a second billboard in London.\nThe first two singles released were \"We Will Always Love You\" on 20 February and \"Running Red Lights\" on 18 March 2020. The group originally only planned to release those two singles and then the album in May, but because the COVID-19 pandemic delayed CD and vinyl pressings, management delayed the release. The vinyl plants in the United States shut down, leaving the group to use a plant in Eastern Europe, which could not deliver the record until December. The album was not officially announced until 9 September 2020. On 22 July, the group released the double-A-sided single \"Wherever You Go\" / \"Reflecting Light\". Accompanying these singles were music video visualizers directed by Jonathan Zawada. Another double-A-sided single, \"Music Makes Me High\" / \"Take Care in Your Dreaming\", was released on 14 September. The fifth single was \"Interstellar Love\" released on 30 October. A live performance of the song was recorded for The Sound and aired on 15 November 2020. On 11 December 2020, the band released \"The Divine Chord\" with Johnny Marr and MGMT, alongside its music video.\n\n## Critical reception\nWe Will Always Love You received widespread acclaim from music critics. It carries a \"universal acclaim\" rating on Metacritic with an average rating of 86/100 and was included in their list of 2020's best albums. The ABC hailed the album as a \"genuine masterpiece,\" and Clash said that it was \"arguably the best of The Avalanches' trio of releases thus far.\" Several reviews remarked favourably on the quality of the sampling on the album and its mature sound and themes. Mark Beaumont in The Independent noted that the group had \"tempered their youthful party vibe to contemplate themes of the afterlife and cosmic profundity.\" At the same time, Julien A. Luebbers in The Spokesman-Review similarly remarked on the album's thematic sophistication, calling the album \"a soaring testimony to spirituality and being part of something greater than ourselves\" and \"a piece of true artistic brilliance.\" On the other hand, PopMatters gave the sole review of the album marked \"mixed\" by Metacritic, criticising both the multiple guest appearances on the album and the \"polemical\" nature of its themes.\nAt the 2021 ARIA Music Awards, the album was nominated for Album of the Year, Best Group and Best Pop Release, while Robbie Chater was nominated for Producer of the Year, Tony Espie was nominated for Engineer of the Year and Jonathan Zawada was nominated for Best Cover Art for work on this album. In March 2021, it was awarded the Australian Music Prize 2020. At the J Awards of 2021, the album was nominated for Australian Album of the Year. At the 2021 Music Victoria Awards, the album was nominated for Best Victorian Album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-434399",
+   "title": "The Miracles",
+   "url": "https://en.wikipedia.org/wiki/The_Miracles",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I’ll Take You Any Way That You Come Smokey Robinson & The Miracles song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Miracles (known as Smokey Robinson and the Miracles from 1965 to 1972) were an American vocal group formed in Detroit, Michigan, in 1955. They were the first successful recording act for Motown Records and are considered one of the most important and most influential groups in the history of pop, soul, rhythm and blues, and rock and roll music. The group's international fame in the 1960s, alongside other Motown acts, led to a greater acceptance of R&B and pop music in the U.S., with the group being considered influential and important in the development of modern popular music.\nThe group was formed as The Five Chimes and changed their name first to the Matadors, and then after adding Claudette, to the Miracles in 1958, by which time their lineup consisted of Smokey Robinson, Claudette Rogers (later Robinson), Bobby Rogers, Warren \"Pete\" Moore,  Marv Tarplin, and Ronnie White. Referred to as Motown's \"soul supergroup\", the Miracles recorded more than 50 chart hits, including 26 Top 40 pop hits, 16 of which reached the Billboard Hot 100 Top 20, seven Top 10 singles, and a number-one single (1967's \"The Tears of a Clown\") while the Robinsons and Tarplin were members. Following the departure of Tarplin and the Robinsons, the rest of the group continued with singer Billy Griffin and manager Martin Pichinson, who helped rebuild the Miracles. They scored two final Top 20 singles, \"Do It Baby\" (1974) and \"Love Machine\" (1975), a second No. 1 hit, which topped the charts before the group departed for Columbia Records in 1977. Recording as a quintet at Columbia Records, Billy's brother Donald Griffin replacing Marv Tarplin, after a few releases, they disbanded in 1978. The group has won numerous music industry awards, including four songs inducted into the Grammy Hall of Fame, several BMI and ASCAP Songwriters' Awards, and induction into the Rock and Roll Hall of Fame.\nOn the R&B charts, the Miracles scored 26 Top 10 Billboard R&B hits, with four R&B No. 1's, and 11 U.S. R&B Top 10 Albums, including two No. 1's. Bobby Rogers and Ronald White revived the group as a touring ensemble sporadically during the 1980s and again in the 1990s. Following White's death in 1995, Rogers continued to tour with different members until he was forced into retirement due to health issues in 2011, dying less than two years later. In 1987, Smokey Robinson was inducted into the Rock and Roll Hall of Fame as a solo artist, and much controversy ensued over the Miracles' omission from the Hall. The Miracles were finally inducted into the Hall of Fame by lead singer Robinson in 2012.\n\n## Initial career and success\nThe group that later became the Miracles was formed in 1955 by five teenage friends from Detroit, Michigan, under the name the Five Chimes. Three of the founding members,  Smokey Robinson, Warren \"Pete\" Moore, and Ronnie White,  had been singing together since they each were around the age of eleven. The group, influenced by acts such as Billy Ward and His Dominoes and Nolan Strong & the Diablos, featured Clarence Dawson and James Grice in the original lineup. All of the group's original members attended Northern High School in Detroit. After Dawson quit the group and Grice dropped out to get married, they were replaced by Emerson \"Sonny\" Rogers and his cousin Bobby and changed their name to the Matadors. Coincidentally, both Smokey Robinson and Bobby Rogers were born in the same hospital on the same date (February 19, 1940), despite not actually meeting each other until they were fifteen. In 1957, Sonny Rogers left to join the United States Army and Claudette Rogers, his sister, who had been singing with the sister group the Matadorettes, joined them shortly afterwards, and in 1958, the group became the Miracles. Following two years of courtship, Smokey and Claudette married in November 1959.\nThe group's extensive work with Berry Gordy and Tamla Records gave the parent label Motown Record Corporation its first million-selling hit record with the 1960 Grammy Hall of Fame smash, \"Shop Around\", and further established themselves as one of Motown's top acts with the hit singles \"You've Really Got a Hold on Me\", \"What's So Good About Goodbye\", \"Way Over There\", \"I'll Try Something New\",  \"Mickey's Monkey\", \"Going to a Go-Go\", \"(Come 'Round Here) I'm the One You Need\", \"The Love I Saw in You Was Just a Mirage\", \"If You Can Want\", \"More Love\", \"I Don't Blame You at All\", \"Ooo Baby Baby\", the multi-award-winning \"The Tracks of My Tears\", \"My Girl Has Gone\", \"Special Occasion\", \"I Second That Emotion\", \"Baby Baby Don't Cry\", the number-one Pop smashes \"The Tears of a Clown\" and \"Love Machine\", \"Do It Baby\", and \"That's What Love Is Made Of\", among numerous other hits.\nThe group auditioned for Brunswick Records in front of Alonzo Tucker (an original member of the Midnighters who had since left the group to join Jackie Wilson's management team), Nat Tarnopol (Jackie Wilson's manager) and one of the label's staff songwriters, Berry Gordy, who remained quiet during the audition. Tucker was unimpressed by the audition, stating that because there was the Platters that \"there couldn't be two groups in America like that with a woman in the group.\" After the Tarnopol and Tucker rejection, Gordy followed them and soon agreed to work with the group after discovering Robinson's notebook full of songs he had written and having been impressed with Robinson's singing voice.\nGordy recorded their first single, \"Got a Job\", an answer song to the Silhouettes' \"Get a Job\" in January 1958. Gordy shortly thereafter struck a deal with George Goldner's End Records to distribute the single. Before the song was released, the group changed their name to the Miracles, taking it from the moniker \"Miracletones\", with the \"'Tones\" taken out. This first Miracles' single became a Top 10 National R&B Hit, peaking at No. 5, although it missed the Pop Hot 100. After earning only $3.19 for his production success, Gordy was told by Robinson to form his own label, which Gordy did, forming Tamla Records in 1959. One of the Miracles' first Tamla singles, the ballad \"Bad Girl\", became the Miracles' first song to chart on the Billboard Hot 100 Pop chart that October when it was licensed to and issued nationally by Chess Records. The next Miracles song, \"It\", was credited to \"Ron & Bill\", in a duet between White and Robinson, and was released on Tamla and nationally picked by Chess subsidiary Argo Records. Following a dismal reception at the Apollo Theater in 1959, Robinson recruited guitarist Marv Tarplin to join them on a few touring dates after Tarplin played with the Primettes (later the Supremes), with Tarplin officially joining the Miracles shortly afterwards. The addition of Tarplin was the final element in making the Miracles' \"classic lineup\" complete.\nIn 1960, the Miracles again reached the charts with \"Way Over There\", their second national Pop hit, which Robinson wrote and based on the Isley Brothers' \"Shout\". Later that year, the Miracles released \"Shop Around\", backed with \"Who's Lovin' You\", which became the group's first smash hit, reaching No. 1 on the R&B charts, No. 2 on the Billboard Hot 100, and No. 1 on the Cash Box Magazine \"Top 100\" Pop Chart, and was the first Motown single to sell a million copies. Both sides of this record became classics, and standards for R&B and rock musicians alike for several decades afterwards.\nAs a result of this success, the Miracles became the first Motown act to appear on Dick Clark's \"American Bandstand\" on December 27, 1960. The Miracles had modest success with their next few singles, including \"Ain't It Baby\", \"Mighty Good Lovin'\", \"Brokenhearted\" and \"Everybody's Gotta Pay Some Dues\", as 1961 continued. During this early period, the group suffered some problems as Robinson caught Asian Flu and had to be bedded for a month, leaving wife Claudette Robinson to lead the Miracles on tour until he recovered. Claudette herself had her share of problems, having suffered her first miscarriage that occurred after a car accident and Pete Moore was drafted to serve in the United States Army. The group's next charted successes included \"What's So Good About Goodbye\", and the string-laden \"I'll Try Something New\".\nThe Miracles have been awarded many top music industry honors over the years. In 1997, the group received the Pioneer Award at the Rhythm and Blues Foundation for their musical achievements. Four years later, in 2001, they were inducted to the Vocal Group Hall of Fame. In 2004, they were ranked No. 32 on the Rolling Stone magazine's list of The 100 Greatest Artists of All Time, retaining that same position seven years later, in 2011. Four of their hit songs were inducted into the Grammy Hall of Fame (The most of any Motown group). In 2009, the group received a star on the Hollywood Walk of Fame. Throughout their careers, the Miracles were also enshrined with honors for their songwriting by both BMI and ASCAP. In 2008, Billboard listed them at No. 61 on their 100 most successful Billboard artists ever list.\n\n## \"The Showstoppers\"\nThe group reached the Top 10 again with \"You've Really Got a Hold on Me\" (another Grammy Hall of Fame-inducted hit) in 1962, featuring lead vocals by Smokey Robinson and Bobby Rogers. (This song actually began life as the \"B\" side to the group's intended \"A\" side, \"Happy Landing\", but the nation's Dee Jays flipped the song over, because they liked \"Hold on Me\" better). The Miracles hit the Top 10 still a third time the following year with the exciting  Holland-Dozier-Holland-written-and-produced song \"Mickey's Monkey\". The group's exciting live performances were so well received, they were often referred to as \"The Showstoppers\". The Miracles' success paved the way for all future Motown stars, and, as Motown's first group, they would serve as the prototype for all other Motown groups to follow. The Miracles had become a national sensation, and their success catapulted them to the position of Motown's top-selling act, making them headliners at the nationwide Motortown Revue package touring shows, which showcased Motown artists, and that started around late 1962.\nThe Miracles were also the first Motown act to receive coaching and instruction from famed choreographer Cholly Atkins, who had previously worked with Little Anthony & the Imperials, the Cadillacs, and future Motown act Gladys Knight & the Pips. (Bobby Rogers, the Miracles' best dancer, did choreography for the group prior to Atkins' arrival). Through his association with the Miracles, Atkins came into Motown at their insistence, and soon became the official in-house choreographer for all of the company's acts, including the Temptations, the Marvelettes, the Four Tops, the Contours, Martha & the Vandellas, and the Supremes.\n\n## Songwriting\nIn addition to penning their own material, Miracles Robinson, White, Rogers, Tarplin, and Moore wrote for many of their labelmates as well. Motown hits written, but not recorded, by members of the Miracles include songs for the Temptations (\"The Way You Do The Things You Do\", \"My Girl\", \"Don't Look Back\", \"Since I Lost My Baby\", \"It's Growing\", \"Get Ready\", \"My Baby\"), Mary Wells (\"My Guy\", \"The One Who Really Loves You\", \"What Love Has Joined Together\", \"Two Lovers\"), Marvin Gaye (\"I'll Be Doggone\", \"Ain't That Peculiar\", \"One More Heartache\"), the Marvelettes (\"Don't Mess With Bill\", \"My Baby Must Be a Magician\", \"The Hunter Gets Captured by the Game\"), The Contours (\"First I Look at the Purse\"), and Brenda Holloway (\"When I'm Gone\"). Unlike other Motown artists, whose songs were written for them by staff songwriters, the Miracles were one of the few Motown acts that composed their own songs, adding to the group's already impressive reputation.\nAround 1964, Smokey Robinson became Motown's vice president, while the other members of the Miracles also began to work staff jobs with the company. Smokey and Claudette Robinson made plans to begin a family, but the rough life of touring caused Claudette to have several miscarriages. In early 1964, Claudette decided to retire from the road and remain at home in Detroit after another miscarriage, her sixth. From this point on, Claudette did not tour with the Miracles or appear in any official group photographs or on television, although she remained as a non-touring member of the Miracles, and continued to sing backup with the group in the studio until 1972.\nAfter Claudette Robinson's departure, the remaining Miracles appeared on the T.A.M.I. Show, a landmark 1964 concert film released by American International Pictures that included performances by numerous popular rock and roll and R&B recording stars from the United States and England, filmed and recorded live at the Santa Monica Civic Auditorium on October 28 and 29, 1964. This film had theatrical release in theatres across the United States, and also included performances by fellow Motown artists the Supremes and Marvin Gaye, along with Chuck Berry, Lesley Gore, the Beach Boys, the Rolling Stones, and James Brown and the Famous Flames. The Miracles' performance was one of the show's highlights, called \"athletically electrifying\" by critics. Miracles chart hit singles that year included \"That's What Love Is Made Of\" and \"I Like It Like That\". In early 1965, the group released Motown Records' first double album, The Miracles Greatest Hits from the Beginning, which was a success on Billboard's Pop and R&B Album Charts. Also in 1965, the Miracles released their landmark Top 10 album, Going to a Go-Go, under the new group name of Smokey Robinson and the Miracles. This album launched four Top 20 singles into the Billboard Hot 100, including the landmark million-selling Grammy Hall of Fame single, \"The Tracks of My Tears\", \"Ooo Baby Baby\", \"Going to a Go-Go\" and \"My Girl Has Gone\", all of which became Top 10 R&B hit singles as well. During this period, their music had also made its way abroad, influencing several British groups along the way. The effects of this influence soon became even more pronounced when the Beatles, the Hollies, the Zombies, the Who, and the Rolling Stones all began recording covers of Miracles hits. Members of the Beatles, in particular, publicly stated that the music of the Miracles had greatly influenced their own.\nAround this time, the group had begun performing in nightclubs and other high-profile venues after years on the Chitlin' Circuit. According to an Ebony article on the group, the group began grossing $150,000 a year due to royalties and personal investments. They also were making between $100,000 and $250,000 for nightly shows. In addition, the Miracles appeared on many of the popular variety television programs of the period, including The Ed Sullivan Show, Shindig!, Hullabaloo, American Bandstand, Where The Action Is, The Mike Douglas Show, The Andy Williams Show,Teen Town,Hollywood A Go-Go, Upbeat, and Britain's Ready Steady Go!. The Miracles' success continued with several hits includ",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-314873",
+   "title": "The Roches",
+   "url": "https://en.wikipedia.org/wiki/The_Roches",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Hammond Song The Roches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Roches were an American vocal trio of sisters Maggie, Terre and Suzzy Roche, from Park Ridge, New Jersey.\n\n## Career\nIn the late 1960s, eldest sister Maggie (October 26, 1951 – January 21, 2017) and middle sister Terre (pronounced \"Terry\", born April 10, 1953) attended Park Ridge High School, but dropped out of school to tour as a duo. Maggie wrote most of the songs, with Terre contributing to a few. The sisters got a break when Paul Simon brought them in as backup singers on his 1973 album There Goes Rhymin' Simon. They got his assistance (along with an appearance by the Oak Ridge Boys) on their only album as a duo, Seductive Reasoning (1975).\nReviewing Seductive Reasoning in Christgau's Record Guide: Rock Albums of the Seventies (1981), Robert Christgau said, \"Female singing duos must function as mutual support groups; last time a women's sensibility this assured, relaxed, and reflective made it to vinyl was Joy of Cooking. These folkies manque are a little flat here, a little arch there, but in general the shoe fits; no ideological feminism, but plenty of consciousness.\"\nLater in the 1970s youngest sister Suzzy (rhymes with \"fuzzy\", born September 29, 1956) joined the group to form the Roches trio.\nAround this time, they parlayed bartending jobs at the Greenwich Village folk venue Gerde's Folk City into stage appearances, an experience they commemorated in their song \"Face Down at Folk City\" (from Another World, 1985). There they met many of their future singing and songwriting collaborators. Terre was now writing songs as well, and by the time of their first album as a trio, The Roches (1979), Suzzy had also begun writing. Robert Fripp produced the album. Maggie's \"The Married Men\" from this album was eventually to become the songwriting trio's biggest hit—not for them, but for Phoebe Snow. After Snow and Linda Ronstadt performed the song in a duet on Saturday Night Live, the Roches were invited to perform on the show a few months later in 1979 at Simon's behest. They did two songs, both unreleased at the time: \"Bobby's Song\" and \"The Hallelujah Chorus\".\nThroughout the 1980s, the Roches continued to release their music to small audiences, little or no air play, and only modest record sales. In February 1981 the BBC broadcast a 40-minute performance in its series Rock Goes to College. A 1983 episode of the PBS concert series Soundstage was devoted to an hourlong performance by the trio, and they appeared on The Tonight Show Starring Johnny Carson in November 1985, performing their song \"Mr. Sellack\". In 1990, they returned to their Christmas-caroling roots with the release of the 24-track We Three Kings, which included the a cappella \"Star of Wonder\", written by Terre. After another pop album (A Dove, 1992), they recorded an entire album of children's songs, Will You Be My Friend?, featuring a song by brother David and various young backup singers, including Suzzy's daughter Lucy Wainwright Roche.\nAfter a tour interrupted by the death of their father, the Roches released Can We Go Home Now (1995), the last original recording they released as a trio until 2007.\nIn 1997, the sisters formally put their group on long-term hold. They continued to work on solo projects and often collaborated on albums and performances. Terre teaches guitar workshops and has released a solo album. Suzzy, who has acted on the stage and in several movies, released two of her own albums and two with Maggie, with whom she toured. All three sisters periodically participated in New York-area events. At the end of 2005, the three Roches (with brother Dave) reunited for a short but successful holiday tour. Several more appearances in the U.S. and Canada took place in 2006–07, and in March 2007, after a 12-year hiatus, the Roches released a new studio album, Moonswept. After the tour for Moonswept, the Roches announced that they would no longer be touring, but they continued to make isolated appearances individually and as a group, mostly in and around New York City.\nOn January 21, 2017, Maggie Roche died from breast cancer at the age of 65. In a statement on Facebook, Suzzy wrote that Maggie \"was a private person, too sensitive and shy for this world, but brimming with life, love, and talent. She was smart, wickedly funny, and authentic — not a false bone in her body — a brilliant songwriter, with a distinct unique perspective, all heart and soul.\" She was survived by her partner Michael McCarthy and son Edward \"Felix\" McTeigue.\n\n## Family\nMaggie Roche had an \"unusual\" contralto voice—\"almost a baritone\". Terre provided a soprano that bracketed the upper range of the sisters, while Suzzy filled in the middle range. While touring, the sisters accompanied themselves with guitars and keyboards, occasionally with additional musicians.\nTerre Roche continues to perform publicly in New York City, and since 2002 she has led a \"Sunset Singing Circle\" at Battery Park in Manhattan under the auspices of the Parks Department.\nBrother David is also a singer-songwriter with his own solo album, and often backed up the trio on their recordings. Maggie's son, Felix McTeigue, recorded three albums (one with his group Filo) and was a producer for others. Suzzy's daughter, Lucy Wainwright Roche, has also contributed vocals on the Roches' and McTeigue's albums, and in 2007 produced an EP of her own, 8 Songs, followed by 8 More in 2008 and tours opening for acts such as Amos Lee and the Indigo Girls. Lucy has released three albums: Lucy (2010), There's a Last Time for Everything (2013), and Little Beast (2018). Her father is Loudon Wainwright III, and she is the half-sister of singers Martha and Rufus Wainwright.\n\n## Maggie and Terre Roche\nSeductive Reasoning (Columbia, 1975)\nI Gave My Love a Kerry (Earth Rock Wreckerds, 2004)\n\n## Suzzy Roche\nHoly Smokes (Red House, 1997)\nSongs from an Unmarried Housewife and Mother, Greenwich Village, USA (Red House, 2000)\n\n## Terre Roche\nThe Sound of a Tree Falling (Earth Rock Wreckerds, 1998)\nImprint (Earth Rock Wreckerds, 2015)\nInner Adult (Terre Roche, 2024)\n\n## Suzzy and Maggie Roche\nZero Church (Red House, 2002)\nWhy The Long Face (Red House, 2004)\n\n## Suzzy Roche and Lucy Wainwright Roche\nFairytale and Myth (2013)\nMud and Apples (2016)\nI Can Still Hear You (2020)\n\n## Terre Roche, Sidiki Conde and Marlon Cherry (as Afro-Jersey)\nAfro-Jersey (2013)\n\n## Other appearances\nThere Goes Rhymin' Simon (1973). Maggie and Terre are credited on \"Was a Sunny Day\" on Simon's second solo album.\nSaturday Night Live (1979). The Roches were the musical guest on November 17, 1979 (1979-11-17), singing \"Bobby's Song\" and their a cappella \"Hallelujah Chorus\".\nExposure (1979), a Robert Fripp album featuring vocals by Terre\nSoundstage (1983). The Roches were the featured group in one episode of this televised music series.\nThe Tonight Show Starring Johnny Carson (November 20, 1985 (1985-11-20)). The Roches performed \"Mr. Sellack\" and \"Another World\".\nSongs from Liquid Days (1986). The Roches are featured in two songs in this collection of music by Philip Glass, the title track and \"Forgetting\" (with Linda Ronstadt).\nCrossing Delancey (1988), starring Amy Irving. Suzzy played Marilyn, a friend of Isabelle (Irving). The Roches provided several songs for the soundtrack. One of the songs that was featured in the film, Nocturne, is also featured on the group's 1989 album Speak. An earlier arrangement of their cover of Come Softly to Me is featured on their album Another World.\nStay Awake (1988). The Roches contributed to two tracks on this tribute album  of music from vintage Disney films.\nTiny Toon Adventures, episode \"New Character Day\" (February 20, 1991 (1991-02-20)). The Roches played a trio of singing cockroaches also called \"the Roches.\"\nPrincesses (1991). The trio performs the short-lived TV series' theme song \"Someday My Prince Will Come\".\nA Weekend in the Country (1994). The trio play themselves, performing \"Pregnant Pause\" at a concert.\nThe Land Before Time II: The Great Valley Adventure (December 1994). The band wrote the songs \"Peaceful Valley\", \"Eggs\" and \"You're One of Us Now\".\nA Family Concert (K-tel VHS, 1995). Includes performances by the Roches and the Music Workshop for Kids\nAnthem (Intersound, 1996), by the Desolation Angels, a supergroup consisting of the Roches, Karla DeVito, Kit Hain, Deborah Berg, the Blister Sisters, and Jane Kelly Williams.\nChristmas Songs (One Voice/Satellites Records, 1996), by the Carolling Carollers, another supergroup consisting of the Roches, Ilana Iguana, Margaret Dorn, Libby Mclaren, and Bonnie Mann\nTracey Takes On..., episode \"Music\" (April 30, 1997 (1997-04-30))\nTime and Love: The Music of Laura Nyro (Astor Place Records, 1997) – \"Wedding Bell Blues\"\nWhat's That I Hear?: The Songs of Phil Ochs (Sliced Bread Records, 1998) – \"The Bells\" (Poem by Edgar Allan Poe adapted & set to music by Phil Ochs)\nLive at the World Café: Volume 9 (1999) – \"Hammond Song\"\nMoms That Cook (Baby Boom, 1999), by the Music Workshop for Kids. Suzzy produced as well as performed on this album by various artists\nRites of Passage, fourth album by the Atlanta, Georgia duo Indigo Girls. Maggie, Terre, and Suzzy sing backing vocals on \"Virginia Woolf\" and \"Airplane\".\nNod to Bob: An Artist's Tribute to Bob Dylan on His 60th Birthday (Red House, 2001). Suzzy and Maggie perform \"Clothes Line Saga\" from The Basement Tapes.\nSome Assembly Required (Shanachie, 2002), by the Four Bitchin' Babes. Suzzy was one of the latter-day Babes in this rotating-membership pop-folk group founded by Christine Lavin.\nEndless Highway: The Music of The Band (429 Records/SLG Music/EMI, 2007). The Roches perform the Band classic \"Acadian Driftwood\".\nPlease Give (2010). The Roches sing \"No Shoes\" by Paranoid Larry.\nAmen & Goodbye (2016). Suzzy appears on the songs \"I Am Chemistry,\" \"Half Asleep,\" and \"Gerson's Whistle\" on the fourth album by the Brooklyn indie trio Yeasayer.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

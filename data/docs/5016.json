@@ -1,0 +1,435 @@
+{
+ "song_id": 5016,
+ "full_title": "Paul Revere by Beastie Boys",
+ "queries": [
+  "Paul Revere Beastie Boys song",
+  "Rocket in the Pocket (Live in Paris) Cerrone song",
+  "Hardcore Hip-Hop Mantronix song",
+  "I Like Funky Music Uncle Louie song",
+  "Rocket in the Pocket Cerrone song",
+  "Licensed to Ill Beastie Boys album"
+ ],
+ "candidates": [
+  {
+   "title": "Paul Revere (song)",
+   "url": "https://en.wikipedia.org/?curid=10696936",
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Story",
+   "url": "https://en.wikipedia.org/?curid=63058264",
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/?curid=197557",
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Cerrone",
+   "url": "https://en.wikipedia.org/?curid=1112913",
+   "query": "Rocket in the Pocket (Live in Paris) Cerrone song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Cerrone discography",
+   "url": "https://en.wikipedia.org/?curid=63135325",
+   "query": "Rocket in the Pocket (Live in Paris) Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Atlantic Records discography",
+   "url": "https://en.wikipedia.org/?curid=18412763",
+   "query": "Rocket in the Pocket (Live in Paris) Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mantronix",
+   "url": "https://en.wikipedia.org/?curid=301837",
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Golden age hip-hop",
+   "url": "https://en.wikipedia.org/?curid=3586970",
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eminem",
+   "url": "https://en.wikipedia.org/?curid=4429395",
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kurtis Mantronik",
+   "url": "https://en.wikipedia.org/?curid=1477338",
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "New-school hip-hop",
+   "url": "https://en.wikipedia.org/?curid=53183",
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Louie Louie",
+   "url": "https://en.wikipedia.org/?curid=149524",
+   "query": "I Like Funky Music Uncle Louie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Walter Murphy",
+   "url": "https://en.wikipedia.org/?curid=1836150",
+   "query": "I Like Funky Music Uncle Louie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fighting Temptation",
+   "url": "https://en.wikipedia.org/?curid=3254475",
+   "query": "I Like Funky Music Uncle Louie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Dirtchamber Sessions Volume One",
+   "url": "https://en.wikipedia.org/?curid=556639",
+   "query": "I Like Funky Music Uncle Louie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Brown",
+   "url": "https://en.wikipedia.org/?curid=15766",
+   "query": "I Like Funky Music Uncle Louie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Taste of Chocolate",
+   "url": "https://en.wikipedia.org/?curid=7249348",
+   "query": "Rocket in the Pocket Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Modjo (album)",
+   "url": "https://en.wikipedia.org/?curid=5661151",
+   "query": "Rocket in the Pocket Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Unreleased and Revamped",
+   "url": "https://en.wikipedia.org/?curid=4911610",
+   "query": "Rocket in the Pocket Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Licensed to Ill Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Girls (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=22821732",
+   "query": "Licensed to Ill Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5016",
+   "title": "Paul Revere by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-paul-revere-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released in 1986 on Licensed to Ill, this song helped make the Beastie Boys–it’s the tale of how they got acquainted.  The title is a little misleading, as it has nothing to do with the American figure, Paul Revere; that’s just the name of Adrock’s horse, a reference to the song “Fugue for Tinhorns,“ the opening number of Guys and Dolls:\n\nI got the horse right here\nThe name is Paul Revere\nAnd here’s a guy that says if the weather’s clear\nCan do, can do, this guy says the horse can do\n\nReportedly, the inspiration for this song came when the Beastie Boys were waiting outside a recording studio for Run-DMC, and Joseph Simmons, aka Run, came booking down the street, screaming incoherently. When he reached the Beastie Boys, he said, “Here’s a little story I got to tell…”  And from there, the two groups collaborated on the lyrics.\n\nIt’s produced by Rick Rubin, and is remarkable for the 808 drumbeat played in reverse.\n\n“That backwards 808? If I think right, it was actually Joe, Run, from Run-DMC. It was his idea to flip the tape up. He was there, like, ‘Hey, y'all should flip the tape around so that shit’s backwards.’ Either that, or we had it on backwards and he heard it, he bugged out, and that’s when he said, ‘Y'all have to do a story rhyme over the shit.’ And he came in started writing the shit with us.” –Michael Diamond, 1995\n\nThe track was co-produced by Beastie Boys, engineered by Steve Ett, and mastered by Howie Weinberg.  Beastiemania reports that “Paul Revere” has been performed in 105 known concerts.\n\n\n1st Known Performance: 12.26.1986 — Ritz, The, New York, US\nhttps://www.youtube.com/watch?feature=player_embedded&v=AFpDcMajiLc\nhttp://www.youtube.com/watch?v=UU28ltrv-tU&feature=player_embedded\nLast Known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US\n\n\n\nCheck Jay-Z’s rendition of “No Sleep till Brooklyn” at the All Points West music festival, Jersey City, NJ in Summer 2009.  http://www.youtube.com/watch?v=i04MN0oD6co\nAnd Here’s The Roots from Picnic 2012\nhttp://www.youtube.com/watch?v=RA7piQDWoi4\n\nRG would like to give props to Sweet Juniper!…\n\n\n\n …the creators of A Horse Named Paul Revere — illustrated for all the little Beastie girls and boys out there.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3217003",
+   "title": "Hardcore Hip-Hop by Mantronix — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Mantronix-hardcore-hip-hop-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "According to producer Kurtis Mantronik, “Hardcore Hip-Hop” is…\n\n…about the roots of hip-hop. A lot of the sounds and change-ups on there were really done just because they sounded cool and we were all experimenting to top each other with new shit. Not only in clubs, but also on records.\n\n– From Brian Coleman’s 2014 book Check The Technique: Volume 2",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-91231",
+   "title": "Jimmy Iovine by Macklemore & Ryan Lewis (Ft. Ab-Soul) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Macklemore-and-ryan-lewis-jimmy-iovine-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jimmy Iovine is a music producer and the chairman of Interscope Records. This song is about how Macklemore was so desperate to get signed to a major record label only to find out that record labels rip off their artists.\n\n\n\nAb-Soul is also an independent artist, being part of Top Dawg Entertainment with affiliates Kendrick Lamar, Jay Rock, and Schoolboy Q.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4149",
+   "title": "The Boss by Rick Ross (Ft. T-Pain) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Rick-ross-the-boss-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A platinum certified second single off of Rozay’s sophomore effort, Trilla. Samples the Beastie Boys' “Paul Revere”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-36770",
+   "title": "Can't Truss It by Public Enemy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Public-enemy-cant-truss-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In a 1991 interview with Melody Maker, Chuck D of Public Enemy explained:\n\n‘Can’t Truss It’ is about how the corporate world of today is just a different kind of slavery. We don’t control what we create. And because of the media, we don’t control the way we think or run our lives. We’ve got to limit working for a situation that’s other than ours. We have no ownership of anything. If you don’t own business, then you don’t have jobs. White people have jobs because they have business. They have institutions that teach them how to live in America. Black people don’t have institutions that teach them how to deal with s–t. The Number One institution that teaches you how to deal is the family, but slavery f–ked that up. So the song is about the ongoing cost of the holocaust. There was a Jewish holocaust, but there’s a black holocaust that people still choose to ignore.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-129839",
+   "title": "History of Rap 1 by Jimmy Fallon (Ft. Justin Timberlake) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jimmy-fallon-history-of-rap-1-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This was the first of a sporadic series of hip-hop mash-ups done by Fallon and Timberlake live on Fallon’s show.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-53823",
+   "title": "Woohoo by Christina Aguilera (Ft. Nicki Minaj) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Christina-aguilera-woohoo-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Woohoo” is a song by American singer Christina Aguilera, featuring Trinidadian rapper Nicki Minaj. The song was released as a promotional single from the album and marks the first collaboration between the two women. Lyrically, the song has sexual undertones relating to oral sex.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-14cf3d99-3a5c-4709-8f3e-5319befab6bc",
+   "title": "Paul Revere by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/14cf3d99-3a5c-4709-8f3e-5319befab6bc",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Paul Revere (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Rocket in the Pocket (Live in Paris) - Cerrone: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: disco, electronic)\n- 샘플링: Hardcore Hip-Hop - Mantronix: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, electro-funk, house)\n- 샘플링: I Like Funky Music - Uncle Louie: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: It’s Yours - T La Rock: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4832618",
+   "title": "Paul Revere by Beastie Boys — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4832618",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nI feel like it was Yauch’s idea to turn the tape over.\n\nhttps://www.youtube.com/watch?v=5tTbxf_wT6k",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-143183",
+   "title": "Paul Revere by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/143183",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They got freaky. “Did it with a wiffleball bat” is one of the most infamous lines in rap.\n\n\n\nAd-Rock’s sheriff line was sampled in the original version of “Underwater Rimes”, the debut single by Digital Underground released in 1988. The sample was removed from the remix released on Sex Packets two years later.\n\nIn the chorus of the remix, Ad-Rock’s line was replaced with a sample of the song’s narrator repeating the word “underwater” and the line prior was replaced with vocals by Money B, who was not yet a member of Digital Underground in 1988.\nhttps://www.youtube.com/watch?v=5zQ1frcgSbI&t=1m03s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-255038",
+   "title": "Paul Revere by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/255038",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to “Fugue for Tinhorns,“ the opening number of Guys and Dolls:\n\nI got the horse right here\nThe name is Paul Revere\nAnd here’s a guy that says if the weather’s clear\nCan do, can do, this guy says the horse can do\n\nhttps://www.youtube.com/watch?v=BAIlVCStp3c",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-143172",
+   "title": "Paul Revere by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/143172",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A similar intro to “Stoop Rap” by Double Trouble from the 1983 Wild Style soundtrack:\n\nHere’s a little story that must be told\nAbout two cool brothers that were put on hold\n\nIn 1991, Hi-C used a similar opening in “I’m Not Your Puppet”:\n\nHere’s a little story I’d like ta tell\nAbout a situation guys and girls know very well\n\nIn “Paul Revere”, the three brothers are obviously Ad-Rock, Mike D, & MCA.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-255040",
+   "title": "Paul Revere by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/255040",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Basically he isn’t afraid to kill anyone. The album’s name Licensed to Ill is a play of words off this saying.   “License to kill)” is a plot device for spy novels.  Officially, at least, real spies don’t have this power.\n\nNote that while the phrase “license to kill” had been used before “Paul Revere” came out in 1986, the movie “License to Kill” didn’t come out until 3 years later, in 1989.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2488132",
+   "title": "Paul Revere by Beastie Boys — Genius 아티스트 검증 주석 (Sasha Frere-Jones)",
+   "url": "https://genius.com/2488132",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Sasha Frere-Jones (Genius 검증 아티스트, 본인 설명)\nThe song uses a horn stab from Uncle Louie’s 1979 track, “I Like Funky Music.”\n\nhttps://www.youtube.com/watch?v=mIWxyJumc3k&t=2m26s\n\nBut the bulk of the rhythm is a Roland TR-808, running backwards.\n\nhttps://www.youtube.com/watch?v=5tTbxf_wT6k\n\n\n“That backwards 808? If I think right, it was actually Joe, Run, from Run-DMC. It was his idea to flip the tape up. He was there, like, ‘Hey, y'all should flip the tape around so that shit’s backwards.’ Either that, or we had it on backwards and he heard it, he bugged out, and that’s when he said, ‘Y'all have to do a story rhyme over the shit.’ And he came in started writing the shit with us.” – Michael Diamond, 1995\n\n“It was Run’s idea to turn the beat backwards on ‘Paul Revere.’ They wanted to have a slow beat, and Run was like, ‘To make it outrageous you need to turn the beat backwards and rhyme over that.’” – Darryl “DMC” McDaniels\n\n“I think that the whole concept of trying the drum backwards was a mistake, and then it turned into a record. Everybody was congratulating themselves on how creative they were, but in fact, it was really a mistake.”\n- Russell Simmons",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10696936",
+   "title": "Paul Revere (song)",
+   "url": "https://en.wikipedia.org/wiki/Paul_Revere_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Paul Revere\" is a song by American hip-hop group Beastie Boys, released as the third single from their debut album Licensed to Ill (1986). It was written by Adam Horovitz, Joseph Simmons, Darryl McDaniels, and Rick Rubin. It was produced by Rick Rubin and the Beastie Boys. The song tells a fictional story of how the Beastie Boys met.\nAdam Horovitz told how the song evolved from an incident when the Beastie Boys were waiting outside a recording studio for Run-D.M.C., when Joseph Simmons (\"Run\") suddenly came running down the street screaming incoherently. When he reached the Beastie Boys, he said \"Here's a little story I got to tell...\". After much confusion, Simmons stated \"THAT's the song\". The band worked on it from there.\n\n## Recording\nMike D remembered how the group played around with an 808 drum machine during the Ill sessions and Adam Yauch asked what the tracks would sound like if the beats were played backwards. “Run from Run-D.M.C. was there, and he was like, ’Man, this is crazy.’ But Yauch recorded this beat, bounced it to another tape, flipped it around — this is pre-digital sampling — and bounced it back to the multi-track tape,” he said. “The reversed beat basically became ’Paul Revere.’ Yauch saw this thing we couldn't see — and he killed it.”\n\n## Content\nThe song tells a fictional story of how Ad-Rock, Mike D, and MCA first met. Ad-Rock describes riding through the desert on a horse named Paul Revere, also the name of a horse in the musical Guys and Dolls, while he is on the run from the police. He runs into MCA, who asks him for a drink. When Ad-Rock refuses, MCA pulls a gun on him and says, \"You got two choices of what you can do...I can blow you away or you can ride with me.\" Ad-Rock agrees, saying that he'll go if they can get to the border because \"The sheriff's after me for what I did to his daughter\".\nThe two ride to a bar and sit down next to Mike D, who tells them he's planning to rob the place. He then pulls out his guns and shoots them in the air, telling the people in the bar, \"Your cash and your jewelry is what I expect!\" MCA and Ad-Rock help Mike D escape with the money and jewelry, first causing a distraction and then helping him carry the stolen goods out, along with \"Two girlies and a beer that's cold\".\nWhether intentionally or coincidentally, the meter of Paul Revere reflects that of the poem, \"Paul Revere's Ride,\" by Longfellow.[1]. Their opening lines are also similar, as the Longfellow poem begins, \"Listen, my children, and you shall hear\".\n\n## Legacy and covers\nLyrics from the song are referenced and sampled in several rap songs by other artists. Cypress Hill did a cover of the song called \"Busted in the Hood\" on their album Till Death Do Us Part, with the lyrics changed to be about getting arrested for drug-dealing. \nThe ending lines were interpolated by Eminem on the song \"Bad Guys Always Die\" with Dr. Dre from the Wild Wild West soundtrack. The song was re-released on the expanded edition of The Slim Shady LP.\nIt was covered by Justin Timberlake and Jimmy Fallon on Late Night with Jimmy Fallon as part of their \"History of Rap\" medley.\nN.W.A liked the song so much that they used to perform it with dirty lyrics early in their career, according to Ice Cube.\nRick Ross' single \"The Boss\" sampled the song's percussion.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197557",
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Paul Revere Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Licensed to Ill is the debut studio album by the American hip-hop group Beastie Boys, released on November 15, 1986, by Def Jam and Columbia Records. The album became the first rap LP to top the Billboard 200 chart, and was the second rap album to be certified Platinum by the Recording Industry Association of America (RIAA). It is one of Columbia Records' fastest-selling debut records to date and was certified Diamond by the RIAA in 2015 for shipping over ten million copies in the United States. The album received critical acclaim for its unique musical style, chemistry between the group members, and their stylized rapping. Since its release, Licensed to Ill has been ranked by critics as one of the greatest hip-hop and debut albums of all time.\nCBS/Fox Video released a video album of the five Licensed to Ill videos, plus \"She's on It\" in 1987 to capitalize on the album's success. A laserdisc version was also released in Japan. All versions of the CBS/Fox release are currently out of print because the rights to the album passed from Columbia and Sony Music to Universal Music Group, and also because of the acrimonious nature of the band's departure from Def Jam Records. Until the 2005 release of the CD/DVD Solid Gold Hits, none of the Def Jam-era videos had been included on any subsequent Beastie Boys video compilations. The Solid Gold Hits DVD includes the videos for \"Fight for Your Right\" and \"No Sleep Till Brooklyn\", as well as a live version of \"Brass Monkey\" from a 2004 concert.\nLicensed to Ill was met with critical acclaim. In 1998, the album was selected as one of The Source's 100 Best Rap Albums. It is the only album by a Jewish hip-hop act to receive 5 mics from The Source. In 2003, the album was ranked number 217 on Rolling Stone magazine's list of the 500 greatest albums of all time, 219 in a 2012 revised list, and 192 in a 2020 revised list. In 2013 the magazine named it the 48th best debut album of all time. Vibe included it in Vibe's 100 Essential Albums of the 20th Century. Q gave the album four out of five stars, saying \"Licensed to Ill remains the world's only punk rock rap album, arguably superior to Never Mind the Bollocks ... knowing that apathy and slovenliness were just around the corner.\" Melody Maker gave the album a positive review, saying \"There's lots of self-reverential bragging, more tenuous rhymes than are usually permitted by law and, most importantly of all, an unshakably glorious celebration of being alive ... A surprisingly enduring classic.\" In 2002, Pitchfork ranked the album at number 41 on its list of the \"Top 100 Albums of the 1980s\", despite their prior unflattering review of the album. In the 2018 edition of the \"Top 200 Albums of the 1980s\", the album placed number 103.\nThe album was certified Platinum by the Recording Industry Association of America (RIAA) on February 2, 1987 and eventually was certified Diamond on March 4, 2015. The single \"Brass Monkey\" was certified Gold for shipment of 500,000+ sales. In 2012, in the week following Adam Yauch's death, which subsequently resulted in a surge in sales of Beastie Boys albums, Licensed to Ill reached number 1 on Billboard's Catalog Albums chart. The album also re-entered the Billboard 200 chart at number 18.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1112913",
+   "title": "Cerrone",
+   "url": "https://en.wikipedia.org/wiki/Cerrone",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rocket in the Pocket (Live in Paris) Cerrone song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Marc Cerrone (French pronunciation: [maʁk sɛʁɔn]; born 24 May 1952), known mononymously as Cerrone, is a French disco drummer, composer, conductor, DJ, record producer and creator of concerts. Cerrone is a producer of 1970s and 1980s disco songs. He has sold over 30 million albums worldwide, including over four million copies in France, and eight million copies of Supernature.  The single \"Love in C Minor\" (1976) reached No. 3 and was in the charts for two months, selling three million copies. With \"Supernature\" (1977), Cerrone merged symphonic orchestration with synthesisers. At the 1978 Billboard Disco Forum, Cerrone received six awards, including Disco Artist of the Year.\nIn addition to Love in C Minor, Cerrone's Paradise and Supernature, Marc Cerrone enjoyed success in Europe with albums such as Cerrone IV: The Golden Touch (1978), Where Are You Now (1983), The Collector (1985), Human Nature (1994) and more recently with the dance albums Hysteria (2002) and Celebrate (2007).  Cerrone is also known for live performances. In 1991, he played on the show Harmony to celebrate the launch of Japan's first high-definition TV satellite. The rock opera was played to over 800,000 spectators at Tokyo harbour. Cerrone adapted \"Harmony\" for the theatre. In 1992, the musical Dreamtime, which was based on an original story by Cerrone, ran for 140 shows on Broadway at New York's Ed Sullivan Theater.\nCerrone has recorded and performed with artists such as Nile Rodgers, Toto, Laura Branigan, Jocelyn Brown, La Toya Jackson and Axelle Red. His music has been sampled by the Avalanches, Bob Sinclar, the Beastie Boys and Run-DMC.\n\n## Career\nCerrone was born in Vitry-sur-Seine to the son of Italian immigrants. At the age of 12, he started playing drums and listening to Otis Redding songs. Cerrone's passion for music was discouraged by his father, who tried to distract him from his obsession. By the end of the 1960s, he was fascinated by Jimi Hendrix, Carlos Santana and Blood, Sweat & Tears, among others. At the age of 17, he convinced Gilbert Trigano to hire rock bands for his all-inclusive holiday-hotel operator Club Med. Cerrone became its worldwide A&R scout, responsible for the musical entertainment at Club Med's 40 vacation villages.\n\n## Kongas\nHis first recordings as a part of Kongas were released on Barclay Records, where he issued his first hit single, \"Boom\", and the 1974 album Afro-Rock. He is most famous from the Kongas days for \"Anikana-O\", co-written and produced by Alec R. Costandinos. A remix was done by Tom Moulton for the US release on Salsoul Records. This mix was also used on other international releases.\n\n## Love in C Minor\nBased in Paris, Cerrone recorded and performed his solo debut Love in C Minor, written by Costandinos. Released on his own Malligator imprint and distributed by Warner Filipacchi in France, it immediately shocked audiences with its controversial cover. Copies of the LP were sent to the US, apparently in error, but it was heard by New York DJs who began playing it. Atlantic Records signed Cerrone to a contract, and the musician relocated to the U.S. The album was later released with a new, tamer cover that took the nude women off and replaced them with four arms clenched and a black background instead for the American release. As well as \"Love in C Minor\", it also featured a cover version of Los Bravos's \"Black Is Black\" and \"Midnite Lady\", an instrumental piece. Cotillion Records released the album through Warner distribution in the U.S. The album was released unedited in Canada, using the original master tapes. This was the final collaboration between Cerrone and the Egyptian-born Costandinos, who went on to create dancefloor hits such as \"I've Found Love\" by Love & Kisses, and the disco opera re-telling of the story of \"Romeo and Juliet\".\nReviewing Cerrone in Christgau's Record Guide: Rock Albums of the Seventies (1981), Robert Christgau gave it a B-plus and wrote, \"Catchy tracks, a remake of 'Black Is Black,' and a new standard in disco porn—the protagonist brings three women to simultaneous orgasm while keeping one finger on the 'Door Close' button.\"\n\n## Recording\nLove in C Minor was recorded at Trident Studios, London, during sessions in September and October 1976.\nThe album’s liner notes include acknowledgements to studio personnel and associates, thanking Sarah, Sue, Peter Booth, Bernie \"Clic\" Spratt, Ray Staff, Brainiac, Psycho, Gunpowder Green, Don Ray, R. Costandinos, and Daniel Galfo.\n\n## Cerrone's Paradise\nCerrone continued using pieces of photographic and audio erotica when he released his second album, Cerrone's Paradise. It was recorded with Alain Wisniak co-writing and arranged by Raymond Donnez, also known as \"Don Ray\", as part of his arrangement entourage after parting company with Costandinos. The original French album cover featured a naked model draped over the top of a fridge with a jar of white powder spilt in front of it. The U.S. Atlantic/Cotillion release featured a photo of Cerrone wearing a Hawaiian shirt.\n\n## Supernature\nHis third album, Supernature, sold over eight million albums worldwide. A departure from the lush orchestration with electronic instrumentation added to the mix, it was co-written by Alain Wisniak. The lyrics to \"Supernature\", written by Lene Lovich, have a sci-fi theme: it concerns the rebellion of mutant creatures—created by scientists to end starvation among mankind—against the humans. The album also featured \"Sweet Drums\", a three-minute-and-ten-second drum breakdown. The original French album cover was again different, having a gatefold opening with nudes in the centre. The music itself was the same.\n\"Supernature\" was used as the theme music to Thames TV's The Kenny Everett Video Show (as well as being danced to by Hot Gossip in the same show), which was shown across the United Kingdom. More recently, on 26 July 2024, the 2024 Summer Olympics opening ceremony used the theme Supernature as one of the main songs played with an outstanding spectacle of lights coming from the Eiffel Tower and performed by a sign language artist.\n\n## The Golden Touch\nAfter the success of Supernature, Cerrone IV: The Golden Touch, Cerrone signed up for management with Steven and Martin Machat. They helped oversee his worldwide career. Steven Machat negotiated a new deal for Cerrone in the US and Canada with Atlantic and CBS outside the US, Canada, as well as France.\nThese were major artists' deals for that time period. The album got great reviews in the US, and Atlantic threw a party in New York City, October 1978 that was one of the largest parties ever thrown for an artist up to that point in time. The album was another Cerrone U.S. disco chart-topper. Driven by \"Je Suis Music\", \"Look for Love\", and the urban-slanted \"Rocket in the Pocket\" which featured Jimmy Page on guitar, this album showed his fusion attributes, foreshadowing his future releases.\nCerrone then ventured into movie scoring, supplying the music score for Brigade Mondaine, a French film. Alternate mixes of his hits were made, such as \"Give Me Love\", \"Phonic\" (originally released as a 12-inch single on the Crocos label), and \"Striptease\". The latter was an underground hit, introduced to international audiences through the Disconet subscription service for DJs. It was a key inclusion on \"Cerrone by Bob Sinclar\".\n\n## Cerrone V–XIII\nCerrone V marked a radical departure for the artist, where he made a full-fledged attempt to become the vocalist. Moving from Cotillion to Atlantic Records in the U.S., \"Rock Me\" was the first single and, although clubs reacted fairly well, it did not reach the heights of his previous releases. Sonically, it bears a resemblance to \"Hot Stuff\" by Donna Summer. Recorded in Los Angeles with the musicians backing Toto, Cerrone co-wrote \"Call Me Tonight\" with producer Bob Esty and vocalist/lyricist Michelle Aller.\nHis sixth album, Cerrone VI, was the first of his albums not to be released in the U.S. and was issued on Malligator and Unidisc in Canada. Unlike his previous albums, this non-rhythmic offering, using new electronic elements such as the Fairlight CMI computer, was more of Cerrone exploring the entire musical landscape. Lyricist Pamela Forrest, a Liverpool-born, Paris-based lyricist, added her magic to the album. The instrumental, Herb Alpert-inspired \"Rendezvous\" received scattered Adult Contemporary airplay in Canada. Cerrone also returned to the erotic album covers, using an existing Cheyco Leidmann photograph of a bare-breasted blonde in a lawnchair, and inserting himself in the photograph.\nIn a true return to form, \"You Are the One\" was the cornerstone of his seventh record. An 11-minute version of \"Cherry Tree\" remains on the shelf. This album was rumoured to have been recorded twice: first with Stoke-on-Trent, England, native Kay Garner, long the voice of Cerrone's biggest successes; and then with Brown. The version with Garner on the lead vocals has never been released.\nAs a bridge between Cerrone's seventh and eighth albums, a 12-inch single, \"Tripping on the Moon\", was released before and was a blockbuster import hit. Sung by Kay Garner and vocally reminiscent in tone of \"Supernature\", it was never released in North America as a single. It later became a part of Cerrone VIII: Back Track. It was released on John Luongo's Portrait label, distributed by CBS. Although the title track was a mild chart hit in the nightclub, the album's lone bright spot was a re-recording of \"Supernature\" sung by Montreal-based Nanette Workman. Workman had a 1973 hit with the song \"The Queen\" on Big Tree Records. A short time thereafter, Canadian-born singer Claudja Barry did a cover version of \"Trippin'\", released on Personal Records.\n\n## 1980s–1990s\nHis ninth album, Your Love Survived, featured male lead vocals other than his own, sung by Arthur Simms. Simms, along with his brother John, had also recorded an album entitled John & Arthur Simms with Alec R. Costandinos on his Ibis/Casablanca imprint. Pamela Forrest also rejoined the cast, writing lyrics on the album. Re-recordings of hits such as \"Give Me Love\", \"Look for Love\", and \"Call Me Tonight\" were also featured on this double LP set. Key tracks included \"Get Your Lovin'\" and \"Workout\".\nAnother return to form was his tenth album, Where Are You Now?. Sung by American Carole Rowley and released on Malligator in France, Hi-NRG producer and mixer Ian Levine was tabbed to do the mix, prompting a 12-inch release on the Record Shack label. In 1984, \"Club Underworld\" was also released as a single, in both France and the United States on Personal Records, with a new mix.\nPerhaps the most interesting Cerrone record that was never to be on a full-length album was his interpretation of \"Standing in the Shadows of Love\" intertwined with his own composition \"Freak Connection\". It was released only in France.\nCerrone's boutique label, Crocos, was the home to a number of independently produced projects. \"Africanism\" by Kongas, arranged by Don Ray, was an energetic fusion of tribal drum beats and emotive male vocals framed around a cover version of \"Gimme Some Lovin'\" by Traffic. It was licensed for North American distribution in a deal between Cerrone and Polydor U.S.\nDon Ray's 1978 album Garden of Love, written with Cerrone, included hits such as \"Got to Have Lovin'\", \"Body & Soul\", and \"Standing in the Rain\" guided the album to No. 1 Stateside. Lene Lovich wrote the lyrics.\nRevelacion, a studio act, released two albums: a side-long version of \"House of the Rising Sun\" on Crocos (which was also released at almost the same time as Santa Esmeralda's second album) and \"Don't Give A Damn\", a 16-minute electronic-spiced, downtempo track recalling \"Music of Life\" on Malligator.\nHe also produced the singles \"Tonight the Night\" for percussionist Mo Foster and \"Phonic\" by Cristal, the latter of which echoes the synth boom that was started by Space's \"Magic Fly\". A song featuring La Toya Jackson was also issued, entitled \"Oops, Oh No\".\nIn 1992, Cerrone's show Dreamtime ran on Broadway at the Ed Sullivan Theater. In 1995 the Dream CD, with music from the Broadway musical Dreamtime, was released by Malligator, a division of Unidisc Music Inc.\n\n## 21st century\nIn 2000, Bob Sinclar worked with Cerrone for his disco album Cerrone by Bob Sinclar, which was released the following year.\nIn 2002, he released the album Hysteria. The song \"Hysteria\" was the only single from the album. In February 2005, he signed the score of the French adaptation of A Clockwork Orange given in the Cirque d'Hiver in Paris.\nBy 2007, he issued the song \"Laisser Toucher\". It is the lead single from his album Celebrate!, released in early 2008. The second single from the album was \"Misunderstanding\".\nCerrone issued his twentieth album release, Love Ritual, on 7 July 2008. The lead single is the title track, which preceded the full-length album. \"Love Ritual\" also has a supporting music video. It was quickly followed by the next two singles, \"It Had to Be You\" and \"Tattoo Woman\". The single, \"Tattoo Woman\", with remixes by Jamie Lewis, was made available domestically in the U.S. on traxsource.com.\nBy 2009, Joey Negro released a remix of Cerrone's \"Paradise\". In the same year, Cerrone was one of the members of the jury of the television program X Factor in France on W9 and in Belgium on RTL-TVI.\nOn 12 March 2009, Cerrone released the album Cerrone by Jamie Lewis for free on his website. He stated that \"music is condemned to be free and that it is necessary to find other solutions to make revenues\".\nCerrone Symphony, Variations of Supernature was released in February 2010 with the first single: \"Supernature Project\" featuring Dax Riders. \"Supernature Symphony\" took place in Paris-La-Défense on 2 October 2010, in the evening of \"Nuit Blanche\". It was the first date of his tour, which included Los Angeles, London, Rome, Dubai and Moscow.\nIn September 2016 he released the single \"Move Me\" featuring Brendan Reilly as a precursor to the forthcoming album Red Lips. Three tracks on the album were produced by the French funk musician Dabeull, one of them with Aloe Blacc.\nIt was followed by a remix EP of the same song in January 2017, released through Big Beat Atlantic Records.\n\n## Select performances\nHe performed in large concerts and events such as the 2005 Dance Party Live in Versailles and the 2000 Los Angeles Millennium Célébration, where, at the request of the Mayor of Los Angeles, Cerrone staged the beginnings of the Hollywood cinema era. In 1989, he performed in the concert at Paris's Place de la Concorde for the celebration of the bicentenary of the French Revolution.\nIn 1991, he performed a concert event in Tokyo for the launch of the first HD satellite TV channel in Japan.\n\nIn November 1988, he organized a production of the rock opera The Collector on the square of Trocadéro (the site of the Palais de Chaillot) at the request of Jack Lang, then the French Minister of Culture, and th",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-301837",
+   "title": "Mantronix",
+   "url": "https://en.wikipedia.org/wiki/Mantronix",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Hardcore Hip-Hop Mantronix song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Mantronix are an influential 1980s hip-hop and electro funk music group from New York City. The band was formed by DJ Kurtis Mantronik (Kurtis el Khaleel) and rapper MC Tee (Touré Embden). The group is primarily remembered for its pioneering blend of old-school hip-hop, electronic and club music. They underwent several genre and line-up changes during its seven-year existence between 1984 and 1991 and released five albums beginning with their 1985 debut The Album.\n\n## Early years: 1984–1988\nKurtis Mantronik (Kurtis el Khaleel), a Jamaican-American émigré, began experimenting with electro music in the early 1980s, inspired by early electro tracks like \"Riot in Lagos\" (1980) by Yellow Magic Orchestra's Ryuichi Sakamoto. In 1984, while working as the in-store DJ for Downtown Records in Manhattan, Mantronik met MC Tee, a Haitian-born, Flatbush, Brooklyn-based rapper (and regular record store customer). The duo soon made a demo, \"Fresh Is The Word,\" and eventually signed with William Socolov's Sleeping Bag Records.\n\n## The Album\nMantronix's debut single, \"Fresh Is the Word,\" was a club hit in 1985, reaching No. 16 on Billboard's Hot Dance Singles Sales chart, and was featured on The Album which was released the same year. Mantronix's efforts on The Album and its effect on early hip-hop and electronic music is perhaps best summed up by music critic Omar Willey's observation in 2000:\n\nFeaturing \"Fresh Is the Word\" and the new tracks \"Bassline\" and \"Electro Mega-Mix,\" Mantronix defined the new sound of electro-funk. Mantronik used a polyrhythmic style, similar to West African log drumming, but instead of acoustic drums, the rhythm would be carried by the combination of electronic drums, synthesizer, vocoder and/or synthesized voice over a bass line completely played on the synth. No samples of James Brown here. This was truly electronic music: spare, funky and immensely danceable, an homage and simultaneous extension of old-school hip hop's electronic template that had started with \"Planet Rock\" in 1982. The feeling of Afrika Bambaataa, Grandmaster Flash, Kraftwerk and Neu all combined in Mantronik's music. It was a neat tie between old-school and new jack, and Mantronix had the field to themselves.\nThe influence of The Album is seen among other artists through the sampling of \"Needle to the Groove\" by Beck in the single \"Where It's At\" from the 1996 album, Odelay (\"we've got two turntables and a microphone...\"), as well as, \"Fresh Is The Word\" by the Beastie Boys in the single \"Jimmy James\" from the 1992 album, Check Your Head (\"for all the Blacks, Puerto Ricans, and the White people too...\") The Beastie Boys later sampled \"Bassline\" for the song \"3 the Hard Way\" on their 2004 album To the 5 Boroughs.\n\n## Music Madness\nMantronix's second album, Music Madness, was released in 1986. While MC Tee's rhyming style on the album continued in the traditional b-boy fashion of the times, Mantronik's club-oriented production and mixing in Music Madness tended to attract more electronic dance music and electro funk aficionados than hardcore hip-hop fans. During this period, while Mantronix was signed to Sleeping Bag Records, Mantronik was employed by the label in their A&R Department, while also producing other artists and groups, including Just-Ice, T La Rock, Nocera and Joyce Sims.\n\n## In Full Effect\nMantronix signed with Capitol Records in 1987, in what was one of the first 7-figure deals for a hip-hop group, and released In Full Effect in 1988, which, according to the liner notes, was the first album to be mastered from DAT instead of reel-to-reel tape. The album continued in and expanded on the hip-hop/electro funk/dance music vein of its predecessor, eventually reaching No. 18 on the Top R&B/Hip-Hop Albums chart, Mantronix's highest showing for an album. In Full Effect marked the last Mantronix album with rapper MC Tee, who left the group to enlist in the United States Air Force. Mantronix's 1988 track \"King of the Beats\" was one of the first songs to sample the Amen break taken from the Winstons' song \"Amen, Brother\" from their 1969 album Color Him Father.\n\n## This Should Move Ya\nFollowing the departure of MC Tee, rapper Bryce \"Luvah\" Wilson and Mantronik's cousin, D.J. D., joined the group. Mantronik met Wilson, a fellow Sleeping Bag Records label mate, while doing production work for Wilson's aborted solo project.\nThe album spawned two top-10 hits on the British singles chart, \"Got to Have Your Love\" at No. 4, and \"Take Your Time\" (featuring Wondress) at No. 10. In the United States, the album reached No. 61 on the Top R&B/Hip-Hop Albums chart. In a 1991 interview, Kurtis Mantronik commented on the commercial success of \"Got to Have Your Love\":\n\nWhen I did \"Got To Have Your Love\", I did it for a reason. I did it because I wanted to get a song on the radio.\n\n## The Incredible Sound Machine\nMantronix's final release, with vocalist Jade Trini replacing D.J. D, was The Incredible Sound Machine in 1991. Grammy Award-nominated neo soul singer/songwriter Angie Stone co-wrote seven of the eleven tracks that appeared on The Incredible Sound Machine. The Incredible Sound Machine, which tended to favor R&B, new jack swing and dance music over hip-hop, was considered both a critical and commercial disappointment. Shortly after a European tour and promotion related to the release of The Incredible Sound Machine, the group disbanded, and Mantronik left the music industry altogether for seven years. Mantronik resurfaced in Europe in the late 1990s, producing house and techno artists, and remains active in pop-oriented electronic music.\n\n## 2021–present\nMantronik reformed Mantronix in 2021. He produced and jointly released three hip-hop songs that featured New York hip-hop emcee Bruse Wane. The songs \"Money Talks\", \"Era of the AI\" and \"When the Doves Fly\" were jointly released by Mantronik on his Mantronix Classics Label and Wane's Wane Enterprises Label. Mantronik produced directed and edited three music videos for all three songs. They appeared on his Mantronix official YouTube channel. He also began doing production work for Bronx rapper Just-Ice.\nMantronix has been active as of 2023 and continues to regularly release singles under a category he calls Arena Rap specifically with Just-Ice. Both artists have released tracks titled \"Rockin Worldwide,” “Don't Bring Me Nothing Soft” and “A Long Time.” Mantronix has also remixed and released a rework of Debbie Deb’s \"When I Hear Music\", \"Needle to the Groove 2025 & Beyond” and \"Not Just Knee Deep\" by Funkadelic. Mantronix and Just-Ice released their first track in many years called \"Get Your Drink On, Get Your Freak On\" which is a reworking of “Cold Gettin’ Dumb.” Mantronik has said in interviews that “Cold Gettin’ Dumb” is among his favorite beats he has produced. It was originally played live in the studio with Just-Ice recording vocals, as the beat was never sequenced, and took about 20 minutes to produce. Since 2023, Mantronix's new material has been released primarily through YouTube Music, YouTube and Bandcamp.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,261 @@
+{
+ "song_id": 1726617,
+ "full_title": "That Old Pair Of Jeans by Fatboy Slim (Ft. Lateef the Truthspeaker)",
+ "queries": [
+  "That Old Pair Of Jeans Fatboy Slim song",
+  "Come Into My Life Jimmy Cliff song",
+  "The Greatest Hits – Why Try Harder Fatboy Slim album",
+  "Fatboy Slim",
+  "Sampling in music",
+  "Copyright infringement in music"
+ ],
+ "candidates": [
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "That Old Pair of Jeans",
+   "url": "https://en.wikipedia.org/?curid=9492513",
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Greatest Hits – Why Try Harder",
+   "url": "https://en.wikipedia.org/?curid=5552785",
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Jimmy Cliff",
+   "url": "https://en.wikipedia.org/?curid=177220",
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Harder They Come (song)",
+   "url": "https://en.wikipedia.org/?curid=20627346",
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cliff Richard",
+   "url": "https://en.wikipedia.org/?curid=52263",
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimmy Jimmy (song)",
+   "url": "https://en.wikipedia.org/?curid=19048193",
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hakuna Matata (song)",
+   "url": "https://en.wikipedia.org/?curid=7699672",
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Demons (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=10610890",
+   "query": "The Greatest Hits – Why Try Harder Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "The Greatest Hits – Why Try Harder Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Sampling in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampler (musical instrument)",
+   "url": "https://en.wikipedia.org/?curid=317597",
+   "query": "Sampling in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling",
+   "url": "https://en.wikipedia.org/?curid=44986",
+   "query": "Sampling in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (signal processing)",
+   "url": "https://en.wikipedia.org/?curid=201605",
+   "query": "Sampling in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fairlight CMI",
+   "url": "https://en.wikipedia.org/?curid=284732",
+   "query": "Sampling in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cox Communications, Inc. v. Sony Music Entertainment",
+   "url": "https://en.wikipedia.org/?curid=80361366",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement and social media",
+   "url": "https://en.wikipedia.org/?curid=74839346",
+   "query": "Copyright infringement in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "musicbrainz-82b99a75-63b7-4711-ac8a-0a431205ba75",
+   "title": "That Old Pair Of Jeans by Fatboy Slim (Ft. Lateef the Truthspeaker) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/82b99a75-63b7-4711-ac8a-0a431205ba75",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 That Old Pair Of Jeans (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Come Into My Life - Jimmy Cliff: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: reggae, ska, soul)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-9492513",
+   "title": "That Old Pair of Jeans",
+   "url": "https://en.wikipedia.org/wiki/That_Old_Pair_of_Jeans",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"That Old Pair of Jeans\" is a song by English electronic music producer Fatboy Slim, released on 26 June 2006 as a single from his greatest hits album The Greatest Hits – Why Try Harder. It features vocals from American rapper Lateef the Truth Speaker.\n\n## Music video\nFatboy Slim commissioned comedian and juggler Chris Bliss to perform to the song in front of a live theatre audience for a music video. The video expanded into a MySpace contest to \"Juggle to music like Chris Bliss\". The entries were narrowed down to eleven entries including one non-juggling entry directed by Steve Glashier featuring Australian hula-hooper Angie Mack (née Humphries). John Augustus \"Gus\" Tate won the competition and Angie Mack received honourable mention as the \"Non-Juggling Winner\" as the video so impressed Fatboy Slim.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5552785",
+   "title": "The Greatest Hits – Why Try Harder",
+   "url": "https://en.wikipedia.org/wiki/The_Greatest_Hits_%E2%80%93_Why_Try_Harder",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "That Old Pair Of Jeans Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Greatest Hits – Why Try Harder is a compilation album by English electronic musician Fatboy Slim, released on 19 June 2006. In addition to previously released material, the album includes two new tracks: \"Champion Sound\" and \"That Old Pair of Jeans\". A collection of music videos titled The Greatest Hits – Why Make Videos was also released in 2006. Hit singles \"Ya Mama\" and \"Star 69\" were omitted.\n\"That Old Pair of Jeans\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-177220",
+   "title": "Jimmy Cliff",
+   "url": "https://en.wikipedia.org/wiki/Jimmy_Cliff",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Come Into My Life Jimmy Cliff song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Ezekiel Chambers (30 July 1944 – 24 November 2025), known professionally as Jimmy Cliff, was a Jamaican ska, rocksteady, reggae and soul musician. He was considered to be one of Jamaica's most celebrated musicians and was credited with helping to popularise reggae music internationally. At the time of his death, he was the 4th reggae musician to hold the Order of Merit, the highest honour granted by the Jamaican government for achievements in the arts and sciences. He was also nominated seven times for the Grammy Awards, winning twice.\nCliff starred in The Harder They Come (1972), the first major commercial film from Jamaica. The soundtrack helped to make reggae widely known. He was known for such songs as \"Many Rivers to Cross\", \"If I Follow My Mind\", \"You Can Get It If You Really Want\", \"The Harder They Come\", \"Reggae Night\", and his covers of Cat Stevens's \"Wild World\", Johnny Nash's \"I Can See Clearly Now\" (from the Cool Runnings soundtrack) and \"Hakuna Matata\". Cliff was one of five performers inducted into the Rock and Roll Hall of Fame in 2010. He was one of only two Jamaicans in the Hall of Fame, the other being Bob Marley.\nJimmy Cliff made deliberate, multifaceted efforts to reach across cultural and racial lines and appeal to a mainstream audience. He pursued strategic record deals that gave him access to the primarily white UK market, covered well-known pop and rock songs such as Cat Stevens' \"Wild World\", which reached number eight on the UK Singles Chart in 1970, and placed his music in popular films including the 1988 hit Cocktail, which featured his song \"Shelter of Your Love\". Through these efforts Cliff reached a broader global audience while remaining true to his reggae roots, and was widely credited with helping to popularize reggae worldwide.\n\n## Early life and education\nJimmy Cliff was born James Chambers on 30 July 1944 in Saint James, Colony of Jamaica, the second youngest of nine children. He began writing songs while still at primary school in St. James, listening to a neighbour's sound system. When he was 14 years old his father took him to Kingston, where he adopted the stage name Jimmy Cliff, \"an allusion to the career heights he hoped to scale.\"\n\n## 1960s and 1970s\nCliff sought out producers while he was still at school, trying without success to get his songs recorded, and he entered talent contests. \"One night I was walking past a record store and restaurant as they were closing, pushed myself in and convinced one of them, Leslie Kong, to go into the recording business, starting with me\", Cliff wrote in his own website biography. After two singles that failed to make much impression, his career took off when \"Hurricane Hattie\" became a hit when he was 17. The record was produced by Kong, with whom Cliff remained until Kong's death from a heart attack in 1971.\nCliff's later local hit singles included \"King of Kings\", \"Dearest Beverley\", \"Miss Jamaica\", and \"Pride and Passion\". In 1964 he was chosen as one of Jamaica's representatives at the 1964 New York World's Fair. That same year Cliff was featured in a program called This is Ska! alongside Prince Buster, Toots and the Maytals, and Byron Lee and the Dragonaires.\nHe signed to Island Records and moved to the United Kingdom. Island Records initially (and unsuccessfully) tried to sell Cliff to the rock audience. His career took off in the late 1960s and his international debut album, Hard Road to Travel, was released in 1967. It received excellent reviews and included \"Waterfall\" (composed by Nirvana's Alex Spyropoulos and Patrick Campbell-Lyons), which became a hit in Brazil and won the International Song Festival.\n\"Waterfall\" was followed in 1969 by \"Wonderful World, Beautiful People\" and \"Vietnam\" in 1970, both popular throughout most of the world. He released \"Many Rivers to Cross\" about his struggles with the music industry in 1969. The song was covered by many other artists including Cher, UB40, and John Lennon. Cliff also released a cover of Cat Stevens's \"Wild World\" as a single.\nIn 1972, Cliff starred as Vincent \"Ivanhoe\" Martin (known as Rhyging) in Perry Henzell's classic reggae film The Harder They Come. As the film tells Martin's story, he is a young man without funds. Arriving in Kingston from the country, he tries to make it in the recording business but without success. Eventually he turns to a life of crime. The soundtrack album sold well around the world, bringing reggae to an international audience for the first time. When it was released the film broke box office records in Jamaica and remains one of the most internationally significant films to have come out of Jamaica since the nation's independence from the United Kingdom. The film made its debut at London's Gaumont cinema in Notting Hill on 1 September 1972. Paul Simon recorded \"Mother and Child Reunion\" with Cliff's backing band.\nIn 1976, Cliff sang \"The Harder They Come\", \"Many Rivers to Cross\" and \"Wahjahka Man\" on the first season of Saturday Night Live, episode 12, hosted by Dick Cavett. After a series of albums, Cliff took a break and travelled to Africa. The Nigeria-based Jamaican writer Lindsay Barrett was instrumental in his first trip there and subsequently converted to Islam, taking the name of El Hadj Naïm Bachir.\n\n## 1980s and 1990s\nCliff returned to music and toured for several years before recording with Kool & the Gang. He had a big hit with \"Reggae Night\" in 1983. In 1984, he appeared at the Pinkpop Festival in Landgraaf, Netherlands. During The River Tour, Bruce Springsteen and the E Street Band added Cliff's previously little-known song \"Trapped\" to their live set. It achieved greater prominence when it was included on 1985's We Are the World benefit album. The follow-up, Cliff Hanger (1985), won a Grammy Award for Best Reggae Album. It was his last major success in the United States until 1993. Also in 1985, Cliff contributed to the song \"Sun City\", a protest song written and composed by Steven Van Zandt and recorded by Artists United Against Apartheid to express opposition to the South African policy of apartheid.\nCliff provided backing vocals on The Rolling Stones' 1986 album Dirty Work. He co-starred in the comedy Club Paradise with Robin Williams and Peter O'Toole and contributed several songs to the soundtrack, duetting with Elvis Costello on \"Seven Day Weekend\". Cliff toured North America with Steve Winwood for two months as the opening act during August–October 1986. His song \"Shelter of Your Love\" was featured in the 1988 film Cocktail.\nCliff appeared in the film Marked for Death in 1990, performing \"John Crow\" with the Jimmy Cliff Band. His recording of \"You Can Get It If You Really Want\" was used as a campaign anthem by the Sandinista National Liberation Front in the 1990 election in Nicaragua. In 1991, he performed at the second Rock in Rio festival in Estádio do Maracanã in Rio de Janeiro, Brazil. He continued to sell well in Jamaica and to a lesser extent in the UK, returning to the mainstream pop charts in the US and elsewhere (#1 in France) with a version of Johnny Nash's \"I Can See Clearly Now\" on the Cool Runnings soundtrack in 1993. In 1995, Cliff released a collaboration with Lebo M, the single \"Hakuna Matata\", a song from the soundtrack of The Lion King.\n\n## 2000 to 2025\nIn 2001, Cliff became an inaugural member of the Independent Music Awards' judging panel to support independent artists. In 2002 he released the album Fantastic Plastic People in Europe, after first providing free downloads using p2p software. This album featured collaborations with Joe Strummer, Annie Lennox, and Sting, as well as new songs that were reminiscent of Cliff's original hits. In 2004, Cliff completely reworked the songs, dropping the reggae in favour of an electronic sound, for inclusion in Black Magic. The album also included a recording of \"Over the Border\" with Strummer. Cliff performed at the closing ceremony to the 2002 Commonwealth Games. In 2003, \"You Can Get It If You Really Want\" was included in the soundtrack to the film Something's Gotta Give. He appeared in July 2003 at the Paléo Festival in Nyon, Switzerland. The Jamaican government under P. J. Patterson honoured Cliff on 20 October 2003 by awarding him The Order of Merit, the nation's fourth-highest honour, in recognition of his contributions to the film and music of Jamaica.\nCliff performed at the opening ceremony of the 2007 Cricket World Cup. That year, \"You Can Get It If You Really Want\" was adopted by the British Conservative Party during their annual conference. He was quoted in The Independent as saying: \"One of my band mates called me this morning to tell me the news. I can't stop them using the song, but I'm not a supporter of politics. I have heard of Cameron, but I'm not a supporter. I don't support any politician. I just believe in right or wrong.\"\nIn September 2009, Cliff was nominated for induction into the Rock and Roll Hall of Fame, following a campaign on his behalf by the American Charles Earle. Cliff reacted to the news by saying, \"This is good for Cliff, good for Jamaican music and good for my country.\" On 15 December 2009, he was announced as an inductee and was inducted on 15 March 2010 by Wyclef Jean. Cliff is one of only two Jamaicans in the Hall of Fame, the other being Bob Marley. In the spring and summer of 2010 he embarked on an extensive tour of the U.S. and Canada.\n\nCliff appeared in the 2011 documentary Reggae Got Soul: The Story of Toots and the Maytals, which was featured on BBC. In 2011, Cliff worked with producer Tim Armstrong, lead singer of American punk band Rancid, on the EP The Sacred Fire and the full-length album Rebirth. Rebirth won a Grammy Award for Best Reggae Album. The album was listed at number 12 on Rolling Stone magazine's list of the top 50 albums of 2012 with the description: \"There's ska, rock steady, roots reggae, a revelatory cover of The Clash's 'Guns of Brixton' delivered in Cliff's trademark soulful tenor, grittier but still lovely more than 40 years after his debut.\"\nIn December 2012, Cliff was named Artist of the Year by digital newspaper Caribbean Journal, citing his work on Rebirth. In August 2022, Cliff released the album Refugees.\n\n## Personal life and death\nCliff was briefly a member of the Rastafari movement before converting to Islam from Christianity. In a 2013 interview, he said he had a \"universal outlook on life\" and did not align himself with any particular movement or religion, adding, \"now I believe in science\". Cliff was married and had several children. From a relationship with the British film director Bluette Abrahams he fathered a daughter, Odessa Chambers. From his marriage to Latifa Chambers, a daughter Lilty and son Aken. In 1992 he became the father to the Brazilian actress/singer Nabiyah Be through a relationship with the psychologist Sônia Gomes.\nOn 24 November 2025, Cliff's wife announced that he had died that morning from pneumonia. He had been hospitalised following a seizure. He was 81. Prime Minister Andrew Holness, in a public statement after his death, said that Cliff's music \"lifted people through hard times, inspired generations, and helped to shape the global respect that Jamaica enjoys today.\"\n\n## Legacy\nCliff was considered one of Jamaica's most celebrated musicians and is credited with having helped to popularise reggae internationally. He was briefly described as rivalling Bob Marley as the most prominent musician in the genre. Writing for The Guardian, David Katz called him an \"itinerant ambassador who introduced the music and culture of his island to audiences across the globe\", and the Rock and Roll Hall of Fame's website described him as \"reggae's first champion\". Bob Dylan called \"Vietnam\" the best protest song he had ever heard. Cliff was nominated for the Grammy Awards seven times and won twice, both wins being for Best Reggae Album. He also received the Order of Merit, the country's highest honor for the arts and sciences.\nCliff's role in The Harder They Come received praise and the film's soundtrack was credited with spreading reggae music's influence outside of Jamaica. The film was also the first major commercial film release from the country. The Grammy Awards, in an appraisal of the soundtrack fifty years after the film's release, wrote that his performance was \"riveting and authentic\", while recognizing that parts of the film were based on things Cliff had personally seen. In 2020, the soundtrack was added to the United States Library of Congress's National Recording Registry. Cliff recalled, \"When someone comes up to me and says, 'I was a dropout in school and I heard your song \"You Can Get It If You Really Want\", and that song made me go back to school, and now I am a teacher and I use your song with my students' — that, for me, is a big success.\"\n\n## Discography\nThis is a list of Cliff's main albums, compilations and singles.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,589 @@
+{
+ "song_id": 87225,
+ "full_title": "Clique by Kanye West, JAŸ-Z & Big Sean",
+ "queries": [
+  "Clique Kanye West song",
+  "Funky President (People It’s Bad) James Brown song",
+  "Funky President James Brown song",
+  "The Return Of The Gate Keeper album",
+  "Hit-Boy",
+  "Kanye West production discography"
+ ],
+ "candidates": [
+  {
+   "title": "Clique (Kanye West, Jay-Z and Big Sean song)",
+   "url": "https://en.wikipedia.org/?curid=36962156",
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Views of Kanye West",
+   "url": "https://en.wikipedia.org/?curid=72396881",
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All Day (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=43392042",
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=49628307",
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Funky President (People It's Bad)",
+   "url": "https://en.wikipedia.org/?curid=11080884",
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Funky Drummer",
+   "url": "https://en.wikipedia.org/?curid=326810",
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Brown",
+   "url": "https://en.wikipedia.org/?curid=15766",
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Brown discography",
+   "url": "https://en.wikipedia.org/?curid=2491191",
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Coldblooded (James Brown song)",
+   "url": "https://en.wikipedia.org/?curid=38591357",
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hot Pants (James Brown song)",
+   "url": "https://en.wikipedia.org/?curid=10942485",
+   "query": "Funky President James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "People Get Up and Drive Your Funky Soul",
+   "url": "https://en.wikipedia.org/?curid=82146298",
+   "query": "Funky President James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Kay Slay",
+   "url": "https://en.wikipedia.org/?curid=33662881",
+   "query": "The Return Of The Gate Keeper album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Louis Tillett",
+   "url": "https://en.wikipedia.org/?curid=11681842",
+   "query": "The Return Of The Gate Keeper album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Clash (album)",
+   "url": "https://en.wikipedia.org/?curid=407614",
+   "query": "The Return Of The Gate Keeper album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tales from the Crypt (TV series)",
+   "url": "https://en.wikipedia.org/?curid=591455",
+   "query": "The Return Of The Gate Keeper album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "August Alsina discography",
+   "url": "https://en.wikipedia.org/?curid=48352658",
+   "query": "The Return Of The Gate Keeper album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hit-Boy",
+   "url": "https://en.wikipedia.org/?curid=32693228",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hit-Boy production discography",
+   "url": "https://en.wikipedia.org/?curid=33704584",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scream & Shout",
+   "url": "https://en.wikipedia.org/?curid=23411317",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Goldfish (Hit-Boy and the Alchemist album)",
+   "url": "https://en.wikipedia.org/?curid=81291114",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nas",
+   "url": "https://en.wikipedia.org/?curid=146167",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Kanye West discography",
+   "url": "https://en.wikipedia.org/?curid=56570342",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The College Dropout",
+   "url": "https://en.wikipedia.org/?curid=1261188",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-87225",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-jay-z-and-big-sean-clique-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Clique” is the third single off of G.O.O.D. Music’s compilation album, Cruel Summer, following “Mercy” and “New God Flow”. The beat was produced by Hit-Boy (his second credit for a song featuring The Throne), Kanye West, Anthony Kilhoffer and Noah Goldstein.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-71969",
+   "title": "Funky President (People It's Bad) by James Brown — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/James-brown-funky-president-people-its-bad-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Funky President (People It’s Bad)” was the lead single from James Brown’s 1974 album Reality. It peaked at #44 on the Billboard Hot 100 and #4 on the R&B chart. The song went on to become one of the most sampled in hip-hop history, primarily the drums, wah-wah guitar licks, and “Hey!” elements in the intro. In his 1986 autobiography The Godfather of Soul, Brown talked about the inspiration for the track:\n\nIt was about President Ford, who had taken over from Mr. Nixon in August. Every time he made a speech, it gave people the blues. He was a nice man, but he talked a lot and didn’t say anything. He was there as a caretaker after Watergate, and I think he did that. He was a good man, but I never looked at him as a president.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-10607694",
+   "title": "Games & Kush by Autumn Trauma (Ft. Wiz Khalifa) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Autumn-trauma-games-and-kush-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "this song is about twerking and Kush and games that was leaked on friday",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-4526073",
+   "title": "I Don't Care by Ed Sheeran & Justin Bieber — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Ed-sheeran-and-justin-bieber-i-dont-care-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“I Don’t Care” is an upbeat collaboration between well-known pop artists Ed Sheeran and Justin Bieber.\n\nBoth singers use this track to describe being at a party, but wanting to leave due to feeling lonely or having social anxiety. That special someone by their side saves the day and makes them feel less alone in the end.\n\nThe duo had previously worked together on “Love Yourself”, the third single from Bieber’s 2015 album Purpose and Major Lazer’s 2016 smash cut, “Cold Water.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-ebaf2042-3a96-483f-9876-221f8ff512b8",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/ebaf2042-3a96-483f-9876-221f8ff512b8",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Clique (Kanye West)의 샘플링 관계를 확인한 결과.\n- 샘플링: Funky President (People It’s Bad) - James Brown: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, film soundtrack)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048762",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048762",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "James starts off with some preacher-like questions about the morality of money, but gives in to the allure of the dollar by the end of the intro. This shows that even those who are aware of the damage that the pursuit of money can cause – death, violence, divided neighborhoods – have a hard time saying no to a few extra bucks.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048319",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048319",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hint: It rhymes with “clique” and starts with the same letter as where Sean was born and raised.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048077",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048077",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye didn’t expect Spike Lee to approve of Ye’s fiscal irresponsibility here. Spike has been vocal about the stereotyping of African-Americans in the media, and Kanye knows that a nouveau riche rapper who blows all his money on chains rather than investing it reinforces a lot of stereotypes, hence “go ign'ant.”\n\nHowever, Spike never killed him for it. He nonchalantly addressed the line on Twitter, and was planning on casting Kanye in his musical comedy Chiraq before Yeezy had to drop out due to scheduling issues.\n\n\n\n“But let me finish” is a cheeky reference to his infamous “I'ma let you finish” outburst at the 2009 VMAs.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1044220",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1044220",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kim’s notoriety first derived from her sex tape Kim K Superstar, with her former R&B singer paramour Ray J; that insanely curvy behind of hers gained the most attention, and became the stuff of legend in the rap community–hence, perhaps, Yeezy’s obsession with his now-wife. The “Kardashians” reality franchise is also shot like a home video.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048006",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048006",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay is taking partial credit for the success of his family (or clique) – Kanye, Rihanna, Beyoncé and of course himself.\n\n\n\nKanye – Jay gave him his big break by using his production on Blueprint and eventually signed him to Roc-A-Fella records. Jay has since appeared on everyone of Kanye’s albums except for Graduation, 808s & Heartbreak, Yeezus and The Life of Pablo.\n\nRihanna – Jay has appeared on several of her songs, including her most popular: Umbrella, and she is signed to his label Def Jam.\n\nBeyoncé – While Beyoncé is arguably more successful than her husband, Jay-Z has been there from the start, featuring on her debut single Crazy In Love.\n\nAnd of course, he claims his own success was down to his own hard work and skills, which it’s hard to argue with.\n\nJay could also possibly be making reference to his drug-dealing past, with ye being yayo (cocaine), ree being reefer (weed), and B being base (freebase). In this case, Jay would be the dealer.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048068",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048068",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The word clique originates from French, and means “team” or “crew”.\n\nThe clique in question is the G.O.O.D. Music squad, currently composed of Kanye West, Pusha T, Yasiin Bey, Travi$ Scott, Q-Tip, John Legend, D'Banj, CyHi The Prince, D'Banj, Malik Yusef, Teyana Taylor, and Big Sean himself.\n\n\n\nThe constant repetitions of “clique” become onomatopoeia for the click of the paparazzi’s cameras when the G.O.O.D. crew walks by.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1047991",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1047991",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring to cocaine weights and the money made from selling it: 62 grams = 1/16 kilo, 125 grams = 1/8 kilo, 250 grams = ¼ kilo, 500 grams = ½ kilo. Jay-Z is one of the richest people in rap. He’s known for doubling his dollars, legally and illegally!\n\nThen, he turns the 250 from grams into dollars (rhetorically), and doubles it (i.e. $250,000 to $500,000). He slurs “half a million” so it sounds like “half a man.”\n\nThis might also be referring to Jay-Z’s net worth over the years. He’s now worth over half a billion ($650 million)\n\nThis is also a nice follow-up to “The Bounce” from The Blueprint 2, in which he raps “I turn a 8 to an ounce to a whole key to the R.O.C.”\n\nBUT COULDN’T IT BE “HALF A MAN”?\n“half a man” could be a metaphor for a half a brick. You can’t pull a half-a-million-dollar flip off of 250 grams of cocaine, but Jay could be talking about heroin in these lines. The term “boy” is used as code for heroin. And Jay has talked horse before: on the seven-minute freestyle with Big L, Jay says, “I cause vials to move when I come creeping through your way with a 1000 little dudes.” 1000 little dudes = a key of heroin, or a boy. And what is half a man but a boy? Again, heroin in general is often called boy; “How lil dude boxing?” or “Lil dude flow decent?” are codes for “Was that batch of boy straight?”\n\nMeek Mill uses a similar line in “Get Dis Money”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048197",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048197",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye was deeply affected by the passing of his mother Donda in 2007 and the hate he got after the Taylor Swift incident at the VMAs. In interviews before the release of his album My Beautiful Dark Twisted Fantasy and in songs on the album, Kanye noted he had suicidal thoughts. He indicates by “what kinda talk is that?” he’s since abandoned those thoughts.\n\n\n\nHe pronounces suicide like “shoe-icide.” Ye probably dealt with his depression with reckless shopping habits – think back to College Dropout.\n\nFabolous also uses the word in in “You Be Killin Em”.\n\nA mother is a central figure in hip-hop. They are celebrated and adored by many a rapper. We’ve been given songs like “Dear Mama” and “Dance”. However, on the flip-side we’ve seen the negative affects of poor motherhood.\n\nMy fucking bitch mom’s suing for ten million\nShe must want a dollar for every pill I’ve been stealing\nShit where the fuck you think I picked up the habit?\nAll I had to do was go in her room and lift up her mattress\n\nWe’ve seen this before, a rapper being torn apart from the death of his mother in “Spaceship” on College Dropout, where GLC laments\n\n*“Lost my momma, lost my mind”*",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048182",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048182",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye has always been a rather religious man (he swears he’s been baptized at least three or four times) and you could tell this by listening to almost any song by him. He frequently comments on the subject of religion, and it seems even when sinning, he does so consciously and with self-awareness (telling God “he’ll be back in a second”).\n\nHe feels as though his success is a direct response from God for his devotion and piety. Jesus Walks, afterall. Kanye implies that God Himself is down with the clique. He even says “been talking to God for so long” in much the same tone as he said “I want to talk to God but I’m afraid because we ain’t spoke in so long” on “Jesus Walks”.\n\n\n\nThis flows logically from the last line about suicide, with Kanye’s seeking solace from contemplating cardinal sins like suicide.\n\nFinally, the back of the Cruel Summer CD says “In G.O.O.D. We Trust,” a play on “In God We Trust.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048012",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048012",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay’s close friend Emory Jones was sentenced to 16 years for cocaine trafficking in 2000. Jay respected the loyalty he showed by not snitching on his associates and doing the time, so he wrote a letter to a federal judge, promising to offer Jones a stable $50,000/year job in exchange for an early release. The judge shaved 37 months off of his sentence, and Jones has been working as an executive assistant at Roc Apparel Group ever since his release.\n\n\n\nWhen Jay references his partner from his hustling days (Emory Jones) not telling…he’s saying EVEN if Emory wanted to tell, he couldn’t offer the courts any information on anyone above them because they were at the top of the food chain.  The US court system is notoriously known for offering deals to lower level crime organization members to get to the top members",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048022",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048022",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While all the above are bosses in their own right; Kelis, who had a major hit with her 2006 track “Bossy”, is not a member of Hov’s clique. In fact, Kelis was married to Jay-Z’s former rival, rapper Nas.\n\n\n\nJay and Nas are homies now. Nas and Kelis split.\n\n\n\nIronically, Nas in fact is talking about Kelis most of the time on Life Is Good, and also about himself going broke as suffering the consequences of their divorce.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048701",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048701",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye criticizes the CIA for their business-like practices (similar to his attack on the CCA and DEA on “New Slaves”), then backs it with a personal anecdote with CIA-director-turned-investment-bank-manager George Tenet.\n\n\n\nTenet’s spokesman confirms the meeting did occur as Tenet was leaving a meeting, but added an important caveat: “There was no discussion of Maybachs.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048359",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048359",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Vámonos” translates from Spanish to English as “Let’s go!”\n\nThis is Jay-Z’s way of saying to his G.O.O.D. Music/Roc Nation disciples: “Autobots, roll out!”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048584",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048584",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Growing up, the closest Kanye came to wealth was fantasizing about living in the house with golden ceilings that Master P showed off on a MTV Cribs episode. These days, he doesn’t hold himself back from buying expensive mansions of his own – fitting, considering he just name-dropped the founder of No Limit Records.\n\n\n\nSince Tom Cruise has been living in the same Beverly Hills mansion since 2007, but Kanye was stationed in Bel Air before moving to the Hidden Hills, he’s likely just name-dropping TC because the two of them are friendly with each other.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048060",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048060",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The parent label of G.O.O.D. and Roc-A-Fella are both Island Def Jam, hence the two labels being cousins. And at the same time this is refers to his cousin Emory Jones, as he is about to talk about him in the verse. Jay-Z isn’t a member of G.O.O.D. Music. He is however inextricably linked with the leader of G.O.O.D. Music Kanye West, being his mentor and collaborating with him most famously on Watch the Throne. Kanye is middle class, and Jigga is G.O.O.D.’s drug-dealing cousin, having hustled on the streets to get by (except that lots of middle class people sell drugs too, sometimes as their primary source of income. People seem to forget this).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1046610",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1046610",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye is a big fan of Louis Vuitton:\n1. He’s purchased so much Louis Vuitton gear he has broken a record for it. In fact, one of Kanye’s first and most popular nicknames is the “Louis Vuitton Don”\n\n\n\n\nHe premieres new songs at Louis Vuitton instead of normal clubs or radio stations.\nKanye West’s sneaker collection at Louis Vuitton broke records and sold out in 1 week.\n\n\n\n\n\n\n\nKanye also designs many other products for Louis Vuitton including the previously mentioned shoe line, handbags, and is currently working on a fashion line with them among other things.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048618",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048618",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "English playwright John Heywood used the phrase “Rome wasn’t built in a day” in 1538 to make the point that great things take time to build. The always-confident Kanye accepts this challenge, and gets to plotting out the next 503 year empire in the ruins of the past empire.\n\n\n\nKanye should be careful, though. While dark-skinned men and women have a natural SPF of roughly 13, as compared to 3-4 for Caucasians, this does not protect them from the sun entirely. Dark-skinned reggae icon Bob Marley died of skin cancer that was initially dismissed as a soccer injury because it wasn’t known that those of African descent could get melanoma.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048141",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048141",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Big Sean’s about to say the name of his crew, but stops because he doesn’t need to tell his girl the name of his crew, because everyone’s heard of G.O.O.D. and their members. The 2 Chainz line is a reference to “Birthday Song”.\n\n\n\n“Scrrr” is an onomatopoeia for the “Bruce Wayne” he is pulling up in. Big Sean shows he has yet another car noise in his repertoire. 2 Chainz is known for often making the same “Skrrr skrrr” sound.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048801",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048801",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Fauntleroy is an American R&B singer-songwriter signed to Roc Nation. Formerly a member of The Underdogs, Fauntleroy currently works with the production group The Y’s, and is the acting president of entertainment conglomerate 1500 or Nothin. He is also the frontman for the Cocaine 80’s collective.  He’s worked with artists like Frank Ocean, Chris Brown, Rihanna, Common, and now G.O.O.D. Music.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1048030",
+   "title": "Clique by Kanye West, JAŸ-Z & Big Sean — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1048030",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay has a relationship with LeBron James that goes to back to LeBron’s senior year of high school. The two host an annual “Two Kings” dinner where they bring many of their celebrity friends together to raise money for charity.\n\n\n\nThis could also reference the line above, suggesting your money has to be as tall as Lebron James before you can talk to Jay. LeBron is 6'8\"(203 cm).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-36962156",
+   "title": "Clique (Kanye West, Jay-Z and Big Sean song)",
+   "url": "https://en.wikipedia.org/wiki/Clique_(Kanye_West,_Jay-Z_and_Big_Sean_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Clique Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Clique\" is a song by American rappers Kanye West, Jay-Z, and Big Sean from West's record label GOOD Music's debut compilation album, Cruel Summer (2012). The song features additional vocals from Cocaine 80s, Aude Cardona, and Travis Jones. It was produced by Hit-Boy, while co-produced by West, and additional production was handled by Anthony Kilhoffer alongside Noah Goldstein. Numerous rappers recorded verses for the song, yet only West, Jay-Z, and Big Sean made the final cut. Two days after it leaked, the song was debuted via West's website on September 7, 2012, and simultaneously released for digital download as the album's fourth and final single, through GOOD Music and Def Jam.\n\"Clique\" has a dark beat, with the song including a sample of James Brown's \"Funky President (People It's Bad)\". The rappers use the lyrics to brag about their clique's strength. The song received generally positive reviews from music critics, with them mostly highlighting the production. Some praised West's verse and a few writers complimented Jay-Z's presence, while critical reception towards Big Sean's verse was somewhat less positive. The song was ranked amongst year-end lists for 2012 by multiple publications, including NME and The Washington Post. It was one of the Award Winning R&B/Hip-Hop Songs at the ASCAP Rhythm & Soul Music Awards in 2014.\nIn the United States, \"Clique\" reached number 12 on the Billboard Hot 100 and number 2 on the Hot R&B/Hip-Hop Songs chart. It further charted within the top 50 on the main charts in six other countries, including Canada and the United Kingdom. The song has been certified quadruple platinum and gold in the US and the UK by the Recording Industry Association of America (RIAA) and British Phonographic Industry (BPI), respectively. West ranted over a version of its backing track at the Revil Oviation Hall in December 2012, and performed the song live during The Yeezus Tour (2013–14). A remix of the song, featuring T.I., premiered in November 2012.\n\n## Background and recording\n\"Clique\" marked the first musical collaboration between Kanye West and Jay-Z since their joint studio album Watch the Throne (2011), though they had finished the accompanying tour of the same name in the summer of 2012. Speaking to MTV News in September, Big Sean explained that he initially recorded the song's chorus \"in London to the beat and 'Ye liked it or whatever\", before being the first performer to record his verse. The rapper stated that after sending the verse to West, he \"didn't hear anything back for a while [but] then people were talking about it\". Big Sean recounted running into fellow rapper 2 Chainz in the meantime and receiving his approval of the song, until he was told during a phone call that Jay-Z was on it and \"was like, 'damn'\". Due to both West and Jay-Z providing verses, Big Sean confessed that he thought \"they're probably gonna take my verse off even though I laced it\" yet was told via the phone, \"Nah, it's you Kanye and Jay-Z.\" In an interview with Tim Westwood, Big Sean revealed that many \"grade-A rappers\" recorded verses for the song but were not selected by West for the final cut. He did remember that the verses \"were real legit\", despite only him, West, and Jay-Z not being cut. In 2011, record producer Hit-Boy helped produce West and Jay-Z's \"Niggas in Paris\". The producer recalled \"doing me once again\" for \"Clique\", saying he \"made a beat\" that West liked \"and we built on it\", before the beat eventually became the song. Of working with West, Hit-Boy explained, \"Nothing is ever right the first time, or the second time, or the third time.\" He continued, asserting that you have to \"keep going until it appeases him\" and he feels as if West is \"always right\". The song was produced by Hit-Boy, with co-production from West, and additional production from Anthony Kilhoffer and Noah Goldstein.\nOn September 5, 2012, TMZ leaked a 30-second snippet of \"Clique\"; West, Jay-Z, Big Sean, and Hit-Boy had been announced earlier that week to be collaborating on the song. The same day as the leak, West posted the song's cover art to his website. West debuted the song in full through the website on September 7, 2012. Simultaneously, it was premiered by DJ Funkmaster Flex for Hot 97 and released as a single. West references his partner Kim Kardashian on the song, following on from him having rapped about his lovers in the past, including Amber Rose. \"Cold\" was released in April 2012, with it seeing West declare his love for Kardashian. While previewing tracks recorded for Cruel Summer in August 2012, West played a song entitled \"Perfect Bitch\", which he gave confirmation of being written about her. Fellow rapper Pusha T had recorded a verse for \"Clique\", though it was instead used by him on Hit-Boy's track \"Bussin Moves\" in September 2015.\n\n## Composition and lyrics\nMusically, \"Clique\" has a dark beat, as well as industrial sounds. It contains a sample of American funk musician James Brown's 1974 recording \"Funky President (People It's Bad)\". Staccato Stylophone synth lines are prominent throughout the song, being accompanied by hiccups. The song includes throbbing bass, which contains slurs. It also heavily features drums. Big Sean performs first, contributing the hook and a verse to the song. His verse is followed by Jay-Z's, before West performs the last verse for around one minute and 30 seconds. Additional vocals are contributed to the song by Cocaine 80s, Aude Cardona, and Travis Jones.\nIn the lyrics of the song, the rappers boast about the strength of their clique. On the hook, Big Sean asserts that nobody is on the level of his clique. During his verse, Big Sean brags about being up for nine days. Jay-Z delves into his past, reminding listeners of the personal costs from his success as well as the risks taken by him to achieve it. West raps arrogantly about a number of topics, including reflection on race and wealth, his real estate ambitions, and meditating in Pompeii. He expresses pride in Kardashian having become famous as a result of her sex tape with singer Ray J, rapping: \"My girl a superstar all from a home movie.\"\n\n## Release and reception\nOn September 7, 2012, \"Clique\" was released for digital download in various countries by GOOD Music and Def Jam as the fourth single from the album. 11 days later, the song was included as the second track on GOOD Music's debut compilation album Cruel Summer. The song was met with generally positive reviews from music critics, who were mostly complementary towards the production. Josh Stillman from Entertainment Weekly cited the song as demonstrating West's continuous \"incapabl[ity] of making bad music\", liking the \"off-kilter beat\" as well as West's \"inventive lyrics\" that he considered to lie \"among his most clever\". In The Independent, Andy Gill acclaimed the production style over it bringing \"a sinister, stalking ambience that matches the blend of money, mystery and menace\" provided by collaborators on the album. Pitchfork critic Jayson Greene gave praise to Hit-Boy's production on the song, comparing the \"transfixing\" collection of hiccups and synths to record producer Timbaland's work. He concluded by recognizing the song as \"haughty, spotless, and coldly perfect; it sounds like bottle service\". In a review of the song for the Chicago Tribune, Adam Lukach and Lucheezy rated it three out of four stars, saying that even though the texture \"is relatively thin\", the beat \"sounds ready to bubble over\" in a similar manner to \"a pot of molten gold\". The writers appreciated the song as \"the perfect platform\" for West and Jay-Z's lyrical performances while dismissing Big Sean's lyricism and flow, specifically commenting that he stumbles over the latter and opining he is \"just here for the hook\".\nFor Spin, Christopher R. Weingarten labeled the beat \"nothing short of a masterwork\" that is reminiscent of \"a hiccupping Gil-Scott Heron (via Jamie xx) sneaking under the very last gasp\" of rip-offs of Lil Wayne's \"A Milli\" (2008), while he viewed West's verse as overshadowing other artists' contributions to the album because of the lyrics. Jonah Weiner of Rolling Stone wrote of how Jay-Z's \"breezy self-regard overflows into Spanish\" on the song, though pointed out West for being the superior performer with his \"classic head-spinner\" of a verse. Michael Madden was more lukewarm at Consequence of Sound; he admitted to not taking the same liking to the song as others were but assured \"its bass-slurs and monstrous opera samples prove worthy\" of West and Jay-Z's reunion, and picked \"Clique\" as one of the essential tracks on Cruel Summer. The New York Times' Jon Caramanica was split in his feelings of the song, being appreciative of West's \"volatile\" performance for \"swerving in new directions with each couplet\" but showing disgust towards Big Sean's unforgivable referencing of himself \"as B.I.G.\" due to it \"lazily and gratuitously invoking the memory\" of fellow rapper the Notorious B.I.G.\n\n## Commercial performance\nOn the US Billboard Hot 100, \"Clique\" entered at number 55. In its second week on the chart, the song climbed to number 12. The song remained on the Hot 100 for a total of 22 weeks. As of May 31, 2018, it ranks as West's 17th biggest hit on the chart. Simultaneously with its peak on the Hot 100, the song reached number two on the US Digital Songs chart, with 209,000 sales. This was a rise of 14 places from the song's position of number 16 one week prior, while it experienced a 182% increase in sales. The song topped the component US Rap Digital Songs chart, becoming West's first track to do so. \"Clique\" further peaked at number two on the US Hot R&B/Hip-Hop Songs, Hot Rap Songs, and Rhythmic charts. On November 29, 2012, the song was certified platinum by the Recording Industry Association of America (RIAA) for selling 1,000,000 digital copies in the United States, becoming the second single from Cruel Summer to achieve the certification. It was later certified quadruple platinum by the RIAA for pushing 4,000,000 certified units in the country on April 7, 2022.\nIn Canada, the song debuted at number 79 on the Canadian Hot 100 for the issue dated September 22, 2012, before rising to its peak of number 17 the following week. The song lasted for 11 weeks on the chart. Elsewhere, it peaked at number 22 on the UK Singles Chart. \"Clique\" spent 18 weeks on the chart and as of August 19, 2017, it stand as Jay-Z's 14th most successful track of all time in the United Kingdom. The song also ranks as West's 20th biggest track of all time in the country up to October 24, 2019. On March 15, 2019, the song was certified gold by the British Phonographic Industry (BPI) for selling 400,000 units in the UK. \"Clique\" further attained top 50 positions on the singles charts in Scotland, Denmark, Australia, and France, while receiving a gold certification from IFPI Denmark for 45,000 shipments in the second of the four countries.\n\n## Live performances\nDuring Big Sean's first arena show at the Palace in his homestate of Michigan on December 1, 2012, he brought out West for a performance of \"Clique\" as part of the encore. For West's three night concert at the Revil Ovation Hall in Atlantic City, New Jersey, he performed the song as the first night's second track on December 28, 2012. After performing the song, West delivered a 10-minute freestyle rant over a spare acoustic version of its backing track. The rant saw West complain about his lack of nominations for the 2013 Grammy Awards, the criticism of his women's fashion line, and the media, who the rapper responded to by asserting that he \"ain't crazy\" but is \"just not satisfied\". West further ranted against American singers Justin Timberlake and Taylor Swift, as well as criticizing corporate sponsorships and wealth, while the rapper also spoke of his cancelled tour with singer Lady Gaga, death threats from people on Twitter, his plans for the future, and skinny jeans.\nWest performed a faithful take on the song at the 2013 Governors Ball, being backed by a modest DJ setup. The song was performed live by him on The Yeezus Tour (2013–14). West delivered a performance of the song for the Wireless Festival in 2014, with the crowd chanting along as he performed. During West's headlining set at the 2015 Glastonbury Festival, he performed the song, starting at the 25:06 mark. The crowd echoed words from the song back at West, who responded with a vague smile.\n\n## Appearances in media\nRapper Rick Ross released a re-worked version of \"Clique\" on his third mixtape The Black Bar Mitzvah in October 2012, which features fellow rappers Gunplay and Rockie Fresh. On November 13, 2012, DJ MLK premiered a remix of \"Clique\" that features rapper T.I. The remix includes a 16-bar verse from T.I., with him bragging that nobody does it like his \"motherfuckin' clique\". Duo gLAdiator posted their remix of the song to SoundCloud on November 26, 2012. A club remix, it heavily adds bass to the vocals. The remix was later included on a 12\" vinyl for the song that was released in the UK on January 15, 2013.\nWhile appearing alongside Kc Chopz at Power 106 on January 13, 2013, rapper ASAP Rocky freestyled over the song's original version. On January 28, Canadian electronic band Keys N Krates shared a remix of the song. The remix mostly relies on a snare drum for its build, and contains syncopated percussion, vocal stutters, and screwing that is applied to Big Sean's vocals. On January 20, 2020, former US First Lady Michelle Obama included the song on her workout playlist.\n\n## Credits and personnel\nInformation taken from Cruel Summer liner notes.\nRecording\n\nRecorded at Record One (Sherman Oaks, CA) and Jungle City (NYC)\nMixed at Island Sound Studios (Hawaii)\nPersonnel",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11080884",
+   "title": "Funky President (People It's Bad)",
+   "url": "https://en.wikipedia.org/wiki/Funky_President_(People_It%27s_Bad)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Funky President (People It’s Bad) James Brown song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Funky President (People It's Bad)\"  is a funk song by James Brown. Released as a single in 1974, it charted No. 4 R&B. It also appeared on the album Reality. According to Brown the \"funky president\" of the song's title was meant to refer to U.S. President Gerald Ford, who had succeeded Richard Nixon in the White House shortly before it was recorded.\n\n## Personnel\nJames Brown - lead vocals\n\n## Studio band\nDavid Sanborn - alto saxophone\nJoe Farrell - tenor saxophone, flute\nAlfred \"Pee Wee\" Ellis - baritone saxophone\nPat Rebillot - keyboards\nJoe Beck - guitar\nSam Brown - guitar\nGordon Edwards - bass\nAllan Schwartzberg - drums\nJohnny Griggs - percussion\n\n## Appearances in other media\n\"Funky President\" appears on the Grand Theft Auto: San Andreas soundtrack on the Master Sounds 98.3 station.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2428820",
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/wiki/Kanye_West_albums_discography",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "American rapper, singer, songwriter, and record producer Kanye West has released twelve solo studio albums, four collaborative studio albums, one compilation album, two live albums, one video album, and twelve mixtapes. Ten of his studio albums have been certified at least platinum in the United States. As of July 2026, West has certified 37 million equivalent solo albums units in the United States, placing him amongst the highest-certified music artists in the United States.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

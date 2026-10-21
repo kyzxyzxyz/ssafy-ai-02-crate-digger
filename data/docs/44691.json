@@ -1,0 +1,498 @@
+{
+ "song_id": 44691,
+ "full_title": "Bonita Applebum by A Tribe Called Quest",
+ "queries": [
+  "Bonita Applebum A Tribe Called Quest song",
+  "Daylight RAMP (USA) song",
+  "Fool Yourself Little Feat song",
+  "Memory Band Rotary Connection song",
+  "Daylight RAMP song",
+  "People’s Instinctive Travels and the Paths of Rhythm album"
+ ],
+ "candidates": [
+  {
+   "title": "Bonita Applebum",
+   "url": "https://en.wikipedia.org/?curid=4937750",
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Tribe Called Quest discography",
+   "url": "https://en.wikipedia.org/?curid=16801756",
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "People's Instinctive Travels and the Paths of Rhythm",
+   "url": "https://en.wikipedia.org/?curid=311897",
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Anthology (A Tribe Called Quest album)",
+   "url": "https://en.wikipedia.org/?curid=6098968",
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Eras Tour",
+   "url": "https://en.wikipedia.org/?curid=72156094",
+   "query": "Daylight RAMP (USA) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Clone High",
+   "url": "https://en.wikipedia.org/?curid=556411",
+   "query": "Daylight RAMP (USA) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "THX 1138",
+   "url": "https://en.wikipedia.org/?curid=31193",
+   "query": "Daylight RAMP (USA) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sylvester Stallone",
+   "url": "https://en.wikipedia.org/?curid=61404",
+   "query": "Daylight RAMP (USA) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of films with post-credits scenes (2020s)",
+   "url": "https://en.wikipedia.org/?curid=83659868",
+   "query": "Daylight RAMP (USA) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Little Feat",
+   "url": "https://en.wikipedia.org/?curid=784611",
+   "query": "Fool Yourself Little Feat song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Dixie Chicken",
+   "url": "https://en.wikipedia.org/?curid=1443497",
+   "query": "Fool Yourself Little Feat song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "G.O.D. Pt. III",
+   "url": "https://en.wikipedia.org/?curid=9632159",
+   "query": "Fool Yourself Little Feat song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kaytranada production discography",
+   "url": "https://en.wikipedia.org/?curid=58282264",
+   "query": "Fool Yourself Little Feat song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rotary Connection",
+   "url": "https://en.wikipedia.org/?curid=1240629",
+   "query": "Memory Band Rotary Connection song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Minnie Riperton",
+   "url": "https://en.wikipedia.org/?curid=256706",
+   "query": "Memory Band Rotary Connection song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Come to My Garden",
+   "url": "https://en.wikipedia.org/?curid=17507730",
+   "query": "Memory Band Rotary Connection song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Harumi (album)",
+   "url": "https://en.wikipedia.org/?curid=57315546",
+   "query": "Memory Band Rotary Connection song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "RAMP (American band)",
+   "url": "https://en.wikipedia.org/?curid=7513772",
+   "query": "Daylight RAMP song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Living Daylights",
+   "url": "https://en.wikipedia.org/?curid=566713",
+   "query": "Daylight RAMP song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "One Day in Your Life (Anastacia song)",
+   "url": "https://en.wikipedia.org/?curid=5614908",
+   "query": "Daylight RAMP song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Come Close",
+   "url": "https://en.wikipedia.org/?curid=3555237",
+   "query": "Daylight RAMP song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jarobi White",
+   "url": "https://en.wikipedia.org/?curid=4817724",
+   "query": "People’s Instinctive Travels and the Paths of Rhythm album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Can I Kick It?",
+   "url": "https://en.wikipedia.org/?curid=4937450",
+   "query": "People’s Instinctive Travels and the Paths of Rhythm album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip (musician)",
+   "url": "https://en.wikipedia.org/?curid=538550",
+   "query": "People’s Instinctive Travels and the Paths of Rhythm album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=195618",
+   "query": "People’s Instinctive Travels and the Paths of Rhythm album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-44691",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-bonita-applebum-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Bonita Applebum” is the second single off A Tribe Called Quest’s debut album People’s Instinctive Travels and the Paths of Rhythm (1990). It was a popular song in its time and has since become a hip-hop classic. The song, which is rumored to be based on an actual girl from ATCQ’s high school, is a confession of love from Q-Tip to a girl who happens to have a rather sizable posterior.\n\nSamples include “Mathar” by The Dave Pike Set, “Daylight” by RAMP, “Memory Band” by Rotary Connection, and “Fool Yourself” by Little Feat.\n\nAlso see the excellent Hootie Mix",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4021",
+   "title": "Killing Me Softly With His Song by Fugees — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Fugees-killing-me-softly-with-his-song-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Fugees' first mega-hit is a fairly straightforward cover of a song by Charles Fox and Norman Gimbel, written for and originally recorded by Lori Lieberman and made famous by Roberta Flack’s stunning version.\n\nThe song was inspired by Lieberman’s reaction to a performance of the song “Empty Chairs” by, of all people, singer Don McLean (of “American Pie” fame!)\n\nFlack joined Hill for a performance of the song at the 1996 MTV Movie Awards.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2904590",
+   "title": "Enough!! by A Tribe Called Quest — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/A-tribe-called-quest-enough-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Enough!!” is a track from A Tribe Called Quest’s We got it from Here… Thank You 4 Your service album.\n\nUtilizing several “unresolved” chords, the sonically inquisitive song delves into the challenge of balancing a romantic relationship with a passion for one’s profession, specifically being a professional musician. Many of the lines could apply to romantic love or also passion for the music.\n\nThe track includes subtle contributions from Internet lead singer Syd, as well as bits of their hit hip-hop love song “Bonita Applebaum” cut into the track by DJ Scratch.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-14406",
+   "title": "Come Close Remix (Closer) by Common (Ft. Erykah Badu, Pharrell Williams & Q-Tip) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Common-come-close-remix-closer-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J Dilla samples Bonita Applebum in this remix, which is fitting since Q-Tip is in the house. A Tribe Called Quest’s “Bonita Applebum”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-436b4315-3db2-4c5f-84e5-234b4318dd20",
+   "title": "Bonita Applebum by A Tribe Called Quest — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/436b4315-3db2-4c5f-84e5-234b4318dd20",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Bonita Applebum (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Daylight - RAMP (USA): Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Fool Yourself - Little Feat: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: southern rock, rock, blues rock)\n- 샘플링: Memory Band - Rotary Connection: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop soul, psychedelic soul, christmas music)\n- 샘플링: Jagger the Dagger - Eugene McDaniels: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Soul Virgo - Cannonball Adderley: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, hard bop, soul jazz)\n- 샘플링: Why (radio edit) - Carly Simon: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-187413",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/187413",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q wants to be made to feel a real man by a fine and commanding woman\nBonita is Spanish for pretty.  Apple-bum is slang for a big perky ass, thus describing his love interest as a pretty girl with a nice butt.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-795334",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/795334",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hip hop songs are characteristically heavy on the bass, aka the low end, aka the bottom. He’s saying she got a big booty. Consistent with the song theme and title — apple bum. Round booty.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-187430",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/187430",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is Bonita’s BWH (bust, waist, hips) measurement. The waist is small, with bigger than average hips and a large bust, the perfect hourglass figure. Although it depends on height we can assume it is in perfect proportion.\n\nThis line is probably also a reference to the very famous track “Brick House” by The Commodores because of how similar the lines are.  Lionel Richie was willing to settle for girl who wasn’t quite as thick: a 36-24-36.\n\nhttp://www.youtube.com/watch?v=rrBx6mAWYPU&t=1m",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-187436",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/187436",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip tries to win over Bonita by saying he’s a better lover than the guys she’s been with and that want to be with her. By saying he’d like to kiss her where some brothers won’t, he’s probably talking about cunnilingus, which makes him a better lover. Some guys are too squeamish to even talk about about going down on women, and yet Tip is straight up telling Bonita Applebottom he wants to.\n\nAlternatively, if we don’t consider cunnilingus as something people would be shy about, Tip might be talking about anilingus, which is something that plenty of people aren’t doing. The name Bonita Applebum—pretty girl with a nice, fat ass—and these lines suggest that Tip is talking about anilingus. (But we can’t be sure about Tip’s sexuality.)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-278035",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/278035",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bonita = Spanish for “beautiful”\nApplebum = apple bottom = nice big round booty",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2071377",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2071377",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This outro segues into the next track, “Can I Kick It?”. It samples Eugene McDaniel’s “Jagger the Dagger.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5401938",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/5401938",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip wants Bonita Applebum to hook up with him.\n\n\n\nI can see why he’s so desperate..",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-187411",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/187411",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bonita is a strong woman who has the authority in the relationship, she makes boys feel like real men\n\n“Chairman of the Board” was a frequent nickname of Frank Sinatra, who certainly garnered the affections of many members of the opposite sex",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4982831",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4982831",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q is wondering why she hasn’t made a decision to be with him yet!– in the kindest way possible, of course. He even gives a subtle little compliment to her stunning eyes in the question, too… Real smooth, Q.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-538777",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/538777",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hey sexy lady, get at me. “put me on” – Tease me. who wouldn’t wanna put it on Q-tips velvety voice",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-670551",
+   "title": "Bonita Applebum by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/670551",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They were meant to be together from the beginning of time, when the heavens were created.  It’s as if God declared Tip should be with her.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4937750",
+   "title": "Bonita Applebum",
+   "url": "https://en.wikipedia.org/wiki/Bonita_Applebum",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Bonita Applebum\" is a song by American hip-hop group A Tribe Called Quest, released on July 5, 1990 by Jive Records as the second single from their debut album, People's Instinctive Travels and the Paths of Rhythm (1990). The song contains samples of \"Daylight\" by RAMP, \"Memory Band\" by Rotary Connection, \"Jagger the Dagger\" by Eugene McDaniels and \"Fool Yourself\" by Little Feat. The accompanying music video was directed by Charles Stone III. Rolling Stone featured \"Bonita Applebum\" on their list of 20 essential songs from the group in 2016.\n\n## Background\nThe original version of \"Bonita Applebum\", made in 1985, was one of A Tribe Called Quest's first demos. A few years later, the song was remade and included on the People's Instinctive Travels album. Initially, Q-Tip used a conventional rap delivery for the song, but after reading a Miles Davis interview about \"space\" (rests), he decided to adopt the technique by changing the beat and using a conversational delivery.\n\n## Music video\nThe music video for \"Bonita Applebum\", directed by Charles Stone III, opens with Q-Tip reciting the intro by asking Bonita questions, followed by little stick figure cartoon characters who see Bonita and chase after her. The group is seen walking and dancing. Q-Tip starts the first verse at a party. However, the group stops because a kid catches a baseball they were going to be hit with. The group stops again because they see a man playing a piano. Soon the kid who was playing baseball is seen dancing, and Q-Tip is behind a violet curtain trying to impress Bonita. The group is wearing helmets while cassette tapes are dropped on them, and the video ends with the group at the party with other people dancing.\n\n## Remixes\nA popular \"Why remix\" was made, which heavily sampled the song \"Why\" by Carly Simon. Another remix was made in 1993, with a new beat and new lyrics. There is also a third remix titled \"Bonita Applebum (Hootie Mix)\" that samples The Isley Brothers' \"Between the Sheets\" and also has new lyrics. It was briefly featured in the film Poetic Justice, which coincidentally stars Q-Tip.\nIn 2015, Pharrell Williams remixed the song for the 25th anniversary reissue of the debut album.\n\n## Samples\nB.o.B used the beat for his song \"Put Me On\".\nThe song was sampled for the remix to Monica's 2003 hit single, \"So Gone\", which also features Busta Rhymes, Missy Elliott & Tweet.\nThe 2008 Karina Pasian single \"Can't Find the Words\" includes the same drum sample (from \"Fool Yourself\") that \"Bonita Applebum\" does.\nThe song is sampled in the Fugees cover of  \"Killing Me Softly with His Song\".\nThe beat and sitar riff are sampled in the remix of Wyclef Jean's song \"Fast Car\".\nThe song is both sampled and interpolated in Pacific Division's song \"Put Me On\".\nThe song was remixed and released as part of Old School vs. New School – 4 on the Floor (Jive Electro) in 2000 and features a new vocal hook performed by Simon Green and Yazmin James.\nThe Nextmen sample the words \"ain't no need to question the authority\" in the song \"Break the Mould\".\nDanish rap group Hvid Sjokolade sampled \"Bonita Applebum\" on the track \"Jeg vil ha' dig\" from their 1996 album Så'n er vi.\n\n## References in other songs\nBiz Markie references the title character in his single \"Tear Shit Up\".\nJay-Z refers to the song in his single \"I Know\": \"Bonita Applebum, I gotta put you on. If I didn't when we cuttin' the feeling would be too strong.\"\nP.M. Dawn reference the song in their hit \"Set Adrift on Memory Bliss\": \"Christina Applegate, you gotta put me on.\"\nPro Era artist Capital Steez makes a reference in his song \"Apex\".\nJoey Badass' group Pro Era finishes the song \"Rosie at Rubber Tracks\" with an interlude that references the single. The same song appears with the name \"Sorry Bonita\" on Summer Knights, the third solo mixtape from Badass.\nThe Black Eyed Peas song \"Rap Song\" from their album Bridging the Gap references the song.\nLil Wayne refers to it in the solo version of \"I'm Going In\", when he says \"my style, is second to none, so you gotta put me on like bonita applebum.\"\nRedman refers to the song in his single \"Mrs. International\" where he says \"I know your applebum like Bonita.\"\nTabi Bonney refers to the song on the Curren$y collaboration \"Radio\" when he says \"I got plenty girls but it ain't enough, so I ask Q-Tip, 'what's up with Bonita.'\"\nShad makes reference to this in his single \"Keep Shining\".\nSlum Village make a reference to the song in the chorus of \"Turning Me Off\" (featuring De La Soul): \"Bonita Applebum you kinda turn me off.\"\nMellowhype's song \"La Bonita\" references \"Bonita Applebum\".\nMasta Ace The song \"Juanita Estefan\" from the album The Falling Season pays homage to Bonita Applebum by using the same flow from the hook.\nTrife da God references Bonita in his verse on the Ghostface Killah song \"Jellyfish\" on the album Fishscale, with the line, \"Ms. Bonita Applebum bottom, thick as a Roman column.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-311897",
+   "title": "People's Instinctive Travels and the Paths of Rhythm",
+   "url": "https://en.wikipedia.org/wiki/People%27s_Instinctive_Travels_and_the_Paths_of_Rhythm",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Bonita Applebum A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "People's Instinctive Travels and the Paths of Rhythm is the debut studio album by American hip-hop group A Tribe Called Quest, released on April 17, 1990, by Jive Records. After forming the Native Tongues collective and collaborating on several projects, A Tribe Called Quest began recording sessions for People's Instinctive Travels in late 1989 at Calliope Studios with completion reached in early 1990. The album's laid back production encompassed a diverse range of samples that functioned as a template for the group's unorthodox lyrics.\nRecording for the album began in late 1989, and finished three months later in early 1990, with \"Pubic Enemy\" and \"Bonita Applebum\" as the first tracks recorded.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7513772",
+   "title": "RAMP (American band)",
+   "url": "https://en.wikipedia.org/wiki/RAMP_(American_band)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Daylight RAMP song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "RAMP (an acronym for Roy Ayers Music Productions) was an American soul/jazz band from Cincinnati, Ohio. It was founded in 1976 by Roy Ayers, who was not a member of the group, though he did write and produce songs on their only album. The band consisted of Sharon Matthews and Sibel Thrasher on vocals, Landy Shores on guitar, Nate White on bass, and John Manuel on drums and percussion. The band is joined in the present day by Kia Bennett and Desiree Jordan.\nThe group released one studio album, Come into Knowledge, subsequently considered a classic among rare-groove collectors, artists (such as Erykah Badu, Mary J. Blige, Common, PM Dawn, Tyler the Creator, A Tribe Called Quest and many others who have used RAMP samples in their music) and Roy Ayers fans.\nCome into Knowledge was recorded at Electric Lady Studios in New York City and at Record Plant in Hollywood, California. The group was a vehicle for the songwriting talents of Ayers and Edwin Birdsong. Released in 1977 via ABC Blue Thumb, the set featured a version of Ayers' \"Everybody Loves the Sunshine\" along with the 'rare groove' track \"Daylight\". The LP record release of the album commands very high prices. The album was eventually reissued and re-released on CD in 2007 by P-Vine Records in Japan and by Verve Records in Europe and the United States.\nThe group split up shortly afterwards, but reformed in 2006 for new tours and recordings. RAMP performed on June 30, 2007, with Washington, D.C. jazz pianist Will Rast, at the Central Park SummerStage in New York City. RAMP member Sibel Thrasher died in April 2020. RAMP bassist Nate White died in January 2021.\nIn 2008, the song \"Daylight\" was featured in Grand Theft Auto IV on the fictional radio station The Vibe 98.8.\n\n## Members\nSharon Matthews – vocals\nSibel Thrasher – vocals\nLandy Shores – guitar\nNate White – bass\nJohnny Manuel – drums and percussion",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-784611",
+   "title": "Little Feat",
+   "url": "https://en.wikipedia.org/wiki/Little_Feat",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Fool Yourself Little Feat song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Little Feat is an American rock band formed in Los Angeles in 1969 by lead vocalist and guitarist Lowell George, bassist Roy Estrada (both formerly of the Mothers of Invention), keyboardist Bill Payne, and drummer Richie Hayward. The band's classic line-up, in place by late 1972, consisted of George, Payne, Hayward, bassist Kenny Gradney, guitarist and vocalist Paul Barrere, and percussionist Sam Clayton. George disbanded the group because of creative differences shortly before his death in 1979. Surviving members re-formed Little Feat in 1987 and the band continues to perform.\n\n## Formative years\nSinger and guitarist Lowell George met keyboardist Bill Payne when George was a member of Frank Zappa's Mothers of Invention. They formed Little Feat in 1969 along with former Mothers bassist Roy Estrada, and drummer Richie Hayward from George's previous band, The Factory. Hayward had also been a member of the Fraternity of Man whose claim to fame was the inclusion of their \"Don't Bogart That Joint\" on the million-selling Easy Rider film soundtrack. The name of the band came from a comment made by the Mothers' drummer Jimmy Carl Black about Lowell's \"little feet\". The spelling of \"feat\" was an homage to the Beatles.\nThere are two stories about the genesis of Little Feat. One has it that Lowell George showed Zappa his song \"Willin',\" and that Zappa fired him from the Mothers of Invention, because he felt that George was too talented to merely be a member of his band and told him that he ought to go away and form his own band. The second version says that Zappa fired him because \"Willin'\" contains drug references (\"weed, whites and wine\"). Lowell George often introduced the song as the reason he was asked to leave the band. On October 18, 1975 at the Auditorium Theater in Rochester, New York while introducing the song, Lowell George commented that he was asked to leave the band for \"writing a song about dope\". \n\nIn any version, Zappa was instrumental in getting Lowell George and his new band a contract with Warner Bros. Records. The eponymous first album delivered to Warner Bros. was recorded mostly in August and September 1970 and was released in January 1971. When it came time to record \"Willin',\" Lowell George had hurt his hand in an accident with a model airplane, so Ry Cooder sat in and played the song's slide part. Lowell George's accident is referenced on the cover art of the band's 1998 album Under the Radar. \"Willin'\" was re-recorded with Lowell George playing slide for Little Feat's second album Sailin' Shoes, which was also the first Little Feat album to include cover art by Neon Park, who had painted the cover for the Mothers' Weasels Ripped My Flesh. Park continued to provide surrealist art for all of Little Feat's album covers until his death in 1993.\nSometime during the recording of the first two albums, the band members along with ex-Mothers of Invention drummer Jimmy Carl Black (\"the Indian of the group\") backed soul singer Nolan Porter on his first album, No Apologies. The first two albums received nearly universal critical acclaim, and \"Willin'\" became a standard, subsequently popularized by its inclusion on Linda Ronstadt's album Heart Like a Wheel.\nDespite good reviews of Sailin' Shoes, lack of commercial success led to the band splitting up, with Estrada leaving to join Captain Beefheart's Magic Band, although he has given other reasons for quitting the band, such as to get away from the Los Angeles pollution and the L.A. city life.\n\n## Classic line-up and change of direction\nIn late 1972, Little Feat reformed, with bassist Kenny Gradney replacing Estrada. The band also added a second guitarist in Paul Barrere, who had known George since they attended Hollywood High School in California, and percussionist Sam Clayton (brother of session singer Merry Clayton and the brother-in-law of Curtis Amy, a jazz saxophonist) and as a result the band was expanded from a quartet to a sextet. Both Barrere and Clayton added vocals on many songs, although all the band members provided backing vocals in various tunes.\n\nThe new lineup radically altered the band's sound, leaning toward New Orleans funk. The group recorded Dixie Chicken (1973)—one of the band's most popular albums, which incorporated New Orleans musical influences and styles—as well as Feats Don't Fail Me Now (1974), which was a studio-recorded attempt to capture some of the energy of their live shows (the name of the latter album pays homage to the Fats Waller song).\nIn 1973, Payne, Gradney, Barrere, Clayton, and Lowell George (incorrectly credited as George Lowell) collaborated with jazz drummer Chico Hamilton on his Stax album Chico the Master, which is a strong showcase for the band's leanings toward funk and R&B. In 1973, Little Feat backed Kathy Dalton on her Amazing album on the DiscReet label produced by Warner Bros. Records. \nDue to disappointing sales, the band disbanded a second time in late 1973. Payne joined the Doobie Brothers and Hayward joined Ike Turner. \nThey reformed in 1974, releasing their fourth album Feats Don't Fail Me Now later that year.\nIn 1974, Lowell George, along with the Meters and other session musicians, backed Robert Palmer on his Island Records debut solo release Sneakin' Sally Through the Alley which opened with George's \"Sailing Shoes.\" The whole band chipped in on Palmer's 1975 release, Pressure Drop, which contained another George composition, \"Trouble\". 1976's Some People Can Do What They Like, Palmer's third opus, opened with the Bill Payne/Fran Tate composition \"One Last Look\", and later featured George's \"Spanish Moon\", although George and Gradney sat this one out. In March 1976, Little Feat served as the backing band on the first side of Akiko Yano's debut studio album Japanese Girl, released on the Philips label. The band remained based in Los Angeles due to doing session work on the side in addition to band activities.\nThe release of The Last Record Album in 1975 signaled another change in the Little Feat sound, with Barrere and Payne developing an interest in jazz-rock. Prior to the recording of The Last Record Album, drummer Richie Hayward had a motorcycle accident and the liner to the LP release of The Last Record Album was decorated with copies of his many hospital bills. Also present was evidence of a late change to the running order of tracks: the lyrics for Barrere's song \"Hi Roller\" were printed on the sleeve, but scored out, and the words \"maybe next time\" scrawled over them. Sure enough, \"Hi Roller\" was the first track on the subsequent album Time Loves a Hero.\nLowell George continued to produce the albums, but his songwriting contribution diminished as the group moved into jazz fusion, a style in which he had little interest. In August 1977, Little Feat recorded a live album from gigs at the Rainbow Theatre in London and Lisner Auditorium in Washington, D.C. Waiting for Columbus is considered by many rock music critics to be one of the best live albums of all time, despite the fact that significant portions of George's vocals and slide work were over-dubbed later in the studio. It was released in 1978, by which time it had become apparent that George's interest in the band was waning, as was his health.\n\n## Death of George and band breakup\nLittle Feat began working on a new album, Down on the Farm, before disbanding in 1979. In an interview with Bill Flanagan (for the book Written in My Soul) conducted eleven days before his death, Lowell George made it clear that he felt the demise of Little Feat was due to his having allowed the band to be run democratically, with the result that Payne and, to a lesser extent, Barrere, had a presence as songwriters and in production which was disproportionate to their abilities. Lowell George was particularly scathing about Payne's attempts at jazz/fusion, citing an instance when Payne jammed with Weather Report on a TV show and dropped \"into one of his 'Day at the Dog Races'. I just got out of there as fast as I could. It was embarrassing\". In the same interview, George said that he planned to reunite Little Feat without Payne and Barrere.\nAt this time Warner Bros. released George's only solo album, Thanks, I'll Eat It Here, for which he had signed a contract in 1975. The album was mostly a collection of cover versions that George had been working on as a side project for several years, and in his biography Rock And Roll Doctor, Mark Brend says that George had hinted he only signed the solo contract to obtain funds to finance Little Feat (and Bill Flanagan states in Written in My Soul that George \"didn't want his audience to assume a collection of other people's material marked the direction of Lowell George's solo career\").\nWhile touring in support of his solo album in June 1979, at the age of 34, George collapsed and died in his hotel room in Arlington, Virginia. An autopsy determined the cause of death was a heart attack.\nThe surviving members finished and released Down on the Farm in late 1979. A double compilation album of rare studio outtakes and live recordings, Hoy-Hoy!, was released in 1981. The album is an overview of the history and sound of Little Feat and includes a cover of the Hank Williams song \"Lonesome Whistle\". In 1981 and 1982, Barrere, Clayton, Gradney and Hayward performed several shows as \"Barrere, Clayton, Gradney and Hayward\" along with singer/guitarist Phil Brown.\nBarrere then released two solo albums, 1983's On My Own Two Feet (Mirage) and 1984's Real Lies (Atlantic). Richie Hayward was the drummer on Robert Plant's 1985 funk and new wave flavoured Shaken 'n' Stirred (Es Paranza). Payne has always been a popular and busy session musician, as well as a songwriter, and during the band's first hiatus performed on a variety of albums by many famous musicians including J. J. Cale, the Doobie Brothers, Emmylou Harris, Pink Floyd, Bob Seger, Linda Ronstadt, Jackson Browne, James Taylor, Bonnie Raitt, and Stevie Nicks. He was a guest performer on Raitt's Sweet Forgiveness in 1977, which featured his composition \"Takin' My Time.\"\n\n## Fuller years (1987–1993)\nIn 1986, Hayward, Barrere and Payne were invited to play on Blue Slipper, the 1987 debut album by Helen Watson. They subsequently appeared on her second album The Weather Inside. The surviving former members of Little Feat then reformed in 1987 when Barrere, Clayton, Gradney, Hayward and Payne added songwriter/vocalist/guitarist Craig Fuller, formerly from the band Pure Prairie League, and Fred Tackett on guitar, mandolin and trumpet. The band admired Fuller's previous work and were impressed when he toured with them in 1978 as part of the Fuller/Kaz band. They didn't require an audition, having played with him on tour, and thus, the new Little Feat lineup was formed. The initial release by the new lineup, Let It Roll, was a tremendous success and Fuller's presence proved to be a major factor. His strong vocals and songwriting abilities were showcased, co-writing 8 of the 10 songs and handling a large share of lead vocals. The first single, \"Hate to Lose Your Lovin'\", earned the band their first No. 1 hit on the Mainstream Rock Tracks chart. AllMusic critic Stephen Erlewine said, \"What's surprising about Let It Roll is not just that it works, but that it works smashingly.\" The LP garnered Feat a certified gold record status on February 14, 1989. On the heels of this success, previous Feat releases experienced a surge in sales. The 1978 live release Waiting for Columbus went platinum in November 1989. Dixie Chicken, originally released on January 25, 1973, went gold the same month. The band received more exposure than ever, including an appearance on Saturday Night Live. Concerts were booked nationally, and Little Feat played enthusiastic, sold-out shows.\nThe next album, Representing the Mambo, released in 1990, proved to be the group's last album for Warner Bros., who were uncomfortable with the album's jazzier leanings. The third and final album by the lineup, Shake Me Up (1991), was released on Morgan Creek, as was the soundtrack of the 1992 film White Sands which contained one song by Little Feat called Quicksand and Lies, but this label folded soon afterwards and Little Feat moved from one label to another until the establishment of Hot Tomato Records in 2002. In the fall of 1991, Clayton was forced to miss several tour dates due to ill health.\nFuller departed in 1993, saying that touring required too much time away from his family. He later joined a re-formed Pure Prairie League, who in 2005 released the critically acclaimed album, All in Good Time, which heavily featured his songwriting, singing, and acoustic guitar. Until leaving PPL again in 2011, he performed about 40 shows yearly with them, as well as occasional shows with Little Feat in addition to performing solo shows.\n\n## Murphy years (1993–2009)\nFuller was replaced by Shaun Murphy in September 1993. Murphy had sung on all of the recent Little Feat albums and throughout 1993 she had toured as part of Bob Seger's band with Fred Tackett and Bill Payne. Murphy's first album with the group was Ain't Had Enough Fun. As well as having material specifically written for her, fans attracted to her hard-edged powerhouse voice, further albums Under the Radar and Chinese Work Songs saw Murphy become an integral part of the group sharing lead vocals and writing with Payne and Barrere. Her rendition of Bob Dylan's \"It Takes a Lot to Laugh\" was first recorded in studio on Chinese Work Songs and became a favorite in live appearances with Murphy.\nIn 2008, the group released Join the Band, an album featuring collaborations with Jimmy Buffett, Dave Matthews, Emmylou Harris, Bob Seger, Béla Fleck, Brooks & Dunn, Chris Robinson, Vince Gill, Mike Gordon, and Inara George. After recording five studio albums and performing over 1,400 concerts with the band, Murphy was dismissed in 2009, and the group pared down to a six-piece collective entity.\n\n## Hayward illness and death\nIn August 2009, Richie Hayward announced that he had recently been diagnosed with a severe liver disease and would be unable to work indefinitely. A benefit concert was organized and a website created where fans unable to attend could donate toward his treatment costs. Little Feat announced that their drum technician Gabe Ford would take his place.\nHayward married and was living on Vancouver Island, British Columbia with his liver cancer in remission as he awaited a transplant. On July 11, 2010, Little Feat played at the Vancouver Island Music Festival and Hayward was slated to play just a couple of tunes, but once he sat behind his kit, he finished out the night. Hayward had intended to return to the band in the event of recovery, but he died on August 12, 2010, from pneumonia and complications from lung disease.\n\n## 2012 and beyond\nIn June 2012, Little Feat released their first album of new material in nine years, Rooster Rag. In 2014, the band Leftover Salmon announced that",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1240629",
+   "title": "Rotary Connection",
+   "url": "https://en.wikipedia.org/wiki/Rotary_Connection",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Memory Band Rotary Connection song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Rotary Connection was an American psychedelic soul band, formed in Chicago in 1966.\nAfter the band's 1967 debut album Rotary Connection, session musicians who played with the band also backed Muddy Waters on his 1968 psychedelic blues album Electric Mud. The band's members included Minnie Riperton, who would later emerge as a solo artist.\n\n## Foundation and debut album\nThe highly experimental band was the idea of Marshall Chess, son of Chess Records founder Leonard Chess. Marshall was the director behind a start-up label, Cadet Concept Records, and wanted to focus on music outside of the blues and rock genres, which had made the Chess label popular. This led Marshall to turn his attention to the burgeoning psychedelic movement. \nHe recruited Charles Stepney, a vibraphonist and classically trained arranger and producer. Marshall then recruited members of a little-known white rock band, the Proper Strangers: Bobby Simms, Mitch Aliotta, and Ken Venegas. Sidney Barnes, a songwriter within the Chess organization, also joined, as did Judy Hauff and a Chess receptionist named Minnie Riperton, who would later be successful in her own solo career. \nMarshall also called up prominent session musicians associated with the Chess label, including guitarist Phil Upchurch and drummer Morris Jennings. Chess described these musicians as \"the hottest, most avant garde rock guys in Chicago\".\nRotary Connection released their self-titled debut album in late 1967. It had various styles, borrowing heavily from pop, rock, and soul, but was not radio friendly. The album also boasted an Eastern influence through its use of the sitar on the tracks \"Turn Me On\" and \"Memory Band\". Stepney's arrangements, brought to life by the Chicago Symphony Orchestra, imbued the album with a certain dreamlike quality; this would become a trademark of both the arranger and the mouthpiece.\n\n## Electric Mud and The Howlin' Wolf Album\nAs a result of the success of The Rotary Connection, Chess felt that he could revive the career of bluesmen Muddy Waters and Howlin' Wolf, by recording two albums of experimental, psychedelic blues. He used session musicians who had worked with Rotary Connection, producing the albums Electric Mud (1968) and The Howlin' Wolf Album (1969).  Chess hoped the new albums would sell well among fans of psychedelic rock bands influenced by Muddy Waters and Howlin' Wolf. In place of Muddy Waters and Howlin' Wolf's regular musicians were Gene Barge, Pete Cosey, Roland Faulkner, Morris Jennings, Louis Satterfield, Charles Stepney and Phil Upchurch. Cosey, Upchurch and Jennings joked about calling the group \"The Electric Niggers\". Marshall Chess liked the suggestion, but Leonard Chess refused to allow the name. Ultimately, Wolf and blues purists criticized the psychedelic sound of Electric Mud and The Howlin' Wolf Album, but it influenced the up and coming hip hop scene years later.\n\n## Further albums,  Texas International Pop Festival and disbandment\nIn 1968, Rotary Connection released their second and third albums, Aladdin and Peace. Aladdin found Riperton assuming a more prominent vocal role than the \"background instrument\" status she had on the debut. The latter was a Christmas release, with strong messages of love and understanding for a nation in the grips of Vietnam. The album's cover art featured a hippie Santa Claus. Peace was notable for being involved in controversy: an anti-war cartoon, in a December 1968 edition of Billboard magazine, featured a graphic image of a bruised and bloodied Santa on a Vietnam battlefield. Mistaking this cartoon for the album's cover art, a drunken executive at Montgomery Ward cancelled all shipments of the album.\nOn August 30, 1969, the band played at the Texas International Pop Festival followed by the Palm Beach Pop Festival on November 29.  Rotary Connection released three more albums: Songs, in 1969, a collection of drastic reworkings of other artists' songs, including Otis Redding's \"Respect\" and The Band's \"The Weight\"; Dinner Music in 1970, in which they added elements of folk and country into the mix along with some electronic experimentation; and Hey, Love in 1971, a more jazz-oriented LP on which the band was billed as the New Rotary Connection. From this album came \"I Am the Black Gold of the Sun\".\nThe outfit disbanded in 1974.\n\n## Discography\nMain albums\n\n1967: Rotary Connection (U.S. No. 37)\n1968: Aladdin (U.S. No. 176)\n1968: Peace (U.S. No. 24)\n1969: Songs\n1970: Dinner Music\n1971: Hey, Love (as The New Rotary Connection)\nCompilations\n\n2006: Black Gold: The Very Best of Rotary Connection",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

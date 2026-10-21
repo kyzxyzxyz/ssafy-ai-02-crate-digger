@@ -1,0 +1,6024 @@
+{
+ "songs": {
+  "51899": {
+   "found": true,
+   "mbid": "5212a44f-799d-4de9-a569-373632bfa616",
+   "url": "https://musicbrainz.org/recording/5212a44f-799d-4de9-a569-373632bfa616",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "49a55944-874d-4cd7-a9b1-982b1aa13322",
+     "title": "Baptizing Scene",
+     "artist": "Reverend W.A. Donaldson",
+     "url": "https://musicbrainz.org/recording/49a55944-874d-4cd7-a9b1-982b1aa13322"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "18112a68-f2df-420a-872b-8ecf5dc023a5",
+     "title": "ball hard",
+     "artist": "crafter2011",
+     "url": "https://musicbrainz.org/recording/18112a68-f2df-420a-872b-8ecf5dc023a5"
+    }
+   ]
+  },
+  "70324": {
+   "found": true,
+   "mbid": "0d8930a0-bb4c-46d7-9b9b-a5655d2b6f67",
+   "url": "https://musicbrainz.org/recording/0d8930a0-bb4c-46d7-9b9b-a5655d2b6f67",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2412669": {
+   "found": true,
+   "mbid": "b6e5285d-9a31-4a1e-927b-0f36107f3366",
+   "url": "https://musicbrainz.org/recording/b6e5285d-9a31-4a1e-927b-0f36107f3366",
+   "checked": 3,
+   "samples": [
+    {
+     "mbid": "af22b59c-999e-4520-85dd-3201079e6468",
+     "title": "Father I Stretch My Hands",
+     "artist": "Pastor T.L. Barrett & The Youth for Christ Choir",
+     "url": "https://musicbrainz.org/recording/af22b59c-999e-4520-85dd-3201079e6468"
+    }
+   ],
+   "sampled_by": []
+  },
+  "158615": {
+   "found": true,
+   "mbid": "d823ad32-96ee-4ff0-9653-b99c4d39310a",
+   "url": "https://musicbrainz.org/recording/d823ad32-96ee-4ff0-9653-b99c4d39310a",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "01c1b101-d982-48f5-bdd7-6fba2e9fe4f8",
+     "title": "Sweet Nothin’s",
+     "artist": "Brenda Lee",
+     "url": "https://musicbrainz.org/recording/01c1b101-d982-48f5-bdd7-6fba2e9fe4f8"
+    },
+    {
+     "mbid": "ff37ec78-1812-4a84-9941-1d6493435a9c",
+     "title": "Aeroplane (reprise)",
+     "artist": "Wee",
+     "url": "https://musicbrainz.org/recording/ff37ec78-1812-4a84-9941-1d6493435a9c"
+    },
+    {
+     "mbid": "dd614732-36fa-41ab-a1d1-83f6dcde2b5f",
+     "title": "Bound",
+     "artist": "Ponderosa Twins Plus One",
+     "url": "https://musicbrainz.org/recording/dd614732-36fa-41ab-a1d1-83f6dcde2b5f"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2413549": {
+   "found": true,
+   "mbid": "c91bb1e9-0770-47c6-aff0-7a848b745320",
+   "url": "https://musicbrainz.org/recording/c91bb1e9-0770-47c6-aff0-7a848b745320",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1295": {
+   "found": true,
+   "mbid": "a24f67ff-a81e-4a95-817d-c0b4e5af3e6b",
+   "url": "https://musicbrainz.org/recording/a24f67ff-a81e-4a95-817d-c0b4e5af3e6b",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "d6ce8db2-a8a2-4a1a-a273-bd7312ae92a5",
+     "title": "Expo 83",
+     "artist": "The Backyard Heavies",
+     "url": "https://musicbrainz.org/recording/d6ce8db2-a8a2-4a1a-a273-bd7312ae92a5"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "6e11ff9a-6389-443e-8bbf-76edf742c2ee",
+     "title": "RUNNAWAY FREESTYLE",
+     "artist": "JuiceTheKidd",
+     "url": "https://musicbrainz.org/recording/6e11ff9a-6389-443e-8bbf-76edf742c2ee"
+    },
+    {
+     "mbid": "8bfbed8d-84f2-4b24-ae77-71404fc04f9d",
+     "title": "The Last Cup Is Always The Hardest",
+     "artist": "Super Mash Bros.",
+     "url": "https://musicbrainz.org/recording/8bfbed8d-84f2-4b24-ae77-71404fc04f9d"
+    }
+   ]
+  },
+  "87225": {
+   "found": true,
+   "mbid": "ebaf2042-3a96-483f-9876-221f8ff512b8",
+   "url": "https://musicbrainz.org/recording/ebaf2042-3a96-483f-9876-221f8ff512b8",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "85428a32-f356-4a59-9fbc-243d927fa3cb",
+     "title": "Clique",
+     "artist": "Rick Ross & Gunplay & Rockie Fresh",
+     "url": "https://musicbrainz.org/recording/85428a32-f356-4a59-9fbc-243d927fa3cb"
+    }
+   ]
+  },
+  "52020": {
+   "found": true,
+   "mbid": "62851a84-b837-4356-9e05-ebd8b68c0dad",
+   "url": "https://musicbrainz.org/recording/62851a84-b837-4356-9e05-ebd8b68c0dad",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "f9e2ca57-e8c9-425c-8400-c6a625de5a87",
+     "title": "K-Scope",
+     "artist": "Phil Manzanera",
+     "url": "https://musicbrainz.org/recording/f9e2ca57-e8c9-425c-8400-c6a625de5a87"
+    },
+    {
+     "mbid": "a5e31dd4-95ca-4e91-83ac-500f48ddb0a8",
+     "title": "Sunshine Help Me",
+     "artist": "Spooky Tooth",
+     "url": "https://musicbrainz.org/recording/a5e31dd4-95ca-4e91-83ac-500f48ddb0a8"
+    },
+    {
+     "mbid": "5c7ef93e-de58-4d4d-84a8-749d46c2407a",
+     "title": "Don’t Tell a Lie About Me and I Won’t Tell the Truth About You",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/5c7ef93e-de58-4d4d-84a8-749d46c2407a"
+    }
+   ],
+   "sampled_by": []
+  },
+  "152640": {
+   "found": true,
+   "mbid": "fa20c1c7-4ef7-4638-b7a5-46c3e86a3bc8",
+   "url": "https://musicbrainz.org/recording/fa20c1c7-4ef7-4638-b7a5-46c3e86a3bc8",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "27a891be-cf9a-4542-88c5-f9fa7e285cce",
+     "title": "Gyöngyhajú lány",
+     "artist": "Omega",
+     "url": "https://musicbrainz.org/recording/27a891be-cf9a-4542-88c5-f9fa7e285cce"
+    }
+   ],
+   "sampled_by": []
+  },
+  "147": {
+   "found": true,
+   "mbid": "2c6a5f2c-164e-455a-aa53-06df7e0ba1d9",
+   "url": "https://musicbrainz.org/recording/2c6a5f2c-164e-455a-aa53-06df7e0ba1d9",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1267": {
+   "found": true,
+   "mbid": "1abbab1d-b5f5-45a5-9fc5-464ca48747e2",
+   "url": "https://musicbrainz.org/recording/1abbab1d-b5f5-45a5-9fc5-464ca48747e2",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3756523": {
+   "found": true,
+   "mbid": "69a96bec-b69c-482a-95fc-40dfde41f0b2",
+   "url": "https://musicbrainz.org/recording/69a96bec-b69c-482a-95fc-40dfde41f0b2",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "fc1ef067-2a77-4001-a62d-8fd44b6753ae",
+     "title": "Take Me for a Little While",
+     "artist": "Royal Jesters",
+     "url": "https://musicbrainz.org/recording/fc1ef067-2a77-4001-a62d-8fd44b6753ae"
+    },
+    {
+     "mbid": "bb75b87e-311f-4ab0-83d4-84cadef7a9f9",
+     "title": "Someday",
+     "artist": "Shirley Ann Lee",
+     "url": "https://musicbrainz.org/recording/bb75b87e-311f-4ab0-83d4-84cadef7a9f9"
+    }
+   ],
+   "sampled_by": []
+  },
+  "113105": {
+   "found": true,
+   "mbid": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+   "url": "https://musicbrainz.org/recording/f1a6a40f-78f5-4918-968d-f64363bae94c",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "40c14d4c-ed39-4c3f-8183-b93d62a7e460",
+     "title": "Cola Bottle Baby",
+     "artist": "Edwin Birdsong",
+     "url": "https://musicbrainz.org/recording/40c14d4c-ed39-4c3f-8183-b93d62a7e460"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "83aa2ba7-5d60-4f0e-88e7-340c36d2f392",
+     "title": "\"Android Porn (HARDER)\" x T-1000",
+     "artist": "Twerknation28",
+     "url": "https://musicbrainz.org/recording/83aa2ba7-5d60-4f0e-88e7-340c36d2f392"
+    },
+    {
+     "mbid": "763a8126-170f-4f01-bd14-2646113563ca",
+     "title": "ACTION PEOPLE",
+     "artist": "Cheryl Stelli",
+     "url": "https://musicbrainz.org/recording/763a8126-170f-4f01-bd14-2646113563ca"
+    },
+    {
+     "mbid": "3e3bf2aa-d27a-400c-9c64-427cf85d3a5d",
+     "title": "AIN’T NOTHIN’ LIKE A FLAT BEAT",
+     "artist": "Expensive Dispenser & CrystalForce",
+     "url": "https://musicbrainz.org/recording/3e3bf2aa-d27a-400c-9c64-427cf85d3a5d"
+    },
+    {
+     "mbid": "10e00673-4062-405f-82b4-dc28cf8048cd",
+     "title": "Anthology (Daft Punk Tribute)",
+     "artist": "OVERWERK",
+     "url": "https://musicbrainz.org/recording/10e00673-4062-405f-82b4-dc28cf8048cd"
+    },
+    {
+     "mbid": "4d2026ef-505e-463d-8c10-d44af82ffd2f",
+     "title": "Better Sounding on Drugs",
+     "artist": "BSOD",
+     "url": "https://musicbrainz.org/recording/4d2026ef-505e-463d-8c10-d44af82ffd2f"
+    },
+    {
+     "mbid": "45574086-6c4e-45a7-8fde-cf84f6c01e93",
+     "title": "BSOD",
+     "artist": "BSOD",
+     "url": "https://musicbrainz.org/recording/45574086-6c4e-45a7-8fde-cf84f6c01e93"
+    },
+    {
+     "mbid": "66aa8cd7-bc2b-417b-a4b0-5f3a26b93d38",
+     "title": "Daft Buster",
+     "artist": "ChickenSuitGuy",
+     "url": "https://musicbrainz.org/recording/66aa8cd7-bc2b-417b-a4b0-5f3a26b93d38"
+    },
+    {
+     "mbid": "c0f70fa4-cf0c-40dd-b72c-89dce1f87b0d",
+     "title": "Daft Punk vs Outkast - Punk Roses",
+     "artist": "El Barto & Liam B",
+     "url": "https://musicbrainz.org/recording/c0f70fa4-cf0c-40dd-b72c-89dce1f87b0d"
+    },
+    {
+     "mbid": "32ec8437-a715-4fe3-9e03-800c2c0cc3b3",
+     "title": "DAFTFOOL",
+     "artist": "YESCLIP",
+     "url": "https://musicbrainz.org/recording/32ec8437-a715-4fe3-9e03-800c2c0cc3b3"
+    },
+    {
+     "mbid": "ecd31584-5014-426f-9c2e-76231287662b",
+     "title": "DETHMARCH",
+     "artist": "YESCLIP",
+     "url": "https://musicbrainz.org/recording/ecd31584-5014-426f-9c2e-76231287662b"
+    },
+    {
+     "mbid": "016e44f7-e43c-41d5-b221-f2649bab870c",
+     "title": "In The Cold",
+     "artist": "KatazTrophee",
+     "url": "https://musicbrainz.org/recording/016e44f7-e43c-41d5-b221-f2649bab870c"
+    },
+    {
+     "mbid": "1763a9cf-8d21-48d7-9d77-8334c1433ec7",
+     "title": "iPod",
+     "artist": "Cacola",
+     "url": "https://musicbrainz.org/recording/1763a9cf-8d21-48d7-9d77-8334c1433ec7"
+    },
+    {
+     "mbid": "bcb68888-84a7-4d11-896c-7e30e9b7f560",
+     "title": "Let’s Takk About Revolte (Mac Stanton Revolution 909 remix)",
+     "artist": "Revolte",
+     "url": "https://musicbrainz.org/recording/bcb68888-84a7-4d11-896c-7e30e9b7f560"
+    },
+    {
+     "mbid": "84d6edac-66a8-45ad-a13e-67faa7e3153f",
+     "title": "RTRN II MAC",
+     "artist": "Sonnig 991",
+     "url": "https://musicbrainz.org/recording/84d6edac-66a8-45ad-a13e-67faa7e3153f"
+    },
+    {
+     "mbid": "96266690-11b1-48bc-a90c-09d5a0f60611",
+     "title": "Stronger",
+     "artist": "Kanye West",
+     "url": "https://musicbrainz.org/recording/96266690-11b1-48bc-a90c-09d5a0f60611"
+    },
+    {
+     "mbid": "8009d470-912b-42fa-8261-b88c488eb935",
+     "title": "Stronger",
+     "artist": "Kanye West",
+     "url": "https://musicbrainz.org/recording/8009d470-912b-42fa-8261-b88c488eb935"
+    },
+    {
+     "mbid": "6a420e57-406f-4c8a-84e1-4ffeb9b4fc72",
+     "title": "Victory! Daft Punk",
+     "artist": "duuzu & Pharrell",
+     "url": "https://musicbrainz.org/recording/6a420e57-406f-4c8a-84e1-4ffeb9b4fc72"
+    },
+    {
+     "mbid": "87d4aa89-2344-469e-bf7d-7fd96b26628f",
+     "title": "Victory! Daft Punk (Extended)",
+     "artist": "duuzu & Pharrell",
+     "url": "https://musicbrainz.org/recording/87d4aa89-2344-469e-bf7d-7fd96b26628f"
+    }
+   ]
+  },
+  "71255": {
+   "found": true,
+   "mbid": "d28cfc80-b16c-47c9-a370-f13f49732e75",
+   "url": "https://musicbrainz.org/recording/d28cfc80-b16c-47c9-a370-f13f49732e75",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "72011": {
+   "found": true,
+   "mbid": "e76a9d91-498f-4c3d-ab5e-ff9c62f22ab8",
+   "url": "https://musicbrainz.org/recording/e76a9d91-498f-4c3d-ab5e-ff9c62f22ab8",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "151381": {
+   "found": true,
+   "mbid": "78194fbe-3bcd-4afe-b4a6-7a97711c325f",
+   "url": "https://musicbrainz.org/recording/78194fbe-3bcd-4afe-b4a6-7a97711c325f",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "81aeb45d-0dbd-41b6-91b9-3e4c23bf359b",
+     "title": "We Ride Tonight",
+     "artist": "The Sherbs",
+     "url": "https://musicbrainz.org/recording/81aeb45d-0dbd-41b6-91b9-3e4c23bf359b"
+    }
+   ],
+   "sampled_by": []
+  },
+  "122579": {
+   "found": true,
+   "mbid": "59038571-03ea-4ca4-965c-a57eae2aa138",
+   "url": "https://musicbrainz.org/recording/59038571-03ea-4ca4-965c-a57eae2aa138",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "7a0ffbd5-0690-40d7-9699-2987198bcc44",
+     "title": "Evil Woman",
+     "artist": "Electric Light Orchestra",
+     "url": "https://musicbrainz.org/recording/7a0ffbd5-0690-40d7-9699-2987198bcc44"
+    },
+    {
+     "mbid": "48148691-8757-4113-9fe7-379f6ec772a8",
+     "title": "Silence and I",
+     "artist": "The Alan Parsons Project",
+     "url": "https://musicbrainz.org/recording/48148691-8757-4113-9fe7-379f6ec772a8"
+    },
+    {
+     "mbid": "c1189ed0-5693-4d10-a236-d3fd3ab0b7c6",
+     "title": "Body and Soul",
+     "artist": "Firefall",
+     "url": "https://musicbrainz.org/recording/c1189ed0-5693-4d10-a236-d3fd3ab0b7c6"
+    },
+    {
+     "mbid": "9a5d3802-2d02-44d7-a59f-df1bb4d9a61a",
+     "title": "House at Pooh Corner",
+     "artist": "Kenny Loggins with Jim Messina",
+     "url": "https://musicbrainz.org/recording/9a5d3802-2d02-44d7-a59f-df1bb4d9a61a"
+    },
+    {
+     "mbid": "80208356-a0d3-42d0-bb68-a180ab8bacc9",
+     "title": "Nothing Like Love",
+     "artist": "Rockie Robbins",
+     "url": "https://musicbrainz.org/recording/80208356-a0d3-42d0-bb68-a180ab8bacc9"
+    },
+    {
+     "mbid": "d58741a2-3702-4166-88ee-e0150a72dc77",
+     "title": "Old and Wise",
+     "artist": "The Alan Parsons Project",
+     "url": "https://musicbrainz.org/recording/d58741a2-3702-4166-88ee-e0150a72dc77"
+    },
+    {
+     "mbid": "9e02c05d-6115-428b-aa13-8f9ddd3055a2",
+     "title": "Tell Me to My Face",
+     "artist": "Dan Fogelberg & Tim Weisberg",
+     "url": "https://musicbrainz.org/recording/9e02c05d-6115-428b-aa13-8f9ddd3055a2"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "3fd80e76-d67c-45f4-aefa-99ca9e8c37d1",
+     "title": "Alive 2017",
+     "artist": "Geshtro & CrystalForce",
+     "url": "https://musicbrainz.org/recording/3fd80e76-d67c-45f4-aefa-99ca9e8c37d1"
+    },
+    {
+     "mbid": "10e00673-4062-405f-82b4-dc28cf8048cd",
+     "title": "Anthology (Daft Punk Tribute)",
+     "artist": "OVERWERK",
+     "url": "https://musicbrainz.org/recording/10e00673-4062-405f-82b4-dc28cf8048cd"
+    }
+   ]
+  },
+  "158635": {
+   "found": true,
+   "mbid": "2a220770-1150-4190-b0e0-57d89a0a7469",
+   "url": "https://musicbrainz.org/recording/2a220770-1150-4190-b0e0-57d89a0a7469",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "122577": {
+   "found": true,
+   "mbid": "1a915a2d-e2f4-4300-a230-96fc9c8a7b60",
+   "url": "https://musicbrainz.org/recording/1a915a2d-e2f4-4300-a230-96fc9c8a7b60",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "8e1ecb0d-42ad-4d6e-b320-b2cb027095d1",
+     "title": "First Come, First Serve",
+     "artist": "Rose Royce",
+     "url": "https://musicbrainz.org/recording/8e1ecb0d-42ad-4d6e-b320-b2cb027095d1"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "3fd80e76-d67c-45f4-aefa-99ca9e8c37d1",
+     "title": "Alive 2017",
+     "artist": "Geshtro & CrystalForce",
+     "url": "https://musicbrainz.org/recording/3fd80e76-d67c-45f4-aefa-99ca9e8c37d1"
+    }
+   ]
+  },
+  "122625": {
+   "found": true,
+   "mbid": "8a98614f-0533-44ef-890a-639cab407a2d",
+   "url": "https://musicbrainz.org/recording/8a98614f-0533-44ef-890a-639cab407a2d",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "8f73a2ff-8de5-491f-8c16-c2785de7f099",
+     "title": "Who’s Been Sleeping in My Bed",
+     "artist": "Barry Manilow",
+     "url": "https://musicbrainz.org/recording/8f73a2ff-8de5-491f-8c16-c2785de7f099"
+    }
+   ],
+   "sampled_by": []
+  },
+  "313268": {
+   "found": true,
+   "mbid": "d63ad586-1124-4df1-9a2b-c014d7b7cb02",
+   "url": "https://musicbrainz.org/recording/d63ad586-1124-4df1-9a2b-c014d7b7cb02",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "5c041650-f850-4d4f-ab68-4bbe1641d535",
+     "title": "Can You Imagine",
+     "artist": "The Imperials",
+     "url": "https://musicbrainz.org/recording/5c041650-f850-4d4f-ab68-4bbe1641d535"
+    }
+   ],
+   "sampled_by": []
+  },
+  "220904": {
+   "found": true,
+   "mbid": "7c0e11a3-1c7a-4e6d-a14d-6e86d86dbaad",
+   "url": "https://musicbrainz.org/recording/7c0e11a3-1c7a-4e6d-a14d-6e86d86dbaad",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "47810de2-6be9-4cec-b2c1-112dd29c791c",
+     "title": "Il Maquillage Lady",
+     "artist": "Sister Sledge",
+     "url": "https://musicbrainz.org/recording/47810de2-6be9-4cec-b2c1-112dd29c791c"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "10e00673-4062-405f-82b4-dc28cf8048cd",
+     "title": "Anthology (Daft Punk Tribute)",
+     "artist": "OVERWERK",
+     "url": "https://musicbrainz.org/recording/10e00673-4062-405f-82b4-dc28cf8048cd"
+    },
+    {
+     "mbid": "29bf918d-fa3a-4b27-a6d3-9bc5b416acd7",
+     "title": "Summertime",
+     "artist": "Wiley",
+     "url": "https://musicbrainz.org/recording/29bf918d-fa3a-4b27-a6d3-9bc5b416acd7"
+    }
+   ]
+  },
+  "162412": {
+   "found": true,
+   "mbid": "07b720fc-0d6f-4342-a6df-876d1749de0b",
+   "url": "https://musicbrainz.org/recording/07b720fc-0d6f-4342-a6df-876d1749de0b",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "8c6f74e4-ba13-4244-a85c-0d5bed76f533",
+     "title": "Break Down For Love",
+     "artist": "Tavares",
+     "url": "https://musicbrainz.org/recording/8c6f74e4-ba13-4244-a85c-0d5bed76f533"
+    }
+   ],
+   "sampled_by": []
+  },
+  "162447": {
+   "found": true,
+   "mbid": "4cde50af-2c78-4202-b8d0-30c1d916db97",
+   "url": "https://musicbrainz.org/recording/4cde50af-2c78-4202-b8d0-30c1d916db97",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "56909357-7c53-4c80-8060-89005b518c44",
+     "title": "I’m Gonna Love You Just a Little More Baby",
+     "artist": "Barry White and His Orchestra",
+     "url": "https://musicbrainz.org/recording/56909357-7c53-4c80-8060-89005b518c44"
+    },
+    {
+     "mbid": "ce360e6c-0a52-49ad-88bf-01aafb7ba05c",
+     "title": "Bounce, Rock, Skate, Roll I",
+     "artist": "Vaughan Mason & Crew",
+     "url": "https://musicbrainz.org/recording/ce360e6c-0a52-49ad-88bf-01aafb7ba05c"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "3e3bf2aa-d27a-400c-9c64-427cf85d3a5d",
+     "title": "AIN’T NOTHIN’ LIKE A FLAT BEAT",
+     "artist": "Expensive Dispenser & CrystalForce",
+     "url": "https://musicbrainz.org/recording/3e3bf2aa-d27a-400c-9c64-427cf85d3a5d"
+    },
+    {
+     "mbid": "32415da3-062e-4b6a-8032-2ab006b44ffb",
+     "title": "Beat Repeat 2001",
+     "artist": "Lacheque",
+     "url": "https://musicbrainz.org/recording/32415da3-062e-4b6a-8032-2ab006b44ffb"
+    },
+    {
+     "mbid": "09de56a4-4afd-4a83-84c5-f49b0f93dc7e",
+     "title": "PICTUREMEDIA PRESENTED [REMASTER]",
+     "artist": "Lacheque",
+     "url": "https://musicbrainz.org/recording/09de56a4-4afd-4a83-84c5-f49b0f93dc7e"
+    },
+    {
+     "mbid": "a5cfe3cc-4385-42c3-b530-f0f46d007f4a",
+     "title": "Stay in the HEADROOM",
+     "artist": "Lacheque",
+     "url": "https://musicbrainz.org/recording/a5cfe3cc-4385-42c3-b530-f0f46d007f4a"
+    },
+    {
+     "mbid": "78060652-633e-4ff4-a16f-6bddc1c2d5da",
+     "title": "Super Bowl Shuffle [LACHEQUE REMIX]",
+     "artist": "Lacheque",
+     "url": "https://musicbrainz.org/recording/78060652-633e-4ff4-a16f-6bddc1c2d5da"
+    },
+    {
+     "mbid": "98b0ba19-eb15-4537-9543-b7687ccfda5d",
+     "title": "Turn The Whole World Around",
+     "artist": "KatazTrophee",
+     "url": "https://musicbrainz.org/recording/98b0ba19-eb15-4537-9543-b7687ccfda5d"
+    },
+    {
+     "mbid": "6c94ad19-7915-4d64-9097-567b2964b33d",
+     "title": "Turn The Whole World Around (Reprise)",
+     "artist": "KatazTrophee",
+     "url": "https://musicbrainz.org/recording/6c94ad19-7915-4d64-9097-567b2964b33d"
+    },
+    {
+     "mbid": "3581fa67-9461-4ee8-8d97-eef7ba115242",
+     "title": "秒 SECONDS",
+     "artist": "Lacheque",
+     "url": "https://musicbrainz.org/recording/3581fa67-9461-4ee8-8d97-eef7ba115242"
+    }
+   ]
+  },
+  "24147": {
+   "found": true,
+   "mbid": "99a35a18-a65e-411f-bbe9-aa92cb750c02",
+   "url": "https://musicbrainz.org/recording/99a35a18-a65e-411f-bbe9-aa92cb750c02",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "24152": {
+   "found": true,
+   "mbid": "2d841947-15d9-4e18-b7f8-8c5b9055ef7c",
+   "url": "https://musicbrainz.org/recording/2d841947-15d9-4e18-b7f8-8c5b9055ef7c",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "fe077838-d911-43e3-ba51-09edd3ac7103",
+     "title": "Dillagence",
+     "artist": "Busta Rhymes",
+     "url": "https://musicbrainz.org/recording/fe077838-d911-43e3-ba51-09edd3ac7103"
+    }
+   ]
+  },
+  "302141": {
+   "found": true,
+   "mbid": "8d0765c7-63a6-4355-aaf4-331c09a97642",
+   "url": "https://musicbrainz.org/recording/8d0765c7-63a6-4355-aaf4-331c09a97642",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a9184922-a2c8-4946-994b-978f46adf0f3",
+     "title": "I Can't Stand to See You Cry",
+     "artist": "The Escorts",
+     "url": "https://musicbrainz.org/recording/a9184922-a2c8-4946-994b-978f46adf0f3"
+    }
+   ],
+   "sampled_by": []
+  },
+  "229033": {
+   "found": true,
+   "mbid": "119850b9-540d-4209-92a6-12cf078a3ca7",
+   "url": "https://musicbrainz.org/recording/119850b9-540d-4209-92a6-12cf078a3ca7",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "cdaab969-747d-402e-90b0-6c3189ab3c91",
+     "title": "Sprite “Melonball Bounce”",
+     "artist": "Raymond Scott",
+     "url": "https://musicbrainz.org/recording/cdaab969-747d-402e-90b0-6c3189ab3c91"
+    },
+    {
+     "mbid": "f14de46f-7973-4f7c-81f9-6081d4f38f32",
+     "title": "The New Style",
+     "artist": "Beastie Boys",
+     "url": "https://musicbrainz.org/recording/f14de46f-7973-4f7c-81f9-6081d4f38f32"
+    },
+    {
+     "mbid": "d35efe7a-9041-44b8-a4ff-6f60bf0c9a3f",
+     "title": "King of the Beats",
+     "artist": "Mantronix",
+     "url": "https://musicbrainz.org/recording/d35efe7a-9041-44b8-a4ff-6f60bf0c9a3f"
+    },
+    {
+     "mbid": "12b78129-5c01-4ec1-8b3b-2933e623c71d",
+     "title": "The Worst Band in the World",
+     "artist": "10cc",
+     "url": "https://musicbrainz.org/recording/12b78129-5c01-4ec1-8b3b-2933e623c71d"
+    }
+   ],
+   "sampled_by": []
+  },
+  "297531": {
+   "found": true,
+   "mbid": "567671b0-53f8-4314-91bc-fae87cd0197b",
+   "url": "https://musicbrainz.org/recording/567671b0-53f8-4314-91bc-fae87cd0197b",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "699ee332-9761-457e-b5b1-3308102d7ec6",
+     "title": "All I Do Is Think of You",
+     "artist": "The Jackson 5",
+     "url": "https://musicbrainz.org/recording/699ee332-9761-457e-b5b1-3308102d7ec6"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "883fc38e-8472-49af-84b1-6f706b665199",
+     "title": "Where to Now",
+     "artist": "Drake",
+     "url": "https://musicbrainz.org/recording/883fc38e-8472-49af-84b1-6f706b665199"
+    }
+   ]
+  },
+  "296961": {
+   "found": true,
+   "mbid": "9b0c6993-b196-4550-8435-a1f82d233b93",
+   "url": "https://musicbrainz.org/recording/9b0c6993-b196-4550-8435-a1f82d233b93",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "ce85f8f0-ab69-4dc2-be20-51ec0a5f9d22",
+     "title": "You’re Gonna Need Me",
+     "artist": "Dionne Warwick",
+     "url": "https://musicbrainz.org/recording/ce85f8f0-ab69-4dc2-be20-51ec0a5f9d22"
+    }
+   ],
+   "sampled_by": []
+  },
+  "24143": {
+   "found": true,
+   "mbid": "faff4bc1-76b7-4b8d-98cd-105dd9758ab4",
+   "url": "https://musicbrainz.org/recording/faff4bc1-76b7-4b8d-98cd-105dd9758ab4",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "319450": {
+   "found": true,
+   "mbid": "e7eda442-0ba2-48dc-9be8-9d9cbcca54f9",
+   "url": "https://musicbrainz.org/recording/e7eda442-0ba2-48dc-9be8-9d9cbcca54f9",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "634c4d26-b881-4f86-9322-e53815417ad2",
+     "title": "Rainbow ’65",
+     "artist": "Gene Chandler",
+     "url": "https://musicbrainz.org/recording/634c4d26-b881-4f86-9322-e53815417ad2"
+    },
+    {
+     "mbid": "20701ce5-08de-46aa-aa42-c9c292585065",
+     "title": "To You With Love",
+     "artist": "The Moments",
+     "url": "https://musicbrainz.org/recording/20701ce5-08de-46aa-aa42-c9c292585065"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "c75d198f-6270-4cb6-9882-545d901b7380",
+     "title": "Best That Ever Did It",
+     "artist": "Busta Rhymes & Rah Digga",
+     "url": "https://musicbrainz.org/recording/c75d198f-6270-4cb6-9882-545d901b7380"
+    }
+   ]
+  },
+  "302112": {
+   "found": true,
+   "mbid": "f676f984-b560-47d0-918f-9a2ff5ac2dbe",
+   "url": "https://musicbrainz.org/recording/f676f984-b560-47d0-918f-9a2ff5ac2dbe",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "24142": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "24140": {
+   "found": true,
+   "mbid": "ccbea929-70d9-4e83-b456-b3cdf4036977",
+   "url": "https://musicbrainz.org/recording/ccbea929-70d9-4e83-b456-b3cdf4036977",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "288943": {
+   "found": true,
+   "mbid": "855ea199-5f9e-4ab1-9a22-7275fa140e37",
+   "url": "https://musicbrainz.org/recording/855ea199-5f9e-4ab1-9a22-7275fa140e37",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "b9f4e13b-68cc-49ee-b7d1-32d29e730171",
+     "title": "Johnny, Don’t Do It",
+     "artist": "10cc",
+     "url": "https://musicbrainz.org/recording/b9f4e13b-68cc-49ee-b7d1-32d29e730171"
+    },
+    {
+     "mbid": "d35efe7a-9041-44b8-a4ff-6f60bf0c9a3f",
+     "title": "King of the Beats",
+     "artist": "Mantronix",
+     "url": "https://musicbrainz.org/recording/d35efe7a-9041-44b8-a4ff-6f60bf0c9a3f"
+    }
+   ],
+   "sampled_by": []
+  },
+  "10359264": {
+   "found": true,
+   "mbid": "9e5ed866-e82e-4464-82b2-93e6db694842",
+   "url": "https://musicbrainz.org/recording/9e5ed866-e82e-4464-82b2-93e6db694842",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3039923": {
+   "found": true,
+   "mbid": "398bf241-7d57-4993-860b-1f9ef496c97f",
+   "url": "https://musicbrainz.org/recording/398bf241-7d57-4993-860b-1f9ef496c97f",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "975e490b-051c-477b-80f2-4778003e20b3",
+     "title": "...What Did You Do?",
+     "artist": "nakinyko",
+     "url": "https://musicbrainz.org/recording/975e490b-051c-477b-80f2-4778003e20b3"
+    },
+    {
+     "mbid": "25b3a599-75c2-44ba-bfdf-f7ea783e0096",
+     "title": "HYPERCHROME AND THE ECLIPSE",
+     "artist": "Cheryl Stelli",
+     "url": "https://musicbrainz.org/recording/25b3a599-75c2-44ba-bfdf-f7ea783e0096"
+    },
+    {
+     "mbid": "17255bd0-211f-48b1-8d88-769764838a9f",
+     "title": "ricochet pinball",
+     "artist": "DRACONIUM",
+     "url": "https://musicbrainz.org/recording/17255bd0-211f-48b1-8d88-769764838a9f"
+    },
+    {
+     "mbid": "a468c110-1c06-48e3-b47c-347767ed765f",
+     "title": "SOF*CKINGSICK.WAV",
+     "artist": "nyxies",
+     "url": "https://musicbrainz.org/recording/a468c110-1c06-48e3-b47c-347767ed765f"
+    }
+   ]
+  },
+  "10341021": {
+   "found": true,
+   "mbid": "7a0aad60-6778-4409-91ac-1d38ff1e1ffa",
+   "url": "https://musicbrainz.org/recording/7a0aad60-6778-4409-91ac-1d38ff1e1ffa",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "61e1f886-3e99-46df-a2b6-8683bbe2e229",
+     "title": "You’re My Latest, My Greatest Inspiration",
+     "artist": "Teddy Pendergrass",
+     "url": "https://musicbrainz.org/recording/61e1f886-3e99-46df-a2b6-8683bbe2e229"
+    }
+   ],
+   "sampled_by": []
+  },
+  "90478": {
+   "found": true,
+   "mbid": "a088cea0-8b83-469e-ae71-3a048fd87216",
+   "url": "https://musicbrainz.org/recording/a088cea0-8b83-469e-ae71-3a048fd87216",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "81159": {
+   "found": true,
+   "mbid": "2cf8887c-418a-4fb1-bd3a-4b130fd62360",
+   "url": "https://musicbrainz.org/recording/2cf8887c-418a-4fb1-bd3a-4b130fd62360",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "90475": {
+   "found": true,
+   "mbid": "c294757b-0430-4eb4-ae7a-6abcffb87405",
+   "url": "https://musicbrainz.org/recording/c294757b-0430-4eb4-ae7a-6abcffb87405",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "642882be-6a84-493f-a446-ee9e87b3f8b9",
+     "title": "Silver Soul",
+     "artist": "Beach House",
+     "url": "https://musicbrainz.org/recording/642882be-6a84-493f-a446-ee9e87b3f8b9"
+    }
+   ],
+   "sampled_by": []
+  },
+  "3035222": {
+   "found": true,
+   "mbid": "898059a0-753c-4943-9604-d3c0e2929d81",
+   "url": "https://musicbrainz.org/recording/898059a0-753c-4943-9604-d3c0e2929d81",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "95bd11db-bdc3-40c5-b871-2023ae0a1587",
+     "title": "Mary Jane",
+     "artist": "Rick James",
+     "url": "https://musicbrainz.org/recording/95bd11db-bdc3-40c5-b871-2023ae0a1587"
+    }
+   ],
+   "sampled_by": []
+  },
+  "10356410": {
+   "found": true,
+   "mbid": "579e21a4-5ea9-44f6-b7a5-d7cd28d358e8",
+   "url": "https://musicbrainz.org/recording/579e21a4-5ea9-44f6-b7a5-d7cd28d358e8",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3047142": {
+   "found": true,
+   "mbid": "f14afe19-eea1-4115-8c81-eb41b8284965",
+   "url": "https://musicbrainz.org/recording/f14afe19-eea1-4115-8c81-eb41b8284965",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "47a18d9f-f80a-4d01-9a59-814f51afa636",
+     "title": "America",
+     "artist": "Bēkon",
+     "url": "https://musicbrainz.org/recording/47a18d9f-f80a-4d01-9a59-814f51afa636"
+    },
+    {
+     "mbid": "d481e95e-41ee-4ac1-95b0-9dc106008595",
+     "title": "American Soul",
+     "artist": "U2",
+     "url": "https://musicbrainz.org/recording/d481e95e-41ee-4ac1-95b0-9dc106008595"
+    }
+   ],
+   "sampled_by": []
+  },
+  "90473": {
+   "found": true,
+   "mbid": "54494123-9670-4b2d-83ad-85c46c8f5200",
+   "url": "https://musicbrainz.org/recording/54494123-9670-4b2d-83ad-85c46c8f5200",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "9877ebb8-e763-4ed5-bfa8-203950a1dd00",
+     "title": "Tiden flyver",
+     "artist": "Boom Clap Bachelors",
+     "url": "https://musicbrainz.org/recording/9877ebb8-e763-4ed5-bfa8-203950a1dd00"
+    }
+   ],
+   "sampled_by": []
+  },
+  "721659": {
+   "found": true,
+   "mbid": "2d584d3c-d6ce-40ec-b23a-7b29c687ac07",
+   "url": "https://musicbrainz.org/recording/2d584d3c-d6ce-40ec-b23a-7b29c687ac07",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "e8c7a773-483e-408c-b620-f78f9d27dd64",
+     "title": "Get Nekkid",
+     "artist": "Mausberg & DJ Quik",
+     "url": "https://musicbrainz.org/recording/e8c7a773-483e-408c-b620-f78f9d27dd64"
+    },
+    {
+     "mbid": "774e840c-164b-434c-8f2e-359eab5b050d",
+     "title": "Smooth Criminal",
+     "artist": "Michael Jackson",
+     "url": "https://musicbrainz.org/recording/774e840c-164b-434c-8f2e-359eab5b050d"
+    },
+    {
+     "mbid": "d9154cae-507c-4b35-9021-025e320a067a",
+     "title": "The Payback",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/d9154cae-507c-4b35-9021-025e320a067a"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "bccaafb3-83a7-406e-aaf7-a03408122e3c",
+     "title": "Blow My Speakers Up",
+     "artist": "duuzu",
+     "url": "https://musicbrainz.org/recording/bccaafb3-83a7-406e-aaf7-a03408122e3c"
+    }
+   ]
+  },
+  "722278": {
+   "found": true,
+   "mbid": "78165201-cce8-4176-a3af-c7fae5443a23",
+   "url": "https://musicbrainz.org/recording/78165201-cce8-4176-a3af-c7fae5443a23",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3807759": {
+   "found": true,
+   "mbid": "dd6c0aa4-9b13-45e3-bac9-6f45f7c0607d",
+   "url": "https://musicbrainz.org/recording/dd6c0aa4-9b13-45e3-bac9-6f45f7c0607d",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "3353afb3-88f3-415f-925e-618e7e144199",
+     "title": "Lollipop",
+     "artist": "Lil Wayne & Static Major",
+     "url": "https://musicbrainz.org/recording/3353afb3-88f3-415f-925e-618e7e144199"
+    },
+    {
+     "mbid": "067662f9-0f66-49f3-9ccf-fde4fbb986c0",
+     "title": "Drag Rap (Triggerman)",
+     "artist": "The Showboys",
+     "url": "https://musicbrainz.org/recording/067662f9-0f66-49f3-9ccf-fde4fbb986c0"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "69c39e92-2414-49db-88ad-e41e4cb96ae1",
+     "title": "HUNCHO DREAMS",
+     "artist": "Quavo",
+     "url": "https://musicbrainz.org/recording/69c39e92-2414-49db-88ad-e41e4cb96ae1"
+    }
+   ]
+  },
+  "2263723": {
+   "found": true,
+   "mbid": "e288e33a-5c40-4b9f-98f6-0062be760e4a",
+   "url": "https://musicbrainz.org/recording/e288e33a-5c40-4b9f-98f6-0062be760e4a",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "aff8e3d1-fee3-4208-ac21-7a2c6ff241a1",
+     "title": "Why Can’t We Live Together",
+     "artist": "Timmy Thomas",
+     "url": "https://musicbrainz.org/recording/aff8e3d1-fee3-4208-ac21-7a2c6ff241a1"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "383f80cd-fcd3-448d-bf8e-e88fb824fee1",
+     "title": "BAILE CLUB TOOL_135",
+     "artist": "GASZIA",
+     "url": "https://musicbrainz.org/recording/383f80cd-fcd3-448d-bf8e-e88fb824fee1"
+    }
+   ]
+  },
+  "2450584": {
+   "found": true,
+   "mbid": "be9e4a6b-3f56-468a-aa61-b1bcb6fc277f",
+   "url": "https://musicbrainz.org/recording/be9e4a6b-3f56-468a-aa61-b1bcb6fc277f",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "50602fb2-754e-4d7d-a63c-f54477a27349",
+     "title": "Do You Mind (Crazy Cousins remix)",
+     "artist": "DJ Paleface & Kyla",
+     "url": "https://musicbrainz.org/recording/50602fb2-754e-4d7d-a63c-f54477a27349"
+    }
+   ],
+   "sampled_by": []
+  },
+  "703654": {
+   "found": true,
+   "mbid": "2fda5a53-e685-473f-b990-07f63ba9de7d",
+   "url": "https://musicbrainz.org/recording/2fda5a53-e685-473f-b990-07f63ba9de7d",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "e502d06e-5a76-4d69-8ed6-6304fa0f29ab",
+     "title": "Tinted Glass",
+     "artist": "Network",
+     "url": "https://musicbrainz.org/recording/e502d06e-5a76-4d69-8ed6-6304fa0f29ab"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2266961": {
+   "found": true,
+   "mbid": "76fd1df8-23c3-4c64-8ec4-5991bd00a334",
+   "url": "https://musicbrainz.org/recording/76fd1df8-23c3-4c64-8ec4-5991bd00a334",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "10356318": {
+   "found": true,
+   "mbid": "98b50182-b932-4327-b5c1-efeb6a3c9ef6",
+   "url": "https://musicbrainz.org/recording/98b50182-b932-4327-b5c1-efeb6a3c9ef6",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "196551": {
+   "found": true,
+   "mbid": "63a5be40-2fdb-4c4f-bf14-b12b8bc55239",
+   "url": "https://musicbrainz.org/recording/63a5be40-2fdb-4c4f-bf14-b12b8bc55239",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "3282941e-f294-460e-9711-58af449cc4b0",
+     "title": "My Man",
+     "artist": "Abbey Lincoln",
+     "url": "https://musicbrainz.org/recording/3282941e-f294-460e-9711-58af449cc4b0"
+    }
+   ],
+   "sampled_by": []
+  },
+  "217270": {
+   "found": true,
+   "mbid": "b6439936-6357-478d-b1fe-bcdb7edab9eb",
+   "url": "https://musicbrainz.org/recording/b6439936-6357-478d-b1fe-bcdb7edab9eb",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "218330": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "156640": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2890553": {
+   "found": true,
+   "mbid": "9108e99f-2008-4ee8-90f3-e769fb0be389",
+   "url": "https://musicbrainz.org/recording/9108e99f-2008-4ee8-90f3-e769fb0be389",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "10277795": {
+   "found": true,
+   "mbid": "8854c61c-8459-4d38-bc76-8597f57d1132",
+   "url": "https://musicbrainz.org/recording/8854c61c-8459-4d38-bc76-8597f57d1132",
+   "checked": 3,
+   "samples": [
+    {
+     "mbid": "bb4704cc-a7bf-4c2e-b9ae-ec813f067a3e",
+     "title": "Gettin' Money (The Get Money remix) (dirty version)",
+     "artist": "Junior M.A.F.I.A.",
+     "url": "https://musicbrainz.org/recording/bb4704cc-a7bf-4c2e-b9ae-ec813f067a3e"
+    }
+   ],
+   "sampled_by": []
+  },
+  "177832": {
+   "found": true,
+   "mbid": "1cc2c1fa-1e8d-47ed-9d39-2d897708e9f6",
+   "url": "https://musicbrainz.org/recording/1cc2c1fa-1e8d-47ed-9d39-2d897708e9f6",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+     "title": "Smells Like Teen Spirit",
+     "artist": "Nirvana",
+     "url": "https://musicbrainz.org/recording/5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "95f6a8cf-6965-41ac-ae0f-d2c5d0a5737a",
+     "title": "Live Forever",
+     "artist": "Adam WarRock",
+     "url": "https://musicbrainz.org/recording/95f6a8cf-6965-41ac-ae0f-d2c5d0a5737a"
+    }
+   ]
+  },
+  "75": {
+   "found": true,
+   "mbid": "4a9818ba-5963-4761-864f-7d96841053d2",
+   "url": "https://musicbrainz.org/recording/4a9818ba-5963-4761-864f-7d96841053d2",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "e77a8f52-c247-4ec3-9790-d5a5d9c7b723",
+     "title": "Love on a Two-Way Street",
+     "artist": "The Moments",
+     "url": "https://musicbrainz.org/recording/e77a8f52-c247-4ec3-9790-d5a5d9c7b723"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "f99d8090-21ed-4fc8-9c32-68fb4681d4dd",
+     "title": "New Work",
+     "artist": "jj",
+     "url": "https://musicbrainz.org/recording/f99d8090-21ed-4fc8-9c32-68fb4681d4dd"
+    },
+    {
+     "mbid": "0901c0ef-8719-4632-a37a-cf8e1de156c2",
+     "title": "Oh No",
+     "artist": "Girl Talk",
+     "url": "https://musicbrainz.org/recording/0901c0ef-8719-4632-a37a-cf8e1de156c2"
+    }
+   ]
+  },
+  "3138625": {
+   "found": true,
+   "mbid": "8e89413e-ec45-406e-85d6-93f9a7b83187",
+   "url": "https://musicbrainz.org/recording/8e89413e-ec45-406e-85d6-93f9a7b83187",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "180511": {
+   "found": true,
+   "mbid": "65e83192-48fd-4f77-9882-99f1ad16ee32",
+   "url": "https://musicbrainz.org/recording/65e83192-48fd-4f77-9882-99f1ad16ee32",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3138638": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "74": {
+   "found": true,
+   "mbid": "dfd5ad95-1e76-4783-96c3-1d17915eccab",
+   "url": "https://musicbrainz.org/recording/dfd5ad95-1e76-4783-96c3-1d17915eccab",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "d29980f4-b9a1-4fdf-89b9-9fc280d41ac8",
+     "title": "Κάποια μέρα στην Αθήνα",
+     "artist": "Τα 4 Επίπεδα της Ύπαρξης",
+     "url": "https://musicbrainz.org/recording/d29980f4-b9a1-4fdf-89b9-9fc280d41ac8"
+    }
+   ],
+   "sampled_by": []
+  },
+  "52019": {
+   "found": true,
+   "mbid": "e67985c1-4e31-4d7b-b2af-1f97931df3cc",
+   "url": "https://musicbrainz.org/recording/e67985c1-4e31-4d7b-b2af-1f97931df3cc",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "06d1b419-4e96-4145-9337-69c62d78371f",
+     "title": "Try a Little Tenderness",
+     "artist": "Otis Redding",
+     "url": "https://musicbrainz.org/recording/06d1b419-4e96-4145-9337-69c62d78371f"
+    },
+    {
+     "mbid": "5c7ef93e-de58-4d4d-84a8-749d46c2407a",
+     "title": "Don’t Tell a Lie About Me and I Won’t Tell the Truth About You",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/5c7ef93e-de58-4d4d-84a8-749d46c2407a"
+    },
+    {
+     "mbid": "16088134-7107-4456-a584-660c07da4306",
+     "title": "Top Billin’",
+     "artist": "Audio Two",
+     "url": "https://musicbrainz.org/recording/16088134-7107-4456-a584-660c07da4306"
+    }
+   ],
+   "sampled_by": []
+  },
+  "497": {
+   "found": true,
+   "mbid": "5dd3b69d-7ed1-4914-a927-9c4f591f2e87",
+   "url": "https://musicbrainz.org/recording/5dd3b69d-7ed1-4914-a927-9c4f591f2e87",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "52022": {
+   "found": true,
+   "mbid": "baa41267-29bf-4c88-a5f1-635e73b6f964",
+   "url": "https://musicbrainz.org/recording/baa41267-29bf-4c88-a5f1-635e73b6f964",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "5c7ef93e-de58-4d4d-84a8-749d46c2407a",
+     "title": "Don’t Tell a Lie About Me and I Won’t Tell the Truth About You",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/5c7ef93e-de58-4d4d-84a8-749d46c2407a"
+    },
+    {
+     "mbid": "a400d42a-8018-4fd0-89a2-c7e062876870",
+     "title": "People Get Up and Drive Your Funky Soul",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/a400d42a-8018-4fd0-89a2-c7e062876870"
+    },
+    {
+     "mbid": "9b0beeef-27d4-42d2-a50c-999bb1ffc7ce",
+     "title": "My Thang",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/9b0beeef-27d4-42d2-a50c-999bb1ffc7ce"
+    }
+   ],
+   "sampled_by": []
+  },
+  "349": {
+   "found": true,
+   "mbid": "68ffc990-b505-4fd1-b6ff-da68332c5d2b",
+   "url": "https://musicbrainz.org/recording/68ffc990-b505-4fd1-b6ff-da68332c5d2b",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "172": {
+   "found": true,
+   "mbid": "9475f8ef-e785-4b9f-a8c2-03ceb817553e",
+   "url": "https://musicbrainz.org/recording/9475f8ef-e785-4b9f-a8c2-03ceb817553e",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "43e1d690-c8b4-4606-9cef-20d80f0e023e",
+     "title": "Five to One",
+     "artist": "The Doors",
+     "url": "https://musicbrainz.org/recording/43e1d690-c8b4-4606-9cef-20d80f0e023e"
+    },
+    {
+     "mbid": "c2c3df67-1e6f-41a9-b751-8750b1aaac38",
+     "title": "Sound of da Police",
+     "artist": "KRS‐ONE",
+     "url": "https://musicbrainz.org/recording/c2c3df67-1e6f-41a9-b751-8750b1aaac38"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "ca19d8a4-17b1-4fa7-9088-a5d39a002afa",
+     "title": "C.I.A.",
+     "artist": "Mistah F.A.B.",
+     "url": "https://musicbrainz.org/recording/ca19d8a4-17b1-4fa7-9088-a5d39a002afa"
+    },
+    {
+     "mbid": "99647f67-dc47-4fdd-aabb-c69de4f8a1da",
+     "title": "Take the Hill",
+     "artist": "Mick Boogie & Terry Urban",
+     "url": "https://musicbrainz.org/recording/99647f67-dc47-4fdd-aabb-c69de4f8a1da"
+    }
+   ]
+  },
+  "3136263": {
+   "found": true,
+   "mbid": "76452468-d6c6-4b4f-9320-fdfa59645c21",
+   "url": "https://musicbrainz.org/recording/76452468-d6c6-4b4f-9320-fdfa59645c21",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "43": {
+   "found": true,
+   "mbid": "f572c57b-584e-4d54-ad88-475f841eb35c",
+   "url": "https://musicbrainz.org/recording/f572c57b-584e-4d54-ad88-475f841eb35c",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "191": {
+   "found": true,
+   "mbid": "8154704f-cedf-4b1e-95b1-5ad7b5a24052",
+   "url": "https://musicbrainz.org/recording/8154704f-cedf-4b1e-95b1-5ad7b5a24052",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "e0c9252d-26ab-42a1-afe9-802080b67d94",
+     "title": "Between the Sheets",
+     "artist": "The Isley Brothers",
+     "url": "https://musicbrainz.org/recording/e0c9252d-26ab-42a1-afe9-802080b67d94"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "c198db58-d1bf-4268-b0dc-db5cb27b8587",
+     "title": "Baby",
+     "artist": "Fabolous & Mike Shorey",
+     "url": "https://musicbrainz.org/recording/c198db58-d1bf-4268-b0dc-db5cb27b8587"
+    },
+    {
+     "mbid": "5850df42-6a7b-4afe-8563-845715b2be46",
+     "title": "Big Poppa",
+     "artist": "Unknown Artist",
+     "url": "https://musicbrainz.org/recording/5850df42-6a7b-4afe-8563-845715b2be46"
+    },
+    {
+     "mbid": "8ec891b3-ed81-433c-abe7-d9ef3078bd45",
+     "title": "Coast Is Clear",
+     "artist": "Skrillex & Chance the Rapper & The Social Experiment",
+     "url": "https://musicbrainz.org/recording/8ec891b3-ed81-433c-abe7-d9ef3078bd45"
+    },
+    {
+     "mbid": "46937553-497b-41d6-99c5-904f496d8b9d",
+     "title": "Follow My Life",
+     "artist": "Obie Trice",
+     "url": "https://musicbrainz.org/recording/46937553-497b-41d6-99c5-904f496d8b9d"
+    },
+    {
+     "mbid": "6b2a1ef4-35c3-4a99-9f62-14c19bee8ac6",
+     "title": "The Silent Life of a Truth",
+     "artist": "De La Soul",
+     "url": "https://musicbrainz.org/recording/6b2a1ef4-35c3-4a99-9f62-14c19bee8ac6"
+    },
+    {
+     "mbid": "2e52efb7-040d-4c01-a17b-25723abc8249",
+     "title": "Weekend",
+     "artist": "Daz Dillinger & Johnta Austin",
+     "url": "https://musicbrainz.org/recording/2e52efb7-040d-4c01-a17b-25723abc8249"
+    },
+    {
+     "mbid": "31699dae-3afd-4cf6-9c20-cbb668375bce",
+     "title": "What’s Going On",
+     "artist": "Canibus",
+     "url": "https://musicbrainz.org/recording/31699dae-3afd-4cf6-9c20-cbb668375bce"
+    }
+   ]
+  },
+  "695": {
+   "found": true,
+   "mbid": "126f140b-5392-44f1-ba84-e3a963d0e132",
+   "url": "https://musicbrainz.org/recording/126f140b-5392-44f1-ba84-e3a963d0e132",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "3a09ae58-1e06-462e-8825-97784d2b9c8a",
+     "title": "Lonely Fire",
+     "artist": "Miles Davis",
+     "url": "https://musicbrainz.org/recording/3a09ae58-1e06-462e-8825-97784d2b9c8a"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "819b6326-8543-4600-afaf-c7d22b5b68c2",
+     "title": "Death",
+     "artist": "Cam’ron",
+     "url": "https://musicbrainz.org/recording/819b6326-8543-4600-afaf-c7d22b5b68c2"
+    },
+    {
+     "mbid": "8a753f93-5e6a-4ef2-a7a8-f6f86da82b49",
+     "title": "Life After Death Intro",
+     "artist": "The Notorious B.I.G.",
+     "url": "https://musicbrainz.org/recording/8a753f93-5e6a-4ef2-a7a8-f6f86da82b49"
+    }
+   ]
+  },
+  "1517": {
+   "found": true,
+   "mbid": "bcc20dc7-5504-4b11-96d9-a3bba291287b",
+   "url": "https://musicbrainz.org/recording/bcc20dc7-5504-4b11-96d9-a3bba291287b",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "51": {
+   "found": true,
+   "mbid": "e9d5b204-b6ab-4460-b84c-6410e270202d",
+   "url": "https://musicbrainz.org/recording/e9d5b204-b6ab-4460-b84c-6410e270202d",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "6ccd35b4-438f-4457-b4ff-47d3cdc49848",
+     "title": "Shut Em Down",
+     "artist": "Public Enemy",
+     "url": "https://musicbrainz.org/recording/6ccd35b4-438f-4457-b4ff-47d3cdc49848"
+    },
+    {
+     "mbid": "df92cad0-0a8e-46d9-9f6a-97b7e48ae61f",
+     "title": "Vallarta",
+     "artist": "Richard Petit",
+     "url": "https://musicbrainz.org/recording/df92cad0-0a8e-46d9-9f6a-97b7e48ae61f"
+    }
+   ],
+   "sampled_by": []
+  },
+  "308": {
+   "found": true,
+   "mbid": "5a0f780d-b43b-4a56-9cf6-64a99fff533f",
+   "url": "https://musicbrainz.org/recording/5a0f780d-b43b-4a56-9cf6-64a99fff533f",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "371": {
+   "found": true,
+   "mbid": "edf92344-a034-488f-a06c-5aeb436aa4e2",
+   "url": "https://musicbrainz.org/recording/edf92344-a034-488f-a06c-5aeb436aa4e2",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "79": {
+   "found": true,
+   "mbid": "437f1b43-841e-424f-8921-8321e5f37803",
+   "url": "https://musicbrainz.org/recording/437f1b43-841e-424f-8921-8321e5f37803",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "175": {
+   "found": true,
+   "mbid": "e86ee6e1-ccd4-46fe-9781-cea01aa5db92",
+   "url": "https://musicbrainz.org/recording/e86ee6e1-ccd4-46fe-9781-cea01aa5db92",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "edb2f3f1-9cfa-4d70-8be0-3c78da2c7b65",
+     "title": "Scenario",
+     "artist": "A Tribe Called Quest",
+     "url": "https://musicbrainz.org/recording/edb2f3f1-9cfa-4d70-8be0-3c78da2c7b65"
+    },
+    {
+     "mbid": "95f9d692-fe9e-4b68-a092-245fea06cf40",
+     "title": "Just to Get a Rep",
+     "artist": "Gang Starr",
+     "url": "https://musicbrainz.org/recording/95f9d692-fe9e-4b68-a092-245fea06cf40"
+    },
+    {
+     "mbid": "64792e9e-97d4-498e-aebb-03b694354cd3",
+     "title": "Throw Ya Gunz",
+     "artist": "Onyx",
+     "url": "https://musicbrainz.org/recording/64792e9e-97d4-498e-aebb-03b694354cd3"
+    },
+    {
+     "mbid": "da79afb2-0c3f-4dd5-9cd3-32537c16ce44",
+     "title": "What They Hittin’ Foe?",
+     "artist": "Ice Cube",
+     "url": "https://musicbrainz.org/recording/da79afb2-0c3f-4dd5-9cd3-32537c16ce44"
+    },
+    {
+     "mbid": "75750cea-9bf2-428e-838f-6784de721ccf",
+     "title": "Coldblooded",
+     "artist": "James Brown",
+     "url": "https://musicbrainz.org/recording/75750cea-9bf2-428e-838f-6784de721ccf"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "bccaafb3-83a7-406e-aaf7-a03408122e3c",
+     "title": "Blow My Speakers Up",
+     "artist": "duuzu",
+     "url": "https://musicbrainz.org/recording/bccaafb3-83a7-406e-aaf7-a03408122e3c"
+    }
+   ]
+  },
+  "263": {
+   "found": true,
+   "mbid": "6ac06c78-d909-4b07-918d-26bfc68ac0c7",
+   "url": "https://musicbrainz.org/recording/6ac06c78-d909-4b07-918d-26bfc68ac0c7",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "cd8bbf01-7736-4a75-9c6f-3503b843bd74",
+     "title": "I Put a Spell on You",
+     "artist": "Screamin’ Jay Hawkins",
+     "url": "https://musicbrainz.org/recording/cd8bbf01-7736-4a75-9c6f-3503b843bd74"
+    },
+    {
+     "mbid": "306c705e-d3f7-46e2-aa43-6105bc0e82d7",
+     "title": "Unbelievable",
+     "artist": "The Notorious B.I.G.",
+     "url": "https://musicbrainz.org/recording/306c705e-d3f7-46e2-aa43-6105bc0e82d7"
+    },
+    {
+     "mbid": "d1c13b8c-4788-473d-9b38-73dd9362d931",
+     "title": "Get Money",
+     "artist": "Junior M.A.F.I.A.",
+     "url": "https://musicbrainz.org/recording/d1c13b8c-4788-473d-9b38-73dd9362d931"
+    },
+    {
+     "mbid": "4d1642b7-1310-4a20-bc1f-66198aead14e",
+     "title": "Wash Yo' Ass",
+     "artist": "Martin Lawrence",
+     "url": "https://musicbrainz.org/recording/4d1642b7-1310-4a20-bc1f-66198aead14e"
+    },
+    {
+     "mbid": "6c14734b-fdf3-4ada-944c-44d9d5033517",
+     "title": "Robby, the Cook, and 60 Gallons of Booze",
+     "artist": "Louis and Bebe Barron",
+     "url": "https://musicbrainz.org/recording/6c14734b-fdf3-4ada-944c-44d9d5033517"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "639da52f-d42c-431f-9a4c-6cc4f589754d",
+     "title": "tv off",
+     "artist": "Kendrick Lamar & Lefty Gunplay",
+     "url": "https://musicbrainz.org/recording/639da52f-d42c-431f-9a4c-6cc4f589754d"
+    }
+   ]
+  },
+  "227": {
+   "found": true,
+   "mbid": "db0a21e9-72fe-4988-a29c-f53444a2b852",
+   "url": "https://musicbrainz.org/recording/db0a21e9-72fe-4988-a29c-f53444a2b852",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "29": {
+   "found": true,
+   "mbid": "c08b8fd6-9149-48fd-a64d-0e24aba959ff",
+   "url": "https://musicbrainz.org/recording/c08b8fd6-9149-48fd-a64d-0e24aba959ff",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a7607878-a901-4bf7-ac16-d72c2d48b6b1",
+     "title": "Walk On By",
+     "artist": "Isaac Hayes",
+     "url": "https://musicbrainz.org/recording/a7607878-a901-4bf7-ac16-d72c2d48b6b1"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "3bf46902-df6a-42eb-8452-ec2e578fb5df",
+     "title": "Clips in My Pocket",
+     "artist": "Iras",
+     "url": "https://musicbrainz.org/recording/3bf46902-df6a-42eb-8452-ec2e578fb5df"
+    },
+    {
+     "mbid": "87963da7-8773-4e4b-8085-d664cb5be991",
+     "title": "More Dangerous",
+     "artist": "Lil’ Cease & Busta Rhymes & Mr. Bristal & G-Dep",
+     "url": "https://musicbrainz.org/recording/87963da7-8773-4e4b-8085-d664cb5be991"
+    }
+   ]
+  },
+  "1510": {
+   "found": true,
+   "mbid": "b569357e-7aa3-46ff-9318-cbc4a3a0b691",
+   "url": "https://musicbrainz.org/recording/b569357e-7aa3-46ff-9318-cbc4a3a0b691",
+   "checked": 2,
+   "samples": [
+    {
+     "mbid": "fb76953f-7fcb-426a-802e-229d7889df7e",
+     "title": "Mystic Brew",
+     "artist": "Ronnie Foster",
+     "url": "https://musicbrainz.org/recording/fb76953f-7fcb-426a-802e-229d7889df7e"
+    },
+    {
+     "mbid": "f484bb5f-d328-4049-8588-9fc38e8068d3",
+     "title": "Dreams",
+     "artist": "Ramsey Lewis",
+     "url": "https://musicbrainz.org/recording/f484bb5f-d328-4049-8588-9fc38e8068d3"
+    },
+    {
+     "mbid": "63c73f96-fed8-4b80-b736-70f3eb8d5f7f",
+     "title": "Outside Love",
+     "artist": "Brethren",
+     "url": "https://musicbrainz.org/recording/63c73f96-fed8-4b80-b736-70f3eb8d5f7f"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "8ece8c60-39e2-4e75-857a-6212235ec813",
+     "title": "Can’t Stop",
+     "artist": "Erick Onasis & Dave Hollister & Peter Moore",
+     "url": "https://musicbrainz.org/recording/8ece8c60-39e2-4e75-857a-6212235ec813"
+    },
+    {
+     "mbid": "bb62de24-a631-4ea9-bfb3-e44e3b2bbd84",
+     "title": "Runaway",
+     "artist": "David Dallas",
+     "url": "https://musicbrainz.org/recording/bb62de24-a631-4ea9-bfb3-e44e3b2bbd84"
+    }
+   ]
+  },
+  "2904580": {
+   "found": true,
+   "mbid": "eb05108a-14c8-4dc8-b3e4-23cec5987e8a",
+   "url": "https://musicbrainz.org/recording/eb05108a-14c8-4dc8-b3e4-23cec5987e8a",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a463767c-3fb9-4336-9aaf-d4680c101e44",
+     "title": "Behind the Wall of Sleep",
+     "artist": "Black Sabbath",
+     "url": "https://musicbrainz.org/recording/a463767c-3fb9-4336-9aaf-d4680c101e44"
+    }
+   ],
+   "sampled_by": []
+  },
+  "1478": {
+   "found": true,
+   "mbid": "ab5d8d98-dde6-4b5b-96ce-3722f1b5a836",
+   "url": "https://musicbrainz.org/recording/ab5d8d98-dde6-4b5b-96ce-3722f1b5a836",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3021": {
+   "found": true,
+   "mbid": "735c7120-b098-47c1-99af-2f132a876b9c",
+   "url": "https://musicbrainz.org/recording/735c7120-b098-47c1-99af-2f132a876b9c",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1423": {
+   "found": true,
+   "mbid": "4bd3726c-c926-4637-b3b2-b5a5bf5417bf",
+   "url": "https://musicbrainz.org/recording/4bd3726c-c926-4637-b3b2-b5a5bf5417bf",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "47560630-4e42-4c33-ac18-a082f7cb9999",
+     "title": "Love Your Life",
+     "artist": "Average White Band",
+     "url": "https://musicbrainz.org/recording/47560630-4e42-4c33-ac18-a082f7cb9999"
+    },
+    {
+     "mbid": "eb6764c6-0129-47c3-acc4-70659a710468",
+     "title": "Baby, This Love I Have",
+     "artist": "Minnie Riperton",
+     "url": "https://musicbrainz.org/recording/eb6764c6-0129-47c3-acc4-70659a710468"
+    },
+    {
+     "mbid": "ae665c62-c18c-42e4-95fb-17d220e30452",
+     "title": "Hydra",
+     "artist": "Grover Washington, Jr.",
+     "url": "https://musicbrainz.org/recording/ae665c62-c18c-42e4-95fb-17d220e30452"
+    },
+    {
+     "mbid": "53259175-2714-4c53-92a8-cd5afb1a0731",
+     "title": "Fly Like an Eagle",
+     "artist": "Steve Miller Band",
+     "url": "https://musicbrainz.org/recording/53259175-2714-4c53-92a8-cd5afb1a0731"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "df612667-86af-4dc0-b3ef-8c030fdae6c8",
+     "title": "Big Willie",
+     "artist": "Run‐D.M.C.",
+     "url": "https://musicbrainz.org/recording/df612667-86af-4dc0-b3ef-8c030fdae6c8"
+    },
+    {
+     "mbid": "0dfc5bc7-2bca-4cf0-a869-e2be265feabe",
+     "title": "Tout doit disparaître",
+     "artist": "Minos pour main basse (sur la ville)",
+     "url": "https://musicbrainz.org/recording/0dfc5bc7-2bca-4cf0-a869-e2be265feabe"
+    }
+   ]
+  },
+  "44691": {
+   "found": true,
+   "mbid": "436b4315-3db2-4c5f-84e5-234b4318dd20",
+   "url": "https://musicbrainz.org/recording/436b4315-3db2-4c5f-84e5-234b4318dd20",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a08da581-5b89-47ca-a8d9-1cd6322d3adb",
+     "title": "Why (radio edit)",
+     "artist": "Carly Simon",
+     "url": "https://musicbrainz.org/recording/a08da581-5b89-47ca-a8d9-1cd6322d3adb"
+    }
+   ],
+   "sampled_by": []
+  },
+  "976": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2390": {
+   "found": true,
+   "mbid": "21749172-7f34-4fec-924a-0761dfcc1a6d",
+   "url": "https://musicbrainz.org/recording/21749172-7f34-4fec-924a-0761dfcc1a6d",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2904579": {
+   "found": true,
+   "mbid": "d2780e4a-4758-4548-8fcb-626fccaeb376",
+   "url": "https://musicbrainz.org/recording/d2780e4a-4758-4548-8fcb-626fccaeb376",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2385": {
+   "found": true,
+   "mbid": "57c74bef-8c6b-4316-aaa4-8e8e46d759f1",
+   "url": "https://musicbrainz.org/recording/57c74bef-8c6b-4316-aaa4-8e8e46d759f1",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "6fc2f993-3caa-4fd9-b1a5-51048fc802a2",
+     "title": "Time",
+     "artist": "The Last Poets",
+     "url": "https://musicbrainz.org/recording/6fc2f993-3caa-4fd9-b1a5-51048fc802a2"
+    },
+    {
+     "mbid": "9c29157c-182e-4bf7-9901-467009d5e588",
+     "title": "Tribute to Obabi (Ogun)",
+     "artist": "The Last Poets",
+     "url": "https://musicbrainz.org/recording/9c29157c-182e-4bf7-9901-467009d5e588"
+    },
+    {
+     "mbid": "26993266-f267-407a-82b9-24f944fbe4b7",
+     "title": "The Soil I Tilled for You",
+     "artist": "Shades of Brown",
+     "url": "https://musicbrainz.org/recording/26993266-f267-407a-82b9-24f944fbe4b7"
+    },
+    {
+     "mbid": "9eec65d3-c9b6-4f6c-95f6-ba45842640fd",
+     "title": "A Chant for Bu",
+     "artist": "Art Blakey & The Jazz Messengers",
+     "url": "https://musicbrainz.org/recording/9eec65d3-c9b6-4f6c-95f6-ba45842640fd"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "69b0d3d0-9785-461c-9e71-a973b216d1bc",
+     "title": "Clown Prince",
+     "artist": "Hilltop Hoods",
+     "url": "https://musicbrainz.org/recording/69b0d3d0-9785-461c-9e71-a973b216d1bc"
+    },
+    {
+     "mbid": "83897490-3585-47c0-a19e-e3cf1f21b1ed",
+     "title": "say it ain't low",
+     "artist": "goreshit",
+     "url": "https://musicbrainz.org/recording/83897490-3585-47c0-a19e-e3cf1f21b1ed"
+    }
+   ]
+  },
+  "2904599": {
+   "found": true,
+   "mbid": "7c028880-85ec-4e43-b5e0-d8fbcb93e5b3",
+   "url": "https://musicbrainz.org/recording/7c028880-85ec-4e43-b5e0-d8fbcb93e5b3",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2904585": {
+   "found": true,
+   "mbid": "32a968e7-ec63-4300-ae6e-09d5d98b2c99",
+   "url": "https://musicbrainz.org/recording/32a968e7-ec63-4300-ae6e-09d5d98b2c99",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a702a6dd-04ef-4f33-8f7c-05c040d818ef",
+     "title": "Pass the Dutchie",
+     "artist": "Musical Youth",
+     "url": "https://musicbrainz.org/recording/a702a6dd-04ef-4f33-8f7c-05c040d818ef"
+    },
+    {
+     "mbid": "23c0f1f6-7c49-4f4b-bd1d-2fda8b110476",
+     "title": "Halleluwah",
+     "artist": "Can",
+     "url": "https://musicbrainz.org/recording/23c0f1f6-7c49-4f4b-bd1d-2fda8b110476"
+    }
+   ],
+   "sampled_by": []
+  },
+  "1385": {
+   "found": true,
+   "mbid": "80784ad8-9986-43a1-8d58-c21d4c435dd4",
+   "url": "https://musicbrainz.org/recording/80784ad8-9986-43a1-8d58-c21d4c435dd4",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "f14de46f-7973-4f7c-81f9-6081d4f38f32",
+     "title": "The New Style",
+     "artist": "Beastie Boys",
+     "url": "https://musicbrainz.org/recording/f14de46f-7973-4f7c-81f9-6081d4f38f32"
+    },
+    {
+     "mbid": "06ab8f5c-d16e-4435-8408-b5021d746bed",
+     "title": "Love Is Blue (L'amour est bleu)",
+     "artist": "The Jazz Crusaders",
+     "url": "https://musicbrainz.org/recording/06ab8f5c-d16e-4435-8408-b5021d746bed"
+    },
+    {
+     "mbid": "53bacbf8-2b65-4669-902f-f6dd56adc3ba",
+     "title": "Prelude in C# minor",
+     "artist": "Les Baxter",
+     "url": "https://musicbrainz.org/recording/53bacbf8-2b65-4669-902f-f6dd56adc3ba"
+    },
+    {
+     "mbid": "fc28a6f7-d9b9-421b-ad1e-761aabd522a4",
+     "title": "Planetary Citizen",
+     "artist": "Mahavishnu Orchestra",
+     "url": "https://musicbrainz.org/recording/fc28a6f7-d9b9-421b-ad1e-761aabd522a4"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "eae97c62-e8f9-4c45-9dd6-111433c862ae",
+     "title": "Broseidon, Lord Of The Brocean",
+     "artist": "Super Mash Bros.",
+     "url": "https://musicbrainz.org/recording/eae97c62-e8f9-4c45-9dd6-111433c862ae"
+    },
+    {
+     "mbid": "296b8f52-f0fd-486d-93a8-eee6c8b3a134",
+     "title": "Dear Spark",
+     "artist": "Renard",
+     "url": "https://musicbrainz.org/recording/296b8f52-f0fd-486d-93a8-eee6c8b3a134"
+    },
+    {
+     "mbid": "9b273ab8-29cb-41cb-b7ac-327c10b1c070",
+     "title": "Dear Spark (vs FIAB)",
+     "artist": "Renard",
+     "url": "https://musicbrainz.org/recording/9b273ab8-29cb-41cb-b7ac-327c10b1c070"
+    },
+    {
+     "mbid": "2849b69d-8a17-4096-9328-85a162361254",
+     "title": "I’m Onto Something (That’s What She Said)",
+     "artist": "Super Mash Bros.",
+     "url": "https://musicbrainz.org/recording/2849b69d-8a17-4096-9328-85a162361254"
+    },
+    {
+     "mbid": "9c30d4cc-2e2d-4386-a7d7-4723de51a53b",
+     "title": "Intergalactik Disko (DJ Sneak’s version)",
+     "artist": "Le Knight Club & DJ Sneak",
+     "url": "https://musicbrainz.org/recording/9c30d4cc-2e2d-4386-a7d7-4723de51a53b"
+    },
+    {
+     "mbid": "99da0f42-d597-4dfc-abc4-bfe3c442a077",
+     "title": "LIVE YOUNG [HC EXTEND]",
+     "artist": "Cheryl Stelli",
+     "url": "https://musicbrainz.org/recording/99da0f42-d597-4dfc-abc4-bfe3c442a077"
+    },
+    {
+     "mbid": "05a40e9f-080d-424b-b8ba-689818b223d5",
+     "title": "This Is the Remix",
+     "artist": "Girl Talk",
+     "url": "https://musicbrainz.org/recording/05a40e9f-080d-424b-b8ba-689818b223d5"
+    }
+   ]
+  },
+  "5016": {
+   "found": true,
+   "mbid": "14cf3d99-3a5c-4709-8f3e-5319befab6bc",
+   "url": "https://musicbrainz.org/recording/14cf3d99-3a5c-4709-8f3e-5319befab6bc",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "6e90f8da-7814-4181-8a2d-1dc5cfb1b441",
+     "title": "Bless the Child",
+     "artist": "Jake One & Little Brother",
+     "url": "https://musicbrainz.org/recording/6e90f8da-7814-4181-8a2d-1dc5cfb1b441"
+    },
+    {
+     "mbid": "22bc7cdf-542e-4284-ba70-c8c8b5233d4b",
+     "title": "Feds in Town",
+     "artist": "Underground Kingz",
+     "url": "https://musicbrainz.org/recording/22bc7cdf-542e-4284-ba70-c8c8b5233d4b"
+    },
+    {
+     "mbid": "d99b1869-5ca2-4d24-baf4-4f8d3009810e",
+     "title": "Get‐U‐Now",
+     "artist": "KMD",
+     "url": "https://musicbrainz.org/recording/d99b1869-5ca2-4d24-baf4-4f8d3009810e"
+    },
+    {
+     "mbid": "933b9427-3459-4635-a42d-f4c2ccee4b0a",
+     "title": "I Did It Like This",
+     "artist": "Ugly Duckling",
+     "url": "https://musicbrainz.org/recording/933b9427-3459-4635-a42d-f4c2ccee4b0a"
+    },
+    {
+     "mbid": "428d20b0-f571-4c2b-bbbc-251d45706c28",
+     "title": "I’m Mad",
+     "artist": "EPMD",
+     "url": "https://musicbrainz.org/recording/428d20b0-f571-4c2b-bbbc-251d45706c28"
+    },
+    {
+     "mbid": "75478972-aa0d-43a5-9a01-959d22ed9e26",
+     "title": "It’s Goin’ Down 2nite",
+     "artist": "112 & T.I.",
+     "url": "https://musicbrainz.org/recording/75478972-aa0d-43a5-9a01-959d22ed9e26"
+    },
+    {
+     "mbid": "0611d601-4e11-4e17-b36e-ed523468090a",
+     "title": "That’s Right",
+     "artist": "Girl Talk",
+     "url": "https://musicbrainz.org/recording/0611d601-4e11-4e17-b36e-ed523468090a"
+    },
+    {
+     "mbid": "40cd5da4-ebac-4c9d-bd80-095a25f15212",
+     "title": "The Boss",
+     "artist": "Rick Ross & T‐Pain",
+     "url": "https://musicbrainz.org/recording/40cd5da4-ebac-4c9d-bd80-095a25f15212"
+    }
+   ]
+  },
+  "9409": {
+   "found": true,
+   "mbid": "f14de46f-7973-4f7c-81f9-6081d4f38f32",
+   "url": "https://musicbrainz.org/recording/f14de46f-7973-4f7c-81f9-6081d4f38f32",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "4518c2a0-81e2-41d2-9818-d5eb7079cb41",
+     "title": "Peter Piper",
+     "artist": "Run‐D.M.C.",
+     "url": "https://musicbrainz.org/recording/4518c2a0-81e2-41d2-9818-d5eb7079cb41"
+    },
+    {
+     "mbid": "7da79e93-e60e-482f-a30c-5ab03ec0384c",
+     "title": "Drop the Bomb",
+     "artist": "Trouble Funk",
+     "url": "https://musicbrainz.org/recording/7da79e93-e60e-482f-a30c-5ab03ec0384c"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "438459c3-fa21-426a-86ac-37d6692b1564",
+     "title": "Beet Drop",
+     "artist": "Redman",
+     "url": "https://musicbrainz.org/recording/438459c3-fa21-426a-86ac-37d6692b1564"
+    },
+    {
+     "mbid": "553ea53d-7a60-42b5-951d-43c11a6d9cc6",
+     "title": "Berzerk",
+     "artist": "Eminem",
+     "url": "https://musicbrainz.org/recording/553ea53d-7a60-42b5-951d-43c11a6d9cc6"
+    },
+    {
+     "mbid": "6578f4ee-69f3-45bf-ae09-d57610da2f8e",
+     "title": "I'm on One",
+     "artist": "Talib Kweli",
+     "url": "https://musicbrainz.org/recording/6578f4ee-69f3-45bf-ae09-d57610da2f8e"
+    },
+    {
+     "mbid": "80784ad8-9986-43a1-8d58-c21d4c435dd4",
+     "title": "Intergalactic",
+     "artist": "Beastie Boys",
+     "url": "https://musicbrainz.org/recording/80784ad8-9986-43a1-8d58-c21d4c435dd4"
+    },
+    {
+     "mbid": "3da46caa-acf2-4c70-9700-1857b12d1f93",
+     "title": "Johnny Ryall",
+     "artist": "Beastie Boys",
+     "url": "https://musicbrainz.org/recording/3da46caa-acf2-4c70-9700-1857b12d1f93"
+    },
+    {
+     "mbid": "613314a9-529e-4dcb-a66c-030cb1e17dd1",
+     "title": "Lets Go Get Stoned",
+     "artist": "Sublime",
+     "url": "https://musicbrainz.org/recording/613314a9-529e-4dcb-a66c-030cb1e17dd1"
+    },
+    {
+     "mbid": "6a3c7aca-13b0-4c6a-98b3-3eac60c09fb8",
+     "title": "Murder",
+     "artist": "Jo",
+     "url": "https://musicbrainz.org/recording/6a3c7aca-13b0-4c6a-98b3-3eac60c09fb8"
+    },
+    {
+     "mbid": "b93b839c-e404-4e6a-aba5-b78ef45c78c9",
+     "title": "The New",
+     "artist": "J Dilla",
+     "url": "https://musicbrainz.org/recording/b93b839c-e404-4e6a-aba5-b78ef45c78c9"
+    },
+    {
+     "mbid": "119850b9-540d-4209-92a6-12cf078a3ca7",
+     "title": "Workinonit",
+     "artist": "J Dilla",
+     "url": "https://musicbrainz.org/recording/119850b9-540d-4209-92a6-12cf078a3ca7"
+    }
+   ]
+  },
+  "3754": {
+   "found": true,
+   "mbid": "bd6a234b-c02e-4db0-aa87-6cc9228e02e9",
+   "url": "https://musicbrainz.org/recording/bd6a234b-c02e-4db0-aa87-6cc9228e02e9",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1987": {
+   "found": true,
+   "mbid": "fb1b8dc8-ae23-4d41-9fcf-de7c0af585d2",
+   "url": "https://musicbrainz.org/recording/fb1b8dc8-ae23-4d41-9fcf-de7c0af585d2",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "5772": {
+   "found": true,
+   "mbid": "d7255ed4-3bdb-4eae-b57a-c99f481e1656",
+   "url": "https://musicbrainz.org/recording/d7255ed4-3bdb-4eae-b57a-c99f481e1656",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "9404": {
+   "found": true,
+   "mbid": "e9d7362a-4022-4027-800b-4f5ab793ff14",
+   "url": "https://musicbrainz.org/recording/e9d7362a-4022-4027-800b-4f5ab793ff14",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "1bcac7f5-ab0b-4c72-9d6a-235cdd9dd7f3",
+     "title": "Bring It Here",
+     "artist": "Wild Sugar",
+     "url": "https://musicbrainz.org/recording/1bcac7f5-ab0b-4c72-9d6a-235cdd9dd7f3"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "8ea8b33d-3a51-4f6f-b8d9-6e1dd031581f",
+     "title": "Lord of the Game",
+     "artist": "Death Grips & Mexican Girl",
+     "url": "https://musicbrainz.org/recording/8ea8b33d-3a51-4f6f-b8d9-6e1dd031581f"
+    }
+   ]
+  },
+  "1588": {
+   "found": true,
+   "mbid": "0eb8e20a-019a-4ac9-8bb5-dd430afacd83",
+   "url": "https://musicbrainz.org/recording/0eb8e20a-019a-4ac9-8bb5-dd430afacd83",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "482e69c8-2b67-45a3-8240-7a1fccbb8df3",
+     "title": "Headless Heroes",
+     "artist": "Eugene McDaniels",
+     "url": "https://musicbrainz.org/recording/482e69c8-2b67-45a3-8240-7a1fccbb8df3"
+    },
+    {
+     "mbid": "054082cc-94b3-44d5-9da3-0c1c77d8a86d",
+     "title": "Aquarius / Let the Sunshine In",
+     "artist": "The Moog Machine",
+     "url": "https://musicbrainz.org/recording/054082cc-94b3-44d5-9da3-0c1c77d8a86d"
+    }
+   ],
+   "sampled_by": []
+  },
+  "9363": {
+   "found": true,
+   "mbid": "55c5a317-1a43-45ed-8de6-900a33951223",
+   "url": "https://musicbrainz.org/recording/55c5a317-1a43-45ed-8de6-900a33951223",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "9429": {
+   "found": true,
+   "mbid": "ba8bc8f9-b8a3-4dc5-916a-fd1d8e974a55",
+   "url": "https://musicbrainz.org/recording/ba8bc8f9-b8a3-4dc5-916a-fd1d8e974a55",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "c54b6fd4-9226-4627-ac4e-4fd868036451",
+     "title": "Sonic Reducer",
+     "artist": "Dead Boys",
+     "url": "https://musicbrainz.org/recording/c54b6fd4-9226-4627-ac4e-4fd868036451"
+    }
+   ],
+   "sampled_by": []
+  },
+  "9360": {
+   "found": true,
+   "mbid": "10c16cdc-3a08-4d80-9b7c-6826d4c4aaea",
+   "url": "https://musicbrainz.org/recording/10c16cdc-3a08-4d80-9b7c-6826d4c4aaea",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "8a2873ce-3741-412f-b625-b8c6e3680253",
+     "title": "Sport",
+     "artist": "Lightnin’ Rod",
+     "url": "https://musicbrainz.org/recording/8a2873ce-3741-412f-b625-b8c6e3680253"
+    },
+    {
+     "mbid": "a3a0c809-eb04-4f9d-b9e6-a0979d5fb6a2",
+     "title": "Superfly",
+     "artist": "Curtis Mayfield",
+     "url": "https://musicbrainz.org/recording/a3a0c809-eb04-4f9d-b9e6-a0979d5fb6a2"
+    },
+    {
+     "mbid": "5409a639-8f71-4e13-9308-5422c152c63a",
+     "title": "Think",
+     "artist": "Curtis Mayfield",
+     "url": "https://musicbrainz.org/recording/5409a639-8f71-4e13-9308-5422c152c63a"
+    },
+    {
+     "mbid": "baacd0ab-fae5-4f00-a27b-a3f6386afa4a",
+     "title": "Pump It Up",
+     "artist": "Elvis Costello",
+     "url": "https://musicbrainz.org/recording/baacd0ab-fae5-4f00-a27b-a3f6386afa4a"
+    },
+    {
+     "mbid": "530277b1-6f69-4c2d-80b9-cf1607f46a22",
+     "title": "Main Title (Theme From Jaws)",
+     "artist": "John Williams",
+     "url": "https://musicbrainz.org/recording/530277b1-6f69-4c2d-80b9-cf1607f46a22"
+    },
+    {
+     "mbid": "5201b4a4-e9bf-45bf-b2c5-add8ed351256",
+     "title": "I’m Ready",
+     "artist": "Commodores",
+     "url": "https://musicbrainz.org/recording/5201b4a4-e9bf-45bf-b2c5-add8ed351256"
+    },
+    {
+     "mbid": "889b13e6-bac3-4794-9cfe-0ce19829552d",
+     "title": "Drop It in the Slot",
+     "artist": "Tower of Power",
+     "url": "https://musicbrainz.org/recording/889b13e6-bac3-4794-9cfe-0ce19829552d"
+    },
+    {
+     "mbid": "c1f93059-02db-40bf-89be-9bbfcb8ee4a4",
+     "title": "You’re Gonna Get Yours",
+     "artist": "Public Enemy",
+     "url": "https://musicbrainz.org/recording/c1f93059-02db-40bf-89be-9bbfcb8ee4a4"
+    },
+    {
+     "mbid": "fe76d5f8-dc3b-4b8c-89cc-9f4d810150e8",
+     "title": "Dance to the Music",
+     "artist": "Sly & the Family Stone",
+     "url": "https://musicbrainz.org/recording/fe76d5f8-dc3b-4b8c-89cc-9f4d810150e8"
+    },
+    {
+     "mbid": "5d9ecc8b-75fe-4d62-a1aa-65dab19a55aa",
+     "title": "Bring the Noise",
+     "artist": "Public Enemy",
+     "url": "https://musicbrainz.org/recording/5d9ecc8b-75fe-4d62-a1aa-65dab19a55aa"
+    }
+   ],
+   "sampled_by": []
+  },
+  "6132": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "590": {
+   "found": true,
+   "mbid": "a639d2b2-11bd-46e2-8227-9dd254e20b44",
+   "url": "https://musicbrainz.org/recording/a639d2b2-11bd-46e2-8227-9dd254e20b44",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "246": {
+   "found": true,
+   "mbid": "99178dad-5b19-47f6-9daf-1f1a5e91f60b",
+   "url": "https://musicbrainz.org/recording/99178dad-5b19-47f6-9daf-1f1a5e91f60b",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "324": {
+   "found": true,
+   "mbid": "b43155ce-cc78-4df5-a14f-81d42c14a886",
+   "url": "https://musicbrainz.org/recording/b43155ce-cc78-4df5-a14f-81d42c14a886",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "744": {
+   "found": true,
+   "mbid": "075a9095-3d13-4c9c-af79-9337237692a4",
+   "url": "https://musicbrainz.org/recording/075a9095-3d13-4c9c-af79-9337237692a4",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1398": {
+   "found": true,
+   "mbid": "f5a66ea2-5122-4ce3-a71e-ef68240c1488",
+   "url": "https://musicbrainz.org/recording/f5a66ea2-5122-4ce3-a71e-ef68240c1488",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "db30b3c6-2312-4aae-a58d-c7bbdbf62dac",
+     "title": "Foe Life",
+     "artist": "Mack 10 & Ice Cube",
+     "url": "https://musicbrainz.org/recording/db30b3c6-2312-4aae-a58d-c7bbdbf62dac"
+    }
+   ]
+  },
+  "139": {
+   "found": true,
+   "mbid": "be0fcc21-e180-42f1-ad75-76d42a8b2823",
+   "url": "https://musicbrainz.org/recording/be0fcc21-e180-42f1-ad75-76d42a8b2823",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "9769ad2f-c080-4e37-89bc-cf5d2fd8d0d8",
+     "title": "Annie Mae",
+     "artist": "Warren G",
+     "url": "https://musicbrainz.org/recording/9769ad2f-c080-4e37-89bc-cf5d2fd8d0d8"
+    },
+    {
+     "mbid": "2f6039dc-9f6b-4656-a435-13d4bfd55b15",
+     "title": "Niggaz Ain't Shit",
+     "artist": "Shae Fields & Epademik",
+     "url": "https://musicbrainz.org/recording/2f6039dc-9f6b-4656-a435-13d4bfd55b15"
+    }
+   ]
+  },
+  "1397": {
+   "found": true,
+   "mbid": "0f05cc8a-ecf3-4286-abcc-5aa73e99b1a2",
+   "url": "https://musicbrainz.org/recording/0f05cc8a-ecf3-4286-abcc-5aa73e99b1a2",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "844c8bda-8f73-4b3b-a55a-0dbb936f9d22",
+     "title": "CB#5",
+     "artist": "Carlos Bess",
+     "url": "https://musicbrainz.org/recording/844c8bda-8f73-4b3b-a55a-0dbb936f9d22"
+    }
+   ]
+  },
+  "2802669": {
+   "found": true,
+   "mbid": "5e607d0f-cf31-42f6-8b53-d7a594464360",
+   "url": "https://musicbrainz.org/recording/5e607d0f-cf31-42f6-8b53-d7a594464360",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "f04e0014-9831-4470-9cf4-80ffe8e32297",
+     "title": "Want Ads",
+     "artist": "Honey Cone",
+     "url": "https://musicbrainz.org/recording/f04e0014-9831-4470-9cf4-80ffe8e32297"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "3ab1f7f4-2bda-48ea-bb1e-34e5d4be78fe",
+     "title": "Since I’m Australian",
+     "artist": "duuzu",
+     "url": "https://musicbrainz.org/recording/3ab1f7f4-2bda-48ea-bb1e-34e5d4be78fe"
+    }
+   ]
+  },
+  "594587": {
+   "found": true,
+   "mbid": "ea8095ef-700b-4a06-9f40-9b22120c3d32",
+   "url": "https://musicbrainz.org/recording/ea8095ef-700b-4a06-9f40-9b22120c3d32",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "c9e67016-ec32-4960-a2f4-059e60c653fd",
+     "title": "Frontier Psychiatrist",
+     "artist": "Wayne and Shuster",
+     "url": "https://musicbrainz.org/recording/c9e67016-ec32-4960-a2f4-059e60c653fd"
+    },
+    {
+     "mbid": "2fd16abc-a15f-4e0e-adb1-860331f0a9a9",
+     "title": "(You Are) My Way of Life",
+     "artist": "Bert Kaempfert & His Orchestra",
+     "url": "https://musicbrainz.org/recording/2fd16abc-a15f-4e0e-adb1-860331f0a9a9"
+    },
+    {
+     "mbid": "869557b4-de0c-43e3-b9f7-1d74c5f455a4",
+     "title": "A Gray Line Tour of Historic Boston (B-side)",
+     "artist": "The Gray Line",
+     "url": "https://musicbrainz.org/recording/869557b4-de0c-43e3-b9f7-1d74c5f455a4"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2798264": {
+   "found": true,
+   "mbid": "d24fbc36-6a52-45d9-9f07-1045ba7b27a7",
+   "url": "https://musicbrainz.org/recording/d24fbc36-6a52-45d9-9f07-1045ba7b27a7",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "1383377a-4ec2-4e83-ad03-18a890a522e9",
+     "title": "My Favorite Things",
+     "artist": "Percy Faith & His Orchestra",
+     "url": "https://musicbrainz.org/recording/1383377a-4ec2-4e83-ad03-18a890a522e9"
+    }
+   ],
+   "sampled_by": []
+  },
+  "906768": {
+   "found": true,
+   "mbid": "89e54be1-64b2-45e8-aff3-8f4605e73873",
+   "url": "https://musicbrainz.org/recording/89e54be1-64b2-45e8-aff3-8f4605e73873",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2501026": {
+   "found": true,
+   "mbid": "df6c6cf5-5e9c-479c-9693-fc25334b97fc",
+   "url": "https://musicbrainz.org/recording/df6c6cf5-5e9c-479c-9693-fc25334b97fc",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "5276690": {
+   "found": true,
+   "mbid": "d7bbde7d-7397-402c-b602-31f43d06ea5f",
+   "url": "https://musicbrainz.org/recording/d7bbde7d-7397-402c-b602-31f43d06ea5f",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "9afb38f6-4047-40b9-9193-289f5b265860",
+     "title": "I’ll Take You Any Way That You Come",
+     "artist": "Smokey Robinson & The Miracles",
+     "url": "https://musicbrainz.org/recording/9afb38f6-4047-40b9-9193-289f5b265860"
+    },
+    {
+     "mbid": "c9aafda5-603f-45de-9c38-d01b74776f4c",
+     "title": "Hammond Song",
+     "artist": "The Roches",
+     "url": "https://musicbrainz.org/recording/c9aafda5-603f-45de-9c38-d01b74776f4c"
+    }
+   ],
+   "sampled_by": []
+  },
+  "5365124": {
+   "found": true,
+   "mbid": "c8158c29-3497-4b75-a206-4d009fc15009",
+   "url": "https://musicbrainz.org/recording/c8158c29-3497-4b75-a206-4d009fc15009",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "6183512": {
+   "found": true,
+   "mbid": "29c1c3bd-47b7-44ae-a2de-374918d8c8df",
+   "url": "https://musicbrainz.org/recording/29c1c3bd-47b7-44ae-a2de-374918d8c8df",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "d9ea5a91-1c4b-46cb-8431-03f18a03428e",
+     "title": "It's Love That Really Counts",
+     "artist": "The Shirelles",
+     "url": "https://musicbrainz.org/recording/d9ea5a91-1c4b-46cb-8431-03f18a03428e"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2807990": {
+   "found": true,
+   "mbid": "22f7abac-4f51-4256-b37d-bfe0e09ac17b",
+   "url": "https://musicbrainz.org/recording/22f7abac-4f51-4256-b37d-bfe0e09ac17b",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "acb65339-f923-4a51-8c78-379a2c2a5bb5",
+     "title": "Lost in Your Eyes",
+     "artist": "Tommy James and the Shondells",
+     "url": "https://musicbrainz.org/recording/acb65339-f923-4a51-8c78-379a2c2a5bb5"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2798951": {
+   "found": true,
+   "mbid": "c819dc9e-593e-4422-adb3-7468e230efd3",
+   "url": "https://musicbrainz.org/recording/c819dc9e-593e-4422-adb3-7468e230efd3",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "133dc8fe-82b7-414b-99cd-f77e40caf161",
+     "title": "The Noisy Eater",
+     "artist": "Jerry Lewis",
+     "url": "https://musicbrainz.org/recording/133dc8fe-82b7-414b-99cd-f77e40caf161"
+    }
+   ],
+   "sampled_by": []
+  },
+  "6111443": {
+   "found": true,
+   "mbid": "589dfb9b-82a8-462c-95a2-3ce7d3fec226",
+   "url": "https://musicbrainz.org/recording/589dfb9b-82a8-462c-95a2-3ce7d3fec226",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "2ff7f10b-25b1-45cb-8f01-6cdbd5e43e0b",
+     "title": "Eye in the Sky",
+     "artist": "The Alan Parsons Project",
+     "url": "https://musicbrainz.org/recording/2ff7f10b-25b1-45cb-8f01-6cdbd5e43e0b"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2490041": {
+   "found": true,
+   "mbid": "210e7d3f-6707-4b04-9d76-bb78a66c5fc4",
+   "url": "https://musicbrainz.org/recording/210e7d3f-6707-4b04-9d76-bb78a66c5fc4",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "65b3b86f-bf0d-4723-89d4-e4928d226d2e",
+     "title": "Subways",
+     "artist": "Chandra",
+     "url": "https://musicbrainz.org/recording/65b3b86f-bf0d-4723-89d4-e4928d226d2e"
+    },
+    {
+     "mbid": "a46cfd46-5be9-4917-b67a-e8d818f58d6b",
+     "title": "Warm Ride",
+     "artist": "Graham Bonnet",
+     "url": "https://musicbrainz.org/recording/a46cfd46-5be9-4917-b67a-e8d818f58d6b"
+    },
+    {
+     "mbid": "b33dfb96-e8bc-46bf-bb0c-ddb4329a1975",
+     "title": "Black Water",
+     "artist": "Patrick Simmons",
+     "url": "https://musicbrainz.org/recording/b33dfb96-e8bc-46bf-bb0c-ddb4329a1975"
+    }
+   ],
+   "sampled_by": []
+  },
+  "179888": {
+   "found": true,
+   "mbid": "a50cdb3a-18c5-4439-8981-a8609cb6a13d",
+   "url": "https://musicbrainz.org/recording/a50cdb3a-18c5-4439-8981-a8609cb6a13d",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1382309": {
+   "found": true,
+   "mbid": "4e5f16e7-330e-4459-aa30-71a7aabac392",
+   "url": "https://musicbrainz.org/recording/4e5f16e7-330e-4459-aa30-71a7aabac392",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "7da4bc62-6876-4f21-9f01-1c79967df855",
+     "title": "Sliced Tomatoes",
+     "artist": "Just Brothers",
+     "url": "https://musicbrainz.org/recording/7da4bc62-6876-4f21-9f01-1c79967df855"
+    },
+    {
+     "mbid": "593679ce-ccc0-4eb2-bcc3-c76d24b4110d",
+     "title": "Beat Girl (main title)",
+     "artist": "The John Barry Orchestra",
+     "url": "https://musicbrainz.org/recording/593679ce-ccc0-4eb2-bcc3-c76d24b4110d"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "5765ed39-2025-443b-96a2-3e3e6d6d0377",
+     "title": "Más Que Feliz (More Than Happy) (Pharrell Williams vs. Sergio Mendes)",
+     "artist": "MashMike",
+     "url": "https://musicbrainz.org/recording/5765ed39-2025-443b-96a2-3e3e6d6d0377"
+    },
+    {
+     "mbid": "33b615ad-8414-417d-8ae1-0dfd48f6aee8",
+     "title": "check out my swing funk",
+     "artist": "anosa",
+     "url": "https://musicbrainz.org/recording/33b615ad-8414-417d-8ae1-0dfd48f6aee8"
+    },
+    {
+     "mbid": "72404561-78d0-4e25-b441-49719de8c391",
+     "title": "No One Escapes Trucks",
+     "artist": "かたぎり",
+     "url": "https://musicbrainz.org/recording/72404561-78d0-4e25-b441-49719de8c391"
+    },
+    {
+     "mbid": "64ae1a91-a750-418c-ae91-55cb81ac1695",
+     "title": "Tout le monde en parle : Rockafeller Skank",
+     "artist": "[unknown]",
+     "url": "https://musicbrainz.org/recording/64ae1a91-a750-418c-ae91-55cb81ac1695"
+    }
+   ]
+  },
+  "1646868": {
+   "found": true,
+   "mbid": "666ea185-d5ee-42d3-b163-f4d502cbb1d1",
+   "url": "https://musicbrainz.org/recording/666ea185-d5ee-42d3-b163-f4d502cbb1d1",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "603237": {
+   "found": true,
+   "mbid": "4def2887-426c-4d39-a246-eb27ffd47183",
+   "url": "https://musicbrainz.org/recording/4def2887-426c-4d39-a246-eb27ffd47183",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1184660": {
+   "found": true,
+   "mbid": "22460837-73a6-4393-ae55-13352e6fbb5f",
+   "url": "https://musicbrainz.org/recording/22460837-73a6-4393-ae55-13352e6fbb5f",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1229607": {
+   "found": true,
+   "mbid": "745a6a2b-a9bc-4da9-948f-38b6b2bfce1c",
+   "url": "https://musicbrainz.org/recording/745a6a2b-a9bc-4da9-948f-38b6b2bfce1c",
+   "checked": 2,
+   "samples": [
+    {
+     "mbid": "718f1e94-e893-4dd8-af2e-b502df454615",
+     "title": "Signs",
+     "artist": "Five Man Electrical Band",
+     "url": "https://musicbrainz.org/recording/718f1e94-e893-4dd8-af2e-b502df454615"
+    }
+   ],
+   "sampled_by": []
+  },
+  "1565124": {
+   "found": true,
+   "mbid": "2882d6ff-df7b-4bae-b8b7-5139eb247be0",
+   "url": "https://musicbrainz.org/recording/2882d6ff-df7b-4bae-b8b7-5139eb247be0",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1187111": {
+   "found": true,
+   "mbid": "530123b9-7c3e-46cd-a975-bf5c881748b8",
+   "url": "https://musicbrainz.org/recording/530123b9-7c3e-46cd-a975-bf5c881748b8",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "adb5af48-be19-40fc-bbbd-4e2b1203aad4",
+     "title": "The Kettle",
+     "artist": "Colosseum",
+     "url": "https://musicbrainz.org/recording/adb5af48-be19-40fc-bbbd-4e2b1203aad4"
+    },
+    {
+     "mbid": "f4ded63d-2425-4e86-81a8-803c6042ef7f",
+     "title": "Let the Rhythm Pump",
+     "artist": "Doug Lazy",
+     "url": "https://musicbrainz.org/recording/f4ded63d-2425-4e86-81a8-803c6042ef7f"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "065b2ec7-164d-44dc-9f01-410abc2ed6a5",
+     "title": "Turn Around",
+     "artist": "Grabbitz",
+     "url": "https://musicbrainz.org/recording/065b2ec7-164d-44dc-9f01-410abc2ed6a5"
+    }
+   ]
+  },
+  "1563301": {
+   "found": true,
+   "mbid": "d9069226-5e53-4ce8-88c7-4d15d957f883",
+   "url": "https://musicbrainz.org/recording/d9069226-5e53-4ce8-88c7-4d15d957f883",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1289431": {
+   "found": true,
+   "mbid": "f197c66b-de5f-4cb3-ab38-cf903802050b",
+   "url": "https://musicbrainz.org/recording/f197c66b-de5f-4cb3-ab38-cf903802050b",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "410307": {
+   "found": true,
+   "mbid": "aaae88d9-8e8d-40e4-b30f-040c188a6b72",
+   "url": "https://musicbrainz.org/recording/aaae88d9-8e8d-40e4-b30f-040c188a6b72",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1726617": {
+   "found": true,
+   "mbid": "82b99a75-63b7-4711-ac8a-0a431205ba75",
+   "url": "https://musicbrainz.org/recording/82b99a75-63b7-4711-ac8a-0a431205ba75",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "63743": {
+   "found": true,
+   "mbid": "a2c5da06-6024-4b45-bee1-18ed5c368624",
+   "url": "https://musicbrainz.org/recording/a2c5da06-6024-4b45-bee1-18ed5c368624",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "4655a616-935c-437a-a7b9-ebbe518cbd53",
+     "title": "Way Star",
+     "artist": "Rubba",
+     "url": "https://musicbrainz.org/recording/4655a616-935c-437a-a7b9-ebbe518cbd53"
+    }
+   ],
+   "sampled_by": []
+  },
+  "4500029": {
+   "found": true,
+   "mbid": "fe262352-dc3a-4bbc-9090-87578f4f2277",
+   "url": "https://musicbrainz.org/recording/fe262352-dc3a-4bbc-9090-87578f4f2277",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "5084cf3a-3627-4adb-aabd-f44ccd49a126",
+     "title": "Cry of a Dreamer",
+     "artist": "The Sylvers",
+     "url": "https://musicbrainz.org/recording/5084cf3a-3627-4adb-aabd-f44ccd49a126"
+    }
+   ],
+   "sampled_by": [
+    {
+     "mbid": "330bfb77-6d40-4e2c-b86f-626fe24defa0",
+     "title": "BLOCKS",
+     "artist": "COPYCATT",
+     "url": "https://musicbrainz.org/recording/330bfb77-6d40-4e2c-b86f-626fe24defa0"
+    }
+   ]
+  },
+  "379635": {
+   "found": true,
+   "mbid": "50edba12-7343-4388-94d2-716c6b04a519",
+   "url": "https://musicbrainz.org/recording/50edba12-7343-4388-94d2-716c6b04a519",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "cecec212-e8c5-4836-bdd9-4d6d7c7fca88",
+     "title": "Hang Your Head in Shame",
+     "artist": "New York City",
+     "url": "https://musicbrainz.org/recording/cecec212-e8c5-4836-bdd9-4d6d7c7fca88"
+    }
+   ],
+   "sampled_by": []
+  },
+  "212060": {
+   "found": true,
+   "mbid": "917cfb86-2039-43c5-a582-143980660bea",
+   "url": "https://musicbrainz.org/recording/917cfb86-2039-43c5-a582-143980660bea",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "edee67ac-427e-43a1-99f5-8cc38172b27a",
+     "title": "Keep It Real",
+     "artist": "Miilkbone",
+     "url": "https://musicbrainz.org/recording/edee67ac-427e-43a1-99f5-8cc38172b27a"
+    },
+    {
+     "mbid": "af6e1806-b4ef-4c2a-9c80-49cafdb56ef5",
+     "title": "Love/Hate (instrumental)",
+     "artist": "Madlib",
+     "url": "https://musicbrainz.org/recording/af6e1806-b4ef-4c2a-9c80-49cafdb56ef5"
+    }
+   ],
+   "sampled_by": []
+  },
+  "4593191": {
+   "found": true,
+   "mbid": "3252c2c9-ab1f-48f8-8992-91bf2e302614",
+   "url": "https://musicbrainz.org/recording/3252c2c9-ab1f-48f8-8992-91bf2e302614",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "64473fe5-79c1-41c6-825b-a5db0bfeecb6",
+     "title": "Free Spirit",
+     "artist": "Walt Barr",
+     "url": "https://musicbrainz.org/recording/64473fe5-79c1-41c6-825b-a5db0bfeecb6"
+    }
+   ],
+   "sampled_by": []
+  },
+  "375164": {
+   "found": true,
+   "mbid": "020128ed-e87b-4662-88c8-3b18fb4042a5",
+   "url": "https://musicbrainz.org/recording/020128ed-e87b-4662-88c8-3b18fb4042a5",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "6063033d-1789-40e9-9335-45eedb9fd561",
+     "title": "Pot au feu",
+     "artist": "Delia Derbyshire",
+     "url": "https://musicbrainz.org/recording/6063033d-1789-40e9-9335-45eedb9fd561"
+    },
+    {
+     "mbid": "ecd17674-017b-4203-813d-bcb33b53ae11",
+     "title": "Blue Veils and Golden Sands",
+     "artist": "Delia Derbyshire",
+     "url": "https://musicbrainz.org/recording/ecd17674-017b-4203-813d-bcb33b53ae11"
+    }
+   ],
+   "sampled_by": []
+  },
+  "350495": {
+   "found": true,
+   "mbid": "a6b9199c-7008-4109-972e-a4d386714124",
+   "url": "https://musicbrainz.org/recording/a6b9199c-7008-4109-972e-a4d386714124",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "a58357fd-f54f-44ae-b2e1-1a893f6de597",
+     "title": "Sweet Dreamer",
+     "artist": "Lenny White",
+     "url": "https://musicbrainz.org/recording/a58357fd-f54f-44ae-b2e1-1a893f6de597"
+    },
+    {
+     "mbid": "57178555-5506-4618-8b05-9521344c36f9",
+     "title": "Lady Ostrich",
+     "artist": "Pookah",
+     "url": "https://musicbrainz.org/recording/57178555-5506-4618-8b05-9521344c36f9"
+    }
+   ],
+   "sampled_by": []
+  },
+  "379533": {
+   "found": true,
+   "mbid": "994bdbfb-a9d3-4848-813b-7cd539f613eb",
+   "url": "https://musicbrainz.org/recording/994bdbfb-a9d3-4848-813b-7cd539f613eb",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "c97c06fa-9888-4147-86e0-18f196cddef4",
+     "title": "I Get High",
+     "artist": "Pure Magic & Pam Sawyer & Marilyn McLeod",
+     "url": "https://musicbrainz.org/recording/c97c06fa-9888-4147-86e0-18f196cddef4"
+    },
+    {
+     "mbid": "3836d767-02a9-4c48-9daa-dd15b2818cab",
+     "title": "You Made My Life Beautiful",
+     "artist": "Pure Magic & Pam Sawyer & Marilyn McLeod",
+     "url": "https://musicbrainz.org/recording/3836d767-02a9-4c48-9daa-dd15b2818cab"
+    },
+    {
+     "mbid": "52018ab2-8337-4a14-a4d0-32d9ebaad733",
+     "title": "Sky's the Limit",
+     "artist": "The Notorious B.I.G.",
+     "url": "https://musicbrainz.org/recording/52018ab2-8337-4a14-a4d0-32d9ebaad733"
+    }
+   ],
+   "sampled_by": []
+  },
+  "4655071": {
+   "found": true,
+   "mbid": "92aafe71-3ef4-481d-b772-7ee4a5880099",
+   "url": "https://musicbrainz.org/recording/92aafe71-3ef4-481d-b772-7ee4a5880099",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "0d88e75c-c0ce-48c8-98c4-ddf3b05e3bf0",
+     "title": "Mukti Theme (instrumental)",
+     "artist": "Rahul Dev Burman",
+     "url": "https://musicbrainz.org/recording/0d88e75c-c0ce-48c8-98c4-ddf3b05e3bf0"
+    }
+   ],
+   "sampled_by": []
+  },
+  "4655066": {
+   "found": true,
+   "mbid": "0fa5637f-1d9d-4e02-a481-24dd33842a51",
+   "url": "https://musicbrainz.org/recording/0fa5637f-1d9d-4e02-a481-24dd33842a51",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "5084cf3a-3627-4adb-aabd-f44ccd49a126",
+     "title": "Cry of a Dreamer",
+     "artist": "The Sylvers",
+     "url": "https://musicbrainz.org/recording/5084cf3a-3627-4adb-aabd-f44ccd49a126"
+    }
+   ],
+   "sampled_by": []
+  },
+  "78843": {
+   "found": true,
+   "mbid": "f486dc12-a984-4d3e-aca2-36a0c9c85861",
+   "url": "https://musicbrainz.org/recording/f486dc12-a984-4d3e-aca2-36a0c9c85861",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "379609": {
+   "found": true,
+   "mbid": "e329e0db-e5f3-42ab-8851-62aba801bce3",
+   "url": "https://musicbrainz.org/recording/e329e0db-e5f3-42ab-8851-62aba801bce3",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "db63cb9b-a80c-4a81-9f0e-9a24fd4aec7c",
+     "title": "I’m Not in Love",
+     "artist": "10cc",
+     "url": "https://musicbrainz.org/recording/db63cb9b-a80c-4a81-9f0e-9a24fd4aec7c"
+    },
+    {
+     "mbid": "69199c0b-273d-45ab-a6fd-0438f4108c49",
+     "title": "Up Market",
+     "artist": "Andy Quin",
+     "url": "https://musicbrainz.org/recording/69199c0b-273d-45ab-a6fd-0438f4108c49"
+    },
+    {
+     "mbid": "593d07b3-5f91-4405-9a7f-63d26fa0929e",
+     "title": "A Blow for Me, A Toot to You",
+     "artist": "Fred Wesley & The Horny Horns & Maceo Parker",
+     "url": "https://musicbrainz.org/recording/593d07b3-5f91-4405-9a7f-63d26fa0929e"
+    }
+   ],
+   "sampled_by": []
+  },
+  "396996": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "547927": {
+   "found": true,
+   "mbid": "490c9250-8888-4779-8492-3c4159ec4b8b",
+   "url": "https://musicbrainz.org/recording/490c9250-8888-4779-8492-3c4159ec4b8b",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3280683": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "493502": {
+   "found": true,
+   "mbid": "6c190b15-810d-4fed-b576-da1d5ae73640",
+   "url": "https://musicbrainz.org/recording/6c190b15-810d-4fed-b576-da1d5ae73640",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "547910": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "547935": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "276499": {
+   "found": true,
+   "mbid": "a7ef9346-755d-48bb-b1a7-bc68c853a8a1",
+   "url": "https://musicbrainz.org/recording/a7ef9346-755d-48bb-b1a7-bc68c853a8a1",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "232558": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "493509": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "479366": {
+   "found": true,
+   "mbid": "af694259-f23d-4e7c-801d-5a26e327fefa",
+   "url": "https://musicbrainz.org/recording/af694259-f23d-4e7c-801d-5a26e327fefa",
+   "checked": 2,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2449945": {
+   "found": true,
+   "mbid": "cf76f8fa-00ad-49ef-8252-752e4e3e3d6f",
+   "url": "https://musicbrainz.org/recording/cf76f8fa-00ad-49ef-8252-752e4e3e3d6f",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "5022131": {
+   "found": true,
+   "mbid": "59b40638-37bc-4b2c-8c39-fa9a6b1cf3df",
+   "url": "https://musicbrainz.org/recording/59b40638-37bc-4b2c-8c39-fa9a6b1cf3df",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "525": {
+   "found": true,
+   "mbid": "8009d470-912b-42fa-8261-b88c488eb935",
+   "url": "https://musicbrainz.org/recording/8009d470-912b-42fa-8261-b88c488eb935",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+     "title": "Harder, Better, Faster, Stronger",
+     "artist": "Daft Punk",
+     "url": "https://musicbrainz.org/recording/f1a6a40f-78f5-4918-968d-f64363bae94c"
+    }
+   ],
+   "sampled_by": []
+  },
+  "510": {
+   "found": true,
+   "mbid": "f42e84ef-f23e-4b8c-b3a1-8f407be68ea5",
+   "url": "https://musicbrainz.org/recording/f42e84ef-f23e-4b8c-b3a1-8f407be68ea5",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "7dd3f76d-504d-4621-8f64-9cbf6a3fd1e2",
+     "title": "21st Century Schizoid Man (including Mirrors)",
+     "artist": "King Crimson",
+     "url": "https://musicbrainz.org/recording/7dd3f76d-504d-4621-8f64-9cbf6a3fd1e2"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2825553": {
+   "found": true,
+   "mbid": "40c14d4c-ed39-4c3f-8183-b93d62a7e460",
+   "url": "https://musicbrainz.org/recording/40c14d4c-ed39-4c3f-8183-b93d62a7e460",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+     "title": "Harder, Better, Faster, Stronger",
+     "artist": "Daft Punk",
+     "url": "https://musicbrainz.org/recording/f1a6a40f-78f5-4918-968d-f64363bae94c"
+    }
+   ]
+  }
+ },
+ "artist_genres": {
+  "10cc": [
+   "pop",
+   "art rock",
+   "pop rock"
+  ],
+  "A Tribe Called Quest": [
+   "hip hop",
+   "jazz rap",
+   "east coast hip hop"
+  ],
+  "AC/DC": [
+   "hard rock",
+   "rock",
+   "blues rock"
+  ],
+  "AZ": [
+   "hip hop",
+   "gangsta rap",
+   "pop rap"
+  ],
+  "Abbey Lincoln": [
+   "jazz",
+   "vocal jazz"
+  ],
+  "Abdel Halim Hafez - عبد الحليم حافظ": [],
+  "Adams & Fleisner": [],
+  "Adrian Younge": [
+   "jazz",
+   "electronic",
+   "soul"
+  ],
+  "Afrika Bambaataa": [
+   "hip hop",
+   "electro-funk",
+   "breakbeat"
+  ],
+  "Afu-Ra": [
+   "hip hop"
+  ],
+  "Ahmad": [],
+  "Al Green": [
+   "soul",
+   "smooth soul",
+   "gospel"
+  ],
+  "Alphonse Mouzon": [
+   "jazz",
+   "jazz fusion",
+   "funk"
+  ],
+  "Andrew Wartts & The Gospel Story Tellers": [],
+  "Ann Robinson": [],
+  "Average White Band": [
+   "funk",
+   "classic pop and rock",
+   "r&b"
+  ],
+  "B.B. King": [
+   "blues",
+   "blues rock",
+   "soul blues"
+  ],
+  "B.R. Gunna": [],
+  "Backyard Heavies": [],
+  "Bar-Kays": [],
+  "Barrington Levy": [
+   "reggae",
+   "dancehall",
+   "classic pop and rock"
+  ],
+  "Barry Manilow": [
+   "pop",
+   "soft rock",
+   "jazz"
+  ],
+  "Barry White": [
+   "soul",
+   "disco",
+   "funk"
+  ],
+  "Beach House": [
+   "indie pop",
+   "pop"
+  ],
+  "Beastie Boys": [
+   "hip hop",
+   "rap rock",
+   "east coast hip hop"
+  ],
+  "Bernard Herrmann": [
+   "soundtrack",
+   "classical",
+   "easy listening soundtracks and musicals"
+  ],
+  "Big Daddy Kane": [
+   "hip hop",
+   "east coast hip hop"
+  ],
+  "Big L": [
+   "hip hop",
+   "east coast hip hop",
+   "rap"
+  ],
+  "Bill Withers": [
+   "soul",
+   "funk",
+   "pop soul"
+  ],
+  "Billy Squier": [
+   "rock",
+   "hard rock",
+   "pop rock"
+  ],
+  "Biz Markie": [
+   "hip hop",
+   "boom bap",
+   "east coast hip hop"
+  ],
+  "Black Sabbath": [
+   "heavy metal",
+   "hard rock",
+   "metal"
+  ],
+  "Black Sheep": [],
+  "Bob Marley & The Wailers": [],
+  "Bobby Fuller Four": [],
+  "Boogie Down Productions": [
+   "hip hop",
+   "east coast hip-hop",
+   "hip-hop"
+  ],
+  "Boom Clap Bachelors": [],
+  "Boz Scaggs": [
+   "rock",
+   "adult contemporary",
+   "pop rock"
+  ],
+  "Brenda Lee": [
+   "pop",
+   "country",
+   "rock"
+  ],
+  "Brenton Wood": [
+   "soul",
+   "pop",
+   "r&b"
+  ],
+  "Brethren (Blues Rock Band)": [],
+  "Bēkon": [],
+  "Cal Tjader": [
+   "jazz",
+   "bebop",
+   "jazz musicians"
+  ],
+  "Camille Yarbrough": [],
+  "Cannonball Adderley": [
+   "jazz",
+   "hard bop",
+   "soul jazz"
+  ],
+  "Carrie Lucas": [],
+  "Cerrone": [
+   "disco",
+   "electronic"
+  ],
+  "Chandra": [],
+  "Charles Aznavour": [
+   "1970s",
+   "cabaret"
+  ],
+  "Charles Earland": [
+   "jazz",
+   "hard bop",
+   "soul jazz"
+  ],
+  "Charles Sherrell": [],
+  "Chrome": [
+   "rock",
+   "electronic",
+   "progressive rock"
+  ],
+  "Chuck Brown": [],
+  "Cold Grits": [],
+  "Coldcut": [
+   "electronic",
+   "house",
+   "electro"
+  ],
+  "Colosseum": [
+   "progressive rock",
+   "jazz rock",
+   "2008 universal fire victim"
+  ],
+  "Common": [
+   "hip hop",
+   "alternative hip hop",
+   "conscious hip hop"
+  ],
+  "Congress Alley": [],
+  "Continent n° 6": [],
+  "Crystal Mansion": [],
+  "Curtis Mayfield": [
+   "soul",
+   "funk",
+   "r&b"
+  ],
+  "Daft Punk": [
+   "electronic",
+   "house",
+   "dance"
+  ],
+  "Dan Fogelberg": [
+   "pop",
+   "folk rock",
+   "soft rock"
+  ],
+  "Darondo": [],
+  "Dave Mason": [
+   "rock",
+   "pop rock",
+   "folk rock"
+  ],
+  "David Bowie": [
+   "glam rock",
+   "art rock",
+   "pop"
+  ],
+  "David McCallum": [],
+  "David Porter": [
+   "rock and indie"
+  ],
+  "De La Soul": [
+   "hip hop",
+   "jazz rap",
+   "conscious hip hop"
+  ],
+  "DeBarge": [
+   "classic pop and rock"
+  ],
+  "Dead Boys": [
+   "punk rock",
+   "punk",
+   "new wave"
+  ],
+  "Deborah Washington": [],
+  "Delia Derbyshire": [
+   "musique concrète"
+  ],
+  "Diana Ross": [
+   "pop",
+   "soul",
+   "disco"
+  ],
+  "Dick Hyman": [
+   "jazz",
+   "composers",
+   "jazz musicians"
+  ],
+  "Dionne Warwick": [
+   "pop",
+   "soul",
+   "adult contemporary"
+  ],
+  "Dizzee Rascal": [
+   "hip hop",
+   "pop rap"
+  ],
+  "Donna Summer": [
+   "disco",
+   "dance",
+   "soul"
+  ],
+  "Doug Lazy": [],
+  "Dr. Buzzard’s Original Savannah Band": [],
+  "Dr. Dre": [
+   "hip hop",
+   "west coast hip hop",
+   "gangsta rap"
+  ],
+  "Dr. Lonnie Smith": [
+   "jazz",
+   "jazz and blues",
+   "soul jazz"
+  ],
+  "Dust Junkys": [],
+  "Dutch E Germ": [],
+  "EPIK HIGH (에픽하이)": [],
+  "Easy409": [],
+  "Eddie Bo & Inez Cheatham": [],
+  "Eddie Johns": [],
+  "Edwin Birdsong": [],
+  "Electric Light Orchestra": [
+   "progressive rock",
+   "art rock",
+   "pop rock"
+  ],
+  "Ellie Goulding": [
+   "dance-pop",
+   "pop",
+   "indie pop"
+  ],
+  "Elvis Costello": [
+   "new wave",
+   "pop",
+   "pop rock"
+  ],
+  "Eminem": [
+   "hip hop",
+   "rap",
+   "hardcore hip hop"
+  ],
+  "Eugene McDaniels": [],
+  "Firefall": [
+   "country rock",
+   "rock",
+   "soft rock"
+  ],
+  "Five Man Electrical Band": [
+   "pop",
+   "hard rock",
+   "pop rock"
+  ],
+  "Five Stairsteps": [],
+  "Fox News": [],
+  "Foxy": [
+   "70s",
+   "funk",
+   "disco"
+  ],
+  "Frank Dukes": [
+   "hip hop"
+  ],
+  "Frayser Boy": [],
+  "Fred Wesley & The Horny Horns": [],
+  "Fred Wesley & The J.B.’s": [],
+  "Funk, Inc.": [
+   "funk",
+   "jazz",
+   "jazz funk"
+  ],
+  "Funkadelic": [
+   "funk",
+   "funk rock",
+   "p-funk"
+  ],
+  "Funky 4 + 1": [],
+  "Gang Starr": [
+   "hip hop",
+   "boom bap",
+   "east coast hip hop"
+  ],
+  "Gene Chandler": [
+   "soul",
+   "funk",
+   "disco"
+  ],
+  "George Clinton": [
+   "p-funk",
+   "funk",
+   "rock and indie"
+  ],
+  "George Duke": [
+   "jazz",
+   "jazz fusion",
+   "jazz-funk"
+  ],
+  "Ginuwine": [
+   "soul",
+   "r&b",
+   "hip hop"
+  ],
+  "Giorgio Moroder": [
+   "electronic",
+   "disco",
+   "rock"
+  ],
+  "Graham Bonnet": [
+   "heavy metal",
+   "hard rock",
+   "rock"
+  ],
+  "Grand Funk Railroad": [
+   "rock",
+   "hard rock",
+   "pop rock"
+  ],
+  "Grover Washington Jr.": [
+   "jazz",
+   "soul jazz",
+   "smooth jazz"
+  ],
+  "Hannah Williams & The Affirmations": [],
+  "Harpers Bizarre": [
+   "sunshine pop",
+   "baroque pop",
+   "psychedelic pop"
+  ],
+  "Harvey Scales": [
+   "funk",
+   "soul",
+   "rhythm and blues"
+  ],
+  "Herb Alpert": [
+   "jazz",
+   "smooth jazz",
+   "easy listening"
+  ],
+  "Herbie Mann": [
+   "jazz",
+   "soul jazz"
+  ],
+  "Honey Cone": [],
+  "Hot Chocolate": [
+   "soul",
+   "funk",
+   "pop"
+  ],
+  "Hoyt Axton": [
+   "contemporary folk",
+   "2008 universal fire victim"
+  ],
+  "Ice Cube": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop"
+  ],
+  "Invisible": [
+   "progressive rock",
+   "symphonic prog",
+   "rock"
+  ],
+  "Isaac Hayes": [
+   "funk",
+   "soul",
+   "smooth soul"
+  ],
+  "J Dilla": [
+   "hip hop",
+   "instrumental hip hop",
+   "hip-hop"
+  ],
+  "JAŸ-Z": [
+   "pop rap",
+   "east coast hip hop",
+   "hip hop"
+  ],
+  "Jac Holzman": [],
+  "Jack McDuff": [],
+  "Jadakiss": [
+   "hip hop",
+   "east coast hip hop",
+   "rap"
+  ],
+  "Jade (R&B)": [],
+  "James Brown": [
+   "soul",
+   "funk",
+   "film soundtrack"
+  ],
+  "James Gang": [
+   "rock",
+   "hard rock",
+   "blues rock"
+  ],
+  "Janet Jackson": [
+   "pop",
+   "dance",
+   "r&b"
+  ],
+  "Jeanne Mas": [
+   "pop",
+   "synth-pop"
+  ],
+  "Jeremy Steig": [
+   "jazz",
+   "jazz rock",
+   "jazz fusion"
+  ],
+  "Jimmy Cliff": [
+   "reggae",
+   "ska",
+   "soul"
+  ],
+  "Jimmy McGriff": [
+   "jazz",
+   "soul jazz",
+   "funk"
+  ],
+  "Jimmy Smith": [
+   "hard bop",
+   "jazz",
+   "jazz-funk"
+  ],
+  "Joe Cocker": [
+   "rock",
+   "pop",
+   "blues"
+  ],
+  "Joeski Love": [],
+  "John Coltrane": [
+   "jazz",
+   "hard bop",
+   "modal jazz"
+  ],
+  "John Williams": [
+   "soundtrack",
+   "classical",
+   "film composer"
+  ],
+  "KRS-One": [
+   "hip hop",
+   "boom bap",
+   "conscious hip hop"
+  ],
+  "Kanye West": [],
+  "Kardinal Offishall": [
+   "hip hop",
+   "pop rap",
+   "rap"
+  ],
+  "Keith Murray": [
+   "hip hop",
+   "east coast hip hop",
+   "hardcore hip hop"
+  ],
+  "Kendrick Lamar": [
+   "hip hop",
+   "conscious hip hop",
+   "jazz rap"
+  ],
+  "Kid Dynamite (Rock)": [],
+  "King Crimson": [
+   "progressive rock",
+   "art rock",
+   "experimental rock"
+  ],
+  "Kirk Franklin": [
+   "gospel"
+  ],
+  "Klaus Wunderlich": [
+   "easy listening"
+  ],
+  "Kool & the Gang": [],
+  "Kyla": [
+   "rnb",
+   "pop",
+   "ballad"
+  ],
+  "LL COOL J": [
+   "hip hop",
+   "east coast hip hop",
+   "rap"
+  ],
+  "Lamont Dozier": [
+   "motown",
+   "r&b",
+   "soul"
+  ],
+  "Led Zeppelin": [
+   "hard rock",
+   "rock",
+   "blues rock"
+  ],
+  "Lenny White": [
+   "jazz",
+   "jazz fusion",
+   "jazz-funk"
+  ],
+  "Leon Haywood": [
+   "soul"
+  ],
+  "Les McCann": [
+   "jazz",
+   "soul jazz",
+   "post-bop"
+  ],
+  "Lightnin’ Rod": [
+   "spoken word"
+  ],
+  "Lil Mama": [
+   "pop rap",
+   "east coast hip hop",
+   "hip hop rnb and dance hall"
+  ],
+  "Lil Wayne": [
+   "hip hop",
+   "southern hip hop",
+   "gangsta rap"
+  ],
+  "Little Anthony & The Imperials": [],
+  "Little Feat": [
+   "southern rock",
+   "rock",
+   "blues rock"
+  ],
+  "Loggins & Messina": [],
+  "Lou Reed": [
+   "rock",
+   "art rock",
+   "glam rock"
+  ],
+  "MC Breed": [
+   "hip hop"
+  ],
+  "MC Shan": [
+   "hip hop"
+  ],
+  "Madlib": [
+   "hip hop",
+   "instrumental hip hop",
+   "west coast hip hop"
+  ],
+  "Magnolia Shorty": [
+   "hip hop"
+  ],
+  "Mahavishnu Orchestra": [
+   "jazz rock",
+   "jazz fusion",
+   "jazz-funk"
+  ],
+  "Malcolm McLaren & The World’s Famous Supreme Team": [],
+  "Mantronix": [
+   "hip hop",
+   "electro-funk",
+   "house"
+  ],
+  "Manzel": [
+   "instrumental",
+   "funk"
+  ],
+  "Marilyn McCoo": [
+   "2008 universal fire victim"
+  ],
+  "Marlena Shaw": [
+   "soul",
+   "vocal jazz",
+   "classic pop and rock"
+  ],
+  "Maurice Jarre": [
+   "soundtrack",
+   "conductor",
+   "score"
+  ],
+  "Mausberg": [
+   "hip hop"
+  ],
+  "Maze featuring Frankie Beverly": [],
+  "Megan Thee Stallion": [
+   "hip hop",
+   "southern hip hop",
+   "pop rap"
+  ],
+  "Mic Geronimo": [
+   "hip hop",
+   "hardcore hip hop",
+   "east coast hip hop"
+  ],
+  "Michael Jackson": [
+   "pop",
+   "dance-pop",
+   "disco"
+  ],
+  "Miles Davis": [
+   "jazz",
+   "jazz fusion",
+   "modal jazz"
+  ],
+  "Milt Jackson": [
+   "jazz",
+   "hard bop",
+   "post-bop"
+  ],
+  "Minnie Riperton": [
+   "soul",
+   "r&b",
+   "rock and indie"
+  ],
+  "Monk Higgins": [
+   "jazz",
+   "r&b",
+   "2008 universal fire victim"
+  ],
+  "Mort Garson": [
+   "electronic",
+   "psychedelic rock"
+  ],
+  "Mountain": [
+   "hard rock",
+   "blues rock",
+   "jam band"
+  ],
+  "Mtume": [
+   "funk",
+   "hip hop rnb and dance hall"
+  ],
+  "Musical Youth": [
+   "reggae",
+   "classic pop and rock"
+  ],
+  "N.W.A": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop"
+  ],
+  "Nas": [
+   "hip hop",
+   "east coast hip hop",
+   "boom bap"
+  ],
+  "Natalie is Great": [],
+  "Natural Four": [],
+  "Network (UK)": [],
+  "New York City": [
+   "classic pop and rock"
+  ],
+  "Nina Simone": [
+   "jazz",
+   "soul",
+   "blues"
+  ],
+  "Nirvana": [
+   "alternative rock",
+   "rock"
+  ],
+  "No Doubt": [
+   "pop rock",
+   "alternative rock",
+   "rock"
+  ],
+  "Omega": [
+   "rock",
+   "progressive rock",
+   "hard rock"
+  ],
+  "One Way": [
+   "funk",
+   "r&b"
+  ],
+  "Onyx": [
+   "hip hop",
+   "east coast hip hop",
+   "hardcore hip hop"
+  ],
+  "Orchestra Njervudarov": [],
+  "Otis Redding": [
+   "soul",
+   "southern soul",
+   "deep soul"
+  ],
+  "OutKast": [
+   "hip hop",
+   "southern hip hop",
+   "pop rap"
+  ],
+  "PARTYNEXTDOOR": [
+   "r&b",
+   "contemporary r&b",
+   "soul"
+  ],
+  "Pastor T.L. Barrett": [],
+  "Paul Humphrey": [],
+  "Peggy Lee": [
+   "jazz",
+   "vocal jazz",
+   "pop"
+  ],
+  "Percy Faith & His Orchestra": [],
+  "Pete Rock & CL Smooth": [],
+  "Pharrell Williams": [
+   "pop",
+   "hip hop",
+   "contemporary r&b"
+  ],
+  "Phil Manzanera": [
+   "rock",
+   "glam rock",
+   "art rock"
+  ],
+  "Poco": [
+   "country rock",
+   "soft rock",
+   "rock"
+  ],
+  "Ponderosa Twins Plus One": [
+   "soul",
+   "r&b"
+  ],
+  "Public Enemy": [
+   "hip hop",
+   "east coast hip hop",
+   "conscious hip hop"
+  ],
+  "Pure Magic": [],
+  "Queens of the Stone Age": [
+   "hard rock",
+   "alternative rock",
+   "rock"
+  ],
+  "R.D. Burman": [],
+  "RAMP (USA)": [],
+  "Rakim": [
+   "hip hop",
+   "east coast hip hop"
+  ],
+  "Ralph Vargas": [],
+  "Ramsey Lewis": [
+   "jazz",
+   "pop",
+   "jazz-funk"
+  ],
+  "Ray Charles": [
+   "jazz",
+   "soul",
+   "blues"
+  ],
+  "Raymond Scott": [
+   "jazz",
+   "electronica",
+   "composers"
+  ],
+  "Reflection Eternal": [
+   "hip hop"
+  ],
+  "Reggie Stepper": [],
+  "René Costy & His Orchestra": [],
+  "Reverend W.A. Donaldson": [],
+  "Rick James": [
+   "funk",
+   "soul",
+   "boogie"
+  ],
+  "Rick Ross": [
+   "hip hop",
+   "gangsta rap",
+   "southern hip hop"
+  ],
+  "Rockie Robbins": [],
+  "Roland Clark": [
+   "house"
+  ],
+  "Ronnie Foster": [
+   "soul jazz",
+   "jazz",
+   "jazz-funk"
+  ],
+  "Ronnie Laws": [
+   "jazz",
+   "jazz-funk"
+  ],
+  "Rose Royce": [
+   "soul",
+   "funk",
+   "disco"
+  ],
+  "Rotary Connection": [
+   "pop soul",
+   "psychedelic soul",
+   "christmas music"
+  ],
+  "Rubba": [],
+  "Run–DMC": [],
+  "SALEM": [],
+  "ScHoolboy Q": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop"
+  ],
+  "Screamin’ Jay Hawkins": [
+   "blues",
+   "r&b",
+   "aln-sh"
+  ],
+  "Sdot Go": [],
+  "Seotaiji and Boys": [],
+  "Sesame Street": [],
+  "Shirley Ann Lee": [],
+  "Sister Sledge": [
+   "disco",
+   "funk",
+   "soul"
+  ],
+  "Six Boys in Trouble": [],
+  "Skillz": [
+   "hip hop",
+   "boom bap",
+   "hardcore hip hop"
+  ],
+  "Sly & the Family Stone": [],
+  "Smokey Robinson & The Miracles": [],
+  "Soledad Bravo": [],
+  "Sons Of Champlin": [],
+  "Spectrasonics Virtual Instruments": [],
+  "Spooky Tooth": [
+   "progressive rock",
+   "blues rock",
+   "rock"
+  ],
+  "Starship Orchestra": [],
+  "Steppenwolf": [
+   "rock",
+   "hard rock",
+   "psychedelic rock"
+  ],
+  "Steve Miller Band": [
+   "rock",
+   "blues rock",
+   "psychedelic rock"
+  ],
+  "Stik E. and The Hoodz": [],
+  "Sugarhill Gang": [],
+  "Super Beagle": [],
+  "Super Cat": [
+   "dancehall",
+   "reggae",
+   "hip hop rnb and dance hall"
+  ],
+  "Super Smash Bros. Brawl": [],
+  "T La Rock": [
+   "hip hop"
+  ],
+  "TABLO": [],
+  "TLC": [
+   "pop",
+   "pop rap",
+   "contemporary r&b"
+  ],
+  "Tavares": [
+   "soul",
+   "r&b",
+   "disco"
+  ],
+  "Teddy Pendergrass": [
+   "soul",
+   "r&b",
+   "quiet storm"
+  ],
+  "The 4 Levels of Existence": [],
+  "The Alan Parsons Project": [
+   "progressive rock",
+   "art rock",
+   "soft rock"
+  ],
+  "The Amps": [],
+  "The Art of Noise": [],
+  "The Association": [
+   "pop",
+   "sunshine pop"
+  ],
+  "The B Boys": [],
+  "The Beach Boys": [
+   "pop",
+   "sunshine pop",
+   "pop rock"
+  ],
+  "The Beatles": [
+   "rock",
+   "pop",
+   "pop rock"
+  ],
+  "The Chemical Brothers": [
+   "electronic",
+   "breakbeat",
+   "dance"
+  ],
+  "The Clash": [
+   "punk rock",
+   "post-punk",
+   "new wave"
+  ],
+  "The Command All-Stars": [],
+  "The Dells": [
+   "soul",
+   "disco",
+   "doo-wop"
+  ],
+  "The Doobie Brothers": [
+   "rock",
+   "soft rock",
+   "pop rock"
+  ],
+  "The Doors": [
+   "psychedelic rock",
+   "blues rock",
+   "acid rock"
+  ],
+  "The Duprees": [],
+  "The Enoch Light Singers": [],
+  "The Escorts": [],
+  "The Fly Girlz": [],
+  "The Free Design": [
+   "sunshine pop",
+   "pop",
+   "baroque pop"
+  ],
+  "The Grodeck Whipperjenny": [],
+  "The Hollywood Edge Sound Effects Library": [],
+  "The Imperials": [
+   "gospel"
+  ],
+  "The Isley Brothers": [
+   "funk",
+   "soul",
+   "r&b"
+  ],
+  "The J.B.’s (Band)": [],
+  "The Jackson 5": [],
+  "The Jaggerz": [
+   "pop rock",
+   "blue-eyed soul"
+  ],
+  "The Jimi Hendrix Experience": [
+   "psychedelic rock",
+   "blues rock",
+   "acid rock"
+  ],
+  "The John Barry Orchestra": [],
+  "The Just Brothers": [],
+  "The Last Poets": [
+   "spoken word"
+  ],
+  "The Ledgends": [],
+  "The Main Attraction": [],
+  "The Manhattans": [
+   "smooth soul",
+   "r&b",
+   "philly soul"
+  ],
+  "The Miracles": [
+   "soul",
+   "pop",
+   "motown"
+  ],
+  "The Moments": [],
+  "The Moog Machine": [],
+  "The Notorious B.I.G.": [
+   "hip hop",
+   "gangsta rap",
+   "east coast hip hop"
+  ],
+  "The Pharcyde": [
+   "hip hop",
+   "alternative hip hop",
+   "west coast hip hop"
+  ],
+  "The Pointer Sisters": [
+   "soul",
+   "contemporary r&b",
+   "funk"
+  ],
+  "The Purist": [],
+  "The Roches": [
+   "rock",
+   "folk",
+   "contemporary folk"
+  ],
+  "The Sherbs": [],
+  "The Shirelles": [
+   "pop soul",
+   "pop",
+   "doo-wop"
+  ],
+  "The Showboys": [],
+  "The Stovall Sisters": [],
+  "The Stylistics": [
+   "funk",
+   "soul",
+   "pop soul"
+  ],
+  "The Supremes": [
+   "soul",
+   "aln-sh",
+   "disco"
+  ],
+  "The Sylvers": [],
+  "The X-Ecutioners": [],
+  "Thin Lizzy": [
+   "hard rock",
+   "rock",
+   "heavy metal"
+  ],
+  "Third World": [
+   "reggae",
+   "roots reggae",
+   "classic pop and rock"
+  ],
+  "Thunder and Lightning": [],
+  "Timmy Thomas": [
+   "soul"
+  ],
+  "Timothy Carpenter & Triunity": [],
+  "Todd Rundgren": [
+   "experimental rock",
+   "art pop",
+   "power pop"
+  ],
+  "Tommy James and the Shondells": [],
+  "Tony Mottola": [
+   "jazz"
+  ],
+  "Tower of Power": [
+   "funk",
+   "soul",
+   "jazz-funk"
+  ],
+  "Trouble Funk": [
+   "funk",
+   "rap",
+   "r&b"
+  ],
+  "U2": [
+   "alternative rock",
+   "rock",
+   "post-punk"
+  ],
+  "Uncle Louie": [],
+  "Vanilla Fudge": [
+   "psychedelic",
+   "rock",
+   "classic pop and rock"
+  ],
+  "Vaughan Mason & Crew": [],
+  "Vinyl Dogs": [],
+  "Walt Barr": [],
+  "Warren G": [
+   "g-funk",
+   "hip hop",
+   "west coast hip hop"
+  ],
+  "Weather Report": [
+   "jazz fusion",
+   "jazz",
+   "jazz rock"
+  ],
+  "Wee": [],
+  "Weldon Irvine": [
+   "jazz"
+  ],
+  "Wild Man Fischer": [],
+  "Wild Sugar": [],
+  "Wilmoth Houdini": [],
+  "Wilson Pickett": [
+   "soul",
+   "soul and reggae",
+   "deep soul"
+  ],
+  "YB (Chicago)": []
+ },
+ "artist_tags": {
+  "10cc": [
+   "pop",
+   "art rock",
+   "pop rock",
+   "progressive pop",
+   "art pop",
+   "rock",
+   "progressive rock",
+   "1980s"
+  ],
+  "A Tribe Called Quest": [
+   "hip hop",
+   "jazz rap",
+   "east coast hip hop",
+   "alternative hip hop",
+   "conscious hip hop",
+   "boom bap",
+   "funk",
+   "underground hip hop"
+  ],
+  "AC/DC": [
+   "hard rock",
+   "rock",
+   "blues rock",
+   "classic rock",
+   "rock and roll",
+   "heavy metal",
+   "hard & heavy",
+   "relaxed"
+  ],
+  "AZ": [
+   "hip hop",
+   "gangsta rap",
+   "pop rap",
+   "mafioso rap",
+   "boom bap",
+   "east coast hip hop",
+   "hardcore hip hop"
+  ],
+  "Abbey Lincoln": [
+   "jazz",
+   "vocal jazz"
+  ],
+  "Abdel Halim Hafez - عبد الحليم حافظ": [],
+  "Adams & Fleisner": [],
+  "Adrian Younge": [
+   "jazz",
+   "electronic",
+   "soul",
+   "neo soul",
+   "jazz-funk",
+   "psychedelic soul",
+   "r&b",
+   "east coast hip hop"
+  ],
+  "Afrika Bambaataa": [
+   "hip hop",
+   "electro-funk",
+   "breakbeat",
+   "afro-funk",
+   "1990s",
+   "pedophile"
+  ],
+  "Afu-Ra": [
+   "hip hop"
+  ],
+  "Ahmad": [],
+  "Al Green": [
+   "soul",
+   "smooth soul",
+   "gospel",
+   "southern soul",
+   "memphis soul",
+   "1980s",
+   "1970s",
+   "soul blues"
+  ],
+  "Alphonse Mouzon": [
+   "jazz",
+   "jazz fusion",
+   "funk",
+   "world fusion",
+   "1980s",
+   "1990s",
+   "1970s",
+   "post-bop"
+  ],
+  "Andrew Wartts & The Gospel Story Tellers": [],
+  "Ann Robinson": [],
+  "Average White Band": [
+   "funk",
+   "scottish",
+   "classic pop and rock",
+   "miss sun",
+   "r&b",
+   "2008 universal fire victim"
+  ],
+  "B.B. King": [
+   "blues",
+   "electric blues",
+   "blues rock",
+   "soul blues",
+   "rhythm & blues",
+   "2008 universal fire victim",
+   "rock",
+   "jazz"
+  ],
+  "B.R. Gunna": [],
+  "Backyard Heavies": [],
+  "Bar-Kays": [],
+  "Barrington Levy": [
+   "reggae",
+   "dancehall",
+   "classic pop and rock"
+  ],
+  "Barry Manilow": [
+   "pop",
+   "soft rock",
+   "jazz",
+   "easy listening",
+   "disco",
+   "adult contemporary",
+   "pop rock",
+   "rock"
+  ],
+  "Barry White": [
+   "soul",
+   "disco",
+   "funk",
+   "smooth soul",
+   "2008 universal fire victim",
+   "pop",
+   "70s",
+   "easy listening"
+  ],
+  "Beach House": [
+   "dream pop",
+   "indie pop",
+   "shoegaze",
+   "pop",
+   "slowcore",
+   "poggers",
+   "indie rock",
+   "indie"
+  ],
+  "Beastie Boys": [
+   "hip hop",
+   "rap rock",
+   "east coast hip hop",
+   "rock",
+   "hardcore punk",
+   "rap",
+   "experimental hip hop",
+   "mid-school hip hop"
+  ],
+  "Bernard Herrmann": [
+   "soundtrack",
+   "classical",
+   "easy listening soundtracks and musicals",
+   "film composer",
+   "cinematic classical"
+  ],
+  "Big Daddy Kane": [
+   "hip hop",
+   "east coast hip hop"
+  ],
+  "Big L": [
+   "hip hop",
+   "east coast hip hop",
+   "rap",
+   "hip hop rnb and dance hall"
+  ],
+  "Bill Withers": [
+   "soul",
+   "funk",
+   "pop soul",
+   "blues",
+   "1970s",
+   "deep soul",
+   "motown",
+   "smooth soul"
+  ],
+  "Billy Squier": [
+   "rock",
+   "hard rock",
+   "pop rock",
+   "aor"
+  ],
+  "Biz Markie": [
+   "hip hop",
+   "boom bap",
+   "east coast hip hop",
+   "pop rap",
+   "hip hop rnb and dance hall",
+   "hip-hop"
+  ],
+  "Black Sabbath": [
+   "heavy metal",
+   "hard rock",
+   "traditional doom metal",
+   "metal",
+   "proto doom",
+   "doom metal",
+   "rock",
+   "classic rock"
+  ],
+  "Black Sheep": [],
+  "Bob Marley & The Wailers": [],
+  "Bobby Fuller Four": [],
+  "Boogie Down Productions": [
+   "hip hop",
+   "east coast hip-hop",
+   "hip-hop",
+   "krs one"
+  ],
+  "Boom Clap Bachelors": [],
+  "Boz Scaggs": [
+   "rock",
+   "adult contemporary",
+   "pop rock",
+   "blue-eyed soul",
+   "classic pop and rock",
+   "smooth soul",
+   "rhythm & blues",
+   "yacht rock"
+  ],
+  "Brenda Lee": [
+   "pop",
+   "country",
+   "rock",
+   "rockabilly",
+   "rock and roll",
+   "classic pop and rock",
+   "2008 universal fire victim"
+  ],
+  "Brenton Wood": [
+   "soul",
+   "pop",
+   "r&b",
+   "rhythm and blues"
+  ],
+  "Brethren (Blues Rock Band)": [],
+  "Bēkon": [],
+  "Cal Tjader": [
+   "latin jazz",
+   "jazz",
+   "bebop",
+   "beautiful music",
+   "jazz musicians",
+   "afro jazz",
+   "percussionists",
+   "vibraphonists"
+  ],
+  "Camille Yarbrough": [
+   "américain"
+  ],
+  "Cannonball Adderley": [
+   "jazz",
+   "hard bop",
+   "soul jazz",
+   "jazz fusion",
+   "modal jazz",
+   "jazz musicians",
+   "saxophonists",
+   "bossa nova"
+  ],
+  "Carrie Lucas": [],
+  "Cerrone": [
+   "disco",
+   "electronic",
+   "euro-disco",
+   "vocal house",
+   "electro-disco"
+  ],
+  "Chandra": [],
+  "Charles Aznavour": [
+   "chanteur",
+   "chanson",
+   "armenian",
+   "1950s",
+   "1960s",
+   "chanson française",
+   "1970s",
+   "cabaret"
+  ],
+  "Charles Earland": [
+   "jazz",
+   "hard bop",
+   "soul jazz",
+   "jazz and blues"
+  ],
+  "Charles Sherrell": [],
+  "Chrome": [
+   "rock",
+   "electronic",
+   "industrial",
+   "progressive rock",
+   "industrial rock",
+   "punk",
+   "experimental",
+   "post-punk"
+  ],
+  "Chuck Brown": [],
+  "Cold Grits": [],
+  "Coldcut": [
+   "electronic",
+   "downtempo",
+   "house",
+   "electro",
+   "breakbeat",
+   "turntablism",
+   "ninja tune",
+   "hip hop rnb and dance hall"
+  ],
+  "Colosseum": [
+   "progressive rock",
+   "jazz rock",
+   "2008 universal fire victim",
+   "blues rock"
+  ],
+  "Common": [
+   "hip hop",
+   "alternative hip hop",
+   "conscious hip hop",
+   "soul",
+   "pop rap",
+   "neo soul",
+   "underground hip hop",
+   "boom bap"
+  ],
+  "Congress Alley": [],
+  "Continent n° 6": [],
+  "Crystal Mansion": [],
+  "Curtis Mayfield": [
+   "soul",
+   "funk",
+   "r&b",
+   "chicago soul",
+   "psychedelic soul",
+   "smooth soul",
+   "rnb",
+   "crooners"
+  ],
+  "Daft Punk": [
+   "electronic",
+   "house",
+   "french house",
+   "dance",
+   "disco",
+   "electro",
+   "electronica",
+   "vocoder"
+  ],
+  "Dan Fogelberg": [
+   "pop",
+   "folk rock",
+   "soft rock",
+   "rock",
+   "folk",
+   "country",
+   "ballad",
+   "pop rock"
+  ],
+  "Darondo": [],
+  "Dave Mason": [
+   "rock",
+   "pop rock",
+   "folk rock",
+   "psychedelic rock",
+   "soft rock",
+   "yacht rock",
+   "2008 universal fire victim"
+  ],
+  "David Bowie": [
+   "glam rock",
+   "art rock",
+   "pop",
+   "alternative rock",
+   "rock",
+   "art pop",
+   "new wave",
+   "pop rock"
+  ],
+  "David McCallum": [],
+  "David Porter": [
+   "rock and indie"
+  ],
+  "De La Soul": [
+   "hip hop",
+   "jazz rap",
+   "conscious hip hop",
+   "east coast hip hop",
+   "boom bap",
+   "golden age hip hop",
+   "pop rap",
+   "alternative hip hop"
+  ],
+  "DeBarge": [
+   "classic pop and rock"
+  ],
+  "Dead Boys": [
+   "punk rock",
+   "punk",
+   "new wave",
+   "cbgb scene",
+   "early us punk"
+  ],
+  "Deborah Washington": [],
+  "Delia Derbyshire": [
+   "tape music",
+   "musique concrète",
+   "experimental electronic"
+  ],
+  "Diana Ross": [
+   "pop",
+   "soul",
+   "disco",
+   "jazz",
+   "mezzo-soprano",
+   "pop soul",
+   "motown",
+   "contemporary r&b"
+  ],
+  "Dick Hyman": [
+   "jazz",
+   "lounge",
+   "swing",
+   "composers",
+   "arrangement",
+   "jazz musicians",
+   "composition",
+   "television music"
+  ],
+  "Dionne Warwick": [
+   "pop",
+   "soul",
+   "adult contemporary",
+   "smooth soul",
+   "rock",
+   "soft rock",
+   "quiet storm",
+   "pop soul"
+  ],
+  "Dizzee Rascal": [
+   "grime",
+   "hip hop",
+   "trance",
+   "pop rap",
+   "uk garage",
+   "hip house",
+   "bassline",
+   "fidget house"
+  ],
+  "Donna Summer": [
+   "disco",
+   "dance",
+   "soul",
+   "pop",
+   "rock",
+   "electronic",
+   "funk",
+   "dance-pop"
+  ],
+  "Doug Lazy": [],
+  "Dr. Buzzard’s Original Savannah Band": [],
+  "Dr. Dre": [
+   "hip hop",
+   "west coast hip hop",
+   "gangsta rap",
+   "g-funk",
+   "pop rap",
+   "hardcore hip hop",
+   "instrumental hip hop",
+   "rap"
+  ],
+  "Dr. Lonnie Smith": [
+   "jazz",
+   "jazz and blues",
+   "soul jazz",
+   "hard bop"
+  ],
+  "Dust Junkys": [],
+  "Dutch E Germ": [],
+  "EPIK HIGH (에픽하이)": [],
+  "Easy409": [],
+  "Eddie Bo & Inez Cheatham": [],
+  "Eddie Johns": [],
+  "Edwin Birdsong": [],
+  "Electric Light Orchestra": [
+   "progressive rock",
+   "art rock",
+   "pop rock",
+   "symphonic rock",
+   "symphonic prog",
+   "rock",
+   "pop",
+   "progressive"
+  ],
+  "Ellie Goulding": [
+   "electropop",
+   "dance-pop",
+   "pop",
+   "indie pop",
+   "synth-pop",
+   "indie folk",
+   "club",
+   "edm"
+  ],
+  "Elvis Costello": [
+   "new wave",
+   "pub rock",
+   "pop",
+   "pop rock",
+   "rock",
+   "power pop",
+   "art rock",
+   "folk"
+  ],
+  "Eminem": [
+   "hip hop",
+   "rap",
+   "detroit",
+   "hardcore hip hop",
+   "pop rap",
+   "midwest hip hop",
+   "detroit hip hop",
+   "hip-hop"
+  ],
+  "Eugene McDaniels": [],
+  "Firefall": [
+   "country rock",
+   "rock",
+   "soft rock",
+   "pop rock"
+  ],
+  "Five Man Electrical Band": [
+   "pop",
+   "hard rock",
+   "pop rock"
+  ],
+  "Five Stairsteps": [],
+  "Fox News": [],
+  "Foxy": [
+   "70s",
+   "80s",
+   "funk",
+   "disco",
+   "latin"
+  ],
+  "Frank Dukes": [
+   "hip hop"
+  ],
+  "Frayser Boy": [],
+  "Fred Wesley & The Horny Horns": [],
+  "Fred Wesley & The J.B.’s": [],
+  "Funk, Inc.": [
+   "funk",
+   "jazz",
+   "jazz funk",
+   "soul jazz"
+  ],
+  "Funkadelic": [
+   "funk",
+   "psychedelic funk",
+   "funk rock",
+   "p-funk",
+   "psychedelic rock",
+   "acid rock",
+   "psychedelic soul",
+   "popular music"
+  ],
+  "Funky 4 + 1": [],
+  "Gang Starr": [
+   "hip hop",
+   "boom bap",
+   "east coast hip hop",
+   "hip hop rnb and dance hall"
+  ],
+  "Gene Chandler": [
+   "soul",
+   "funk",
+   "disco",
+   "doo-wop",
+   "r&b",
+   "chicago soul",
+   "classic pop and rock"
+  ],
+  "George Clinton": [
+   "p-funk",
+   "funk",
+   "rock and indie"
+  ],
+  "George Duke": [
+   "jazz",
+   "jazz fusion",
+   "jazz-funk",
+   "soul jazz",
+   "smooth jazz",
+   "rock",
+   "funk",
+   "contemporary jazz"
+  ],
+  "Ginuwine": [
+   "soul",
+   "r&b",
+   "hip hop",
+   "hip hop rnb and dance hall",
+   "hip hop soul",
+   "contemporary r&b"
+  ],
+  "Giorgio Moroder": [
+   "electronic",
+   "disco",
+   "italo-disco",
+   "rock",
+   "soundtrack",
+   "dance",
+   "italian",
+   "classic pop and rock"
+  ],
+  "Graham Bonnet": [
+   "heavy metal",
+   "hard rock",
+   "rock",
+   "blues rock",
+   "traditional pop"
+  ],
+  "Grand Funk Railroad": [
+   "rock",
+   "hard rock",
+   "pop rock",
+   "heavy psych",
+   "blues rock",
+   "classic rock",
+   "boogie rock",
+   "2008 universal fire victim"
+  ],
+  "Grover Washington Jr.": [
+   "jazz",
+   "soul jazz",
+   "smooth jazz",
+   "jazz-funk",
+   "jazz fusion",
+   "contemporary jazz",
+   "smooth soul",
+   "jazz and blues"
+  ],
+  "Hannah Williams & The Affirmations": [],
+  "Harpers Bizarre": [
+   "sunshine pop",
+   "baroque pop",
+   "psychedelic pop",
+   "bubblegum pop"
+  ],
+  "Harvey Scales": [
+   "funk",
+   "soul",
+   "rhythm and blues"
+  ],
+  "Herb Alpert": [
+   "jazz",
+   "smooth jazz",
+   "easy listening",
+   "disco",
+   "jazz fusion",
+   "jazz-funk",
+   "jazz pop",
+   "classic pop and rock"
+  ],
+  "Herbie Mann": [
+   "jazz",
+   "soul jazz",
+   "death by prostate cancer"
+  ],
+  "Honey Cone": [],
+  "Hot Chocolate": [
+   "soul",
+   "funk",
+   "pop",
+   "disco",
+   "pop soul",
+   "pop rock",
+   "classic pop and rock",
+   "r&b"
+  ],
+  "Hoyt Axton": [
+   "contemporary folk",
+   "2008 universal fire victim",
+   "wp-1621"
+  ],
+  "Ice Cube": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop",
+   "hardcore hip hop",
+   "g-funk",
+   "political hip hop",
+   "hip-hop",
+   "west coast hip-hop"
+  ],
+  "Invisible": [
+   "progressive rock",
+   "symphonic prog",
+   "rock",
+   "progressive",
+   "jazz rock",
+   "art rock",
+   "classic rock"
+  ],
+  "Isaac Hayes": [
+   "funk",
+   "soul",
+   "smooth soul",
+   "disco",
+   "film soundtrack",
+   "film score",
+   "scientology",
+   "rnb"
+  ],
+  "J Dilla": [
+   "hip hop",
+   "instrumental hip hop",
+   "hip-hop",
+   "experimental",
+   "soul",
+   "beats",
+   "experimental hip hop",
+   "instrumental"
+  ],
+  "JAŸ-Z": [
+   "pop rap",
+   "east coast hip hop",
+   "hip hop",
+   "grammy winner",
+   "boom bap",
+   "pop",
+   "hardcore hip hop",
+   "chipmunk soul"
+  ],
+  "Jac Holzman": [],
+  "Jack McDuff": [],
+  "Jadakiss": [
+   "hip hop",
+   "east coast hip hop",
+   "rap",
+   "hip-hop",
+   "hip hop rnb and dance hall"
+  ],
+  "Jade (R&B)": [],
+  "James Brown": [
+   "soul",
+   "funk",
+   "film soundtrack",
+   "disco",
+   "rhythm & blues",
+   "blues",
+   "christmas music",
+   "rnb"
+  ],
+  "James Gang": [
+   "rock",
+   "hard rock",
+   "blues rock",
+   "2008 universal fire victim",
+   "funk rock",
+   "psychedelic rock",
+   "country rock",
+   "southern rock"
+  ],
+  "Janet Jackson": [
+   "pop",
+   "dance",
+   "r&b",
+   "soul",
+   "contemporary r&b",
+   "female vocals",
+   "quiet storm",
+   "pop and chart"
+  ],
+  "Jeanne Mas": [
+   "pop",
+   "synth-pop",
+   "french singer"
+  ],
+  "Jeremy Steig": [
+   "jazz",
+   "jazz rock",
+   "jazz fusion",
+   "contemporary jazz",
+   "flute"
+  ],
+  "Jimmy Cliff": [
+   "reggae",
+   "ska",
+   "soul",
+   "roots reggae",
+   "rocksteady",
+   "pop reggae",
+   "jamaican ska",
+   "classic pop and rock"
+  ],
+  "Jimmy McGriff": [
+   "jazz",
+   "soul jazz",
+   "funk",
+   "jazz-funk"
+  ],
+  "Jimmy Smith": [
+   "hard bop",
+   "jazz",
+   "jazz-funk",
+   "soul jazz",
+   "jazz musicians",
+   "organists",
+   "soul",
+   "jazz fusion"
+  ],
+  "Joe Cocker": [
+   "rock",
+   "pop",
+   "blues",
+   "soul",
+   "blues rock",
+   "classic rock",
+   "pop rock",
+   "rhythm & blues"
+  ],
+  "Joeski Love": [],
+  "John Coltrane": [
+   "jazz",
+   "hard bop",
+   "free jazz",
+   "modal jazz",
+   "avant-garde jazz",
+   "post-bop",
+   "spiritual jazz",
+   "saxophonist"
+  ],
+  "John Williams": [
+   "soundtrack",
+   "classical",
+   "film composer",
+   "orchestral",
+   "conductor",
+   "score",
+   "contemporary classical",
+   "modern classical"
+  ],
+  "KRS-One": [
+   "hip hop",
+   "boom bap",
+   "conscious hip hop",
+   "east coast hip hop",
+   "hardcore hip hop",
+   "hip hop rnb and dance hall",
+   "conscious rap"
+  ],
+  "Kanye West": [],
+  "Kardinal Offishall": [
+   "hip hop",
+   "pop rap",
+   "canadian hip hop",
+   "fixme",
+   "rap"
+  ],
+  "Keith Murray": [
+   "hip hop",
+   "east coast hip hop",
+   "hardcore hip hop"
+  ],
+  "Kendrick Lamar": [
+   "hip hop",
+   "conscious hip hop",
+   "jazz rap",
+   "west coast hip hop",
+   "hardcore hip hop",
+   "rap",
+   "pop",
+   "alternative hip hop"
+  ],
+  "Kid Dynamite (Rock)": [],
+  "King Crimson": [
+   "progressive rock",
+   "art rock",
+   "experimental rock",
+   "free improvisation",
+   "jazz fusion",
+   "rock",
+   "progressive",
+   "symphonic rock"
+  ],
+  "Kirk Franklin": [
+   "gospel",
+   "contemporary gospel"
+  ],
+  "Klaus Wunderlich": [
+   "easy listening"
+  ],
+  "Kool & the Gang": [],
+  "Kyla": [
+   "singer",
+   "rnb",
+   "philippines",
+   "pop",
+   "ballad",
+   "opm",
+   "pop soul",
+   "contemporary r&b"
+  ],
+  "LL COOL J": [
+   "hip hop",
+   "east coast hip hop",
+   "rap",
+   "hardcore hip hop",
+   "boom bap",
+   "pop rap",
+   "rock and indie"
+  ],
+  "Lamont Dozier": [
+   "motown",
+   "r&b",
+   "soul",
+   "classic pop and rock",
+   "2008 universal fire victim"
+  ],
+  "Led Zeppelin": [
+   "hard rock",
+   "rock",
+   "blues rock",
+   "classic rock",
+   "heavy metal",
+   "folk rock",
+   "arena rock",
+   "progressive rock"
+  ],
+  "Lenny White": [
+   "jazz",
+   "jazz fusion",
+   "jazz-funk",
+   "contemporary jazz"
+  ],
+  "Leon Haywood": [
+   "soul"
+  ],
+  "Les McCann": [
+   "jazz",
+   "soul jazz",
+   "post-bop",
+   "hard bop",
+   "2008 universal fire victim"
+  ],
+  "Lightnin’ Rod": [
+   "spoken word"
+  ],
+  "Lil Mama": [
+   "pop rap",
+   "east coast hip hop",
+   "hip hop rnb and dance hall"
+  ],
+  "Lil Wayne": [
+   "hip hop",
+   "southern hip hop",
+   "gangsta rap",
+   "pop rap",
+   "rap rock",
+   "r&b",
+   "pop",
+   "2000s"
+  ],
+  "Little Anthony & The Imperials": [],
+  "Little Feat": [
+   "southern rock",
+   "rock",
+   "blues rock",
+   "boogie rock",
+   "classic pop and rock"
+  ],
+  "Loggins & Messina": [],
+  "Lou Reed": [
+   "rock",
+   "art rock",
+   "glam rock",
+   "noise",
+   "hard rock",
+   "pop rock",
+   "punk",
+   "experimental"
+  ],
+  "MC Breed": [
+   "hip hop"
+  ],
+  "MC Shan": [
+   "hip hop"
+  ],
+  "Madlib": [
+   "hip hop",
+   "instrumental hip hop",
+   "west coast hip hop",
+   "instrumental",
+   "jazz",
+   "funk",
+   "disco",
+   "gangsta rap"
+  ],
+  "Magnolia Shorty": [
+   "hip hop",
+   "new orleans bounce",
+   "bounce"
+  ],
+  "Mahavishnu Orchestra": [
+   "jazz rock",
+   "jazz fusion",
+   "jazz-funk",
+   "jazz",
+   "jazz-rock"
+  ],
+  "Malcolm McLaren & The World’s Famous Supreme Team": [],
+  "Mantronix": [
+   "hip hop",
+   "electro-funk",
+   "house",
+   "soul and reggae"
+  ],
+  "Manzel": [
+   "instrumental",
+   "funk",
+   "instrumental funk"
+  ],
+  "Marilyn McCoo": [
+   "2008 universal fire victim"
+  ],
+  "Marlena Shaw": [
+   "soul",
+   "vocal jazz",
+   "classic pop and rock",
+   "2008 universal fire victim"
+  ],
+  "Maurice Jarre": [
+   "soundtrack",
+   "conductor",
+   "score",
+   "european",
+   "easy listening soundtracks and musicals",
+   "film composer",
+   "academy award winner"
+  ],
+  "Mausberg": [
+   "hip hop"
+  ],
+  "Maze featuring Frankie Beverly": [],
+  "Megan Thee Stallion": [
+   "hip hop",
+   "southern hip hop",
+   "pop rap",
+   "rap",
+   "trap"
+  ],
+  "Mic Geronimo": [
+   "hip hop",
+   "hardcore hip hop",
+   "east coast hip hop"
+  ],
+  "Michael Jackson": [
+   "pop",
+   "dance-pop",
+   "disco",
+   "contemporary r&b",
+   "pop soul",
+   "soul",
+   "r&b",
+   "pop rock"
+  ],
+  "Miles Davis": [
+   "jazz",
+   "jazz fusion",
+   "modal jazz",
+   "cool jazz",
+   "hard bop",
+   "post-bop",
+   "bebop",
+   "rock"
+  ],
+  "Milt Jackson": [
+   "jazz",
+   "hard bop",
+   "post-bop",
+   "bebop",
+   "2008 universal fire victim"
+  ],
+  "Minnie Riperton": [
+   "soul",
+   "soprano",
+   "whistle register",
+   "r&b",
+   "artificial high register",
+   "rock and indie",
+   "death by breast cancer"
+  ],
+  "Monk Higgins": [
+   "jazz",
+   "r&b",
+   "2008 universal fire victim"
+  ],
+  "Mort Garson": [
+   "electronic",
+   "psychedelic rock",
+   "progressive electronic",
+   "moogsploitation"
+  ],
+  "Mountain": [
+   "hard rock",
+   "blues rock",
+   "jam band",
+   "heavy psych",
+   "psychedelic rock",
+   "rock",
+   "classic rock"
+  ],
+  "Mtume": [
+   "funk",
+   "hip hop rnb and dance hall"
+  ],
+  "Musical Youth": [
+   "reggae",
+   "reggae-pop",
+   "classic pop and rock",
+   "birmingham"
+  ],
+  "N.W.A": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop",
+   "hip hop rnb and dance hall"
+  ],
+  "Nas": [
+   "hip hop",
+   "east coast hip hop",
+   "boom bap",
+   "east coast hip-hop",
+   "rap musicians",
+   "pop",
+   "rap",
+   "rnb"
+  ],
+  "Natalie is Great": [],
+  "Natural Four": [],
+  "Network (UK)": [],
+  "New York City": [
+   "classic pop and rock"
+  ],
+  "Nina Simone": [
+   "jazz",
+   "soul",
+   "blues",
+   "vocal jazz",
+   "r&b",
+   "soul jazz",
+   "classical",
+   "folk"
+  ],
+  "Nirvana": [
+   "grunge",
+   "alternative rock",
+   "rock",
+   "noise rock",
+   "acoustic rock",
+   "seattle",
+   "90s",
+   "sludge metal"
+  ],
+  "No Doubt": [
+   "ska punk",
+   "pop rock",
+   "alternative rock",
+   "third wave ska",
+   "rock",
+   "pop",
+   "ska",
+   "power pop"
+  ],
+  "Omega": [
+   "rock",
+   "progressive rock",
+   "hard rock",
+   "psychedelic rock",
+   "space rock",
+   "hungarian",
+   "psychedelic pop",
+   "hungary"
+  ],
+  "One Way": [
+   "funk",
+   "r&b"
+  ],
+  "Onyx": [
+   "hip hop",
+   "east coast hip hop",
+   "hardcore hip hop",
+   "gangsta rap",
+   "boom bap",
+   "hip hop rnb and dance hall"
+  ],
+  "Orchestra Njervudarov": [],
+  "Otis Redding": [
+   "soul",
+   "southern soul",
+   "deep soul",
+   "r&b",
+   "blues",
+   "blues rock",
+   "motown",
+   "rock"
+  ],
+  "OutKast": [
+   "hip hop",
+   "southern hip hop",
+   "pop rap",
+   "pop",
+   "funk",
+   "neo-soul",
+   "dirty south",
+   "contemporary r&b"
+  ],
+  "PARTYNEXTDOOR": [
+   "r&b",
+   "contemporary r&b",
+   "alternative r&b",
+   "trap soul",
+   "canadian",
+   "soul",
+   "canadian hip-hop",
+   "partynextdoor"
+  ],
+  "Pastor T.L. Barrett": [],
+  "Paul Humphrey": [],
+  "Peggy Lee": [
+   "jazz",
+   "vocal jazz",
+   "pop",
+   "big band",
+   "traditional pop",
+   "standards",
+   "show tunes",
+   "blues"
+  ],
+  "Percy Faith & His Orchestra": [],
+  "Pete Rock & CL Smooth": [],
+  "Pharrell Williams": [
+   "pop",
+   "hip hop",
+   "contemporary r&b",
+   "pop rap",
+   "soul",
+   "pop soul",
+   "r&b",
+   "funk"
+  ],
+  "Phil Manzanera": [
+   "rock",
+   "glam rock",
+   "art rock",
+   "experimental rock",
+   "pop rock",
+   "jazz fusion",
+   "latin rock",
+   "canterbury scene"
+  ],
+  "Poco": [
+   "country rock",
+   "soft rock",
+   "rock",
+   "folk rock",
+   "pop rock",
+   "yacht rock",
+   "aor",
+   "2008 universal fire victim"
+  ],
+  "Ponderosa Twins Plus One": [
+   "soul",
+   "r&b"
+  ],
+  "Public Enemy": [
+   "hip hop",
+   "east coast hip hop",
+   "conscious hip hop",
+   "political hip hop",
+   "hardcore hip hop",
+   "rap",
+   "east coast hip-hop",
+   "hardcore hip-hop"
+  ],
+  "Pure Magic": [],
+  "Queens of the Stone Age": [
+   "stoner rock",
+   "hard rock",
+   "alternative rock",
+   "rock",
+   "desert rock",
+   "glam rock",
+   "art rock",
+   "occult rock"
+  ],
+  "R.D. Burman": [],
+  "RAMP (USA)": [],
+  "Rakim": [
+   "hip hop",
+   "east coast hip hop"
+  ],
+  "Ralph Vargas": [],
+  "Ramsey Lewis": [
+   "jazz",
+   "pop",
+   "jazz-funk",
+   "soul jazz",
+   "2008 universal fire victim"
+  ],
+  "Ray Charles": [
+   "jazz",
+   "soul",
+   "blues",
+   "r&b",
+   "rhythm and blues",
+   "jazz blues",
+   "2008 universal fire victim",
+   "aln-sh"
+  ],
+  "Raymond Scott": [
+   "jazz",
+   "electronica",
+   "composers",
+   "exotica",
+   "jazz musicians",
+   "pianists",
+   "arrangers",
+   "band directors"
+  ],
+  "Reflection Eternal": [
+   "hip hop"
+  ],
+  "Reggie Stepper": [],
+  "René Costy & His Orchestra": [],
+  "Reverend W.A. Donaldson": [],
+  "Rick James": [
+   "funk",
+   "soul",
+   "boogie",
+   "r&b",
+   "contemporary r&b",
+   "synth funk",
+   "rock",
+   "disco"
+  ],
+  "Rick Ross": [
+   "hip hop",
+   "gangsta rap",
+   "southern hip hop",
+   "pop rap",
+   "hardcore hip hop",
+   "rap",
+   "dirty south",
+   "trap rap"
+  ],
+  "Rockie Robbins": [],
+  "Roland Clark": [
+   "house",
+   "#katyperry #toddterry #dukedumont #spinninrecords #defectedrecords #deleterecords #housemusic #fatboyslim #greysanatomy #runningonsunshine #jesusjackson #techno #southstreetplayer #strictlyrhthm #inhouserecords"
+  ],
+  "Ronnie Foster": [
+   "soul jazz",
+   "jazz",
+   "jazz-funk"
+  ],
+  "Ronnie Laws": [
+   "jazz",
+   "jazz-funk"
+  ],
+  "Rose Royce": [
+   "soul",
+   "funk",
+   "disco",
+   "quiet storm",
+   "film score",
+   "pop soul",
+   "smooth soul",
+   "r&b"
+  ],
+  "Rotary Connection": [
+   "pop soul",
+   "psychedelic soul",
+   "christmas music",
+   "2008 universal fire victim"
+  ],
+  "Rubba": [],
+  "Run–DMC": [],
+  "SALEM": [],
+  "ScHoolboy Q": [
+   "hip hop",
+   "gangsta rap",
+   "west coast hip hop",
+   "hardcore hip hop",
+   "trap"
+  ],
+  "Screamin’ Jay Hawkins": [
+   "blues",
+   "r&b",
+   "aln-sh",
+   "jazz",
+   "cabaret",
+   "classic pop and rock",
+   "rock & roll",
+   "rhythm & blues"
+  ],
+  "Sdot Go": [],
+  "Seotaiji and Boys": [],
+  "Sesame Street": [
+   "children's music",
+   "series title as artist",
+   "cast",
+   "alliteration"
+  ],
+  "Shirley Ann Lee": [],
+  "Sister Sledge": [
+   "disco",
+   "funk",
+   "soul",
+   "dance-pop",
+   "pop soul",
+   "pop",
+   "boogie",
+   "gold"
+  ],
+  "Six Boys in Trouble": [],
+  "Skillz": [
+   "hip hop",
+   "boom bap",
+   "hardcore hip hop"
+  ],
+  "Sly & the Family Stone": [],
+  "Smokey Robinson & The Miracles": [],
+  "Soledad Bravo": [],
+  "Sons Of Champlin": [],
+  "Spectrasonics Virtual Instruments": [],
+  "Spooky Tooth": [
+   "progressive rock",
+   "blues rock",
+   "rock",
+   "hard rock",
+   "psychedelic rock",
+   "musique concrète"
+  ],
+  "Starship Orchestra": [],
+  "Steppenwolf": [
+   "rock",
+   "hard rock",
+   "psychedelic rock",
+   "blues rock",
+   "classic rock",
+   "garage rock",
+   "acid rock",
+   "2008 universal fire victim"
+  ],
+  "Steve Miller Band": [
+   "rock",
+   "blues rock",
+   "psychedelic rock",
+   "blues",
+   "new wave",
+   "psychedelic",
+   "country rock",
+   "classic rock"
+  ],
+  "Stik E. and The Hoodz": [],
+  "Sugarhill Gang": [],
+  "Super Beagle": [],
+  "Super Cat": [
+   "dancehall",
+   "reggae",
+   "jamaican",
+   "hip hop rnb and dance hall"
+  ],
+  "Super Smash Bros. Brawl": [],
+  "T La Rock": [
+   "hip hop"
+  ],
+  "TABLO": [],
+  "TLC": [
+   "pop",
+   "pop rap",
+   "contemporary r&b",
+   "crunk",
+   "new jack swing",
+   "r&b",
+   "hip hop rnb and dance hall"
+  ],
+  "Tavares": [
+   "wip",
+   "soul",
+   "r&b",
+   "disco",
+   "funk",
+   "classic pop and rock"
+  ],
+  "Teddy Pendergrass": [
+   "soul",
+   "r&b",
+   "quiet storm",
+   "classic pop and rock"
+  ],
+  "The 4 Levels of Existence": [],
+  "The Alan Parsons Project": [
+   "progressive rock",
+   "art rock",
+   "soft rock",
+   "rock",
+   "classic rock",
+   "electronic",
+   "pop rock",
+   "crossover prog"
+  ],
+  "The Amps": [],
+  "The Art of Noise": [],
+  "The Association": [
+   "pop",
+   "sunshine pop"
+  ],
+  "The B Boys": [],
+  "The Beach Boys": [
+   "surf rock",
+   "pop",
+   "sunshine pop",
+   "pop rock",
+   "baroque pop",
+   "psychedelic pop",
+   "progressive pop",
+   "rock"
+  ],
+  "The Beatles": [
+   "rock",
+   "pop",
+   "pop rock",
+   "psychedelic pop",
+   "merseybeat",
+   "british invasion",
+   "psychedelic rock",
+   "60s"
+  ],
+  "The Chemical Brothers": [
+   "electronic",
+   "big beat",
+   "breakbeat",
+   "techno",
+   "dance",
+   "house",
+   "electronica",
+   "neo-psychedelia"
+  ],
+  "The Clash": [
+   "punk rock",
+   "dance-punk",
+   "post-punk",
+   "new wave",
+   "punk",
+   "rock",
+   "reggae rock",
+   "reino unido"
+  ],
+  "The Command All-Stars": [],
+  "The Dells": [
+   "soul",
+   "disco",
+   "doo-wop",
+   "smooth soul",
+   "r&b",
+   "chicago soul",
+   "philly soul",
+   "2008 universal fire victim"
+  ],
+  "The Doobie Brothers": [
+   "rock",
+   "soft rock",
+   "pop rock",
+   "blue-eyed soul",
+   "pop",
+   "classic rock",
+   "rock music",
+   "soul music"
+  ],
+  "The Doors": [
+   "psychedelic rock",
+   "blues rock",
+   "acid rock",
+   "rock",
+   "classic rock",
+   "hard rock",
+   "psychedelic",
+   "pop"
+  ],
+  "The Duprees": [],
+  "The Enoch Light Singers": [],
+  "The Escorts": [],
+  "The Fly Girlz": [],
+  "The Free Design": [
+   "sunshine pop",
+   "vocal group",
+   "pop",
+   "baroque pop",
+   "jazz pop",
+   "progressive pop",
+   "bubblegum pop",
+   "christmas music"
+  ],
+  "The Grodeck Whipperjenny": [],
+  "The Hollywood Edge Sound Effects Library": [],
+  "The Imperials": [
+   "gospel",
+   "contemporary christian",
+   "southern gospel"
+  ],
+  "The Isley Brothers": [
+   "funk",
+   "soul",
+   "r&b",
+   "rock",
+   "smooth soul",
+   "rhythm & blues",
+   "funk rock",
+   "progressive soul"
+  ],
+  "The J.B.’s (Band)": [],
+  "The Jackson 5": [],
+  "The Jaggerz": [
+   "pop rock",
+   "blue-eyed soul"
+  ],
+  "The Jimi Hendrix Experience": [
+   "psychedelic rock",
+   "blues rock",
+   "acid rock",
+   "hard rock",
+   "rock",
+   "blues",
+   "psychedelic",
+   "jam band"
+  ],
+  "The John Barry Orchestra": [],
+  "The Just Brothers": [],
+  "The Last Poets": [
+   "poetry",
+   "spoken word",
+   "jazz poetry"
+  ],
+  "The Ledgends": [],
+  "The Main Attraction": [],
+  "The Manhattans": [
+   "smooth soul",
+   "r&b",
+   "philly soul",
+   "classic pop and rock"
+  ],
+  "The Miracles": [
+   "soul",
+   "pop",
+   "motown",
+   "pop soul",
+   "r&b",
+   "disco",
+   "rock and indie",
+   "classic pop and rock"
+  ],
+  "The Moments": [],
+  "The Moog Machine": [],
+  "The Notorious B.I.G.": [
+   "hip hop",
+   "gangsta rap",
+   "east coast hip hop",
+   "boom bap",
+   "hardcore hip hop",
+   "rap",
+   "hip hop rnb and dance hall"
+  ],
+  "The Pharcyde": [
+   "hip hop",
+   "alternative hip hop",
+   "west coast hip hop",
+   "rock and indie",
+   "boom bap",
+   "jazz rap",
+   "instrumental hip hop"
+  ],
+  "The Pointer Sisters": [
+   "soul",
+   "contemporary r&b",
+   "funk",
+   "disco",
+   "dance-pop",
+   "2008 universal fire victim",
+   "pop",
+   "pop soul"
+  ],
+  "The Purist": [],
+  "The Roches": [
+   "rock",
+   "folk",
+   "contemporary folk",
+   "folk pop",
+   "christmas music",
+   "2008 universal fire victim"
+  ],
+  "The Sherbs": [],
+  "The Shirelles": [
+   "pop soul",
+   "pop",
+   "doo-wop",
+   "rhythm & blues",
+   "girl group",
+   "brill building",
+   "soul",
+   "rnb"
+  ],
+  "The Showboys": [],
+  "The Stovall Sisters": [],
+  "The Stylistics": [
+   "funk",
+   "soul",
+   "pop soul",
+   "smooth soul",
+   "contemporary r&b",
+   "philly soul",
+   "classic pop and rock"
+  ],
+  "The Supremes": [
+   "soul",
+   "aln-sh",
+   "disco",
+   "motown",
+   "r&b",
+   "girl group",
+   "pop",
+   "psychedelic soul"
+  ],
+  "The Sylvers": [],
+  "The X-Ecutioners": [],
+  "Thin Lizzy": [
+   "hard rock",
+   "rock",
+   "heavy metal",
+   "metal",
+   "classic rock",
+   "soft rock",
+   "pop rock",
+   "celtic rock"
+  ],
+  "Third World": [
+   "reggae",
+   "roots reggae",
+   "classic pop and rock",
+   "reggae fusion",
+   "pop reggae"
+  ],
+  "Thunder and Lightning": [],
+  "Timmy Thomas": [
+   "soul"
+  ],
+  "Timothy Carpenter & Triunity": [],
+  "Todd Rundgren": [
+   "experimental rock",
+   "art pop",
+   "power pop",
+   "progressive pop",
+   "pop rock",
+   "blue-eyed soul",
+   "arranger",
+   "rock"
+  ],
+  "Tommy James and the Shondells": [],
+  "Tony Mottola": [
+   "jazz"
+  ],
+  "Tower of Power": [
+   "funk",
+   "soul",
+   "jazz-funk",
+   "pop soul",
+   "rhythm & blues",
+   "rhythm and blues"
+  ],
+  "Trouble Funk": [
+   "funk",
+   "go-go",
+   "rap",
+   "r&b"
+  ],
+  "U2": [
+   "alternative rock",
+   "rock",
+   "post-punk",
+   "pop rock",
+   "irish",
+   "big music",
+   "alternative dance",
+   "ireland"
+  ],
+  "Uncle Louie": [],
+  "Vanilla Fudge": [
+   "psychedelic",
+   "rock",
+   "classic pop and rock",
+   "psychedelic rock",
+   "progressive rock",
+   "heavy psych",
+   "hard rock",
+   "pop rock"
+  ],
+  "Vaughan Mason & Crew": [],
+  "Vinyl Dogs": [],
+  "Walt Barr": [],
+  "Warren G": [
+   "g-funk",
+   "hip hop",
+   "west coast hip hop",
+   "gangsta rap",
+   "pop rap",
+   "rap",
+   "southern hip hop",
+   "god"
+  ],
+  "Weather Report": [
+   "jazz fusion",
+   "jazz",
+   "jazz rock",
+   "fusion",
+   "jazz-funk",
+   "jazz-rock",
+   "rock",
+   "jazz funk"
+  ],
+  "Wee": [],
+  "Weldon Irvine": [
+   "jazz"
+  ],
+  "Wild Man Fischer": [
+   "a cappella"
+  ],
+  "Wild Sugar": [],
+  "Wilmoth Houdini": [],
+  "Wilson Pickett": [
+   "soul",
+   "hey joe",
+   "soul and reggae",
+   "deep soul",
+   "funk",
+   "rhythm & blues",
+   "southern soul"
+  ],
+  "YB (Chicago)": []
+ }
+}

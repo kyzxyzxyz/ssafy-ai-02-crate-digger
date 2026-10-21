@@ -1,0 +1,260 @@
+{
+ "song_id": 1646868,
+ "full_title": "Right Here, Right Now by Fatboy Slim",
+ "queries": [
+  "Right Here, Right Now Fatboy Slim song",
+  "Ashes the Rain and I James Gang song",
+  "Timber Coldcut song",
+  "You've Come a Long Way, Baby Fatboy Slim album",
+  "Fatboy Slim",
+  "Right Here, Right Now Fatboy Slim sample"
+ ],
+ "candidates": [
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Right Here, Right Now",
+   "url": "https://en.wikipedia.org/?curid=4678459",
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Gang Rides Again",
+   "url": "https://en.wikipedia.org/?curid=3592135",
+   "query": "Ashes the Rain and I James Gang song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "James Gang Live in Concert",
+   "url": "https://en.wikipedia.org/?curid=5830693",
+   "query": "Ashes the Rain and I James Gang song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Caan",
+   "url": "https://en.wikipedia.org/?curid=411085",
+   "query": "Ashes the Rain and I James Gang song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Desmond Child",
+   "url": "https://en.wikipedia.org/?curid=800006",
+   "query": "Ashes the Rain and I James Gang song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timber (Coldcut and Hexstatic song)",
+   "url": "https://en.wikipedia.org/?curid=42110930",
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Coldcut",
+   "url": "https://en.wikipedia.org/?curid=6655",
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timber (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=53946",
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ninja Tune",
+   "url": "https://en.wikipedia.org/?curid=21732",
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vingle",
+   "url": "https://en.wikipedia.org/?curid=2909033",
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/?curid=571624",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Virginia Slims",
+   "url": "https://en.wikipedia.org/?curid=896238",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Strange Days (film)",
+   "url": "https://en.wikipedia.org/?curid=1339563",
+   "query": "Right Here, Right Now Fatboy Slim sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1646868",
+   "title": "Right Here, Right Now by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-right-here-right-now-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The basic string melody of the song was sampled from the James Gang song “Ashes, the Rain & I”. The title is a sample of Angela Bassett on Strange Days: “This is your life, right here, right now!”.\n\nThe music video, created by Hammer & Tongs, shows a depiction of the process of evolution condensed into three and a half minutes. It culminates in the obese man in the You’ve Come A Long Way, Baby cover.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3166246",
+   "title": "Momentum by Don Diablo — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Don-diablo-momentum-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The lyrics might be sampled from Fatboy Slim’s ‘Right Here, Right Now’",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-666ea185-d5ee-42d3-b163-f4d502cbb1d1",
+   "title": "Right Here, Right Now by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/666ea185-d5ee-42d3-b163-f4d502cbb1d1",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Right Here, Right Now (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Ashes the Rain and I - James Gang: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, blues rock)\n- 샘플링: Timber - Coldcut: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: electronic, house, electro)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5362410",
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/wiki/Right_Here,_Right_Now_(Fatboy_Slim_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Right Here, Right Now Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Right Here, Right Now\" is a song by British big beat musician Fatboy Slim, released on 19 April 1999 as the fourth single from his second studio album, You've Come a Long Way, Baby (1998). The song samples \"Ashes, the Rain & I\" by James Gang, from their 1970 album James Gang Rides Again, and an Angela Bassett quote from American science fiction thriller film Strange Days (1995).\n\"Right Here, Right Now\" reached number two on the UK Singles Chart and became a top-40 hit in Australia, Greece, Iceland, Ireland, New Zealand, and the Walloon region of Belgium. The song's popularity was spread across Europe through viral use in advertisements by companies such as Adidas or Nissan. It was voted by Mixmag readers as the 10th-greatest dance record of all time.\n\n## Critical reception\nThe Scottish newspaper Daily Record called the song \"brilliant\". In February 2013, Mixmag readers voted for it to be number 10 on a list of 50 of the greatest dance tracks.\n\n## Music video\nThe music video for the song, created by Hammer & Tongs, is an elaborate homage to the famous opening sequence of the French educational series Once Upon a Time... Man. It shows a timeline depicting the entire process of human evolution condensed into three and a half minutes. The beginning of the music video is set \"350 billion years ago\" and starts with a single-celled eukaryote in the ocean transforming into a jellyfish, an aquatic worm-like creature, a pipefish, a pufferfish, and then a barracuda-like fish. It manages to eat a smaller fish before leaping up onto dry land. With a tyrannosaur visible in the background and a mantis in front, it stays still for a few seconds, becoming a primitive amphibian-like Tetrapod similar to Hynerpeton before setting off and eating the insect, while a volcano erupts in the background.\nThe amphibian transforms into a small alligator as it enters a forest. It sees a tall tree, which it climbs up.  Its body is obscured by the tree as its hands visibly change into those of three different primates until it arrives at the top as an ape that vaguely resembles a chimpanzee. It jumps from the tree into an icy landscape, enduring a blizzard as it morphs into a larger, gorilla-like ape.\nAt the end of a large cliff, the ape beats its chest as the camera zooms out to show a vast desert. The ape jumps onto the ground, where it begins running. A large storm blows away much of its hair, turning it into a hominid reminiscent of a homo erectus (at this point, the timer at the bottom right slows dramatically). It runs faster and puts on some trousers and a T-shirt with the logo \"I'm #1 so why try harder?\". When fully clothed, it turns into a modern human with a beard and dons a pair of sunglasses.\nThe man walks through a city environment, eating one bite of a hamburger (taken from a cardboard cutout of Fatboy Slim himself) and throwing the rest aside. He pulls off his facial hair and morphs into the obese character depicted on the cover of the album. Finally he sits down to rest on a bench as night falls, then smiles and leans back to look up as the constellation of Orion appears above.\n\n## In popular culture\nIn 2004, then–Leader of the Labour Party Tony Blair used the song during a Labour Party conference without Cook's permission, just one year after the start of the Iraq War. Cook opposed its usage, claiming that the usage \"implies that I support Blair. Nothing could be further from the truth.\"\nOn 8 October 2019, Fatboy Slim made a remix of the song using environmental activist Greta Thunberg's United Nations speech.\nThe song was used for the opening sequence of the pilot episode for the television series Third Watch. It was featured in trailers for The Virgin Suicides, Crank, and Carnage.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3592135",
+   "title": "James Gang Rides Again",
+   "url": "https://en.wikipedia.org/wiki/James_Gang_Rides_Again",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Ashes the Rain and I James Gang song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Gang Rides Again (alternatively known as simply Rides Again) is the second studio album by American rock band James Gang. The album was released on the label ABC Records. It is the James Gang's first album to feature bassist Dale Peters.\n\n## Critical reception and legacy\nWriting for AllMusic, critic Stephen Thomas Erlewine wrote of the album \"With their second album Rides Again, the James Gang came into their own... Walsh's songwriting had improved, giving the band solid support for their stylistic experiments. What ties the two sides of the record together is the strength of the band's musicianship, which burns brightly and powerfully on the hardest rockers, as well as on the sensitive ballads.\" Music critic John Swenson named it \"one of the most important rock records of the Seventies.\"\nIn 1999, Fatboy Slim sampled the string coda of the song \"Ashes the Rain and I\" from the album on his track \"Right Here, Right Now\".\n\n## Personnel\nJames Gang\nJoe Walsh – electric and acoustic guitars, keyboards, vocals, liner notes\nDale Peters – bass guitar, 12-string acoustic guitar (\"Ashes the Rain and I\")\nJim Fox – drums, percussion\nAdditional\nRusty Young – pedal steel guitar (\"There I Go Again\")\nProduction\nBill Szymczyk – production, engineer, remastering\nMike D. Stone – engineer\nTed Jensen – remastering\nDale Peters – liner notes\nJim Fox – liner notes\nTom Wright – photography",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-42110930",
+   "title": "Timber (Coldcut and Hexstatic song)",
+   "url": "https://en.wikipedia.org/wiki/Timber_(Coldcut_and_Hexstatic_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Timber Coldcut song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Timber\" is a song by UK dance act Coldcut with Hexstatic.\n\"Timber\" contains audio samples of logging activities from a Greenpeace film about rainforest destruction, as shown in the original video for the song, and was conceived by the band as a protest against the excesses of the logging industry.\nThe 2001 Guinness Book of Records listed the song under Most Music Videos For One Song, since there are five different videos for the song: the original mix, the EBN remix, the LPC remix, the Clifford Gilberto remix and the Gnomadic remix. The Timber EP contains 7 versions of the song.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571624",
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way,_Baby",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "You've Come a Long Way, Baby is the second studio album by English electronic music producer Fatboy Slim (Norman Cook). It was first released on 19 October 1998 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. You've Come a Long Way, Baby proved to be Cook's global breakthrough album, peaking at number one on the UK Albums Chart and number 34 on the US Billboard 200. Praised by critics for its sound and style, the album brought international attention to Cook, earning him a Brit Award in 1999, and was later certified four times platinum by the BPI and platinum by the RIAA. Four singles were released from the album: \"The Rockafeller Skank\", \"Gangster Tripping\", \"Praise You\", and \"Right Here, Right Now\", all of which peaked within the top ten on the UK Singles Chart. \"Build It Up – Tear It Down\" was also released as a promotional single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

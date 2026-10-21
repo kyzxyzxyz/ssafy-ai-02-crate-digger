@@ -1,0 +1,242 @@
+{
+ "song_id": 6183512,
+ "full_title": "The Divine Chord by The Avalanches (Ft. Johnny Marr & MGMT)",
+ "queries": [
+  "The Divine Chord The Avalanches song",
+  "It’s Love That Really Counts The Shirelles song",
+  "We Will Always Love You The Avalanches album",
+  "Andrew Szekeres",
+  "The Avalanches",
+  "The Divine Chord sample"
+ ],
+ "candidates": [
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Johnny Marr",
+   "url": "https://en.wikipedia.org/?curid=173710",
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "MGMT",
+   "url": "https://en.wikipedia.org/?curid=10229333",
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Shirelles",
+   "url": "https://en.wikipedia.org/?curid=165864",
+   "query": "It’s Love That Really Counts The Shirelles song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Everybody Loves a Lover",
+   "url": "https://en.wikipedia.org/?curid=2257970",
+   "query": "It’s Love That Really Counts The Shirelles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shirley Owens",
+   "url": "https://en.wikipedia.org/?curid=1081839",
+   "query": "It’s Love That Really Counts The Shirelles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Carole King",
+   "url": "https://en.wikipedia.org/?curid=149109",
+   "query": "It’s Love That Really Counts The Shirelles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Will Always Love You (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=23295357",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Happy ending problem",
+   "url": "https://en.wikipedia.org/?curid=2576185",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No Bad Memories",
+   "url": "https://en.wikipedia.org/?curid=83900136",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midnight Juggernauts",
+   "url": "https://en.wikipedia.org/?curid=9430578",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Can't Get Over Losing You",
+   "url": "https://en.wikipedia.org/?curid=83900214",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche",
+   "url": "https://en.wikipedia.org/?curid=73321",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche control",
+   "url": "https://en.wikipedia.org/?curid=13433338",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Balloonerism",
+   "url": "https://en.wikipedia.org/?curid=78385416",
+   "query": "The Divine Chord sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hotwired (The Soup Dragons album)",
+   "url": "https://en.wikipedia.org/?curid=3758114",
+   "query": "The Divine Chord sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Heaven or Las Vegas",
+   "url": "https://en.wikipedia.org/?curid=264498",
+   "query": "The Divine Chord sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-6183512",
+   "title": "The Divine Chord by The Avalanches (Ft. Johnny Marr & MGMT) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-the-divine-chord-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Divine Chord” features vocals from The Yarra Voices Choir and MGMT.\n\nThe song focuses on difficult relationships and more specifically, the honeymoon phase. At first sight, both people over-romanticized the idea of each other which lead to unrealistic goals. This leads to the relationship falling apart, and the singer pleading to restart and go back to how they used to be. Unfortunately for the singer, we know the relationship failed as the phrase “I still remember you”, is echoed throughout the song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-29c1c3bd-47b7-44ae-a2de-374918d8c8df",
+   "title": "The Divine Chord by The Avalanches (Ft. Johnny Marr & MGMT) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/29c1c3bd-47b7-44ae-a2de-374918d8c8df",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Divine Chord (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: It’s Love That Really Counts - The Shirelles: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop soul, pop, doo-wop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-556552",
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/wiki/The_Avalanches",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Avalanches are an Australian electronic music group formed in Melbourne in 1997. They have released four studio albums, Since I Left You (2000), Wildflower (2016), We Will Always Love You (2020), and No Bad Memories (2026). They perform a hybrid live show that also incorporates elements of DJing. The group currently consists of co-founding members Robbie Chater and Tony Di Blasi, as well as multi-instrumentalist Andy Szekeres. \n## 2020–2024: We Will Always Love You\nOn 20 February 2020, the Avalanches released a single, \"We Will Always Love You\" featuring Blood Orange. With this release, they also confirmed their third studio album. On 18 March, they released another single, \"Running Red Lights\" featuring Pink Siifu and Rivers Cuomo from Weezer. The song is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold\".\nThe album, entitled We Will Always Love You was released on 11 December 2020 and features contributions from Denzel Curry, Tricky and Jamie xx.\nFollowing the conclusion of touring in support for We Will Always Love You, the Avalanches began dropping cryptic hints regarding a fourth studio album. Early teasers appeared in as early as 2021 and  again in 2023, with the band sharing social media posts labeled \"Album #4.\" In late 2025 and 2026, the group increased their activity by wiping their Instagram profile and debuting a new logo.\nWe Will Always Love You (2020)\nWe Will Always Love You Tour (2020-2021)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63171301",
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/wiki/We_Will_Always_Love_You",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Divine Chord The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Will Always Love You is the third studio album from Australian electronic group The Avalanches, released on 11 December 2020 through Modular Recordings.\nWe Will Always Love You is built on sampling, but is less of a plunderphonics record than the band's previous material. Chater explained that making sample-based music is time-consuming. According to Chater, Since I Left You had 900 samples, and We Will Always Love You \"still contains hundreds and hundreds of samples [...] fragmented across the record.\" The group set out to use samples as the basis of songs, but added instrumentation to build out the sound they wanted to achieve more easily and quickly. The Avalanches brought in musician and friend Andrew Szekeres to help push production along in this manner. They also brought in guest vocalists because doing so took less time than searching for samples for months, although Chater still compared finding the right vocalist to searching for a sample.\nOne of the first songs recorded for the album was \"Reflecting Light,\" which samples \"Glow Worms\" from the 1970 English folk record Just Another Diamond Day by Vashti Bunyan. The title track \"We Will Always Love You\" features vocals from Blood Orange and samples from \"Hammond Song\" by the Roches and \"I'll Take You Any Way That You Come\" by Smokey Robinson and the Miracles. \"Running Red Lights\" is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold.\" It features vocalists Pink Siifu and Rivers Cuomo. \"Music Makes Me High\" is a stylistic throwback to older house music, like that found on the label Crydamoure or Basement Jaxx's debut album Remedy (1999). The lead sample from Salty Miller reminded Chater of \"Red Alert.\" \"Take Care in Your Dreaming\" features vocalists Denzel Curry, Sampa the Great, and Tricky. Curry's verse was recorded in 2019, and the others in 2020.\nThe first two singles released were \"We Will Always Love You\" on 20 February and \"Running Red Lights\" on 18 March 2020. The group originally only planned to release those two singles and then the album in May, but because the COVID-19 pandemic delayed CD and vinyl pressings, management delayed the release. The vinyl plants in the United States shut down, leaving the group to use a plant in Eastern Europe, which could not deliver the record until December. The album was not officially announced until 9 September 2020. On 22 July, the group released the double-A-sided single \"Wherever You Go\" / \"Reflecting Light\". Accompanying these singles were music video visualizers directed by Jonathan Zawada. Another double-A-sided single, \"Music Makes Me High\" / \"Take Care in Your Dreaming\", was released on 14 September. The fifth single was \"Interstellar Love\" released on 30 October. A live performance of the song was recorded for The Sound and aired on 15 November 2020. On 11 December 2020, the band released \"The Divine Chord\" with Johnny Marr and MGMT, alongside its music video.\nWe Will Always Love You received widespread acclaim from music critics. It carries a \"universal acclaim\" rating on Metacritic with an average rating of 86/100 and was included in their list of 2020's best albums. The ABC hailed the album as a \"genuine masterpiece,\" and Clash said that it was \"arguably the best of The Avalanches' trio of releases thus far.\" Several reviews remarked favourably on the quality of the sampling on the album and its mature sound and themes. Mark Beaumont in The Independent noted that the group had \"tempered their youthful party vibe to contemplate themes of the afterlife and cosmic profundity.\" At the same time, Julien A. Luebbers in The Spokesman-Review similarly remarked on the album's thematic sophistication, calling the album \"a soaring testimony to spirituality and being part of something greater than ourselves\" and \"a piece of true artistic brilliance.\" On the other hand, PopMatters gave the sole review of the album marked \"mixed\" by Metacritic, criticising both the multiple guest appearances on the album and the \"polemical\" nature of its themes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-165864",
+   "title": "The Shirelles",
+   "url": "https://en.wikipedia.org/wiki/The_Shirelles",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "It’s Love That Really Counts The Shirelles song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Shirelles were an American girl group formed in Passaic, New Jersey, in 1957. They consisted of schoolmates Shirley Owens (later Shirley Alston Reeves), Doris Coley (later Doris Kenner-Jackson), Addie \"Micki\" Harris (later Addie Harris McFadden), and Beverly Lee.\nFounded in 1957 for a talent show at their high school, they were signed by Florence Greenberg of Tiara Records. Their first single, \"I Met Him on a Sunday\", was released by Tiara and licensed by Decca Records in 1958. After a brief and unsuccessful period with Decca, they went with Greenberg to her newly formed company, Scepter Records. Working with Luther Dixon, the group rose to fame with \"Tonight's the Night\".  After a successful period of collaboration with Dixon and promotion by Scepter, with seven top 20 hits, the Shirelles left Scepter in 1966.  Afterwards, they were unable to maintain their previous popularity.\nThe Shirelles have been described as having a \"naive schoolgirl sound\" that contrasted with the sexual themes of many of their songs. Several of their hits used strings and featured the influence of Brazilian baião music. They have been credited with launching the girl group genre, with much of their music reflecting the genre's essence. Their acceptance by both white and black audiences, predating that of the Motown acts, has been noted as reflecting the early success of the Civil Rights Movement. They have received numerous honors, including the Pioneer Award from the Rhythm and Blues Foundation, as well as being inducted into the Rock and Roll Hall of Fame in 1996 and named one of the 100 Greatest Artists of All Time by Rolling Stone in 2004. Two of their songs, \"Will You Love Me Tomorrow\" and \"Tonight's the Night\", were selected by Rolling Stone on its list of the greatest songs of all time. In 2022, their debut album Tonight's the Night was selected by the Library of Congress for preservation in the National Recording Registry as being \"culturally, historically, or aesthetically significant\".\n\n## Initial career and success\nThe group that later became the Shirelles was formed in 1957 by four teenage girls from Passaic, New Jersey, under the name the Poquellos (or Pequellos). The founding members, Shirley Owens (born June 10, 1941, Henderson, NC), Doris Coley (August 2, 1941, Goldsboro, NC– February 4, 2000, Sacramento, CA), Addie \"Micki\" Harris (January 22, 1941, High Point, NC – June 10, 1982, Atlanta, Georgia), and Beverly Lee (born August 3, 1941, Passaic, NJ), entered a talent show at Passaic High School at the suggestion of a teacher. After hearing them sing \"I Met Him on a Sunday\", a song they had written for the show, their classmate Mary Jane Greenberg convinced the reluctant Poquellos to meet with her mother, Florence, the owner of Tiara Records. After several months of avoiding Greenberg and telling her that they were not interested in singing professionally, they were booked to Tiara. By the end of the year they had changed their name to the Shirelles, a combination of the first syllable of Owens's given name and -el, reminiscent of then-popular group the Chantels, after briefly using the name the Honeytunes. That year, they released their first song, \"I Met Him on a Sunday\"; after local success, it was licensed to Decca Records for national broadcast and charted at No. 50. The song was influenced by doo-wop, but infused with pop melodies.\nTiara Records, along with the Shirelles' contract, was sold to Decca Records in 1959 for $4,000; Greenberg stayed as the manager, securing performances for the group, including one at the Howard Theatre in Washington D.C. After two singles did poorly, including their first release—with Coley as lead vocalist—of \"Dedicated to the One I Love\", a cover of the \"5\" Royales song of the same name, Decca returned them to Greenberg and gave up on them, considering them a one-hit act. On Greenberg's new label, Scepter Records, they rereleased \"Dedicated to the One I Love\" as a single, which peaked at No. 89; Wayne Wadhams, David Nathan, and Susan Lindsay in Inside the Hits attribute the low rating to poor distribution. In order to better promote the group, Greenberg asked songwriter Luther Dixon, who had previously worked with Perry Como, Nat King Cole, and Pat Boone and co-written the 1959 hit \"16 Candles\", to write for and produce songs for them. Dixon accepted.\nTheir first single produced with Dixon, \"Tonight's the Night\", was released in 1960 and peaked at No. 39. The success of \"Tonight's the Night\" led to the girls being booked to perform with several major artists, such as Etta James and Little Richard, and facilitated Scepter's move to a larger office. It was followed by \"Will You Love Me Tomorrow\", written by husband-wife songwriting team Gerry Goffin and Carole King; the song went on to become the first Billboard number-one hit by an African-American girl group, possibly the first by any girl group. \"Tonight's the Night\" was later used as the title song for the 1961 album Tonight's the Night, which also included \"Will You Love Me Tomorrow\" and \"Dedicated to the One I Love\".\nAfter the success of their singles, the Shirelles became frequent guests of Murray the K, who hosted them on his \"All Star Rock Shows\" on the New York radio station WINS. During this same period they reissued \"Dedicated to the One I Love\", which peaked at No. 3, followed by \"Mama Said\", then \"Baby It's You\", written by Burt Bacharach, Luther Dixon, and Mack David, \"Soldier Boy\", and \"Boys\", with saxophonist King Curtis.\nIn 1963 Dixon left Scepter, which presaged a tailing-off of the number of the Shirelles' singles to chart. However, they carried on performing and recording. Dionne Warwick replaced Owens and Coley, who took leave to marry their fiancés, in concerts and the group continued to record material. That year, their song \"Foolish Little Girl\" reached the pop/R&B Top 10, and they performed two songs, \"31 Flavors\" and \"You Satisfy My Soul,\" for the soundtrack of the film It's a Mad, Mad, Mad, Mad World; \"31 Flavors\" was also used to promote Baskin-Robbins. However, later in 1963, the Shirelles learned that the trust, holding their royalties, that they were supposed to receive from Scepter on their 21st birthdays, did not exist. In response, they left the label, and later filed a breach of contract suit against the company. Scepter met this with a countersuit for quitting; both suits were withdrawn in 1965, after an agreement was reached. Knowing that Scepter had lied about the trust disappointed the Shirelles, who felt deceived. In a 1981 interview with Bruce Pollock, Owens said that Greenberg had put on a \"mother routine\", which the girls had \"fall[en] for ... completely\".\n\n## Later career\nIn later years, the Shirelles declined in popularity due in part to pressure from the British Invasion and the heavy competition from other girl groups, including the Chiffons, the Supremes, the Ronettes, Martha & the Vandellas, and the Crystals. During this period, Warwick often replaced Coley on stage due to the latter's family commitments. The Shirelles were still bound to Scepter and thus unable to record for another company until the end of their contract in 1966. Their last single to chart was 1967's \"Last Minute Miracle\", which peaked at No. 99.\nAfter the commercial failure of their most recent releases, Coley left the group in 1968 to focus on her family. The remaining three Shirelles recorded songs for several labels, including Bell Records, RCA Victor, and United Artists until 1971. Afterwards, they toured singing their older songs, and participated in the filming of the 1973 documentary Let the Good Times Roll, recording two songs for it. Coley returned as lead singer in 1975, replacing Owens, who left that year to pursue a solo career. Addie \"Micki\" Harris collapsed of a heart attack in June 1982 in the lobby of Hyatt Regency in Atlanta, Georgia after two performances with the group. She was sent to the Grady Memorial Hospital, where she died at 12:50 a.m. on June 10, 1982. The following year, the remaining three original members performed \"Will You Love Me Tomorrow\" with Warwick on her album How Many Times Can We Say Goodbye.\n\n## Current versions of the group\nUntil 2020, the remaining original members toured in different, separate groups, although the trademark to the Shirelles name was eventually acquired by Lee. One of the versions of the group had member Geraldine Crowell, who was the daughter of David Jones of The Rays. Shirley Owens performed on the Doo Wop 51 PBS special in 2000. She continued to tour under the name \"Shirley Alston Reeves and her Shirelles\". Shirley retired in 2020. Lee currently tours with new members, billed as \"The Shirelles\". Doris Coley died in Sacramento, California on February 4, 2000 of breast cancer.\n\n## Deaths\nAddie Harris died from a heart attack at the age of 41 on June 10, 1982.\nDoris Coley died of breast cancer at the age of 58 on February 4, 2000.\n\n## Style\nWadhams, Nathan, and Lindsay describe the style of the Shirelles early work as \"tight, almost doo-wop harmony\". Owens's vocals, described by rock n' roll writer Alwyn W. Turner as being \"wonderfully expressive\", were capable of sounding \"almost, but not quite\" out of tune, which in his opinion lent Owens an innocent sound in her songs; music critic Albin Zak describes her vocals as being able to intone desire and vulnerability. The other members, singing backup, also convey what Michael Campbell, a professor of music at Western Illinois University, calls a \"naive schoolgirl sound\". The lyrics sung by the Shirelles tended to be fairly simple and \"barely\" concealed the subtexts of the songs. The songs were implicitly directed at female listeners, with the male subjects of songs being referred to as \"he\" instead of \"you\"; this was a change from previous female-written songs, which tended to be more gender neutral, and helped pave the way for the \"confessional\" songs of 70s singers like Joni Mitchell and Carole King.\nMusically, their works with Dixon were influenced by Brazilian baião and featured numerous instances of syncopation.\n\n## Influence\nSteve Huey of AllMusic notes that the Shirelles defined \"the so-called girl group sound with their soft, sweet harmonies and yearning innocence\", with their songs predating Motown in their widespread crossing of racial demographics, both in the US and in Britain. He also notes that they spawned \"legions of imitators\", and laid a blueprint for future female pop stars to follow. Turner writes that the Shirelles \"launched [the girl group] genre\", noting that their early work already included \"the essence\" of the genre; Alwyn Zak expands on the statement, noting that the influx of female groups started after the success of \"Will You Love Me Tomorrow\".\nMichael Campbell notes that the Shirelles' success reflected the Civil Rights Movement. He indicates that works such as \"Will You Love Me Tomorrow\", written by a white couple, produced by an African-American man, with vocals by young African-American women and strings sounding like they were targeted at a white audience, conveyed a \"color-blind\" message on top of its more obvious sexual one.\nThe Beatles were large admirers, according to George Harrison, \"We always loved those American girl groups, like the Shirelles and the Ronettes, so yeah we developed our harmonies from trying to come up with an English, male version of their vocal feel.\" Their debut album, Please Please Me included cover versions of two songs by the Shirelles, \"Baby It's You\", and \"Boys\", and a third song from the album, \"P.S. I Love You\" was according to John Lennon, Paul's attempt at \"trying to write a \"Soldier Boy\" like the Shirelles.\"\n\n## Stage musical\nThe Shirelles' story was shown in Baby It's You! (a musical revue written by Floyd Mutrux and Colin Escott), which follows the story of Greenberg and Scepter Records. The revue played on Broadway for 148 performances, opening at the Broadhurst Theatre on April 27, 2011, and closing on September 4 of the same year. The use of their likenesses without permission led to Lee, as well as the estates of Coley and Harris, to sue Warner Bros.\n\n## Singles\n* no R&B Charts printed by Billboard during these chart runs",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

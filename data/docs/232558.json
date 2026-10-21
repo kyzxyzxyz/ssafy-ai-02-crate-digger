@@ -1,0 +1,261 @@
+{
+ "song_id": 232558,
+ "full_title": "白夜 (백야) (White Night) by EPIK HIGH (에픽하이)",
+ "queries": [
+  "白夜 (백야) (White Night) EPIK HIGH (에픽하이) song",
+  "Nothing Can Stop Me Marilyn McCoo song",
+  "White Night Epik High song",
+  "Remapping the Human Soul Epik High album",
+  "DJ Tukutz",
+  "Epik High production"
+ ],
+ "candidates": [
+  {
+   "title": "Alone (Halsey song)",
+   "url": "https://en.wikipedia.org/?curid=53907077",
+   "query": "Nothing Can Stop Me Marilyn McCoo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "True Story (album)",
+   "url": "https://en.wikipedia.org/?curid=4126563",
+   "query": "Nothing Can Stop Me Marilyn McCoo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Child of the Ghetto",
+   "url": "https://en.wikipedia.org/?curid=20286362",
+   "query": "Nothing Can Stop Me Marilyn McCoo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of television theme music",
+   "url": "https://en.wikipedia.org/?curid=12414180",
+   "query": "Nothing Can Stop Me Marilyn McCoo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sounds of the Seventies (Time-Life Music)",
+   "url": "https://en.wikipedia.org/?curid=7382309",
+   "query": "Nothing Can Stop Me Marilyn McCoo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Remapping the Human Soul",
+   "url": "https://en.wikipedia.org/?curid=10268656",
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "B.I (rapper)",
+   "url": "https://en.wikipedia.org/?curid=43710666",
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Korean hip-hop",
+   "url": "https://en.wikipedia.org/?curid=690271",
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Assassination of Charlie Kirk",
+   "url": "https://en.wikipedia.org/?curid=81040139",
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Zanybros",
+   "url": "https://en.wikipedia.org/?curid=49773335",
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "Remapping the Human Soul Epik High album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "Remapping the Human Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High Is Here",
+   "url": "https://en.wikipedia.org/?curid=70351344",
+   "query": "Remapping the Human Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "Remapping the Human Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Tukutz",
+   "url": "https://en.wikipedia.org/?curid=17653448",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mithra Jin",
+   "url": "https://en.wikipedia.org/?curid=17653780",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=24567758",
+   "query": "Epik High production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "YG Entertainment",
+   "url": "https://en.wikipedia.org/?curid=25321584",
+   "query": "Epik High production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs produced by Suga",
+   "url": "https://en.wikipedia.org/?curid=68261640",
+   "query": "Epik High production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Remapping the Human Soul",
+   "url": "https://ko.wikipedia.org/?curid=118435",
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "이정훈 (1980년)",
+   "url": "https://ko.wikipedia.org/?curid=165253",
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "더 시즌즈",
+   "url": "https://ko.wikipedia.org/?curid=3556075",
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "태양의 음반 목록",
+   "url": "https://ko.wikipedia.org/?curid=1364550",
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "100 (동음이의)",
+   "url": "https://ko.wikipedia.org/?curid=3093442",
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-ann-3972242",
+   "title": "白夜 (백야) (White Night) by EPIK HIGH (에픽하이) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3972242",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "랩이 자신이 좋아하는 일임에도 그 일의 불안정성 때문에 과연 이게 맞는 길인지 고민한다. 이건 비단 랩을 본격적으로 시작하기 전의 일만이 아니다.\n\n에픽하이가 어느 정도의 성공을 이룬 이 시점에도 고민은 계속된다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10268656",
+   "title": "Remapping the Human Soul",
+   "url": "https://en.wikipedia.org/wiki/Remapping_the_Human_Soul",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "White Night Epik High song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Remapping the Human Soul is the fourth studio album by South Korean hip hop trio Epik High. It was released through Woollim Entertainment and CJ Music on January 23, 2007, and contains 27 tracks on two CDs. The singles \"Fan\" and \"Love Love Love\" were promoted as part of the album.\nFollowing the popularity of the single \"Fly\" from their 2005 album, Swan Songs, Epik High spent a year and a half writing over 200 new songs. The group ultimately recorded 47 of those songs and selected 27 to include on Remapping the Human Soul. Due to the album's controversial subject matter covering topics including sex, religion, and war, the album had its sales age-restricted, and some of its songs were banned from being played on South Korean radio stations.\nPart 2 (The Heart), which was produced by Tablo, is influenced by Philip Glass, Billy Corgan, Timbaland. He also has emphasised his interest in rock, jazz, trance, garage, as well as hip hop. Various tracks contain samples of other songs, including \"The End Times (Opening)\" with \"真実の爆弾(Shinjitsu no bakudan)\" by King Giddra, \"White Night\" with \"Nothing Can Stop Me\" by Marilyn McCoo and Billy Davis Jr., \"Mr. Doctor\" with \"Hasta Siempre\" by Soledad Bravo, \"Nocturne (Tablo's Word)\" with \"Once Upon a Time\" by Donna Summer, \"중독\" with \"Flashback\" by Dee Dee Sharp, and \"Broken Toys\" with \"Half Forgotten Daydreams\" by John Cameron.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2510753",
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/wiki/Epik_High",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Remapping the Human Soul Epik High album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Epik High (Korean: 에픽하이) is a South Korean hip-hop trio formed in 2002, composed of rapper, record producer, and songwriter Tablo, rapper and lyricist Mithra Jin, and DJ and beatmaker DJ Tukutz. Based in Korea, the trio first met in 2002 before signing with Woollim Entertainment and released their first two studio albums, Map of the Human Soul (2003) and High Society (2004). The trio rose to fame with the release of their follow-up studio albums, Swan Songs (2005), Remapping the Human Soul (2007), and Pieces, Part One (2008), spawning the hit singles \"Fly\", \"Paris\", \"Fan\", \"Love Love Love\", \"One\" and \"Umbrella\" (of which Tukutz played no part in). Although the majority of these albums were censored by the Ministry of Culture and Tourism due to strong language and themes of crimes, war, religion, and education, Epik High established themselves as one of the leading hip-hop artists in the country, gaining a cult following and critical acclaim.\nOriginally set for release in October 2006, Epik High's fourth album Remapping the Human Soul was released on January 23, 2007. The two upbeat lead singles, \"Fan\" and \"Love Love Love,\" were hits, while the rest of the album had darker undertones and tackled diverse themes including sex crimes, war, religion, and education. The Ministry of Culture and Tourism reportedly censored the album due to its lyrical and thematic content. Despite this, it was a commercial success in both Korea and Japan. It went on to sell 120,301 copies during the year, making it the third best-selling album of 2007 in South Korea. During this time, the group spoke of their \"no genre, just music\" philosophy, expressing frustration with \"outdated and isolated\" perceptions of the hip-hop genre and the backlash they received from \"narrow-minded\" traditionalist factions of the domestic hip-hop community.\nThe content of Epik High's discography is largely social commentary, often utilizing direct or thinly veiled references to current events or personal experiences. For example, \"난 사람이 제일 무서워 (People Scare Me)\", the first track from the 2017 album We've Done Something Wonderful, referred to the then-ongoing 2017–2018 North Korea crisis while \"K-Drama\" from the 2024 mixtape Pump satirized the cliched \"happily-ever-after\" endings frequently seen in Korean dramas. Other songs such as \"FAQ\" from the critically acclaimed Remapping the Human Soul and \"Born Hater\", the lead single of Shoebox, addressed the criticism and hateful online comments written about them by directly quoting the statements. As some of their hits frequently featured strong language or profanity in both English and Korean, the original recordings are banned from variety programs or music programs by terrestrial television networks and only the \"clean version\" is allowed to be performed.\nRemapping the Human Soul (2007)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-118435",
+   "title": "Remapping the Human Soul",
+   "url": "https://ko.wikipedia.org/wiki/Remapping_the_Human_Soul",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "에픽하이 白夜",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "《Remapping the Human Soul》은 대한민국의 힙합 그룹 에픽하이의 정규 4집 음반으로, 2007년 1월 23일 발매되었다. CD 2장으로 구성되어 있으며, 첫 번째 CD 〈The Brain〉에는 13개의 트랙이, 두 번째 CD 〈The Heart〉에는 14트랙으로 총 27곡이 수록되어 있다. 모든 음반에 히든 트랙으로 〈Fly〉 (remix)가 수록되어 있으며, 〈Fly〉 (Darkness version)는 100장 한정 음반에 포함되어 있다. 에픽하이의 다른 정규 음반들과는 달리 곡들마다 영어 부제가 있다.\n2007년 1월 23일, 에픽하이는 쇼케이스와 함께 2CD에 총 27곡(히든 트랙 제외)이 수록된 《Remapping the Human Soul》을 발매하였다. 에픽하이는 이 음반을 위해서 완성한 곡 47개의 곡 중 27곡만 엄선해 음반에 실었다. 라디오 친한친구를 타블로와 진행하던 조정린의 사회와 다이나믹 듀오, 바비 킴, 넬 등의 참석으로 진행된 쇼케이스에서, 에픽하이는 “데뷔 앨범을 만들었을 때와 같은 기분으로 이번 음반을 준비했다”며 “1집 음반의 제목이 《Map of the Human Soul》이었는데 3년 반 동안 활동하며 배운 것들을 가지고 다시 새로운 모습을 선보이겠다는 의미로 앨범의 타이틀을 《Remapping the Human Soul》로 정했다”고 밝혔다. 쇼케이스에서 진행된 문답에 에픽하이는 전 음반 《Swan Songs》의 〈Fly〉의 성공으로 부담이 되었다며, 〈Fly〉와 비슷한 곡을 쓰다가 후속곡인 〈Love Love Love〉를 만들게 되었다고 밝혔다. 타이틀 곡 〈Fan〉과 〈혼〉, 〈Love Love Love〉를 부르며 쇼케이스를 성공적으로 끝냈다. 또한 혼성 그룹 코요태의 빽가가 쇼케이스의 사진 기자를 맡아 화제가 되었다.\n《Remapping the Human Soul》은 전작들과는 달리 무겁고 음침한 분위기에서 트랙을 이끌어간다. DJ 투컷이 프로듀싱을 담당한 1CD 《The Brain》은 정부와 신에 대한 불신(〈Nocturne〉, 〈희생양〉), 살인을 저지른 남자의 이야기(〈피해망상 Pt.1〉) 안락사로 유명한 잭 케보키언에 대한 부제가 붙은 곡(〈Mr.Doctor〉) 등 대중적으로 다루기 무거운 곡들이 배치되어있고, 타블로가 담당한 2CD 《The Heart》는 버림받은 로봇들의 이야기(〈Broken Toys〉), 타블로와 미쓰라 진의 랩이 겹쳐져 이루어진 자살 암시(〈행복합니다〉), 안티팬들을 겨냥한 신랄한 욕설(〈FAQ〉)이 담기는 등 전작 《Swan Songs》에서 나타나지 않았던 암흑적이고 어두운 느낌이 음반 전체를 지배한다. 그러면서 〈Fan〉, 〈Love Love Love〉 등에서 중독성 있는 멜로디로 보여준 팝과의 성공적인 조화는 일반 대중이 듣기에 산뜻한 분위기를 담고 있다.\n2007년 1월 23일에 음반을 발매하자마자 타이틀 곡인 〈Fan〉과 후속곡인 〈Love Love Love〉는 음악 차트 상위권을 기록하였다. 2월 3일에는 타이틀 곡 〈Fan〉이 음반 발매 10일 만에 벅스 차트 1위를 기록하였고, 2월 6일에는 쥬크온 차트 1위를 기록하는 등 각종 음반 판매량과 온라인 음악차트에서 1위를 석권하였다. 《Remapping the Human Soul》는 2007년 1월 음반 판매량 순위 1위를 기록하며 발매한 지 1달 만에 10만 장을 돌파하였다. 《Remapping the Human Soul》의 총 판매량은 약 13만장을 기록했다. 이는 2007년 발매 음반 중에 3위에 해당하는 판매 실적이며, 10만장을 넘긴 세 개의 음반 중 하나로 기록되었다. 타이틀 곡 〈Fan〉은 벅스 차트에서 4주 연속 1위를 기록하였고, 3월 4일에는 인기가요에서 15개월 만에 첫 1위를 차지하였다. 이어 SBS 인기가요에서도 2주 연속으로 1위를 기록하며 큰 인기를 자랑했다. 싸이월드에서는 2월 한 달동안 12만 4천 여건의 다운로드를 기록하며 이 달의 노래에 선정되었다. 3월 16일, 엠카운트다운에서 최초로 3주 연속 1위를 차지하는 기록을 했다.\n《Remapping the Human Soul》은 근 몇 년동안의 힙합 음반 중 가장 중요한 음반 중 하나로 손꼽힌다. 전작들에 비해 굉장히 진일보 했으며 주류음악 시장에서 보기 힘든 웰메이드(Well-made) 음반으로 평가받는데, 많은 평론가들은 에픽하이가 발매한 음반 중에서 최고 음반으로 뽑곤 한다. 특히 음반 시장의 불황으로 타가수들이 디지털 싱글을 많이 내놓았던 2007년에 27곡을 2CD에 담아 발매하였고, 판매고 13만여장을 기록하며 2007년 전체 음반 판매량 3위에 올라 파괴력을 과시하였다. 2007년 가요계 최고의 음반 중 하나로 평가받는 이 음반은 강한 비트와 랩으로 대표되던 힙합에서 팝 장르와의 크로스오버를 시도했던 에픽하이가 뛰어난 멜로디 창작 감각과 랩의 조화로 〈Fan〉, 〈Love Love Love〉 등의 히트곡을 쏟아내며 가장 이상적으로 팝 장르와의 조화를 이룬 힙합 그룹으로 평가받는데 결정적인 역할을 했다. 그러한 호평 속에서 이 음반은 2000년대 힙합 음반 중에서 가장 중요한 음반 중 하나로 꼽힌다. 금년의 최고의 음반, 아티스트 등을 뽑는 2007 힙합플레이야 어워즈에서 올해의 아티스트, 올해의 앨범상을 수상하였다. 특히 2007 힙합플레이야 올해의 음반 부문에서는 23.2%의 득표율로 12.2% 득표에 그친 2위 드렁큰 타이거의 7집 《Sky is The Limit》를 11% 차이로 꺾으며 인기를 자랑했고 올해의 아티스트 부문에서는 17.6%의 득표율로 15.4%의 득표율을 보인 2위 버벌 진트에 앞섰다.\n《Black Map》은 《Remapping the Human Soul》의 한정판 앨범으로, 100장 한정으로 발매되었다. 사인이 되어있는 정품 인증서가 동봉되어있다. 투명한 바탕에 규칙적인 무늬로 되어있는 일반 CD와는 달리 회색 배경에 흰색의 화려한 문양이 새겨져 있다. 한정판에는 3집 《Swan Songs》 수록곡 〈Fly〉의 리믹스인 〈Fly〉 (Darkness version)이 수록되어있다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

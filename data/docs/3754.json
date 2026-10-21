@@ -1,0 +1,497 @@
+{
+ "song_id": 3754,
+ "full_title": "So What'cha Want by Beastie Boys",
+ "queries": [
+  "So What’cha Want Beastie Boys song",
+  "Give It Up Or Turn It Loose Dick Hyman song",
+  "Just Rhymin’ with Biz Big Daddy Kane song",
+  "Drunken Praying Mantis Style Beastie Boys song",
+  "Check Your Head Beastie Boys album",
+  "Mario Caldato Jr."
+ ],
+ "candidates": [
+  {
+   "title": "So What'cha Want",
+   "url": "https://en.wikipedia.org/?curid=11764713",
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Music",
+   "url": "https://en.wikipedia.org/?curid=65216921",
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Give It Up or Turnit a Loose",
+   "url": "https://en.wikipedia.org/?curid=11050062",
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Mack the Knife",
+   "url": "https://en.wikipedia.org/?curid=285475",
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hammer Film Productions",
+   "url": "https://en.wikipedia.org/?curid=181616",
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mort Sahl",
+   "url": "https://en.wikipedia.org/?curid=599356",
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All That Jazz (film)",
+   "url": "https://en.wikipedia.org/?curid=68078",
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Long Live the Kane",
+   "url": "https://en.wikipedia.org/?curid=2023553",
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Big Daddy Kane discography",
+   "url": "https://en.wikipedia.org/?curid=26714113",
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Biz Markie",
+   "url": "https://en.wikipedia.org/?curid=212133",
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Think of You (Usher song)",
+   "url": "https://en.wikipedia.org/?curid=2503449",
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Islam and hip-hop in the United States",
+   "url": "https://en.wikipedia.org/?curid=55858558",
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/?curid=374136",
+   "query": "Drunken Praying Mantis Style Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Pass the Mic",
+   "url": "https://en.wikipedia.org/?curid=11765262",
+   "query": "Drunken Praying Mantis Style Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gratitude (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=7426407",
+   "query": "Check Your Head Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mario Caldato Jr.",
+   "url": "https://en.wikipedia.org/?curid=3342407",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3754",
+   "title": "So What'cha Want by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-so-whatcha-want-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“So What'cha Want” was the second single from the third Beastie Boys album, Check Your Head. Producer Mario Caldato Jr. said: “That was the last song, the one that sealed the deal and let us know that the album was ready.” The single peaked at #93 on the Billboard Hot 100 chart.\n\nSamples include:\n\n\n“I’ve Been Watching You“ by Southside Movement from their self-titled debut album (1973)\n“Just Rhymin' with Biz“ by Big Daddy Kane from the album Long Live the Kane (1988)\n\n\n\nBeastiemania reports that “So What'cha Want” has been performed in 281 known Concerts.\n\n\n1st known Performance: 5.17.1992 — Michigan State University, East Lansing, MI, US\nhttp://www.youtube.com/watch?v=-FnjCb8R9aI\nhttps://www.youtube.com/watch?feature=player_embedded&v=NtlRU_xSKZI#t=197s\nhttp://www.youtube.com/watch?v=TQD2gwmq8Mk\nhttp://www.youtube.com/watch?v=yGVeUPdjSac\nhttps://www.youtube.com/watch?feature=player_embedded&v=HSoonXZIGAE\n\nLast known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US\n\n\n\n\nA potpourri of “officially released” remixes includes:\n\n\n“So What'cha Want (All the Way Live Freestyle Version)”\n“So What'cha Want (Butt Naked Version)”\nand the RG Favorite, “Soul Assassin Remix” by DJ Muggs of Cypress Hill.  B-Real’s verse appears at left…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10179",
+   "title": "Just Rhymin' with Biz by Big Daddy Kane (Ft. Biz Markie) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Big-daddy-kane-just-rhymin-with-biz-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A fantastic Golden Age duet between Kane and his Juice Crew compatriot, the diabolical Biz Markie.  This song also contains one of hip-hop’s most notable mistakes",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-82155",
+   "title": "Drunken Praying Mantis Style by Beastie Boys (Ft. Biz Markie) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Beastie-boys-drunken-praying-mantis-style-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Drunken Praying Mantis Style” is the first single from Beastie Boys' third studio album, Check Your Head, released on April 7, 1992.\n\n\n\nSamples include:\n\n\nBusy Bee from his infamous battle with Kool Moe Dee at Harlem World\nBiz Markie; also used in “So What'cha Want\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-66502",
+   "title": "E-Pro by Beck — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Beck-e-pro-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“E-Pro” is the opening track on Beck’s 2005 album Guero. It was released as the lead single from the album in March 2005. The song was Beck’s second #1 on the Modern Rock chart and his first in eleven years. The production sports an underlying Beastie Boys sample.\n\nSomething organizationally noteworthy about “E-Pro” is that Beck wrote it in segments of 20 seconds—the intro lasts 20 seconds, verse one lasts 20 seconds, the chorus lasts 20 seconds, and so on. The official music video is not laid out in this way, so click here for the album version.\n\nWhile filming the music video for “E-Pro”, Beck suffered a spinal cord injury that almost ended his ability to tour.\n\nThe title “E-Pro” derives from slang among Scientologists for a skilled user of the E-meter, the device invented by Scientology founder L. Ron Hubbard for the purpose of reading the negative thoughts and feelings of an individual undergoing an “audit.” Beck was raised in Scientology but, as of 2020, has disavowed membership to the group.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-bd6a234b-c02e-4db0-aa87-6cc9228e02e9",
+   "title": "So What'cha Want by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/bd6a234b-c02e-4db0-aa87-6cc9228e02e9",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 So What’cha Want (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Give It Up Or Turn It Loose - Dick Hyman: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, composers, jazz musicians)\n- 샘플링: Just Rhymin’ with Biz - Big Daddy Kane: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop)\n- 샘플링: Drunken Praying Mantis Style - Beastie Boys: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, rap rock, east coast hip hop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-108654",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/108654",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Eddie Harris was a legendary jazz musician who famously invented the “electric sax,” an electrically amplified saxophone.\n\n\n\nsource: Mic to Mic\n\nOne of Harris' most famous records is the cleverly titled “Plug Me In,” released in 1968. The jazz recording evokes the feeling of being wired for sound, while conducting electricity, buzz or current.  Adrock’s microphone line is plugged in and he’s feeding off the inspiration from Harris.\nhttps://www.youtube.com/watch?v=ewPUQKnQzVg",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1062674",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1062674",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Arguably a subtle diss at Russell Simmons and Def Jam, who withheld royalties (from Licensed to Ill) owed to the Beastie Boys…  We can put out fresh material, and collect new royalties, and we don’t need Def Jam (or the Dust Brothers) to do it.\n\n\n\n source: ratslime via bboysmakinwitthefreakfreak\n\nWhatever inspired it, the double entendres is brilliant: “they” can refer to either the checks or the suckers who write them. If the checks bounce, the suckers pay a penalty. If the suckers bounce, Mike can enjoy the money and not have to deal with them. Heads—he wins, tails—they lose.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-600160",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/600160",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A friendly jab at Mario Caldato, Jr., the Beasties' producer and engineer, because he was so anal retentive about his production values.  From Brian Coleman’s (2007) Check the Technique: Liner Notes for Hip-Hop Junkies, pps. 25-30…\n\nTo go along with their laissez-faire attitude toward rhyming on the album, they also downgraded on the microphone side…\nMCA: At first we would just plug our mics into a fuzzbox, and Mario hated that.\nMike D: Somehow we knew that we needed just one more banger, and Adam Horovitz had been messing with some part of that song and we started playing over the loop.  It was definitely at the very end, like with Eric B & Rakim: My girl was mad at me and your girl is mad at you because it took too long to make this album.\nMCA: Your girl was mad at me?\nMario Caldato, Jr.: That song was recorded on some really bullshit mics.  We had one and I bought two more because they liked to lay their vocals down all together.\nMCA: But [Mario] eventually came around to what we were doing and he even bought us these shitty plastic mics at Radio Shack or somewhere.\nMario Caldato, Jr.: That was the last song, the one that sealed the deal and let us know that album was ready.\n\nMike’s intro is saying: We’ve got this track locked up, so don’t even try to complain, Mario.  Just get ready to hit record…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-176302",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/176302",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Walkabout has also been one of MCA’s favorite films since he was in high school..\n\n\n\nGoing for a “walkabout” is an Australian right of passage undertaken to seek enlightenment. In this line, MCA is distinguishing between cruising through life and embracing a more deliberate self-examining existence.\n\n\n\nsource: Beastie Boys Gallery",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-118879",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/118879",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Shout out to early hip hop star Spoonie Gee, specifically invoking lyrics from “Spoonin' Rap”:\n\nYes, yes, y'all\nFreak, freak, y'all\nCause I’m MC Spoonie Gee, I wanna be known\nAs the metropolitician of the microphone",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-117497",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/117497",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Reference to Dr. Benjamin McLane Spock, (5.2.1903 – 3.15.1998).  A world-famous American pediatrician, Spock broke new ground by integrating psychoanalysis in his understanding children’s needs and family dynamics. His message validated common sense instincts, assuring young mothers: “You know more than you think you do.”  Spock railed against the application of behaviorist constructs in early child-rearing…\n\nIn 1928, the father of behaviorism, John Watson, published Psychological Care of Infant and Child, which propagated Watson’s beliefs that children should be treated as young adults.  With a premise that love, like everything else, is conditioned, Watson advocated a “businesslike and casual relationship between a mother and her child”:\n\nGive me a dozen healthy infants, well-formed, and my own specified world to bring them up in and I’ll guarantee to take any one at random and train him to become any type of specialist I might select – doctor, lawyer, artist, merchant-chief and, yes, even beggar-man and thief, regardless of his talents, penchants, tendencies, abilities, vocations, and race of his ancestors. –Watson, J. B. (1930). Behaviorism [p.32]\n\nWatson’s theories were overly-derivative of his (controversial) Little Albert study, but his writings in popular magazines had scared the public about “the inevitable dangers of a mother providing too much love and affection.”  Watson argued for teaching babies to sleep and eat on a “regular schedule.”  He warned that picking up & holding an upset infant would only reinforce crying behavior.  Watson even cautioned against allowing an infant sit on a parent’s lap.  Parents, according to Watson, needed to instill in their babies the self-reliance required to cope with a harsh world…\n\nThe importance of behaviorism in areas unrelated to raising infants notwithstanding, Dr. Benjamin Spock said THIS IS TOTAL BUNK.  Spock was committed to helping parents accept and value the child as a unique individual, dismissing one-size-fits-all philosophies as absurd.  His ideas about raising children have guided generations of parents to be more affectionate and flexible with their little ones.  In fact, Spock’s conclusions laid groundwork for John Bowlby’s attachment theory.  Dovetailed with research from overlapping fields (e.g., deprivation and imprinting), by the late 1950s, the scientific community was beginning to recognize how interrelated human infants and baby monkeys really are: “programmed for soft, cuddly touch.  Cooing, smiling, crying, clinging, following – all were understood to be a baby’s innate ways of keeping parents close…”\n\n\n\nOf the four books Dr. Spock wrote on childcare, Baby and Child Care (1946) has been translated into 39 languages and sold more than 50 million copies.  Quite the renaissance man, in 1924, Spock won an Olympic gold medal in rowing while attending Yale University.  Beyond his pediatric work, Spock was an activist in the Anti-Vietnam War movement in the 1960s & early 1970s.  No question: Dr. Spock was definitely here to rock, and it makes sense that Adrock was a big fan…\n\nContrary to popular belief, this is NOT a reference to the character of Star Trek Vulcan, Mr. Spock…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-857758",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/857758",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sample of Biz Markie, and the scream is from Big Daddy Kane’s “Just Rhymin' With Biz”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-600154",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/600154",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Refers to a slogan for Wisk laundry detergent.  Introduced in 1968, its successful “Ring Around The Collar” campaign spotlighted the product’s ability to target hard-to-treat sweat stains that appeared on shirt collars.\nhttp://www.youtube.com/watch?v=nwO79MZ5Xgg",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-114147",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/114147",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=4ZCaCk2rzeo From the 1990 French thriller, La Femme Nikita, Victor (played by Jean Reno) is a ‘cleaner’ – he salvages top-secret espionage missions by disposing of bodies with chemicals.  In the 1993 American remake, Point Of No Return, Victor is played by Harvey Keitel, who reenacted a similar role the following year as The Wolf in Pulp Fiction.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-662996",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/662996",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ad Rock is colloquially using the term Revelation here to mean the End of the World, a name which literally refers to the last book of the Bible (New Testament). According to the Dictionary of the Bible, the Book of Revelation “accurately foretells what will happen in the last days of history before the end of the world”. ref",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-262018",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/262018",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They can’t help being envious of his car.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2768659",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2768659",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Baseball coaches use this saying to direct their outfielders,  to position themselves in case of a deep fly ball.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10414636",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10414636",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Artie “Blues Boy” White’s “Ever Loving Man” from his album Nothing Takes the Place of You, released in 1987.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-21205811",
+   "title": "So What'cha Want by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/21205811",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gardena is a Los Angeles suburb in the South Bay region of Los Angeles County. It notably was founded by Japanese immigrants, and remains one of the three principal nodes of Japanese culture in greater Los Angeles (the other two being Little Tokyo in downtown Los Angeles and the Sawtelle district of the Westside). Before their departures for sites nearer their manufacturing hubs in the American South, the Japanese automakers Toyota and Nissan had their North American headquarters in Gardena. (Honda’s US HQ remains next door in Torrance.)\n\nIt’s not clear whether the “here” in this bar refers to the Beasties' hometown, New York, or to their West Coast base of operations, the Atwater Village section of Los Angeles.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11764713",
+   "title": "So What'cha Want",
+   "url": "https://en.wikipedia.org/wiki/So_What%27cha_Want",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "So What’cha Want Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"So What'cha Want\" is a song by American hip-hop and rap rock group the Beastie Boys. It was released on June 2, 1992, as the second single from their third studio album, Check Your Head. The song appears in the video game Rock Band 2.\n\n## Music video\nThe music video, directed by band member Adam \"MCA\" Yauch under his alias of \"Nathaniel Hörnblowér\", simply has the Beastie Boys recite the song in a woodland, addressing the viewer by looking down at the camera which is at ground level, with clips of DJ Hurricane and Money Mark interspersed throughout along with mild psychedelic distortions of colors in the video. It was one of the first music videos to feature slow motion action while the artists' lips remained in sync with the sound track, an effect that would later become a mainstay of music videos.  The sky has a photo negative effect which was created by visualist Ash Beck, a direct allusion to the werewolf point-of-view in 1981 horror film Wolfen. Similarly, the infrared style incorporated during the band cutaways is an homage to the hunter vision in the film Predator (1987).\nThe video was featured in the 1993 \"No Laughing\" episode of Beavis and Butt-Head.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11050062",
+   "title": "Give It Up or Turnit a Loose",
+   "url": "https://en.wikipedia.org/wiki/Give_It_Up_or_Turnit_a_Loose",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Give It Up Or Turn It Loose Dick Hyman song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Give It Up or Turnit a Loose\" is a funk song recorded by James Brown. Released as a single in 1969, the song was a #1 R&B hit and also made the top 20 pop singles chart. \"Give It Up or Turnit a Loose\" appeared as an instrumental on the Ain't It Funky (1970) album, removing Brown's vocals and adding guitar overdubs, while the vocal version was released on It's a New Day – Let a Man Come In (1970).\n\n## Recorded history\nBrown recorded \"Give It Up or Turnit a Loose\" again with The J.B.'s for his 1970 live double album Sex Machine. Over five minutes long, this later recording used a substantially different instrumental arrangement, with an added organ riff and a florid bassline, as well as different lyrics. This version features Clyde Stubblefield on drum kit performing in tandem with congas. A remix of this recording by Tim Rogers appears on the 1986 compilation album In the Jungle Groove. The remixed version has been extensively sampled. A genuine live version of the song appears on the album Live at Chastain Park (rec. 1985, rel. 1988).\nIn 1974 Lyn Collins recorded the song, with Brown producing.\nDick Hyman recorded a synthesizer version of \"Give It Up or Turnit a Loose\" on his 1969 album The Age of Electronicus.\n\n## 1969 version\nJames Brown - lead vocals\nwith the James Brown Orchestra:\n\nWaymon Reed – trumpet\nRichard \"Kush\" Griffith – trumpet\nFred Wesley – trombone\nAlfred \"Pee Wee\" Ellis – alto saxophone\nMaceo Parker – tenor saxophone\nSt. Clair Pinckney – baritone saxophone\nJimmy Nolen – guitar\nAlphonso \"Country\" Kellum – guitar\nCharles Sherrell – bass\nNate Jones – drums\nChuck Kirkpatrick – recording engineer",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2023553",
+   "title": "Long Live the Kane",
+   "url": "https://en.wikipedia.org/wiki/Long_Live_the_Kane",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Long Live the Kane is the debut album by American rapper Big Daddy Kane, released by Cold Chillin' Records on June 21, 1988. It was produced by Marley Marl and the 45 King, and established Kane and Marley Marl as premier artists during hip hop's golden age. Kane displayed his unique rapping technique while covering topics including love (\"I'll Take You There\"), Afrocentricity (\"Word to the Mother (Land)\") and his rapping prowess (\"Set It Off\"). Marley Marl and Big Daddy Kane display a sparse production style, creating beats with fast-paced drums and lightly utilized James Brown samples.\nFour singles were released in promotion of Kane's first album: \"Raw/Word to the Mother (Land),\" \"Ain't No Half-Steppin'/Get Into It,\" \"I'll Take You There/Wrath of Kane\" and \"Set It Off/Get Into It.\" The most commercially successful of these singles were \"Ain't No Half-Steppin'\", which reached #53 on the Hot R&B/Hip-Hop Singles & Tracks chart, and \"I'll Take You There\", which reached #73 on the same chart, but also peaked at #21 on the Hot Rap Singles chart. The other two singles did not chart, but \"Raw\" and \"Set It Off\" popularized Big Daddy Kane's high-speed style and abundant use of word play. \"Raw\" and \"Ain't No Half Steppin'\" are both described as \"underground sensation[s]\" and \"classic[s]\" by Allmusic's Steve Huey. \"Raw\" does not appear on Long Live the Kane, but a remix which utilizes the same beat does.\nBig Daddy Kane's debut album contains many tracks that were later featured on greatest hits compilations. \"Ain't No Half Steppin'\" alone is featured on The Very Best of Big Daddy Kane, Marley Marl's House of Hits, two \"best of\" Cold Chillin' Records compilations and over five additional hip-hop hit compilations. Notwithstanding \"Ain't No Half Steppin',\" The Very Best of Big Daddy Kane contains five songs from Kane's debut album. Allmusic's Steve Huey regards \"'Raw,' 'Set It Off,' and 'Ain't No Half-Steppin' [as] flawless bids for immortality [that] haven't lost an ounce of energy.\"\nThe album is broken down track-by-track by Big Daddy Kane in Brian Coleman's book Check the Technique.\n\n## Recording and production\nAs is the case with many Juice Crew associated projects on the Cold Chillin' label, the production was handled by legendary beatmaker Marley Marl. This has become a source of contention among many former artists on the label, Big Daddy Kane included. According to these artists, Marl was not really responsible for the production on their songs, arguing that he contributed little to no creative input beyond engineering and programming the drums. Marl has countered the artists claims by suggesting that the rappers had limited knowledge of production equipment, and would have not gotten the same signature \"boom bap\" sound that was unique to the producer.\nIn reality, many Juice Crew rappers would indeed bring in records that they wished to sample, and choose which parts they wished to rhyme over. Marl would then hook the beat up on a sampler, and give it his characteristic sound. This artistic synergy resulted in songs like \"Ain't No Half Steppin'\", which according to Kane, Marl initially disapproved of because of its multiple samples. Others were already full songs before being programmed, such as \"Just Rhymin' With Biz\" and \"Set It Off\". \"Set It Off\" was originally made by The 45 King, and was intended for Biz Markie. However, Kane heard it and liked the James Brown sound it had, asking 45 King for the beat. The 45 King sped up the beat, and gave the song its signature sampled hook.\n\n## Legacy and influence\nBig Daddy Kane's debut album is one of the most influential hip hop albums from the Golden Era. Kane's lyrics have been sampled and reused, his rapping style has been emulated as well as the beats. Nas' \"Where Are They Now\" – a tribute to hip hop's unknown legends – not only references Big Daddy Kane's group, the Juice Crew, but uses the same James Brown sample (\"Get Up, Get Into It, Get Involved\") that Marley Marl used on \"Set It Off.\" In addition, lyrics from \"Just Rhymin' with Biz\" have been sampled by Pete Rock & CL Smooth (\"I Get Physical,\" \"The Main Ingredient,\" \"In the Flesh\" and \"Get on the Mic\"), AMG (\"Jiggable Pie\"), AZ (\"Rather Unique\"), the Stieber Twins (\"PBB Get's Physical\"), Big L (\"M.V.P.\"), Gang Starr (\"Here Today, Gone Tomorrow\"), the Beastie Boys (\"So What'cha Want\"), Real Live (\"Real Live Shit (Remix)\"), RZA (\"Cameo Afro\") and interpolated by Masta Ace (\"Nostalgia\" by Marco Polo) and Brother Ali (\"Star Quality\"). \"Ain't No Half Steppin'\" has also been sampled by various artists including Nice & Smooth (\"No Delayin'\"), Ed O.G. & Da Bulldogs (\"I'm Different\"), The Notorious B.I.G. (\"Ready to Die\"), Jeru the Damaja (\"Frustrated Nigga\"), Elzhi (\"Talkin' In My Sleep\"), People Under The Stairs (\"Youth Explosion\"), the Hieroglyphics (\"One Life, One Love\"), Blackalicious (\"A To G\"), K-Solo (\"Letterman\") and MF Doom (\"Potholderz\"). In addition, Gang Starr samples vocals from \"Word to the Mother (Land)\" on \"Manifest\", Mr. Lif samples vocals from \"Raw (Remix)\" on \"Live from the Plantation\", and Celph Titled and Buckwild sample a vocal from \"Rhymin with Biz\" on \"Eraserheads.\"\nOn \"The Listening,\" a 2002 song by Little Brother, rapper Phonte reminisces about the Golden Age and his influences stating:\n\n\"Back when 'fresh' was the word, and 'Raw' was on Prism/\nMarley on the boards, plus Kane was Long Livin'/\nG Rap and Ace spittin' murderous/\nBought Long Live the Kane, sat down and learned every word of it/\nSneakin' my Walkman in the homeroom, playin' it/\nListen for punch lines, delivery and cadences\"\n\n## Reception\nIn 1998, the album was selected as one of The Source's 100 Best Rap Albums. In 1999, ego trip ranked it as the sixth best hip hop album released in 1988. In 1989, Spin placed it at number twenty in their list of the best albums of all time. Nas ranked the album as one of his 25 Favorite Albums.\n\nIt was certified as gold by the Recording Industry Association of America in 1989, and it remains as one of only two of Kane's albums to have sold over 500,000 copies. The other Big Daddy Kane album to reach gold status, It's a Big Daddy Thing, is the only album said to rival Long Live the Kane as the rapper's best album. AllMusic's Stanton Swihart contributes the positive reception of Long Live the Kane to Big Daddy Kane's versatility and personality: Even though he spends a good 90% of the album boasting about his skills and abilities on the microphone, and cutting those of other MCs, Big Daddy Kane consistently proves himself a thrilling artist on his debut album, Long Live the Kane, one of the most appealing creations from the original new school of rap. This debut captures the Big Daddy Kane who rocked the house at hip-hop clubs and verbally cut up any and all comers in the late '80s with his articulate precision and locomotive power – the Big Daddy Kane who became an underground legend, the Big Daddy Kane who had the sheer verbal facility and razor-clean dexterity to ambush any MC and exhilarate anyone who witnessed or heard him perform. There are missteps here, to be sure – especially \"The Day You're Mine,\" on which Kane casts himself as a loverman over a stilted drum machine and lackluster, cheesily seductive singing (offering a glimpse of the particular corner into which he would eventually paint himself). But there are also plenty of legitimate early hip-hop classics, none of which have lost an ounce of their power, and all of which serve as reminders of a time and era when hip-hop felt immediate, exciting, fresh, and a little bit dangerous (in the figurative, rather than literal, sense), and when hip-hop spawned commercial tastes of the moment rather than surrendering to them. Although his next album would be nearly the artistic equal of the debut – and, in many ways, even bettered it – Big Daddy Kane would never sound as compelling or as fresh as on this first effort.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-212133",
+   "title": "Biz Markie",
+   "url": "https://en.wikipedia.org/wiki/Biz_Markie",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Just Rhymin’ with Biz Big Daddy Kane song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Marcel Theo Hall (April 8, 1964 – July 16, 2021), known professionally as Biz Markie, was an American rapper, singer, songwriter, DJ, and record producer who gained prominence during hip-hop's golden age. He was known for his comedic style and often called the \"Clown Prince of Hip-Hop\".\nMarkie achieved mainstream success with his 1989 single \"Just a Friend\", which reached No. 9 on the U.S. Billboard Hot 100 chart and became a platinum-certified hit. The song is widely regarded as a classic, featuring prominently in pop culture and recognized on VH1's list of the greatest hip-hop songs. During his career, Markie was associated with such influential hip-hop groups and labels as the Juice Crew collective and Cold Chillin' Records.\nBeyond his music, Biz Markie had an extensive presence in television and film, appearing in various roles and voiceovers in popular shows, movies, and commercials, including Men in Black II, Yo Gabba Gabba!, Empire, and SpongeBob SquarePants. He also appeared as himself in numerous television and radio broadcasts, and became a cultural personality beyond the music industry.\nBiz Markie continued performing and making media appearances until health complications related to type 2 diabetes limited his activities in 2020. He died in July 2021, at the age of 57. His legacy has been honored through various tributes, including street dedications, public memorials, and the documentary film All Up in the Biz.\n\n## Early life and education\nMarkie was born in Manhattan in the neighborhood of Harlem, New York City, on April 8, 1964. He was raised on Long Island in the hamlet of Brentwood and the village of Patchogue, where he spent his teenage years and where, on September 25, 2021, the intersection of South Street and West Avenue, across the street from his then-home, was dedicated as Biz Markie Way. He graduated from Longwood High School in Middle Island in 1982. Markie began his career in New York City nightclubs and later gained regional recognition by performing at colleges in Washington, D.C., Maryland, Virginia and Pennsylvania.\nRegarding the origin of his stage name, the rapper said:\n\nBiz comes from the first hip-hop tape I heard. It was '77, '78, from the L Brothers. Grand Wizard Theodore was the DJ, and the rappers was Kevvy Kev, Master Rob and Busy Bee Starski. I loved Busy Bee. Busy Bee just stuck with me. My name used to be Bizzy B Markie, and after a while I put the Biz with the Markie. My nickname in my neighborhood was Markie.\n\n## 1980s\nIn the early 1980s after meeting in a mall, Biz Markie and Roxanne Shante developed a close friendship that led to their collaboration on the 1986 freestyle track \"Def Fresh Crew\", with Biz Markie beatboxing as depicted in the Netflix movie Roxanne Roxanne. Biz Markie played a significant role in Shante's early career and is considered a pioneer in the rap industry. Up until his death in 2021, they remained friends.\nBiz Markie was interviewed in the 1986 cult documentary Big Fun in the Big Town. Markie released his debut album Goin' Off in 1988, which attracted a fair amount of attention, largely due to the lead single, \"Make the Music with Your Mouth, Biz\". The album also featured the underground hit singles \"Nobody Beats The Biz\", \"Vapors\", and \"Pickin' Boogers\". Biz also appeared briefly in the music video for Rob Base's single \"It Takes Two\".\nOn October 10, 1989, Markie's second studio album, The Biz Never Sleeps, was released on Cold Chillin'/Warner Bros. Records, produced by Markie, his cousin Cool V and Paul C. The single \"Just a Friend\" became Markie's most successful single, reaching No. 9 on the Billboard charts. The song interpolates the 1968 song \"You Got What I Need\" by singer-songwriter Freddie Scott, whose basic chord and melody provided the base for the song's chorus. \"Just a Friend\" was ranked 81st on VH1's 100 Greatest One-Hit Wonders in 2000, and later as number 100 on VH1's 100 Greatest Songs of Hip Hop in 2008. The music video, directed by Lionel C. Martin, chronicles the rapper's woman problems.\n\n## 1990s\nMarkie's third studio album I Need a Haircut was released on August 27, 1991, on Cold Chillin'/Warner Bros. Records; it was produced by Markie and his cousin Cool V. Sales of the album were already low when Markie was served a lawsuit by Gilbert O'Sullivan, who claimed that the album's \"Alone Again\" featured an unauthorized sample from his hit \"Alone Again (Naturally)\". O'Sullivan's claim was upheld in a landmark ruling, Grand Upright Music, Ltd. v. Warner Bros. Records Inc. that altered the landscape of hip-hop, finding that all samples must be cleared with the original artist before being used. In accordance with the ruling, Warner Bros., the parent company of Cold Chillin', had to pull I Need a Haircut from circulation, and all companies had to clear samples with the samples' creators before releasing the records. This development reflected the increasing popularity of hip-hop and the financial stakes involved. Markie responded in 1993 with the mischievously titled All Samples Cleared!, but his career had been hurt by the publicity emanating from the lawsuit, and the record suffered accordingly.\nFor the remainder of the decade, Markie occasionally made television appearances, including guest appearances on In Living Color; as contestant Damian \"Foosball\" Franklin in the recurring game show sketch \"The Dirty Dozens\"; as Marlon Cain in \"Ed Bacon: Guidance Counselor\"; in a 1996 freestyle rap commercial on MTV2; and in the 1993 superhero film Meteor Man. He also made numerous guest appearances with the Beastie Boys on Check Your Head (1992), Ill Communication (1994), Hello Nasty (1998), and their anthology The Sounds of Science (1999). He also rapped on the song \"Schizo Jam\" on Don Byron's 1998 release, Nu Blaxploitation (Blue Note/Capitol) and worked with Canibus on the first track on the Office Space soundtrack (1999). He also rapped on the track \"So Fresh\" alongside Slick Rick on Will Smith's 1999 album Willennium.\nIn 1996, Markie appeared on the Red Hot Organization's compilation CD, America Is Dying Slowly, alongside Wu-Tang Clan, Coolio, and Fat Joe, among others. The CD was meant to raise awareness of the AIDS epidemic among African-American men. In 1997, a sample of a Markie recording appeared in the Rolling Stones' song \"Anybody Seen My Baby?\" from their album Bridges to Babylon. Markie also teamed up with Frankie Cutlass on his third single and music video titled \"The Cypher Part 3\" with some of Marley Marl's Juice Crew veterans. He also appeared of Fünf Sterne deluxe's song \"Will Smith, Meer Gayne?\" from the album Sillium.\nIn 1999, Markie appeared on Len's song \"Beautiful Day\" on their album You Can't Stop the Bum Rush, as well as on Alliance Ethnik's album Fat Comeback.\n\n## 2000s\nIn 2000 and 2001, Markie participated in the Spitkicker Tour, which also hosted alternative hip-hop acts like De La Soul and Common. In 2002, Markie appeared in Men in Black II, with Will Smith and Tommy Lee Jones, playing an alien parody of himself, whose native language sounded exactly like beatboxing. He also provided rap vocals and sang the hook for the remixed version of Mario's single \"Just a Friend 2002\", which sampled his own song from 13 years before. Between 2002 and 2003, he appeared in episode 5 of the TV series Fastlane playing himself as a nightclub DJ.\nIn 2003, he appeared in the international television series Kung Faux performing a series of voice-over characters featured in a variety of episodes.  In 2005, Markie detoured from his recording duties to appear on the first season of the television show Celebrity Fit Club, which challenged celebrities to lose weight by a combination of diet and exercise. Markie lost more weight than anybody else in the competition. That year, he was also in an episode of The Andy Milonakis Show. In 2006, his song \"Pickin' Boogers\" appeared on the soundtrack of the Volition video game Saints Row. Markie was a special guest on Nick Cannon's Wild 'n Out on season 1 and a cast member on season 4. Markie also had a beatboxing segment, \"Biz's Beat of the Day\", on the Nick Jr. Channel show Yo Gabba Gabba!\nMarkie began opening in 2008 for Chris Rock on the comedian's \"No Apologies\" tour. Markie's act included spinning records ranging from old-school hip-hop to Lynyrd Skynyrd and then performing \"Just a Friend\". In December 2009, Biz Markie appeared in a RadioShack commercial, repeating the line: \"Oh Snap! Guess what I saw!\" from his song \"Just a Friend\". That same year saw his debut with Andy Milonakis in television commercials for the commercial Internet service Tune Up.\n\n## 2010s\nIn 2010, Markie appeared on VH1's 100 Greatest Artists of All Time, providing commentary throughout the series. Markie himself was not included on the list. On November 9, 2010, he appeared on the Aquabats! new EP, Radio Down! on the title track. On November 11, 2010, Markie sat in with the Roots on Late Night with Jimmy Fallon, and performed \"Just a Friend\" with actor Jeff Goldblum.\nIn 2013, Markie toured with the Yo Gabba Gabba! live show. That year, his song, \"Just a Friend\" was featured in Saints Row IV, which included the Pop station, 107.7 The Mix FM. He appeared on the Cartoon Network show Mad, as the Hip Hop Hobbit. He voiced Rudd Rhymez's DJ Tiny Timmy Scratch It in the Randy Cunningham: 9th Grade Ninja episode \"Hip Hopocalypse Now\".\nMarkie guest starred in the SpongeBob SquarePants episode \"Kenny the Cat\" in the episode's title role. His voice acting work also includes the voice of Snorlock the Beatboxing Slug in an episode of Adventure Time.\nIn 2014, Markie appeared in the Syfy network film Sharknado 2: The Second One. That same year, he threw a ceremonial first pitch for an Oakland Athletics baseball game. In 2016, his song \"Just a Friend\" was featured in the Netflix series Love as an ending theme for episode 4. He also made an appearance in the song \"The Noisy Eater\" off the album Wildflower by the Avalanches. Also in 2016, he appeared on the Fox TV series Empire as himself, where he performed \"Just a Friend\".\nMarkie was the DJ on the VH1 game show Hip Hop Squares between 2017 and 2019, a spin-off of the popular game show Hollywood Squares. He also rapped alongside singer Ke$ha on the Flaming Lips song \"2012 (You Must Be Upgraded)\". He made an appearance in the season 3 finale of the ABC series Black-ish in 2017. He performed a personal version of the song \"Just a Friend\", in which he added the names of the characters.\n\n## 2020s\nIn 2020, Markie started hosting a radio show on SiriusXM on LL Cool J's Rock the Bells Radio (channel 43) every weekday from 1:00 to 4:00 EST.\n\n## Legal issues\nIn 1991, Biz Markie was sued for copyright infringement by Gilbert O'Sullivan. Judge Duffy ordered him to pay $250,000 in damages.\nIn March 2022, Markie's widow, Tara Hall, sued Jennifer Izumi, his former business manager, for damages and control of Biz Markie Inc. over widespread alleged intellectual property violations, including claims the manager stole song royalties and sold unauthorized merchandise.\n\n## Illness and death\nIn April 2020, Markie was hospitalized due to severe complications from type 2 diabetes. In December 2020, it was reported that Markie was staying in a rehabilitation facility as a result of a stroke he had suffered after going into a diabetic coma.\nOn July 1, 2021, rumors of his death circulated on Twitter. His representative told Rolling Stone, \"The news of Biz Markie's death is not true, Biz is still under medical care, surrounded by professionals who are working hard to provide the best healthcare possible.\" Markie died at a Baltimore hospital 15 days later on July 16, at age 57. His wife, Tara Hall, held his hand as he took his last breath. He was buried at Pinelawn Memorial Park and Arboretum in Farmingdale, New York.\n\n## Legacy\nUpon news of Markie's death, many celebrities and figures expressed their sympathies. Tara Hall received condolences from President Barack Obama and his wife Michelle Obama. Markie's funeral in Patchogue, New York, was attended by friends and family, including Ice T, Fat Joe, Montell Jordan, and Al B. Sure!. His eulogy was read by Reverend Al Sharpton.\nIn November 2022, Paramount Global announced that Showtime in conjunction with Mass Appeal would release a documentary on Biz Markie's life. The documentary, All Up in the Biz, was directed by Sacha Jenkins. The movie features reenactments, interviews, and stock footage. Featured in the documentary are Big Daddy Kane, Rakim, Doug E Fresh, Nick Cannon, Tracy Morgan, Tara Hall and more. The score was produced by Markie's friend Prince Paul.  In June 2023, Hall announced the Just A Friend Foundation and confirmed All Up in the Biz was premiering at the Tribeca Film Festival.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-374136",
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/wiki/Check_Your_Head",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Drunken Praying Mantis Style Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Check Your Head is the third studio album by the American hip-hop group Beastie Boys, released on April 21, 1992, by Grand Royal and Capitol Records. It was their first album in three years, following Paul's Boutique (1989), and was recorded at the G-Son Studios in Atwater Village in 1991 under the guidance of producer Mario Caldato Jr., the group's third producer in as many albums. Less sample-heavy than their previous records, the album features instrumental contributions from all three members: Adam Horovitz on guitar, Adam Yauch on bass guitar, and Mike Diamond on drums.\nCheck Your Head was the first Beastie Boys album to be fully co-produced by Mario Caldato Jr., who had been an engineer on Paul's Boutique and was credited as producer on that album's track \"Ask for Janice\". It also marked the first appearance on one of their albums of keyboardist Money Mark, who became a regular collaborator of the band.\nThe Beastie Boys toured with the Rollins Band and Cypress Hill in early 1992 to support Check Your Head.\nIn The New York Times, James Bernard wrote that the \"frenzied hybrid\" of musical styles on Check Your Head \"is tough to follow but well worth the effort\", concluding that the album \"demonstrates that the Beastie Boys will risk commercial failure to do what they please.\" Adam Higginbotham gave it a four-out-of-five rating in Select and called it an \"excellent\" record that he nonetheless felt would sell poorly due to its \"hopelessly eccentric\" nature. Chicago Tribune critic Greg Kot awarded it three out of four stars and credited the Beastie Boys for \"showing surprising resiliency and versatility\", while Steven Blush of Spin praised the album's \"thick, deep, textured, and varied\" songs and emphasis on groove. Writing for Rolling Stone, Kevin Powell deemed it the group's \"most unconventional outing to date\" and found its eclecticism \"confusing at times\" but distinctive, giving the album three-and-a-half stars out of five. At the end of 1992, Check Your Head was named the year's fourth-best album by Spin, and it placed fifth in The Village Voice's Pazz & Jop critics' poll.\nStephen Dalton was less impressed in NME, rating Check Your Head six out of ten and finding that the Beastie Boys had regressed as lyricists, \"mimicking the music's laid back laziness and trading much of their trademark humour for seemingly improvised shouting matches.\" In Entertainment Weekly, David Browne gave it a \"D\" grade and panned it as \"sophomoric\" and sounding \"as if it were recorded underwater.\" Robert Christgau deemed the album a \"great concept\" executed only \"halfway there at best\" in a year-end essay for The Village Voice, later assigning it a \"neither\" rating.\nIn a retrospective review, AllMusic editor Stephen Thomas Erlewine said that on Check Your Head, the Beastie Boys \"repositioned themselves as a lo-fi, alt-rock groove band\" who \"had not abandoned rap, but it was no longer the foundation of their music, it was simply the most prominent in a thick pop-culture gumbo\". He cited the album's \"earth-bound D.I.Y.\" approach as \"a big reason why it turned out to be an alt-rock touchstone of the '90s, something that both set trends and predicted them.\" The A.V. Club's Nathan Rabin called it \"a dorm-room staple and cultural touchstone\" that \"was just as radical a reinvention\" as Paul's Boutique and marked the group's \"strangely organic evolution into adventurous sonic astronauts\".\nIn 1995, Alternative Press placed Check Your Head at number 23 on its list of the top 99 albums released from 1985 to 1995. Four years later, Spin listed Check Your Head as the twelfth-best album of the 1990s. In 2022, Pitchfork ranked it as the 67th-best album of the 1990s, praising the album's funk-inspired instrumentals. It was ranked at number 261 in the 2020 edition of Rolling Stone's \"500 Greatest Albums of All Time\" list.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

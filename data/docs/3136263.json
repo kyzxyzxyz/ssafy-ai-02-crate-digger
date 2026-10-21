@@ -1,0 +1,457 @@
+{
+ "song_id": 3136263,
+ "full_title": "Kill Jay Z by JAŸ-Z",
+ "queries": [
+  "Kill Jay Z JAŸ-Z song",
+  "Don’t Let It Show The Alan Parsons Project song",
+  "4:44 Jay-Z album",
+  "No I.D. producer",
+  "Jay-Z sampling controversies",
+  "Jay-Z copyright lawsuits"
+ ],
+ "candidates": [
+  {
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/?curid=33015930",
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Renegade (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=13056535",
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z videography",
+   "url": "https://en.wikipedia.org/?curid=51057966",
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Niggas in Paris",
+   "url": "https://en.wikipedia.org/?curid=33006596",
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "American Gangster (album)",
+   "url": "https://en.wikipedia.org/?curid=13350055",
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alan Parsons",
+   "url": "https://en.wikipedia.org/?curid=5713317",
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Alan Parsons Project",
+   "url": "https://en.wikipedia.org/?curid=1307",
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Don't Let It Show",
+   "url": "https://en.wikipedia.org/?curid=6898139",
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Alan Parsons Project discography",
+   "url": "https://en.wikipedia.org/?curid=12168312",
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Don't Answer Me",
+   "url": "https://en.wikipedia.org/?curid=28963802",
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4:44 (song)",
+   "url": "https://en.wikipedia.org/?curid=54426450",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z albums discography",
+   "url": "https://en.wikipedia.org/?curid=1409392",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kingdom Come (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=6996009",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D.",
+   "url": "https://en.wikipedia.org/?curid=2398026",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D. production discography",
+   "url": "https://en.wikipedia.org/?curid=24225610",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From the Private Collection of Saba and No I.D.",
+   "url": "https://en.wikipedia.org/?curid=79425431",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life Is Good (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=32995829",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Record producer",
+   "url": "https://en.wikipedia.org/?curid=53207",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brooklyn's Finest (song)",
+   "url": "https://en.wikipedia.org/?curid=34845599",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Grey Album",
+   "url": "https://en.wikipedia.org/?curid=18935693",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay Electronica",
+   "url": "https://en.wikipedia.org/?curid=20139015",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Izzo (H.O.V.A.)",
+   "url": "https://en.wikipedia.org/?curid=6361747",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Decoded (memoir)",
+   "url": "https://en.wikipedia.org/?curid=37122323",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Joy (song)",
+   "url": "https://en.wikipedia.org/?curid=79940844",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alex Spiro",
+   "url": "https://en.wikipedia.org/?curid=58237124",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Big Pimpin'",
+   "url": "https://en.wikipedia.org/?curid=10498905",
+   "query": "Jay-Z copyright lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3136263",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-kill-jay-z-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Kill Jay Z” is the opening track from Jay’s 13th studio album, 4:44.  In an iHeart Radio interview JAY-Z described the song as a killing of his ego. Throughout the song he brings up past troubles, many of them highly-publicized incidents from recent years, and criticizes how he handled those situations.\n\nThe stylization of the title is of particular interest. In the weeks leading up to the album, Jay officially changed his stage name from “Jay Z” (as it appears in the title of this song) to “JAY-Z.” Since the song serves as the intro, it signifies that this album comes from an entirely new persona and perspective that is represented by his new name.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-671126",
+   "title": "Don’t Let It Show by The Alan Parsons Project (Ft. Dave Townsend) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-alan-parsons-project-dont-let-it-show-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The character singing this song is instructing his/her addressee to deny or repress signs of a past relationship between them, once the singer-character is gone (‘I won’t be there’).\n\nWhere is the singer character going? It is possible that the disappearance refers to death; otherwise, it seems sound to suppose that the disappearance relates to a ruin, infamy, a fall from power. Therefore, it seems like a selfless move for this person to ask for his loved ones to forget him, so that he will not also tarnish their reputation.\n\nThe set of circumstances perhaps mirrors the events in gospel accounts of the death of Christ, when Peter is devastated at the realisation that he has denied Christ, despite promises to the contrary. For Peter, though, ‘not letting it show’ was a great cause of guilt. After the death of Christ the political power of professing allegiance to a dead man played a crucial part in establishing a religion.\n\nIn the context of ‘i robot’, the album in which the song appears, the theory has been offered that the song reflects a story from the original collection on which the album was based called Evidence, which covers a relationship between a robot disguised as a person, and his creator, referred to in public as his ‘teacher’. Perhaps the song dramatises the disguise process. Is the robot only meant to hide his true nature? Given the emotional content of the song it seems that there is more to hide: there is a true relationship which is truly difficult to disguise.\n\nIn a combination of the theological and science-fiction contexts, which seem to come together in other tracks on the album (the song ‘Genesis Ch.1 V.32’ makes this theological connection explicit), the creation of robots by humans is an interesting parallel to the creation of humans by God. Both relationships are characterised by a handing over, and relinquishing, of power. In the case of God this is presented as a generous self-sacrifice (God is always assumed to be good). However, in the case of (sinful) humanity’s relinquishment of power, perhaps it is not worth the robotic creation risking association with its corrupt creator. As one online commentator has put it: “Man is ironically telling his robot creations… Deny me as I not worthy of your suffering in my name”.\n\nAn irony in this set of circumstances, of course, is that such a deed would, in a way, finally make humanity seem more selfless and/or sacrificial than God.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-76452468-d6c6-4b4f-9320-fdfa59645c21",
+   "title": "Kill Jay Z by JAŸ-Z — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/76452468-d6c6-4b4f-9320-fdfa59645c21",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Kill Jay Z (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Don’t Let It Show - The Alan Parsons Project: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: progressive rock, art rock, soft rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250467",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250467",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On November 19, 2016, during a Sacramento Tour Stop for the Saint Pablo Tour, Kanye went on a rant directed at Beyoncé and JAY-Z. “Beyoncé, I was hurt ‘cause I heard that you said you wouldn’t perform unless you won Video of the Year over me, and over ‘Hotline Bling,’\" he said. “JAY-Z, call me brah. You still ain’t call me. JAY-Z, call me. Ayy brah, JAY-Z I know you got killers, please don’t send ‘em at my head, just call me. Talk to me like a man.\"\n\nhttps://youtu.be/MMl4q2pHCjQ?t=80\n\nKanye had previously mentioned in June 2016 that he was thinking about signing to Apple and giving Hov a $20 million cut of a potential hundred-million-dollar deal. He rapped about it on “Saint Pablo”:\n\nI would’ve took a hundred million and gave 20 to Hov\nI heard it’s the way they did it when we only had a stove\n\nIt seems as if Jay was able to keep Kanye at Tidal by fronting him $20 million, but rather than being thankful, Kanye went and gave Jay a mouthful on stage.\n\nTwo days after the Sacramento outburst, Kanye was taken to UCLA Medical Center for psychiatric evaluation and placed under observation after suffering from exhaustion and sleep deprivation.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250296",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250296",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Future and R&B artist Ciara were engaged in 2013 but they called off the engagement in 2014 due to allegations that Future had cheated. Their son Future Zahir Wilburn was born May 19, 2014.\n\nAfter their separation, Ciara began dating Seattle Seahawks quarterback Russell Wilson. They were married July 6, 2016. Future’s son has been seen numerous times with Wilson at football events.\n\n\n\nMany have been critical of social media video posts showing Future’s son kissing Russell Wilson and calling him “papa.” Just like Future watches Russell raising his son through social media, Jay is expressing how he would likely be subjected to the same resentment and regrets in the future if he had to watch his children grow up with another father figure after letting Beyoncé get away due to his indiscretions.\n\n\n\n\nOn January 22, 2019, Future stopped by Atlanta radio station Hot 107.9 to promote his album, Future Hndrxx Presents: The WIZRD. During this interview with The Durrty Boyz, DJ Kash asked Future about this line, prompting Future to express the following statement after claiming JAY-Z was apologetic:\n\nI was just like, you’re supposed to be bigging up the rap community. You need to let the NFL deal with the NFL. You’re supposed to be bigging up me, anything. We come from the trenches. I come from the streets, you come from the streets. You’re supposed to be bigging me up. You’re not supposed to be giving that no negative attention for a hot line that’s always gonna be out. Like, ‘My fault,’ all that. But it’s out now, so it’s just like, it ain’t no ‘My fault’ or whatever it is. It is what it is. I ain’t even trippin' off him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250540",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250540",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay mentioned non-fatally shooting his crack-addicted brother Eric in the shoulder when he was 12 over a stolen ring in his 2010 book Decoded. That same year, he told Weekend magazine:\n\nI thought my life was over. I thought I’d go to jail forever. It was terrible. I was a boy, a child. I was terrified.\n\nHe also addressed the shooting in the second verse of his 1997 song “You Must Love Me,” rapping:\n\nMade our way down the steps, maybe you thought it was just a threat\nOr maybe ya life was just that crazy and you was beggin' for death\nTry to justify this in my young mind\nBut the adrenaline and my ego hurt combined\nDrove me berzerk, saw the devil in your eyes, high off more than weed\nConfused I just closed my young eyes and squeezed\nWhat a sound! Opened my eyes just in time to see ya stumbling to the ground\nDamn! What the fuck I done now?\n\nJay was never prosecuted over the shooting as his brother did not press charges.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250170",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250170",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On December 2, 1999, Jay made an appearance at a release party in New York City for Q-Tip’s debut album Amplified. Also in attendance was Lance “Un” Rivera, a record producer and close friend of The Notorious B.I.G.\n\nAt the time, Jay was preparing to release his fourth studio album, Vol. 3… Life and Times of S. Carter, on December 28th. Allegations that Lance Rivera helped bootleg Jay’s unreleased album a month before its release date were circulating all throughout the hip-hop world.\n\nWhen Jay and his crew discovered one of the supposed bootleggers was at the same nightclub, a physical altercation ensued, which resulted in a stabbing that sent Lance Rivera to the hospital. The following day, Jay admitted to being the perpetrator and turned himself in. He was facing 15 years in prison for the alleged stabbing, but was instead given three years of probation.\n\n\n\nThese lines are very different from the way Jay has rapped about the stabbing incident in the past. For example, on “Dear Summer” Jay rapped:\n\nI don’t talk shit, I just flip it Un ya\nSorry Lance, I’m just trying to advance my quotes\nI ain’t making you the butt of my jokes",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250668",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250668",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Eric Benét was married to Halle Berry from 2001 to 2005—their split was sparked in part by his continued infidelity. He declares here that he almost made the same mistakes Benét did. He also drew parallels between Halle Berry and Beyoncé on 2013’s “Beach Is Better (Interlude)”:\n\nGirl, why you never ready?\nFor as long as it took you better look like Halle Berry…or Beyoncé\n\nAfter 4:44 dropped, Eric Benét quickly responded to this lyric on Twitter defending his wife Manuela Testolini, who is also Prince’s ex-wife.\n\nhttps://twitter.com/ebenet/status/880682530139189248\n\nBey’s titled herself the “baddest” chick on “Hold Up,” the second track from 2016’s LEMONADE:\n\nNever made it out the cage, still out there movin' in them streets\nNever had the baddest woman in the game up in your sheets",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12265274",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12265274",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Although JAY-Z is still rapping about himself, these lines establish that he’s also beginning to address Kanye West. “You dropped outta school” references Kanye’s 2004 album The College Dropout. There’s also a play on words with “principles” and “principals”—dropping out of school might show a lack of principles, and you would literally no longer have a principal.\n\n“Saint Pablo” is a song that appeared on Kanye’s 2016 album The Life of Pablo and “Saint” is also his son’s first name.\n\n“‘Ye” is an abbreviated version of Kanye’s name, which Jay fuses with “Kumbaya,” the title of a classic campfire spiritual recorded in the 1920s. It’s meant to inspire peace and merriment, which clearly doesn’t fall in line with a “fuck everybody” attitude.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250134",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250134",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z grew up in the Marcy Houses in Brooklyn with his mom Gloria and his three siblings—his father Adnis “AJ” Reeves left them when Jay was 11 or 12. He spoke about the hazardous effects it had on his childhood in an interview:\n\nMy father, I looked just like him. As a kid, you look at your father—that’s like your superhero. No one can beat your dad, right? To have that person that I looked up to most in the world, removed out of your life–it’s like a traumatic experience, y'know?\n\nJAY-Z uses “armor” as a metaphor for the emotional resilience he had to build up in lieu of his father’s love. But now that he has a daughter of his own, he has to break down those emotional walls to show her love. Just 10 days after Blue was born, Jay released the heart-warming “Glory,” where he meets fatherhood with anticipation of spontaneous unconditional love.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250640",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250640",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z plays with the imagery of having an angel on your right shoulder and the devil on your left. “Let go your ego” is a play on the popular breakfast waffle brand Eggo’s slogan “L'eggo my eggo.”\n\nIn 2014, JAY-Z and Solange Knowles (Beyoncé’s sister), were involved in an altercation in an elevator at the Met Gala. Rumors swirled that the fight had something to do with Jay’s infidelity, but neither party addressed it at the time. Here, Jay makes a play on “egg” to not only fit in the with the breakfast theme but also suggest he was responsible for instigating the conflict in the first place.\n\nhttps://www.youtube.com/watch?v=_EMZoNHOJUo\n\nThis is also a nod to a lyric Jay spit on “Public Service Announcement” from 2003’s The Black Album:\n\nMy homey Strick told me, ‘Dude finish your breakfast’\n\nThere’s also some wordplay—intentional or not—between ego, Eggos, and egged.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250494",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250494",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z compares his 13 solo albums (4:44 is his 13th record) to 13 bottles of Ace of Spades Champagne. He owns a stake in Armand de Brignac, the company who produces it.\n\n“Spades” and “Boston” are also nods to the card game Spades. Making 13 “books” in Spades is considered running a Boston—JAY-Z has made 13 albums.\n\nIn June 2011, the Boston Bruins celebrated winning the Stanley Cup by purchasing a 30-liter bottle of Ace of Spades dubbed the “Midas” for $100,000.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12254551",
+   "title": "Kill Jay Z by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12254551",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z rapped about the guilt he felt selling drugs on his 1997 song “You Must Love Me”:\n\nAll you did was motivate me\n“Don’t let ‘em hold you back”\nWhat I do? I turned around and I sold you crack\nI was a bastard for that, still I’m drowning in shame\n\nWhile many listeners thought the lyric was about Jay’s mother, Gloria, he told VIBE Magazine:\n\nWhen I said that, I meant [it as] a metaphor for, like, the mothers of our nation.\n\nOn 2013’s “Holy Grail,” Jay also rapped about how addictive fame can be—like boosting his ego and feeling invincible, as if he were on drugs.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33015930",
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/wiki/4:44",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Kill Jay Z JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "4:44 is the thirteenth studio album by American rapper Jay-Z, released on June 30, 2017, through Roc Nation as an exclusive to Sprint and Tidal customers. The album was the first in a planned series of music exclusives from the Sprint–Tidal partnership, which never came to fruition due to Sprint's demise in 2020. On July 2, the album was made available for free digital download on Tidal's site for a limited time. A physical edition was released on July 7, including three additional tracks. On the same day, the album was made available to other streaming platforms, such as Apple Music, Google Play Music and Amazon Music.\nLike Jay-Z's previous album, Magna Carta Holy Grail (2013), 4:44 was not preceded by any singles. The album was recorded from December 2016 to June 2017, and produced by No I.D., with additional contributions by Jay-Z himself. James Blake and Dominic Maker also contributed production to the album's bonus tracks. It features guest appearances from Frank Ocean, Damian Marley, Jay-Z's wife Beyoncé, and his mother, Gloria Carter. It also has additional vocal contributions from his daughter Blue Ivy Carter, James Fauntleroy, Kim Burrell and The-Dream.\nThe album was widely acclaimed by critics, who praised its emotional and personal content. It debuted at number one on the US Billboard 200 with 262,000 album-equivalent units in its first week, making it Jay-Z's 14th album to top the chart. The album spawned two singles: \"4:44\" and \"Bam\", as well as several music videos, directed by a variety of high-profile collaborators. On July 5, the album was certified platinum by the Recording Industry Association of America (RIAA), in recognition of one million copies purchased by Sprint and offered to consumers as free downloads. At the 60th Annual Grammy Awards, the album received a Grammy Award nomination for Album of the Year, while the title track was nominated for Song of the Year and \"The Story of O.J.\" was nominated for Record of the Year.\nIn June 2017, 4:44 posters in New York City, Los Angeles, and Miami, as well as internet banner ads, teased the release of the album. A one-minute teaser ad was aired during the NBA Finals on June 7 featuring actors Mahershala Ali, Lupita Nyong'o, and Danny Glover, ending with \"4:44 – 6.30.17, Exclusively on Tidal\". On June 18, Father's Day, a clip titled \"Adnis\" was posted on Sprint's YouTube page. Adnis was Jay-Z's father's name. A second teaser trailer was released on June 27 titled \"Kill Jay Z\", which featured a young man with a \"Stay Black\" T-shirt. A third teaser followed on June 28 titled \"ManyFacedGod\", featuring Lupita Nyong'o crying \"hysterically\" on the floor.\nNo I.D. says Jay-Z approached him about working together, and initially declined. He cited feeling \"uninspired\" and \"didn't think [he] had anything at the time\". However, he researched Quincy Jones as inspiration to begin work with Jay-Z. No I.D. states he \"began to play the samples like I would play an instrument.\" To get inspiration for 4:44, No I.D. pointed to albums such as What's Going On by Marvin Gaye, Confessions by Usher, The Blueprint by Jay-Z, Illmatic by Nas, and My Beautiful Dark Twisted Fantasy by Kanye West, saying he \"analyzed the mistakes and tried not to make those mistakes.\" The album was largely recorded in No I.D.'s home studio in Hollywood. Its recording began in late December 2016, according to No I.D. It was finished shortly before the album's release. \"4:44\" was written when Jay-Z woke up one morning at 4:44 am, and recorded at his house using Beyoncé's microphone.\n4:44 is a hip-hop and conscious hip-hop album. It contains samples from many genres, like funk, progressive rock, reggae, hip-hop and soul. These include Stevie Wonder's \"Love's in Need of Love Today\", The Clark Sisters's \"Ha Ya (Eternal Life)\", Donny Hathaway's \"Someday We'll All Be Free\", Fugees's \"Fu-Gee-La\", and Nina Simone's \"Four Women\" and \"Baltimore\". While most of the samples span previous decades, the title track to 4:44 is sampled from the 2016 record 'Late Nights and Heartbreaks' from independent British group Hannah Williams and The Affirmations. Complex Networks premiered the official music video to the original record, directed by British Hip-Hop video director Nick Donnelly\nElia Leight of Rolling Stone notes 4:44 is \"sample-heavy at a time when so much of rap has moved away from that sound\". Jay-Z and No I.D. created a playlist based on Jay-Z's taste, and sampled some songs of it in the album. Later, Jay-Z posted the playlist, titled 4:44 Inspired By, on Tidal.\nOn the album, Jay-Z touches on a wide array of topics, such as the ongoing hip hop culture, his family life, his relationships, stereotypes and racism. Many critics have noted that 4:44 is a response to Lemonade, with Jay-Z referencing lines from the album. For example, the \"You better call Becky with the good hair\" line on Beyoncé's \"Sorry\", with Jay-Z retorting, \"Leave me alone, Becky\" in \"Family Feud\". However, No I.D. said that to make",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1307",
+   "title": "The Alan Parsons Project",
+   "url": "https://en.wikipedia.org/wiki/The_Alan_Parsons_Project",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Alan Parsons Project were a British rock duo formed in London in 1975. Its official membership consisted of producer, audio engineer, musician and composer Alan Parsons, and singer, songwriter and pianist Eric Woolfson. They shared writing credits on almost all of their songs, with Parsons producing or co-producing all of the recordings, while being accompanied by various session musicians, some relatively consistently to the point that they are considered as members by many fans.\nThe Alan Parsons Project released eleven studio albums over a 15-year career, the most successful ones being I Robot (1977), The Turn of a Friendly Card (1980) and Eye in the Sky (1982). Many of their albums are conceptual in nature and focus on science fiction, supernatural, literary and sociological themes. Among the group's most popular songs are \"I Wouldn't Want to Be Like You\", \"Games People Play\", \"Time\", \"Sirius\", \"Eye in the Sky\", and \"Don't Answer Me\".\n\n## 1974–1976: Formation and debut\nAlan Parsons met Eric Woolfson in the canteen of Abbey Road Studios in the summer of 1974. Parsons was assistant engineer on the Beatles' albums Abbey Road (1969) and Let It Be (1970), engineered Pink Floyd's The Dark Side of the Moon (1973), and produced several acts for EMI Records. Woolfson, a songwriter and composer, was working as a session pianist while composing material for a concept album based on the work of Edgar Allan Poe.\nWoolfson's idea was to manage Alan and help his already successful production career.  It was the start of a longstanding friendly business relationship. He managed Parsons's career as a producer and engineer through a string of successes, including Pilot, Steve Harley, Cockney Rebel, John Miles, Al Stewart, Ambrosia, and the Hollies. Woolfson came up with the idea of making an album based on developments in the film industry—the focal point of the films' promotion shifted from film stars to directors such as Alfred Hitchcock and Stanley Kubrick. If the film industry was becoming a director's medium, Woolfson felt the music business might well become a producer's medium.\nRecalling his earlier Edgar Allan Poe material, Woolfson saw a way to combine his and Parsons's talents. Parsons produced and engineered songs written and composed by the two, and the first Alan Parsons Project was begun. The Project's first album, Tales of Mystery and Imagination (1976), released by 20th Century Fox Records and including major contributions by all members of Pilot and Ambrosia, was a success, reaching the Top 40 in the US Billboard 200 chart. The song \"The Raven\" featured lead vocals by the actor Leonard Whiting. According to the 2007 re-mastered album liner notes, this was the first rock song to use a vocoder, with Alan Parsons speaking lyrics through it, although others such as Bruce Haack pioneered this field in the previous decade.\n\n## 1977–1990: Mainstream success and final releases\nArista Records then signed the Alan Parsons Project for further albums. Through the late 1970s and early 1980s, the Project's popularity continued to grow. The Project was always more popular in North America, Ibero-America, and Continental Europe than in Parsons' home country, never achieving a UK Top 40 single or Top 20 album. The singles \"I Wouldn't Want to Be Like You\", \"Games People Play\", \"Damned If I Do\", \"Time\" (the first single to feature Woolfson's lead vocal) and \"Eye in the Sky\" had a notable impact on the Billboard Hot 100. \"Don't Answer Me\" became the Project's last top 20 single in the United States; it reached the top 15 on the American charts in 1984.\nAfter those successes, the Project began to fade from view. There were fewer hit singles, and declining album sales. 1987's Gaudi was the Project's final release, though it had planned to record an album called Freudiana (1990) next.\n\n## The musical Freudiana\nEven though the studio version of Freudiana was produced by Parsons (and featured the regular Project session musicians, making it an 'unofficial' Project album), it was primarily Woolfson's idea to turn it into a musical. While Parsons pursued his own solo career and took many session players of the Project on the road for the first time in a successful worldwide tour, Woolfson went on to produce musical plays influenced by the Project's music. Freudiana, Gaudi, and Gambler were three musicals that included some Project songs like \"Eye in the Sky\", \"Time\", \"Inside Looking Out\", and \"Limelight\". The live music from Gambler was only distributed at the performance site in Mönchengladbach, Germany.\n\n## The Sicilian Defence\nIn 1979, Parsons, Woolfson, and their record label Arista, had been stalled in contract renegotiations when the two submitted an all-instrumental album tentatively titled The Sicilian Defence, named after a chess opening. According to Parsons, the album was not intended to be released and was instead recorded with the goal of renegotiating a more favorable record deal with Arista, who ultimately refused to release the album and subsequently coordinated with the band to secure a new contract.\nWoolfson said that he planned to release one track from the \"Sicilian\" album, which in 2008 appeared as a bonus track on a CD re-issue of the Eve album under the name \"Elsie's Theme\". Sometime later, after he had relocated the original tapes, Parsons reluctantly agreed to release the album and announced that it would finally be released on an upcoming Project box set called The Complete Albums Collection in 2014 for the first time as a bonus disc.\n\nIt was made almost as a throwaway, contractual obligation album. It was made very quickly. We delivered Eve and The Sicilian Defence simultaneously and told the label “There are your last two albums. Now, give us a new deal.” [laughs] There were all kinds of politics that went on at the time. The Sicilian Defence is very instrumental. I don’t think there’s a single vocal on it. We’ve been pretty protective of it. I haven’t even possessed a copy of it since 1979 when it was made. Don’t hold your breath on this one. It’s interesting, but not the greatest piece of work.\nI'm happy that it's fulfilling a need to document, historically, the entire catalog of the Alan Parsons project, but it's not our finest hour by any stretch of the imagination. It was an album made under pressure. It doesn't have the polish or finesse that all the albums that were released previously had. It's really not up to the standard of the real Project albums.\nWe just wanted to get it done. It was made in a hurry. It took three days, and that was a very small amount of time compared with the sometimes three or four months we might have spent making a proper album. 'The Sicilian Defense' is the title of a tactical move in the game of chess, but there was a real game of tactics going on in a very real sense with Eric and the label. Like I said, it's an interesting piece of history.\n\n## Parsons's and Woolfson's solo careers\nParsons released titles under his name: Try Anything Once (1993), On Air (1996), The Time Machine (1999), A Valid Path (2004), The Secret (2019) and From the New World (2022). Meanwhile, Woolfson made concept albums titled Freudiana (1990), about Sigmund Freud's work on psychology, and Poe: More Tales of Mystery and Imagination (2003), continuing from the Alan Parsons Project's first album about Poe literature.\nTales of Mystery and Imagination (1976) was re-mixed in 1987 for release on CD, and included narration by Orson Welles recorded in 1975, but delivered too late to be included on the original album. For the 2007 deluxe edition release, parts of this tape were used for the 1976 Griffith Park Planetarium launch of the original album, the 1987 remix, and various radio spots. All were included as bonus material.\n\n## Musical style and instrumentation\nThe band's music is described as progressive rock, art rock, progressive pop, and soft rock. \"Sirius\" is the best known and most frequently heard of all Parsons/Woolfson songs. It was used as entrance music by various American sports teams, notably by the Chicago Bulls during their 1990s NBA dynasty, and is currently used as an entrance theme for the Nebraska Cornhuskers college football team. It was also used as the entrance theme for Ricky Steamboat in pro wrestling of the mid-1980s. In addition, \"Sirius\" is played in a variety of TV shows and movies including the BBC Television series Record Breakers, the episode \"Vanishing Act\" of The Adventures of Jimmy Neutron: Boy Genius, and the 2009 film Cloudy with a Chance of Meatballs.\nVocal duties were shared by guests to complement each song. In later years, Woolfson sang lead on many of the group's hits, including \"Time\", \"Eye in the Sky\", and \"Don't Answer Me\". The record company pressured Parsons to use Woolfson more, but Parsons preferred to use more polished proficient singers and Woolfson admitted he was not in that category. In addition to Woolfson, vocalists Chris Rainbow, Lenny Zakatek, John Miles, David Paton, and Colin Blunstone are regulars. Other singers, such as Arthur Brown, Steve Harley, Gary Brooker, Dave Terry a.k.a. Elmer Gantry, Vitamin Z's Geoff Barradale, and Marmalade's Dean Ford, recorded only once or twice with the Project. Parsons sang lead on one song (\"The Raven\") through a vocoder and backing on a few others, including \"To One in Paradise\". Both of those songs appeared on Tales of Mystery and Imagination (1976). Parsons also sings a prominent counter melody on \"Time\".\nA variety of session musicians worked with the Alan Parsons Project regularly, contributing to the recognizable style of a song despite the varied singer line-up. With Parsons and Woolfson, the studio band consisted of the group Pilot, with Ian Bairnson (guitar), David Paton (bass) and Stuart Tosh (drums). Pilot's keyboardist Billy Lyall contributed. From Pyramid (1978) onward, Tosh was replaced by Stuart Elliott of Cockney Rebel. Bairnson played on all albums, and Paton stayed almost until the end. Andrew Powell appeared as arranger of orchestra (and often choirs) on all albums except Vulture Culture (1985); he was composing the score of Richard Donner's film Ladyhawke (1985). This score was partly in the APP style, recorded by most of the APP regulars, and produced and engineered by Parsons. Powell composed some material for the first two Project albums. For Vulture Culture and later, Richard Cottle played as a regular contributor on synthesizers and saxophone.\n\n## Live performances\nThe Alan Parsons Project played live only once under that name during its original incarnation because Woolfson and Parsons held the roles of writing and production, and because of the technical difficulties of re-producing on stage the complex instrumentation used in the studio. In the 1990s, musical production evolved with the technology of digital samplers. The one occasion the band was introduced as 'the Alan Parsons Project' in a live performance was at The Night of the Proms, in Brussels, in October 1990. The concerts featured all Project regulars except Woolfson, present behind the scenes, while Parsons stayed at the mixer except for the last song, when he played acoustic guitar.\nSince 1993, the Alan Parsons Live Project, named to distinguish itself from the Alan Parsons Project, has continued performing. The current line up consists of lead singer P.J. Olsson, guitarist Jeffrey Kollman, drummer Danny Thompson, keyboardist Tom Brooks, bass guitarist Guy Erez, vocalist and saxophonist Todd Cooper, and guitarist and vocalist Dan Tracey.\nIn 2013, Alan Parsons Live Project including Alan Parsons played in Colombia with a full choir and orchestra (the Medellín Philharmonic) as 'Alan Parsons Symphonic Project'. A 2-CD live set and a DVD version of this concert were released in May 2016.\n\n## Members\nOfficial members\nAlan Parsons – production, engineering, programming, composition, vocals, keyboards, guitars (1975–1990)\nEric Woolfson – composition, lyrics, piano, keyboards, vocals, executive production (1975–1990; died 2009)\n\nNotable contributors\nAndrew Powell – composition, keyboards, orchestral arrangements (1975–1996)\nPhilharmonia Orchestra\nIan Bairnson – guitars (1975–1990; died 2023)\nDavid Pack – guitars (1976, 1993), vocals, keyboards (1993)\nRichard Cottle – keyboards, saxophone (1984–1990)\nDavid Paton – bass (1975–1986), vocals (1975–1986, 1990), acoustic guitar (1990)\nStuart Tosh – drums, percussion (1975–1977)\nStuart Elliott – drums, percussion (1977–1990)\nMel Collins – saxophone (1982–1984)\nGeoff Barradale – vocals (1987)\nPhil Kenzie – saxophone (1978)\nAndy Kanavan – percussion (1993)\nDennis Clarke – saxophone (1980)\nColin Blunstone – vocals (1978–1984)\nGary Brooker – vocals (1985, 1990), keyboards (1990; died 2022)\nArthur Brown – vocals (1975)\nLesley Duncan – vocals (1979; died 2010)\nGraham Dye – vocals (1985, 1998)\nDean Ford – vocals (1978; died 2018)\nDave Terry (\"Elmer Gantry\") – vocals (1980, 1982)\nJack Harris – vocals (1976–1978)\nThe Hollies – vocals\nJohn Miles – vocals, guitar (1976, 1978, 1985, 1987, 1990; died 2021)\nChris Rainbow – vocals (1979–1990; died 2015)\nEric Stewart – vocals (1990, 1993)\nPeter Straker – vocals (1977)\nClare Torry – vocals (1979)\nDave Townsend – vocals (1977, 1979)\nLenny Zakatek – vocals (1977–1987)\nThe English Chorale – choir (1976, 1977, 1982, 1987)\n\n## Discography\nTales of Mystery and Imagination (1976)\nI Robot (1977)\nPyramid (1978)\nEve (1979)\nThe Turn of a Friendly Card (1980)\nEye in the Sky (1982)\nAmmonia Avenue (1984)\nVulture Culture (1985)\nStereotomy (1985)\nGaudi (1987)\nThe Sicilian Defence (2014)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6898139",
+   "title": "Don't Let It Show",
+   "url": "https://en.wikipedia.org/wiki/Don%27t_Let_It_Show",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Don’t Let It Show The Alan Parsons Project song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Don't Let It Show\" is a song recorded by the Alan Parsons Project for their 1977 album I Robot, where it was included as the fifth track on the album. It was written by Alan Parsons and Eric Woolfson and features Dave Townsend on lead vocals. \"Don't Let It Show\" was released as a single and charted in both Canada and the United States.\n\n## Background\nWoolfson mentioned that the lyrics to \"Don't Let It Show\" were \"both total obvious and completely obscure\" and had \"so many layers of meaning\". He took inspiration from the work of Isaac Asimov, where he identified his themes of hiding one's emotions from an omniscient observer.\n\nSo much of what I've read in the Asimov stories involve the necessity to have a poker face – to not give away too much of your emotions or feelings. There was a Big Brother out there who was observing, drawing lessons, and second guessing if you gave away too much. \nThe song begins with an organ and vocals and later segues into a second section with a different feel. Parsons was adamant about recording a real pipe organ on \"Don't Let It Show\" rather than a synthesiser and considered searching for a suitable organ in churches. He instead located a portable electronic organ at Abbey Road Studios and rented the instrument, which Parsons thought sounded \"pretty convincing\". Woolfson ultimately played the organ part found on the intro. The original idea was to open the song with an instrumental passage of eight cellos playing different parts, which Woolfson thought was \"a complete disaster\". Andrew Powell created the orchestral arrangement that appeared on the final recording, which also included a piccolo trumpet part played by John Wallace.\n\n## Release\n\"Don't Let It Show\" was released as a single in November 1977, with Arista Records promoting the single in Radio and Records as \"the single you asked for\". Record World reviewed the single in its 26 November 1977 edition of the publication, calling it an \"uplifting ballad,\none that has the makings of a standard.\" The single was later added to the playlists of several radio stations across North America, including WDRQ, WOKY, CKLW, and KBEQ-FM. The song debuted on the US Billboard Hot 100 on 17 December 1977 and peaked at No. 92 in January 1978, spending a total of four weeks on the listing. The song performed better on the US Cashbox charts, where it peaked at No. 65 on its seventh week on the charts. On the Canadian RPM singles chart, \"Don't Let It Show\" debuted at No. 98 on the listing for the week of 17 December 1977. It later peaked at No. 71 during its fifth week on the chart.\nPat Benatar covered the song in 1979 for her debut solo album, In the Heat of the Night. Reviewing the song for Billboard, Jim McCullaugh wrote that the song \"demonstrates the kind of emotion\nBenatar can inject into her voice\", and expressed his belief that it was \"effective and recorded well.\" Parsons had not met with Benatar prior to her rendition of \"Don't Let It Show\". They later interacted with each other after the release of her the cover, which Parsons brought up during the discussion. He recounted in a 2021 interview that Benatar enjoyed covering the song and thought she was a \"nice lady\" from their conversation.\n\n## Personnel\nDave Townsend – vocals\nIan Bairnson – guitar\nDavid Paton – bass\nEric Woolfson – organ\nStuart Tosh – drums, percussion\nJohn Wallace – piccolo trumpet\nAndrew Powell – orchestral arrangements and conducting",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

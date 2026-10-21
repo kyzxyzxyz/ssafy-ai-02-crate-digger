@@ -1,0 +1,287 @@
+{
+ "song_id": 6111443,
+ "full_title": "Interstellar Love by The Avalanches (Ft. Leon Bridges)",
+ "queries": [
+  "Interstellar Love The Avalanches song",
+  "Eye in the Sky The Alan Parsons Project song",
+  "We Will Always Love You The Avalanches album",
+  "The Avalanches",
+  "Andrew Szekeres",
+  "Music copyright infringement"
+ ],
+ "candidates": [
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Interstellar Love",
+   "url": "https://en.wikipedia.org/?curid=65911088",
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Leon Bridges",
+   "url": "https://en.wikipedia.org/?curid=45437402",
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Casey Affleck",
+   "url": "https://en.wikipedia.org/?curid=689839",
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eye in the Sky (song)",
+   "url": "https://en.wikipedia.org/?curid=10195930",
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Alan Parsons",
+   "url": "https://en.wikipedia.org/?curid=5713317",
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Alan Parsons Project",
+   "url": "https://en.wikipedia.org/?curid=1307",
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eye in the Sky (album)",
+   "url": "https://en.wikipedia.org/?curid=1226902",
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Alan Parsons Project discography",
+   "url": "https://en.wikipedia.org/?curid=12168312",
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Will Always Love You (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=23295357",
+   "query": "We Will Always Love You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche",
+   "url": "https://en.wikipedia.org/?curid=73321",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche control",
+   "url": "https://en.wikipedia.org/?curid=13433338",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Happy ending problem",
+   "url": "https://en.wikipedia.org/?curid=2576185",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No Bad Memories",
+   "url": "https://en.wikipedia.org/?curid=83900136",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midnight Juggernauts",
+   "url": "https://en.wikipedia.org/?curid=9430578",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Can't Get Over Losing You",
+   "url": "https://en.wikipedia.org/?curid=83900214",
+   "query": "Andrew Szekeres",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Legal aspects of file sharing",
+   "url": "https://en.wikipedia.org/?curid=11852565",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Download",
+   "url": "https://en.wikipedia.org/?curid=349732",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-6111443",
+   "title": "Interstellar Love by The Avalanches (Ft. Leon Bridges) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-interstellar-love-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song features an edited sample of “Eye in the Sky” by The Alan Parsons Project.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-350510",
+   "title": "Eye in the Sky by The Alan Parsons Project — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-alan-parsons-project-eye-in-the-sky-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Eye In The Sky” is APP’s biggest hit, reaching #3 in the US in October 1982. There are many theories about its meaning.\n\nSome see the song as about a break up, or more specifically, about falling out of love. When you are in love, it blinds you of all the flaws of the other person. Once you fall out of love, suddenly it’s like you can read minds: all the tricks and flaws, deceiving and lies are so obvious. Other theories include relating the song to the watchful eyes at gambling casinos. Some consider ‘eye in the sky’ to be God.\n\nOthers feel the song is part of the album’s supposed theme about the population being under constant surveillance as written about in George Orwell’s book 1984. Parsons may have called it “a conceptless album”, but he did confirm this song’s title was, in fact, inspired by 1984.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-589dfb9b-82a8-462c-95a2-3ce7d3fec226",
+   "title": "Interstellar Love by The Avalanches (Ft. Leon Bridges) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/589dfb9b-82a8-462c-95a2-3ce7d3fec226",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Interstellar Love (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: Eye in the Sky - The Alan Parsons Project: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, art rock, soft rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-65911088",
+   "title": "Interstellar Love",
+   "url": "https://en.wikipedia.org/wiki/Interstellar_Love",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Interstellar Love\" may refer to:\n\n\"Interstellar Love\", song by Paola Bruna from Stockcity Girl\n\"Interstellar Love\", song by Thundercat from It Is What It Is (Thundercat album) 2020\n\"Interstellar Love\", song by The Avalanches from We Will Always Love You\n\"Interstellar Love Song\" song by Delicate Flowers from Die Progress Unit I",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63171301",
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/wiki/We_Will_Always_Love_You",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Interstellar Love The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Will Always Love You is the third studio album from Australian electronic group The Avalanches, released on 11 December 2020 through Modular Recordings.\nWe Will Always Love You is built on sampling, but is less of a plunderphonics record than the band's previous material. Chater explained that making sample-based music is time-consuming. According to Chater, Since I Left You had 900 samples, and We Will Always Love You \"still contains hundreds and hundreds of samples [...] fragmented across the record.\" The group set out to use samples as the basis of songs, but added instrumentation to build out the sound they wanted to achieve more easily and quickly. The Avalanches brought in musician and friend Andrew Szekeres to help push production along in this manner. They also brought in guest vocalists because doing so took less time than searching for samples for months, although Chater still compared finding the right vocalist to searching for a sample.\nOne of the first songs recorded for the album was \"Reflecting Light,\" which samples \"Glow Worms\" from the 1970 English folk record Just Another Diamond Day by Vashti Bunyan. The title track \"We Will Always Love You\" features vocals from Blood Orange and samples from \"Hammond Song\" by the Roches and \"I'll Take You Any Way That You Come\" by Smokey Robinson and the Miracles. \"Running Red Lights\" is dedicated to David Berman and features lyrics from the Purple Mountains song \"Darkness and Cold.\" It features vocalists Pink Siifu and Rivers Cuomo. \"Music Makes Me High\" is a stylistic throwback to older house music, like that found on the label Crydamoure or Basement Jaxx's debut album Remedy (1999). The lead sample from Salty Miller reminded Chater of \"Red Alert.\" \"Take Care in Your Dreaming\" features vocalists Denzel Curry, Sampa the Great, and Tricky. Curry's verse was recorded in 2019, and the others in 2020.\nThe first two singles released were \"We Will Always Love You\" on 20 February and \"Running Red Lights\" on 18 March 2020. The group originally only planned to release those two singles and then the album in May, but because the COVID-19 pandemic delayed CD and vinyl pressings, management delayed the release. The vinyl plants in the United States shut down, leaving the group to use a plant in Eastern Europe, which could not deliver the record until December. The album was not officially announced until 9 September 2020. On 22 July, the group released the double-A-sided single \"Wherever You Go\" / \"Reflecting Light\". Accompanying these singles were music video visualizers directed by Jonathan Zawada. Another double-A-sided single, \"Music Makes Me High\" / \"Take Care in Your Dreaming\", was released on 14 September. The fifth single was \"Interstellar Love\" released on 30 October. A live performance of the song was recorded for The Sound and aired on 15 November 2020. On 11 December 2020, the band released \"The Divine Chord\" with Johnny Marr and MGMT, alongside its music video.\nWe Will Always Love You received widespread acclaim from music critics. It carries a \"universal acclaim\" rating on Metacritic with an average rating of 86/100 and was included in their list of 2020's best albums. The ABC hailed the album as a \"genuine masterpiece,\" and Clash said that it was \"arguably the best of The Avalanches' trio of releases thus far.\" Several reviews remarked favourably on the quality of the sampling on the album and its mature sound and themes. Mark Beaumont in The Independent noted that the group had \"tempered their youthful party vibe to contemplate themes of the afterlife and cosmic profundity.\" At the same time, Julien A. Luebbers in The Spokesman-Review similarly remarked on the album's thematic sophistication, calling the album \"a soaring testimony to spirituality and being part of something greater than ourselves\" and \"a piece of true artistic brilliance.\" On the other hand, PopMatters gave the sole review of the album marked \"mixed\" by Metacritic, criticising both the multiple guest appearances on the album and the \"polemical\" nature of its themes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10195930",
+   "title": "Eye in the Sky (song)",
+   "url": "https://en.wikipedia.org/wiki/Eye_in_the_Sky_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Eye in the Sky The Alan Parsons Project song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Eye in the Sky\" is a 1982 song by the British rock band the Alan Parsons Project, included as the second track on their sixth studio album, Eye in the Sky, both released in May of that year. It was written and produced by Alan Parsons and Eric Woolfson, with the latter also handling the song's lead vocals.\nThe instrumental piece \"Sirius\" segues into \"Eye in the Sky\" on the album. For the single release, \"Eye in the Sky\" appears on its own, with \"Sirius\" edited out. Upon its release, \"Eye in the Sky reached the top ten in several countries, including number one in Canada.\n\n## Background\nThe song was inspired by Eric Woolfson's thoughts on surveillance and religion. Parsons recalled being initially lukewarm about the song as he had encountered difficulties finding a suitable approach to tie the arrangement together. At one point, Parsons  considered discarding the song entirely, but ultimately settled on a chugging part that salvaged the song in Parson's mind.\nIn several countries, \"Eye in the Sky\" was released as the lead single from their 1982 album of the same name. It entered the US Billboard Hot 100 chart at No. 85 on 3 July 1982. By September, \"Eye in the Sky\" entered the top ten of the Billboard Hot 100, eclipsing \"Time\" as their highest charting song on that listing. The following month, \"Eye in the Sky\" achieved a peak position of No. 3. The song also reached No. 1 in both Canada and Spain, and also peaked at No. 6 in New Zealand, becoming their most successful release.\nIn 2019, Alan Parsons recorded a version in Catalan, under the title \"Seré els teus ulls al camí\" (\"I'll be your eyes on the road\"), for the CD edited by La Marató de TV3, a telethon devoted to raising funds for the research of incurable diseases.\n\n## Personnel\nAlan Parsons – Fairlight CMI, production, engineering\nEric Woolfson – Wurlitzer electric piano, lead and backing vocals, production\nIan Bairnson – acoustic and electric guitars\nDavid Paton – bass\nStuart Elliott – drums\nChris Rainbow – backing vocals",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

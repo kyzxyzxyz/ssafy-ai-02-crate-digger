@@ -1,0 +1,613 @@
+{
+ "song_id": 75,
+ "full_title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys)",
+ "queries": [
+  "Empire State of Mind JAŸ-Z song",
+  "Love On A Two-Way Street The Moments song",
+  "Breakthrough Isaac Hayes song",
+  "The Blueprint 3 Jay-Z album",
+  "Al Shux",
+  "Jay-Z copyright disputes"
+ ],
+ "candidates": [
+  {
+   "title": "Empire State of Mind",
+   "url": "https://en.wikipedia.org/?curid=23969660",
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Empire State of Mind (Part II) Broken Down",
+   "url": "https://en.wikipedia.org/?curid=25769461",
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z singles discography",
+   "url": "https://en.wikipedia.org/?curid=51057997",
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Love on a Two-Way Street",
+   "url": "https://en.wikipedia.org/?curid=18317883",
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Billy Brown (singer)",
+   "url": "https://en.wikipedia.org/?curid=74327115",
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Nightmare on Elm Street",
+   "url": "https://en.wikipedia.org/?curid=3028191",
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Al Goodman (singer)",
+   "url": "https://en.wikipedia.org/?curid=28179616",
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Way I Loved You",
+   "url": "https://en.wikipedia.org/?curid=72147345",
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shaft (1971 film)",
+   "url": "https://en.wikipedia.org/?curid=76345",
+   "query": "Breakthrough Isaac Hayes song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Livin' Proof",
+   "url": "https://en.wikipedia.org/?curid=4962412",
+   "query": "Breakthrough Isaac Hayes song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sexy, Sexy, Sexy",
+   "url": "https://en.wikipedia.org/?curid=38590761",
+   "query": "Breakthrough Isaac Hayes song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Who's Making Love",
+   "url": "https://en.wikipedia.org/?curid=21349141",
+   "query": "Breakthrough Isaac Hayes song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hustle & Flow",
+   "url": "https://en.wikipedia.org/?curid=47862850",
+   "query": "Breakthrough Isaac Hayes song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blueprint 3",
+   "url": "https://en.wikipedia.org/?curid=18755674",
+   "query": "The Blueprint 3 Jay-Z album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Blueprint",
+   "url": "https://en.wikipedia.org/?curid=518542",
+   "query": "The Blueprint 3 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z albums discography",
+   "url": "https://en.wikipedia.org/?curid=1409392",
+   "query": "The Blueprint 3 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blueprint 2: The Gift & The Curse",
+   "url": "https://en.wikipedia.org/?curid=1716865",
+   "query": "The Blueprint 3 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Al Shux",
+   "url": "https://en.wikipedia.org/?curid=27208396",
+   "query": "Al Shux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "This Is My Demo",
+   "url": "https://en.wikipedia.org/?curid=4523731",
+   "query": "Al Shux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Naujour",
+   "url": "https://en.wikipedia.org/?curid=73806631",
+   "query": "Al Shux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Born to Die: The Paradise Edition",
+   "url": "https://en.wikipedia.org/?curid=43061767",
+   "query": "Al Shux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sincerely (Kali Uchis album)",
+   "url": "https://en.wikipedia.org/?curid=79485767",
+   "query": "Al Shux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Victory Boyd",
+   "url": "https://en.wikipedia.org/?curid=79590285",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roc-A-Fella Records",
+   "url": "https://en.wikipedia.org/?curid=768552",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Use of copyrighted works by the second Trump administration",
+   "url": "https://en.wikipedia.org/?curid=82135112",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jonathan Mannion",
+   "url": "https://en.wikipedia.org/?curid=17066786",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-75",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-empire-state-of-mind-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Blueprint 3’s third single is a love song to Jay-Z and Alicia Keys' home city of New York, which is also known as “the Empire State.” The title alludes to the Billy Joel ballad, “New York State of Mind,” and Nas‘ “N.Y. State of Mind.”\n\n“Empire State of Mind” stands as one of Hov’s most successful singles. It was the first Jay-Z-lead single to ever top the Billboard “Hot 100,” sitting at #1 for five consecutive weeks (also being the last number #1 in the 2000s). It has been certified 5x Multi-Platinum by the RIAA for sales of over 5.5 million in the United States. The track was nominated for three Grammy Awards, winning “Best Rap Song” and “Best Rap/Sung Collaboration.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-80033",
+   "title": "Compton State of Mind by Kendrick Lamar (Ft. Alori Joh) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kendrick-lamar-compton-state-of-mind-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Appears on the unoficial Kendrick Lamar compilation mixtape, “Compton State Of Mind”.\n\nKendrick Lamar puts his own CPT twist on the classic Jay-Z track, Empire State of Mind",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-129839",
+   "title": "History of Rap 1 by Jimmy Fallon (Ft. Justin Timberlake) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jimmy-fallon-history-of-rap-1-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This was the first of a sporadic series of hip-hop mash-ups done by Fallon and Timberlake live on Fallon’s show.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3924319",
+   "title": "New York by Thegiornalisti — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Thegiornalisti-new-york-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“New York” è il terzo singolo estratto dall'album Love dei Thegiornalisti.\n\nLa canzone è stata pubblicata il 7 settembre 2018 e segue il successo dei precedenti singoli, “Questa nostra stupida canzone d'amore” e “Felicità puttana”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-4a9818ba-5963-4761-864f-7d96841053d2",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/4a9818ba-5963-4761-864f-7d96841053d2",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Empire State of Mind (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Love On A Two-Way Street - The Moments: Genius와 MusicBrainz 모두 기록\n- 샘플링: Breakthrough - Isaac Hayes: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, soul, smooth soul)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10212428",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 아티스트 검증 주석 (Dwyane Wade)",
+   "url": "https://genius.com/10212428",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Dwyane Wade (Genius 검증 아티스트, 본인 설명)\nThis is when I felt like I made it in pop culture. Once Jay Z did it, I felt like I was on that respect level of artists that I respect. I remember where I was, I was with my guys and we were hanging out and somebody texted me like, “Yo, listen to this song.” So I listened to it and then when I heard it, I’m like, “Did he just say what I think he said?”\n\nIt’s a lot of different references and obviously Jay Z has his own. Some people from the street have a street reference to it. So I don’t really know. I just know Jeezy came out with that song about Kobe and LeBron, “23, 24” and then he came back and said that. So I didn’t care what it was about. I was just glad that my name was associated in a big song like that, for the city of New York. It’s huge.\n\nYou know, when you’re young, you put your name in songs. You’re like “Oh, my name would sound right, there.” So when I first got in the league, I was like, “If I could just get one big artist to say my name, that would be so cool. That would be dope.” And I got a few not only just mention my name, but really be punchlines in songs and I think that’s the dopest part of it. For someone to sit down and write a classic that is going to be a hit, and think about putting you in there as a punchline, that’s pretty special.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-48735",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/48735",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z flips the hook of Jeezy’s 2009 song “24-23”:\n\nSee I used to pay Kobe, but now I pay Lebron\nKobe, Lebron, Kobe, Lebron\n\nJeezy uses Kobe and Lebron’s jersey numbers from the 2009-2010 NBA season (24 and 23) as an analogy for the drug game—he used to pay $24,000 for a kilo of cocaine, but now he only shells out $23,000.\n\nSo while Jeezy bragged about paying $23,000 for a kilo of cocaine, Jay takes this a step further, claiming that he can get a kilo of coke for Dwyane Wade’s jersey number, which is 3.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-226160",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/226160",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "New York City is commonly known as the “Concrete Jungle” due to the way that the numerous skyscrapers tower over streets like trees in a forest.\n\n\n\nThe city also represents a central hub on the East Coast for people with aspirations for fame and fortune, where dreams come true… and are made up.\n\nhttp://www.youtube.com/watch?v=knnIEY3bmQI",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2676",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2676",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He’s driving with Beyoncé (Knowles), who is from Houston, TX.  He feels the need to point this out because slowness is associated with Houston-style rap, which is “chopped and screwed”, resulting in a “slow” kind of music.\n\nAlso, driving slow aka “Tippin'” is a trend in Houston – it’s considered a way of showing off your fancy rims (while avoiding speeding tickets! Smart..)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2630",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2630",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay is not a Crip, a LA gang whose color is blue, but he is a Yankee fan, his blood is as blue just like the team logo background.\n\n\n\nBlue blood is also an English idiom for nobility, from the Spanish phrase, “sangre azul.” For Jay it’s a way of saying not only that he is noble, but he is considered “rap royalty.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5903",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/5903",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay used to “cop” (buy) drugs in Harlem to sell in Brooklyn, where he lived. Back in the day, there were only 2 McDonalds in all of Harlem/Washington Heights, one of which was (and still is) on 145th and Broadway.\n\nThat part of the city was the spiritual home of New York’s large Spanish-speaking Dominican population. All the hustlers would meet up in there (before going across the street to Brands – the cheapest/best liquor store in the Tri-state)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-27083",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/27083",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z, ever the Loyalist, still refuses to accept the events of the American Revolution more than 200 years after.\n\nActually referring to The Notorious B.I.G. (who didn’t live that long, sadly), who was Jay Z’s mentor and high school friend.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2622",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2622",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As Frank Sinatra sang in “New York, New York”\n\nIf I can make it there, I can make it anywhere\n\nAnd as Hova said in The Blueprint, he is\n\nThe Sinatra of my day\n\nJust like Frank’s, Jay’s talent isn’t limited to New York City or the United States. He’s a worldwide star.\n\nAlso, Frank Sinatra was a son of Italian immigrants, an outsider to the establishment he made it in – just like Jay. Sinatra had alleged ties with the Italian mafia, thus remaining ‘hood forever’, regardless of him being a star. Again, just like Jay.\n\n\n\nThe genius thing: “New York, New York” was originally written for the Scorsese film New York, New York, a musical starring… Robert DeNiro.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3669",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3669",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A very lyrical way of telling an age-old story: girl came to the city and had no money (“bust out”) so she became a prostitute  (or at least very promiscuous) who everybody “rides”.\n\nBreasts are referred to as a “bust” because it comes from the name for a statue of the head and shoulders of somebody.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11447998",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11447998",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Shawn Carter was born and raised in Brooklyn’s Marcy Houses. After overcoming the racial bias and sabotage displayed by the building’s other residents, he purchased his Hudson Street TriBeCa penthouse apartment in 2004. It is still the main New York residence of Jay and wife Beyoncé.\n\nFellow TriBeCa resident Robert DeNiro has received credit for the neighborhood’s mid-‘90s revitalization. DeNiro is one of the co-founders, and the public face, of the annual Tribeca Film Festival, as well as one of the co-founders of The Tribeca Grill and the production company TriBeCa Productions.\n\nBack in 2012, DeNiro and Jay shared a few unpleasant words (mostly on DeNiro’s part) after he repeatedly failed to call the movie star back, and never delivered on a promise to record a song for the Tribeca Film Festival. DeNiro called him “rude [and] disrespectful,” with Hov replying that the veteran actor hadn’t shown him enough respect:\n\nIt doesn’t matter who you are, everybody has to be respectful and everybody has to be a human being, you know? No one’s above manners … We’re all human beings and we all have to be respectful to one another and that’s just standard. That’s how I carry on with anybody.\n\nIn February 2016 they re-united publically at the amFAR Gala, signalling their issues had been resolved.\n\n\n\nDeNiro also sounds like “dinero,” the Spanish word for money. In his previous career as a drug dealer Hov would follow the money across the city; and later his success in the rap game meant he was able to pay $6.85 million for his penthouse.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1466268",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1466268",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In November 2012, Alicia Keys stated that when she recorded the first takes for the chorus, Hov was unhappy with the way that they sounded, as she was battling nasal congestion at the time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11447506",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11447506",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z and his close friend The Notorious B.I.G. were both born and raised in the Brooklyn neighborhood of Bedford-Stuyvesant.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2635",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2635",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another callback to Sinatra’s “New York, New York”\n\nI want to wake up in the city that doesn’t sleep\n\nAmbien is a powerful sleeping pill, essential for an outsider to get some rest in the city that never sleeps, if they aren’t used to the 24 hour nature of the environment.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-197461",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/197461",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Even though he moved to a fancy area, Jay will never forget where he’s from.\n\n\n\nAlso, no matter how big and rich he becomes and how much he interacts with DeNiro or his neighbors, he’ll still be considered “hood” by that crowd; he’ll never quite fit in.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2634",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2634",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“MDMA” = 3,4-methylenedioxymethamphetamine (aka Ecstasy, the “party drug”)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2626",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2626",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Afrika Bambaataa ’s 1982 single “Planet Rock” revolutionized New York hip-hop (Afrikaa!)\n\n\n\nKevin Donovan, also known as Afrika Bambaataa, is considered to be one of the originators and founding fathers of Hip Hop. Bambaataa is responsible for spreading and promoting the Hip-Hop culture. Jay-Z is paying homage to one the founders of Hip-Hop. Without Bambaataa, Hip-Hop may not be what it is today.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-42854",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/42854",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line can be read in two ways:\n\n\nThe idea of Church, Christianity especially, is that the purpose of living is following the rules in order to get to heaven. In Jay’s eyes, this is the next world, you should set your own rules. New York is a concrete jungle, there’s No Church in the Wild.\nJay meant that real life (even Christianity) starts when you get out of the walls of your house or of a church and you have to overcome the problems you face.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11136393",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11136393",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Yankee Stadium is in Morrissania, a section of the Bronx which is oft nicknamed “The X.” Jay is at the game with his close friend and 40/40 Club co-owner Juan “OG” Perez, who Hov also shouts out in “My 1st Song” and “Success.”\n\nJuan’s wife, Desiree Perez, is a close friend and adviser to Yankee’s controversial player Alex Rodriguez, so it’s no coincidence that Hov is there with him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2700732",
+   "title": "Empire State of Mind by JAŸ-Z (Ft. Alicia Keys) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2700732",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Statue of Liberty has one hand raised. Just like it, everyone in New York City raises their hands to party and celebrate its beauty.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-23969660",
+   "title": "Empire State of Mind",
+   "url": "https://en.wikipedia.org/wiki/Empire_State_of_Mind",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Empire State of Mind\" is a song recorded by American rapper Jay-Z and American singer-songwriter Alicia Keys, for the former's eleventh studio album The Blueprint 3 (2009). Produced by Al Shux, the song features a music sample of \"Love on a Two-Way Street\" performed by the Moments. Angela Hunte and Janet Sewell-Ulepic originally wrote it as a tribute to their hometown, New York City. The following month, they submitted it to Roc Nation, whose reviews were discouraging. They later took the suggestion of an EMI Music Publishing associate and resubmitted it to Jay-Z, who kept the \"New York\" singing part on the hook, changed the verses, and recorded it. The song's title, similar to \"New York State of Mind\" by Billy Joel and \"N.Y. State of Mind\" by Nas, is a play on and tribute to New York State's nickname \"Empire State\". \"Empire State of Mind\" was released as the third single from The Blueprint 3 on September 1, 2009, by Roc Nation and Atlantic Records.\nThe song originally featured Hunte on the hook, but when Hunte and Sewell-Ulepic were asked if they thought anyone else would be more appropriate for the chorus, Hunte suggested Keys. Fellow New York-based musician Mary J. Blige was also considered, but Jay-Z chose Keys after hearing the song's piano loop. \"Empire State of Mind\" contains songwriting contributions from Keys and Shux. Critics described the song as an \"orchestral rap ballad\" with \"crashing piano chords\" and a \"soaring\" hook. It references several locations in New York and its famous residents, while describing the city's essence.\n\"Empire State of Mind\" was included in multiple critics' top 10 list of the best songs of 2009, including Rolling Stone magazine and The New York Times. It was also nominated for three Grammy Awards, winning Best Rap Song and Best Rap/Sung Collaboration. The song achieved commercial success worldwide. It topped the Billboard Hot 100 in the US for five consecutive weeks, becoming Jay-Z's first number-one single on the chart as a lead artist. It also peaked within the top 10 in other countries, including the United Kingdom, Canada, Australia, France, Italy and Sweden. It appeared in 2009 year-end charts in Italy, Australia and the US, where it was also the last number one hit of the 2000s. As of July 2024, the single has sold over 10 million units in the United States.\nIn the music video, which is primarily in black-and-white, Jay-Z and Keys are shown performing the song in various locations in New York. \"Empire State of Mind\" has been performed by Jay-Z and Keys multiple times, including during the 2009 MTV Video Music Awards and the American Music Awards of 2009. Usually, when the duo performs the song, an overhead screen shows images of places in New York. Keys recorded a sequel entitled \"Empire State of Mind (Part II) Broken Down\", which is featured on her fourth studio album The Element of Freedom (2009). Her version was positively received by critics, reached the Top 10 in the UK, the Netherlands and Ireland charts, and peaked at number 55 on the Billboard Hot 100 without an official release. Keys said that she chose to record her own version of \"Empire State of Mind\" to express her personal feelings about New York.\n\n## Background and writing\n\"Empire State of Mind\" was originally written by Brooklyn-native singer, songwriter and producer Angela Hunte and writing partner Janet \"Jnay\" Sewell-Ulepic. Hunte grew up in the same building where Jay-Z lived—560 State Street, an address which is mentioned in the song. The track's creation was inspired during an overseas trip Hunte and Sewell-Ulepic made to London in February 2009 when they were both feeling homesick. Hunte was ill during that summer, while Sewell-Ulepic's mother was ill. Hunte recalled, \"We said to ourselves, 'we complain so much about New York — about the busy streets, about the crowds and the pushing, about the subway system — but I would trade that for anything right now.' Before we left the hotel that night, we knew we would write a song about our city.\" They sent it to the Roc Nation music label the following month in the hope that Jay-Z would like it and record it. When they received a negative response on the track, they were convinced it would never be recorded. However, in the summer of the same year, EMI Music Publishing's (EMI) Jon \"Big Jon\" Platt heard the track at a barbecue and fell in love with it, believing that \"it would be perfect for Jay-Z\". Hunte and Sewell-Ulepic were hesitant, however, as they had already sent the track for consideration and were unsuccessful. According to Hunte, when a Notorious B.I.G. figure she kept – which had never moved before regardless of how loud they played music – fell over as they played the track for Platt, she considered it an omen. She commented, \"We all just looked at each other like, 'If Biggie approves, then, send it to Jay'\". The next day, Platt sent it to Jay-Z, who \"loved it and recorded it that night\". \"We were just so happy he wanted to honor our work and our production\", Hunte recalled; \"Two female producers/writers, and for him as a rapper to take our song—that's not a combination you see a lot. For him to be so open-minded about it, we just couldn't be any more grateful and thankful.\" Originally written to be sung, the track's verses were rewritten by Jay-Z, inspired by the original lyrics, leaving Hunte on the song's hook. However, when Hunte and Sewell-Ulepic were asked if they thought someone else would be more appropriate for the chorus, Hunte suggested R&B and soul artist Alicia Keys. Hunte said, \"She's never done a record with him and she also has my same vocal tone. She made the song sound so close to the original, She just nailed it and brought it home. It was a great choice.\" Keys also wrote \"Empire State of Mind\"'s new bridge.\nJay-Z stated in an interview that after hearing the track's piano loops, he immediately thought of Keys and wanted her to be featured in the song. Jay-Z said that Mary J. Blige was initially considered for Keys' part on \"Empire State of Mind\", and he was \"two seconds away\" from asking Blige to appear on the record's chorus, which would have been a safe move. However, the combination of Keys' sound and piano talent had struck a chord with Jay-Z. Keys said of featuring on the song: \n\n\"There was a first phone call, and Jay hit me up like, 'I feel like I have this record that's going to be the anthem of New York. The piano, the way the style [is], the whole flow, and it couldn't be the anthem of New York without you.' Obviously, I'm very grateful to him for reaching out to me and for that type of ability to represent my hometown, like, that was crazy. So we went to the studio. I went to the studio, and [...] I fell in love [with the track] from the jump.\"\nIn December 2009 Hunte, who would not reveal many details, said the original version of \"Empire State of Mind\" would one day be released, adding, \"The original is so powerful it's only a matter of time till you hear it down the line\".\n\n## Composition and recording\n\"Empire State of Mind\" is a hip-hop song that features rap verses from Jay-Z and vocals during the song's chorus from Keys. The piano component that runs throughout the song contains a sample of the 1970 single \"Love on a Two-Way Street\", written by Burt Keyes and Sylvia Robinson, performed by The Moments. Stephen Dalton of The Times described the song as an \"orchestral rap ballad\".\nThe song is played at a moderate tempo of 84 beats per minute and is written in the key of F♯ major. It has a sequence of F♯–C♯/B–B–F♯ as its chord progression, throughout the single Keys' vocal range changes from the register of A♯3 to C♯5.\nThe song opens with lyrics referencing locations in New York City, and name-checks notable neighborhoods and captures the city's essence; from attending Knicks basketball games to its famous residents. Drug dealing references, \"N-words\", and profanity are also present throughout the song. Mariel Concepcion of Billboard magazine wrote that \"Jay-Z gives a nod to his hometown over a simple piano pattern\".\nWhile recording the song, Keys said she wanted to make sure she got the hook right explaining, \"I did try it a couple of times, but it was more about capturing the kind of grand feeling of it. With the way I sang it the first time, I was actually kind of sick, and I knew that he needed the record, so I was like, 'Let me get to it.'\" Keys had been congested when she first recorded and redid the vocals after Jay-Z wasn't satisfied with her original take. \"I came back and revisited it so that it could be what it is now\", Keys added. \"So it actually took a couple of times, but every time, the energy was just so high.\"\n\n## Reviews\n\"Empire State of Mind\" received widespread acclaim from music critics, with many praising Keys' vocal performance. Jon Bush of AllMusic listed the song as being a highlight from The Blueprint 3, commenting that it is Jay-Z's \"king of crossovers ... a New York flag-waver with plenty of landmark name-dropping that turns into a great anthem with help on the chorus from Alicia Keys\". Pete Cashmore of NME described Alicia Keys's cameo as \"lusty bellowing\", embellishing the \"crashing piano chords\". Martin Andrew of PopMatters called the song \"yet another chance\" for Jay-Z to show his respect to New York, but commented that it \"remains interesting thanks to a fantastic Al Shux beat and celebratory hook from Alicia Keys.\" Jayson Rodriguez of MTV News said that Keys \"croons\" on the track's chorus line, \"I'm from Neeeeww Yooooork/These streets will make you feel brand-new/Bright lights will inspire you.\"\nUSA Today's Steve Jones perceived a maturity by Jay-Z in the song, writing that \"The upper-crust landmarks he now references are a far cry from the grimy Marcy Projects sights that he once detailed, something that perhaps is to be expected from the self-described 'new Sinatra'.\" The Daily Telegraph described the song's modern sound as \"anthemic club pop\" on which Keys produces a \"singalong\" chorus. Shannon Barbour of About.com called \"Empire State of Mind\" the album's apex, commending Keys for the \"standout\" aspect of the song, her \"excellent display of some unusually strong vocals\". Slant Magazine writer William McBee described it as a \"glittering paean to the Big Apple\" with Keys \"soaring skyscraper-level on the hook and Jay putting on for his city.\" Raju Mudhar of the Toronto Star remarked \"who can argue?\" with the lyrics \"I'm the new Sinatra/And since I made it here/I can make it anywhere/Yeah they love me everywhere\", adding that Jay-Z is \"one of those waffling retirees, but the man is a living hip hop legend\". Los Angeles Times writer Greg Kot commended Jay-Z for his ability to perform with cameos and called \"Run This Town\" and \"Empire State of Mind\" \"the sound of Jay-Z cruising for pop hits.\"\nIGN music reviewer Chris Carle described Keys as having \"soaring vocals\" in the song. New York Post writer Ryan Brockington called \"Empire State of Mind\" his favorite song from The Blueprint 3, and Tyler Gray from the same publication said \"Empire State of Mind\" was the \"most soulful\" song on the album. Francois Marchand of the Vancouver Sun called the song \"shiver-inducing\". The Times writer Stephen Dalton called the track a \"heartfelt love letter to New York City\", with Jay-Z playing the \"hip-hop Sinatra\" over Keys' \"luscious\" chorus, and The Guardian's Alexis Petridis described its chorus as \"incredible, breezy pop\". Killan Fox of the same publication felt that the track was a \"terrific homage\" to New York and listed the song as being one of the \"really good tracks\" on The Blueprint 3. Writing in Rolling Stone, Jody Rosen called it a \"pallid New York shout-out\". Pitchfork's Ian Cohen stated that \"the piledriver hooks of \"Run This Town\" and \"Empire State of Mind\" are content to annoy their way to ubiquity\".\n\n## Rankings and honors\n\"Empire State of Mind\" has been included in multiple music critics list for the best songs of 2009. The single was ranked the 8th best song of 2009 by MTV, the second-best song of 2009 by Rolling Stone magazine, and was voted the best single of 2009 by The Village Voice's 37th annual Pazz & Jop critics' poll. On the 2010 Pazz & Jop list, the song was, along with a number of other songs, ranked at 226. Jon Pareles of The New York Times placed \"Empire State of Mind\" at number three on his list of the top songs of 2009, and Pitchfork also ranked it at number 44 on its The Top 100 Tracks of 2009 list. Entertainment Weekly placed it number one on its list of \"The 10 Best Singles of 2009\". \"Empire State of Mind\" was placed at number six on NME's Albums and Tracks of the Year, 2009 list. It was placed at number nine on PopMatters's list of \"The Best Singles of 2009\" and at number twelve on Consequence of Sound's list of \"The Top 50 Songs of '09\". The song appears at number one on Rap-Up's list of the 25 best songs of 2009. It was ranked at number 14 the 2009 Pitchfork's \"Song of the Year\" Reader's Poll. The New York Daily News included it at number ten on its list of \"The 10 best songs about New York\".\n\"Empire State of Mind\" was nominated for three Grammy Awards including Record of the Year. At the 53rd Grammy Awards ceremony, the song won Best Rap/Sung Collaboration and Best Rap Song. In February 2011, Billboard placed the song at number 15 on its list of \"The 40 Biggest Duets Of All Time\" and in September 2011, the song was placed at number eight by VH1 on its list for the 100 Greatest Songs of the '00s. In October 2011, NME placed it at number 13 on its list \"150 Best Tracks of the Past 15 Years\". Complex placed the song at number nine on its list of \"The 100 Best Jay-Z Songs\" and on number four on its list of \"The 25 Best Alicia Keys Songs\", noting that the song \"has replaced Frank Sinatra's \"New York, New York\" as the city's go-to anthem, and remains one of Keys' greatest contributions to pop culture\". In July 2013, PopMatters placed the song at number six on its list of \"The Top 20 Jay-Z Songs to Date\", remarking that \"Alicia Keys' voice soars through the city night as Hov offers up his typical wit and, in this case, New York authenticity\", making the song become \"the unofficial anthem of the most celebrated city in the world\".\nJay-Z, a long-time fan of the New York Yankees, said that he was elated that his songs, namely \"Empire State of Mind\" and \"Run This Town\", had been played during different Yankee player's batting at home games in the 2009 World Series. New York Mayor Michael Bloomberg commented that \"Empire State of Mind\" had become \"one of the newest anthems of the Yankees\". In Summer 2012, an advertisement for New York State touting its economic comeback features the piano loop of this song along with Key's voice singing \"New York\". In summer of 2010, the New York Racing Association (NYRA) replaced Sinatra's \"New York, New York\" with \"Empire State of Mind\" as the opening song at the 142nd running of the Belmont Stakes. A NYRA official declared the song the \"quintessential 21st century theme song for New York City\". In June 2026, CBS News included the song in its list of the 250 essential American songs of the past 250 years.\n\n## Commercial performance\n\"Empire State of Mind\" achieved commercial success worldwide. In the United States the track peaked at number one on the Billboard Hot 100 for five consecutive weeks, from November 28 to December 26, replacing \"Fireflies\" by Owl City for the top position and giving Jay-Z his first number one single on that chart as a lead artist in his 14-year career. The song, which was both artists' fourth number one entry on the chart, became the first Billboard Hot 100 number one single to reference New York in its title. Moreover, it was included in Billboard's year-end music charts for 2009 at number 62 and was the last number one single for the 2000s (decade). According to Billboard magazine, the song was the 15th biggest hit by two recording artists for all time.\nThe single sold 205,000 digital copies in the US in its opening week and its highest week sale was of 360,000 in December 2009. \"Empire State of Mind\" also peaked at number one on the Billboard component chart for the sales of legal digital downloads on October 3, 2009, and topped the Billboard component chart for singles with the most radio airplay throughout the country for eight consecutive weeks from November 28 to January 23, 2010. The track also peaked at the top position on the R&B/Hip-Hop songs chart for three consecutive weeks, as well as topping the Billboard Rap Songs chart for nine consecutive weeks. After five months of release \"Empire State of Mind\" was certified three times platinum by the Recording Industry Association of America (RIAA) for the shipment of over 3,000,000 units in the US. By August 2012, the single reached its 5 millionth sales mark in the US. As of June 2014, the song has sold 5,513,000 copies in the US.\nIn the United Kingdom, the track debuted at number fifteen and, in the two succeeding weeks, peaked at number two. In May 2012, \"Empire State of Mind\" ranked as the 76th biggest selling single of the 21st century in the United Kingdom, as published by the Official Charts Company. The song peaked at number three on the Canadian Hot 100 and was listed as being the top digital gainer on December 12. The song peaked at number four in Australia, and was certified gold by the Australian Recording Industry Association (ARIA) for the shipment of 35,000 units in the country. \"Empire State of Mind\" was also included in Australia's 2009 year-end music chart at number 64. In New Zealand the song peaked at number six. Furthermore, the single was certified gold by the Recording Industry Association of New Zealand (RIANZ) for the shipment of over 7,500 units in New Zealand. The single debuted at number 18 in France, eventually peaking at number eight in the following three weeks. It also peaked at number four in Belgium's Flemish and French charts. The song also peaked within the top 10 positions in the music charts of Denmark, Ireland, Italy, Finland, the Netherlands, and Sweden. In Italy, \"Empire State of Mind\" was certified multi-platinum. \"Empire State of Mind\"'s least commercially successful charting territories were Austria, Brazil, and Spain; peaking at number 13, 17, and 27 respectively. The song was featured in trailers for the film Sex and the City 2.\n\n## Original video\nThe music video for \"Empire State of Mind\" was directed by Hype Williams. The video, which was filmed on location, features black-and-white images of New York City intercut with full-color shots of Jay-Z and Keys performing in Times Square. \"Empire State of Mind\"'s music video began filming on September 29, in Tribeca and around Ground Zero, and was released on October 30, 2009. Keys praised the music video and said that the video has all the key elements of a homage to her hometown.\nThe music video opens with black-and-white images of locations in New York being shown in the form of a slideshow. The slideshow is then intercut with a black-and-white clip of Jay-Z, wearing a Yankees baseball cap and a vest with no sleeves, performing the song on a street in front of apartment buildings. Then the video begins to rotate from images of New York being shown briefly, to clips of Jay-Z singing \"Empire State of Mind\" in several locations with different outfits. Images shown include a monument to John D. Rockefeller Jr., street signs and stairwells leading to subway stations.\nThe video then shows black and white clips of Keys, who is wearing large hoop-earrings with high heels, a black shirt and pants, playing a Yamaha piano that has an image of the Statue of Liberty on it. She is singing her verse of the song in a street at night while cars drive by. Keys' performance is then intercut with aerial views of skyscrapers and clips of the Yankee Stadium, clips of the New York City Police Department (NYPD), and NYPD cars and logos. Some people, such as ones who are walking around New York or wearing Yankee emblems, have their faces shown or blurred out. Keys and Jay-Z, both wearing sunglasses at night, are then shown performing the song together as the video continues to be intercut with clips of them performing \"Empire State of Mind\" individually, as well as images of New York. The video ends with color vision of the duo performing at night on the red glass steps forming the roof of the TKTS pavilion in Times Square. Interspersed are clips of Keys playing piano and views of the New York skyline.\n\n## Alternate video\nJay-Z's Lifestyle blog came out with an alternative video which features fashion models lip-syncing to the song in various locations in Manhattan. The video was directed by Justin Wu. Drew Grant, a contributor to The New York Observer, expressed uncertainty regarding the promotional message conveyed by the video. However, Grant acknowledged the remarkable ubiquity of the cast members, highlighting the impressive presence they collectively brought to the production. A blogger on Yahoo Music commented that the models \"do a better job modeling clothes than miming Jigga\", but concluded, however, that the video is \"without a doubt the greatest lip-dub ever committed to video\".\n\n## Live performances\n\"Empire State of Mind\" was first performed at Jay-Z's \"Answer the Call\" benefit concert in Madison Square Garden on September 11, 2009, where it was the opening song. All ticket proceeds from the show went to the New York Police and Fire Widows and Children's Fund. The song was then performed live at the 2009 MTV Video Music Awards (MTV VMA) on September 13, 2009, where it closed the awards show. The VMA performance was the first time Jay-Z and Keys performed the song together. Shaheem Redi of MTV News commented on the performance that, \"Their set was elegant and 'hood at the same time, and it was such a powerful moment\". Ryan Brockington of the New York Post wrote \"Alicia's buttery voice and Jay-Z's impeccable stage presence made for an audio adrenaline overload\" and placed the performance third on his list of the \"top six performances\" from the MTV VMAs. For the performance Jay-Z wore his signature Yankees cap and Keys wore all black while playing the piano. During the MTV VMA performance images of locations in New York, such as the Empire State Building and the Apollo Theater, were shown on an overhead screen behind Jay-Z and Keys. Towards the end of the performance rapper Lil Mama got up onto the stage uninvited and posed with Jay-Z and Keys while they were finishing the final verse of the track. Lil' Mama said she did not mean to disrespect either performer but the song had her \"emotions running high\", adding that \"in that moment I came up onstage to celebrate my two icons singing about NY.\" Keys responded to the incident saying \"We can appreciate her being overwhelmed and inspired, but we would have appreciated it if she would have done it from her seat\", and Jay-Z added, \"It was a lot of planning that went into that performance. To disrupt that was outta line.\" Leah Greenblatt of Entertainment Weekly said that the duo \"brought some genuine street heat to the tongue-twisting torrents\" of \"Empire State of Mind\". She added that \"Keys, on piano and soaring chorus, brought the feminine strength and soul.\"\nJay-Z was due to perform \"Empire State of Mind\" with Keys during the opening game of the 2009 World Series in early October 2009 but, due to an inclement weather, the duo did not perform. They ultimately performed the song live at Yankee Stadium before Game 2 of the 2009 World Series in mid-October. The two musicians performed the song on a custom-made stage adorned with Yankees flags, while images of New York City flashed across several large screens throughout the stadium. Jayson Rodriguez of MTV News wrote of the performance, \"If the Yankees were looking to change their tune heading into Game 2 of the World Series, they couldn't have picked better musical guests.\" During most live performances of the track, the lyrics containing profanity are included in the song, but they were omitted for the World Series set. On November 5, 2009, Jay-Z and Keys sang \"Empire State of Mind\" at the MTV Europe Music Awards (EMA) in Berlin, Germany, while performing in front of a New York cityscape. Jocelyn Vena and Eric Ditzian of MTV News noted that Jay-Z \"took his hometown pride rather seriously\" during the performance. Jay-Z also performed the song at the Yankees' World Series victory ceremonies in New York City Hall on November 6, 2009. Keys was not in attendance for the performance, so singer and Roc Nation recording artist Bridget Kelly filled in. As the last verse of the song was sung, Yankee members got up from their seats to shower Jay-Z with handshakes and hugs.\nThe single was also performed by Jay-Z and Keys at the American Music Awards (AMA) on November 22, 2009. They began their performance of \"Empire State of Mind\" with a rendition of Frank Sinatra's \"New York, New York\". Keys played on a piano on a stage with blue lights in front of a backdrop that had tall buildings. Also, the words \"New York\" scrolled across screens on the stage. Towards the end of the song, Keys sang with Jay-Z at the front of the stage while holding up an \"I love you\" sign. Todd Martens of the Los Angeles Times felt that the song had \"worn out its welcome\", adding: \"Yes, we know New York is cool. Bars are open late and the public transportation is swell and all, but performing this love letter to New York in Los Angeles? We're tired of it.\" However, Jeremy Blacklow of Access Hollywood had a more positive feeling towards the performance, describing it as being \"so great\" in his live blog for the award ceremony. \"Empire State of Mind\" was performed by Jay-Z and Alicia Keys at the 2010 BRIT Awards on February 16, 2010. The Guardian wrote that Jay-Z and Alicia Keys \"dazzled with their rendition of \"Empire State of Mind\"\". According to Metro, Jay-Z and Alicia Keys \"blew the place away\" with their performance and \"Jay-Z was given a welcome befitting a cultural hero\" while \"Keys oozed elegance and soul as her startlingly powerful voice stopped everyone in their tracks\". The Nation opined that the pair \"delivered a powerful rendition\" of the song.\nIn March, Jay-Z joined Keys onstage during one of her Freedom Tours New York concerts to perform \"Empire State of Mind\", while images of New York were shown throughout the concert arena. Jay-Z performed \"Empire State of Mind\" as well as three of his other singles, at California's Coachella Music Festival in April 2010. Jay-Z performed the song live on an episode of Saturday Night Live on May 9, 2010. Jay-Z performed the song with a medley of his other singles, including \"On to the Next One\". Jay-Z wore a white T-shirt with a black leather vest while performing the song on a stage light by blue lights, with musicians playing instruments in the far back. Caitlyn Millat of San Diego's NBC felt that Jay-Z \"brought the house down\" during his performances of the melodies. Rodriguez of MTV News said that Bridget Kelly, who sang Keys' part, \"turned more than a few heads\" because the outfit she was wearing was \"tighter than her boss' rhyme\".\nJay-Z and Keys performed the song during Keys' Here in Times Square concert special, televised on BET.\n\n## Sequel\nFollowing the release of \"Empire State of Mind\" in January 2010, Keys stated that she was planning to release a second version of the song as a single the following month, featuring only her vocals. The track, entitled \"Empire State of Mind (Part II) Broken Down\", appeared on Keys' fourth studio album The Element of Freedom which was released in December 2009. The original version, entitled \"Empire State of Mind Part 2\", included both Keys' vocals and a new rap verse from Jay-Z, but the final product did not include Jay-Z. Discussing the record, Keys said that it acts as a dichotomy of strength and vulnerability, commenting that \"The music is really strong, and the drums are really aggressive, but my voice is vulnerable and delicate\".\n\nSo I definitely wanted to give my version of it and my vision of how I see New York and how it feels to me. I wanted to do it for my style – more broken down, more on piano, more voice and intimacy – so that's what I did. I imagined, 'If I was able to sing this whole song, how would I do it?' So I just sat down at my piano and I kind of broke it down and started singing about New York as I see it, and it turned out great.\n\"Empire State of Mind (Part II) Broken Down\" was generally well received by contemporary music critics in their reviews for The Element of Freedom. Allison Stewart of The Washington Post noted that the track, which is a pop ballad, had replaced \"Empire State of Mind\" sports team references and ruminations with \"even milder and less controversial string of generalities\", highlighting Keys' version's lyrics \"If I could make it here/I could make it anywhere\". The song peaked at number four in the United Kingdom, number forty on the Canadian Hot 100, and number sixty-nine in Sweden. It also debuted on the Billboard R&B charts at number seventy-seven and peaked at number fifty-five on the Billboard Hot 100 without an official release.\n\n## Reaction and covers\nComedy website CollegeHumor parodied the song in a video titled \"Galactic Empire State of Mind\" which re-writes the lyrics to follow the events of the first three Star Wars films from the perspective of Darth Vader. The video has been viewed nearly four million times on YouTube.\nThe music video for \"Newport (Ymerodraeth State of Mind)\" parodies the song, replacing references to the \"Empire State\" of New York with of the smaller Welsh city of Newport. In the Welsh language Ymerodraeth means \"empire\". \"Newport (Ymerodraeth State of Mind)\" was directed by British filmmaker MJ Delaney and featured London-based actors Alex Warren and Terema Wainwright, rapping and singing respectively. Days after its release Delaney said: \"I hope Jay-Z and Alicia get to see the video as long as their publishing people don't force us to take it offline. It's only tongue in cheek.\" Its participants were invited to appear on national television news and their work was reported in national newspapers. Their work was also so well received in Wales that they were invited to the reopening of the Newport Transporter Bridge. It achieved viral video status when it reached nearly a million hits in 3 days and, by August 2010, nearly 2.5 million people had watched it on YouTube. In July both Warren and Wainwright met with Universal Records (the music publishers) to discuss releasing the track as a single, with some of the proceeds going to the mental health charity Newport Mind. But the seven co-writers of \"Empire State of Mind\" refused to give permission for the Newport single, a situation which led to the video being removed from YouTube on August 10.\n\"Empire State of Mind\" was covered by the cast of the US television series Glee for the second season premiere episode \"Audition\" on September 21, 2010. In the episode the fictional William McKinley High School glee club, upon learning that Nationals will be held in New York, decide to perform \"Empire State of Mind\" at the school courtyard, in the hopes it will pique the interest of their schoolmates. MTV's Kyle Anderson felt that the choreography of \"Empire State of Mind\" compensated for any awkwardness in its delivery. Aly Semigran, also writing for the same publication, thought the cast's performance was lacking the gravitas of the original version, but reported that Keys had deemed the Glee cover \"amazing\". Lisa de Moraes of The Washington Post found the song's performance to be \"maybe-trying-too-hard\". Music critic Tom Stack, of Entertainment Weekly, had a more positive assessment of Glee's take on it in the episode, stating that from the wardrobe to the choreography, it was \"spectacular\" and elating. He gave it a letter grade of \"A\". MTV Buzzworthy wrote that \"[t]hings get a little dicey when the male cast members make their way through Jay's rapped first verse\". Glee's cover version was released as a single and debuted at number twenty-one on the Billboard Hot 100, taking the title for biggest jump of that week. It also charted number twenty in Australia.\nIn 2010, American alternative dance band LCD Soundsystem played \"Empire State of Mind\" in concert, performing a verse of the song as a duet between James Murphy and keyboardist Nancy Whang. In May 2011, at 64th Cannes Film Festival, British singer-songwriter Jamie Cullum performed a piano medley of Frank Sinatra's \"New York, New York\" and \"Empire State of Mind\" in honour of Robert De Niro. In February 2012, British singer Ed Sheeran did a soulful acoustic rendition of the song at BBC Radio 1's Live Lounge. Sheeran later sang it as a duet with Jason Mraz at the Jingle Ball Viewing Party in December 2012. In April 2012, British glam rock band Sweet released an updated version of the Hello and Ace Frehley hit single \"New York Groove\" that incorporated the chorus of \"Empire State of Mind\" into its own chorus.\n\n## Credits and personnel\nVocals – Jay-Z, Alicia Keys\nWriters – Janet Sewell, Angela Hunte, Shawn \"Jay-Z\" Carter, Sylvia Robinson, Burt Keyes, Alicia Keys, Alexander Shuckburgh\nProducer – Alexander Shuckburgh\nKeyboards – Jeff Bhasker, Kevin Randolph\nEngineer – Chris Godbey, Andrew Dawson, Karl Heilbron, Marcos Tovar, Miki Tsutsumi, Ann Mincieli\nArranger – Hart Gunther,\nAssistant – Jason Wilkie\nAudio Mixing – Ken Duro Ifill\nAssistant Audio Mixing – Jordan \"DJ Swivel\" Young\nMastering – Tony Dawsey\nEditor – Jason Wilkie\nRecording – Gimel \"Young Guru\" Keaton, Ann Mincieli, Luke Steele\nMusic samples – \"Love on a Two-Way Street\" by The Moments",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18317883",
+   "title": "Love on a Two-Way Street",
+   "url": "https://en.wikipedia.org/wiki/Love_on_a_Two-Way_Street",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Love On A Two-Way Street The Moments song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Love on a Two-Way Street\" is a soul ballad written by Sylvia Robinson and Bert Keyes in 1968. The song was originally recorded by Lezli Valentine, an artist signed to All Platinum, the record label that Sylvia Robinson co-owned with her husband, Joe. The song was then recorded by the Moments, an R&B vocal group signed to All Platinum subsidiary Stang Records, as filler for their 1968 album Not on the Outside, But on the Inside, Strong!. Sylvia and Joe decided to release the song as a single in March 1970 and it went on to become one of the biggest R&B hits of that year, spending five weeks at number 1 on Billboard's Soul Singles chart and reaching number 3 on the Hot 100 chart. Billboard ranked the record as the No. 25 song of 1970. It was also certified Gold by the RIAA for sales of one million copies.\n\n## Musical composition\nWillie and The Mighty Magnificents provided most of the musical backing on the song and Bert Keyes created the string arrangement that was overdubbed onto the track while also playing piano on the recording session.\nAccording to the song's original vocalist, Lezli Valentine, she was a third contributor to the song, writing most of the song's lyrics:\n\nSylvia came into the office on the morning Two Way Street was created and said that she had a dream but that the only thing she remembered was \"Love on a Two-way Street, Lost on a lonely Highway.\"--We went into Bert's office . . . Sylvia asked Bert to play what he felt (that became the melody) . . .  I, Lezli Valentine, began to write the story line . . . \"True love will never die, so I've been told but now I must cry, it is finally goodbye, I know . . . With music softly playing his lips were gently saying honey I love you\". . .Sylvia wrote \"he held me in desperation, I thought it was a revelation and then he walked out\". . . I, Lezli Valentine wrote . . .\"how could I be so blind  to give of love the very first time, to be fooled is a hurting thing\". . . Sylvia wrote \"to be loved and fooled is a crying shame\". . .Lezli Valentine wrote \"while I bear the blame, as he laughs my name\", the rest was completed, I recorded it; the lead sheets were hand delivered by one of the original Moments, John, who lived in DC. The original application was altered without my knowledge (omitting Lezli Valentine's name as a lyric writer . . . there are three writers on  I Found Love On A Two-Way Street)  Joseph Robinson, Sr. definitely knew this, (Joseph R.Robinson, Sr. said he would rectify this, evidently he never did.  Each time I telephoned him on this he said he would take care of it) as did Ebert Mahon . . . AKA  Bert Keyes and several recording artists in the Soul Sound Studios at the time! This was nerve-racking and resulted in hospitalizations.\n\n## Stacy Lattisaw version\nIn 1981, 14-year-old artist Stacy Lattisaw covered \"Love on a Two-Way Street.\" It was the lead single from her With You LP.  The song peaked at number two R&B, and number 26 on the Hot 100.  As well as number 19 on the US Adult Contemporary chart.\nThis version also peaked at number 23 on the Cash Box Top 100 during August of that year.  The song was her second U.S. Top 40 hit.\n\n## Other cover versions\nAmerican jazz guitarist Grant Green also covered the song for his 1971 album, Visions.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18755674",
+   "title": "The Blueprint 3",
+   "url": "https://en.wikipedia.org/wiki/The_Blueprint_3",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Blueprint 3 Jay-Z album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Blueprint 3 is the eleventh studio album by American rapper Jay-Z, released September 8, 2009, on Roc Nation; through distribution from Atlantic Records. It is the third album in the Blueprint series, preceded by The Blueprint (2001) and The Blueprint2: The Gift & The Curse (2002). Production for the album took place during 2008 to 2009 at several recording studios and was handled by Kanye West, No I.D., The Neptunes, Jeff Bhasker, Al Shux, Jerome \"J-Roc\" Harmon,  The Inkredibles, Swizz Beatz, and Timbaland. The album also features guest appearances by Kanye West and Swizz Beatz themselves, his wife Beyoncé, as well as Rihanna, Drake, Kid Cudi, Young Jeezy, J. Cole, Alicia Keys, Luke Steele, and Pharrell Williams.\nThe Blueprint 3 produced six singles: \"D.O.A. (Death of Auto-Tune)\", \"Run This Town\", \" \"Empire State of Mind\", \"On to the Next One\", \"Young Forever\" and \"A Star Is Born\". Each of which gained success on the Billboard Hot 100, excluding the latter. The album received generally positive reviews from music critics and was a commercial success. It debuted atop the US Billboard 200 chart, selling 476,000 copies in its first week. It became Jay-Z's eleventh US number-one album, breaking the record he had previously shared with Elvis Presley. The album received a nomination for Best Rap Album, while four of its singles \"D.O.A. (Death of Auto-Tune)\", \"Run This Town\", \"On to the Next One\", and \"Empire State of Mind\" won a combined number of six Grammys at both the 52nd Annual Grammy Awards and 53rd Annual Grammy Awards.\nThe earliest hype over The Blueprint 3 came when DJ Clue released in January 2008 a mixtape song called \"Ain't I\", produced by Timbaland. In the intro, Clue says, \"Off that Blueprint 3 baby!\" However, a spokesperson for Jay-Z said that it was an old, unreleased song and that the recording of The Blueprint 3 had not yet started. On July 20, Timbaland, a frequent contributor to previous Jay-Z albums, told MTV News that he would be producing the whole album.  But in an interview with the Rolling Stone magazine, Jay-Z called the statement \"premature\". In July 2009, Jay-Z confirmed The Blueprint 3 as the album's title during an interview with radio station Shade 45.\nBy November 2008, he had finished the album but with lengthy negotiations with Def Jam, he went on to reworking it. In January 2009, Jay-Z confirmed continued production of the album and admitted the leak of several songs. In a Billboard magazine interview, Jay-Z confirmed \"What We Talkin' About\", the album's intro, \"Thank You\" and \"Already Home\" as song names, and collaborations with Australian electronic music group Empire of the Sun, rappers Drake and Kid Cudi and singer Rihanna. He also mentioned in an interview with DJ Semtex that his favorite song on the album is \"Empire State of Mind\". The official track list for Blueprint 3 was revealed on August 18, confirming the guest appearances from Kanye West, Rihanna, Drake, Kid Cudi, Young Jeezy, J. Cole, Alicia Keys, and more.\nThe album's first single \"D.O.A. (Death of Auto-Tune)\" was premiered on June 5, 2009, via New York radio station Hot 97. On June 7, 2009, Jay-Z made a guest appearance at Hot 97's Summer Jam concert, and performed D.O.A. live on stage, for the first time. On May 20, 2009, Jay-Z confirmed that he bought out the remainder of his contract from Def Jam Records in order to start his contract with Live Nation, as The Blueprint 3 was set to be released under Roc Nation and distributed by Atlantic Records. In August 2008, Jay-Z performed the Kanye West–produced song \"Jockin' Jay-Z\" during the latter's Glow in the Dark Tour.\nAccording to the review aggregator Metacritic, The Blueprint 3 received \"generally favorable reviews\" based on a weighted average score of 68 out of 100 from 12 critic scores. In his review for MSN Music, Robert Christgau called the album \"fairly superb\" and gave it an A− rating, indicating \"the kind of garden-variety good record that is the great luxury of musical micromarketing and overproduction\". AllMusic writer John Bush compared the album to its predecessors, describing it as \"somewhere between the two, closer to the vitality and energy of the original but not without the crossover bids and guest features of the latter (albeit much better this time)\". Leah Greenblatt of Entertainment Weekly commented that the album succeeds at its goal of \"reaching maximum commercial blast radius while maintaining its street bona fides\".\nThe Daily Telegraph gave the album four out of five stars and complimented its modern sound. The A.V. Club gave it a B+ rating and stated, \"Jay-Z sounds liberated by his legacy rather than weighed down by expectations\". Despite noting inconsistency in Jay-Z's rapping, Jon Caramanica of The New York Times complimented the album's varied musical elements and called it \"an unexpected blend of maturity and youth\". Pete Cashmore of NME commented that it \"delivers because of hefty beats and quality rapsmanship, nothing else. An",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-25769461",
+   "title": "Empire State of Mind (Part II) Broken Down",
+   "url": "https://en.wikipedia.org/wiki/Empire_State_of_Mind_(Part_II)_Broken_Down",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Empire State of Mind JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Empire State of Mind (Part II) Broken Down\" is a song by American singer Alicia Keys from her fourth studio album, The Element of Freedom (2009). It is an answer song to the Billboard Hot 100 number-one single \"Empire State of Mind\" performed by Jay-Z featuring Keys. Produced by Al Shux and Keys, the song gained international airplay and download sales although it was only officially released in the United Kingdom as the second single from The Element of Freedom.\nBefore its official release, \"Empire State of Mind (Part II) Broken Down\" had reached number four on the UK Singles Chart on downloads alone. The success of the song from a high volume of album downloads, led to it being announced as the second single from The Element of Freedom in the UK. The single was released on February 22, 2010. Keys and \"Empire State of Mind (Part II) Broken Down\" are featured on a 2011 HP Beats Commercial. The song also featured on the soundtrack of the film Sex and the City 2 (2010).\n\n## Background\nFollowing the release of \"Empire State of Mind\" in October 2009, Keys stated that she was planning to release a second version of the song featuring only her vocals, as a single the following month. The original takes of Keys' version, entitled \"Empire State of Mind Part 2\", included both Keys' vocals and a new rap verse from Jay-Z, but the final product did not include Jay-Z. Discussing the record, Keys claimed that it acts as a dichotomy of strength and vulnerability, commenting that \"The music is really strong, and the drums are really aggressive, but my voice is vulnerable and delicate\".\n\nI definitely wanted to give my version of it and my vision of how I see New York and how it feels to me. I wanted to do it for my style—more broken down, more on piano, more voice and intimacy—so that's what I did. I imagined, 'If I was able to sing this whole song, how would I do it?' So I just sat down at my piano and I kind of broke it down and started singing about New York as I see it, and it turned out great.\n\n## Critical reception\n\"Empire State of Mind (Part II) Broken Down\" was generally well received by contemporary music critics in their reviews for The Element of Freedom. Allison Stewart of The Washington Post noted that the track, which is a pop ballad, had replaced \"Empire State of Mind\" sports team references and ruminations with \"even milder and less controversial string of generalities\", highlighting Keys' version's lyrics \"If I could make it here/I could make it anywhere\". Greg Kot of Hartford Courant wrote that Keys' version \"retains the soaring vocal hook\" but the track \"loses its swagger\" without Jay-Z.\n\n## Chart performance\nOn December 20, 2009, due to high downloads of \"Empire State of Mind (Part II) Broken Down\", the song entered the UK Singles Chart at number fifty-two. As of February 14, 2010 it has reached a new peak of number four on downloads alone (her highest-charting solo single since \"Fallin\" reached number three in 2001). It became Keys' eighth top ten hit in the UK and second from The Element of Freedom. It ended up spending eight straight weeks within the top 10 in the country, the longest stay for any of her songs including the original version, Jay-Z's, \"Empire State of Mind\" in which she is featured. So far, it has spent 26 consecutive weeks within the top 40 as well as 52 weeks within the top 100, becoming Keys' most successful single ever. In December 2010 the song was announced as the thirteenth biggest selling single of the year in the UK, surpassing a number of chart-toppers and shaping as the biggest selling non-top-two single with 575,500 copies sold. \nIn May 2011, the song would re-enter the top 100 by jumping from No. 189 to No. 93 in its 76th charting week. On January 21, 2010, the single entered the Irish Singles Chart at forty-six and reached eight. It also debuted on the Billboard R&B charts at number seventy-seven and peaked at number fifty-five on the Billboard Hot 100 without an official release. In May 2012, \"Empire State of Mind (Part II)\" ranked as the 79th biggest-selling single of the 21st century in the United Kingdom, as published by the Official Charts Company.\n\n## Live performances\nOn November 29, Keys performed the song's chorus in a medley alongside \"Doesn't Mean Anything\" and \"No One\", on the sixth season of the United Kingdom television show, The X Factor. Keys performed the full version of the song on 4Music Favourites. Keys also performed the song on Saturday Night Live along with \"Try Sleeping with a Broken Heart\". Stephen Colbert and Keys also performed the song together on The Colbert Report with Colbert adding his own verses on December 15, 2009. For the 2010 Radio 1 Big Weekend, the track's chorus was changed from \"New York...\" to \"North Wales...\" and the new version waxes lyrical about all that the North Wales coast has to offer. Lyrics include; \"Yes, today I travelled north from Harlech to the Menai Bridge. What a pretty drive, with so much to see it’s such a privilege.\" On June 28, 2011, Keys performed the song on Good Morning America. Keys also performed the song as the final number at the six-hour 12-12-12: The Concert for Sandy Relief on December 12, 2012.\nThere was no official music video shot for \"Empire State of Mind (Part II) Broken Down\". However, due to the success of the song, leading to it being released as a UK single, the 4Music Favourites performance was shown on music channels as the music video.\nIn 2022, Keys performed the song at the Platinum Party at the Palace.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

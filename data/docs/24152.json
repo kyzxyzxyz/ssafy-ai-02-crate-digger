@@ -1,0 +1,529 @@
+{
+ "song_id": 24152,
+ "full_title": "Won't Do by J Dilla",
+ "queries": [
+  "Won’t Do J Dilla song",
+  "Footsteps In the Dark The Isley Brothers song",
+  "Alfie Dick Hyman song",
+  "The Shining J Dilla album",
+  "J Dilla",
+  "Sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby Caldwell",
+   "url": "https://en.wikipedia.org/?curid=566168",
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dr. Dre",
+   "url": "https://en.wikipedia.org/?curid=8083",
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Finding Forever",
+   "url": "https://en.wikipedia.org/?curid=5067721",
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Footsteps in the Dark",
+   "url": "https://en.wikipedia.org/?curid=7705971",
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Isley Brothers",
+   "url": "https://en.wikipedia.org/?curid=165830",
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Isley Brothers discography",
+   "url": "https://en.wikipedia.org/?curid=3244374",
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Them Changes (Thundercat song)",
+   "url": "https://en.wikipedia.org/?curid=50324595",
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Angela Winbush",
+   "url": "https://en.wikipedia.org/?curid=1224487",
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alfie (Burt Bacharach song)",
+   "url": "https://en.wikipedia.org/?curid=6067922",
+   "query": "Alfie Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Just a Gigolo (song)",
+   "url": "https://en.wikipedia.org/?curid=5852614",
+   "query": "Alfie Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roger Kellaway",
+   "url": "https://en.wikipedia.org/?curid=2826765",
+   "query": "Alfie Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shelley Berman",
+   "url": "https://en.wikipedia.org/?curid=1253783",
+   "query": "Alfie Dick Hyman song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-24152",
+   "title": "Won't Do by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-wont-do-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Won’t Do” is a song that is generally about having multiple partners. J Dilla expresses throughout the song that he enjoys being with more than one girl at a time.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-78153",
+   "title": "Footsteps In the Dark by The Isley Brothers — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-isley-brothers-footsteps-in-the-dark-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Footsteps In The Dark” is a 1977 R&B ballad by The Isley Brothers from their album Go For Your Guns. Though the song was never a single on its own, it was included as the B-side of the Isleys' “Groove With You” from their next album Showdown in 1978.\n\nIt become a sleeper hit and fan favorite in the group’s live concerts and radio’s quiet storm playlists. But “Footsteps” truly hit its stride after being sampled into Ice Cube’s 1992 smash “It Was A Good Day.” Since then, its drums and chord progression have been sampled and reinterpolated many times by varied artists.\n\nLyrically, the song alternates between addressing discord within a long standing relationship and deflecting to discuss “footsteps” to relieve tension during the conversation.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-2d841947-15d9-4e18-b7f8-8c5b9055ef7c",
+   "title": "Won't Do by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/2d841947-15d9-4e18-b7f8-8c5b9055ef7c",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Won’t Do (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Footsteps In the Dark - The Isley Brothers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, soul, r&b)\n- 샘플링: Alfie - Dick Hyman: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, composers, jazz musicians)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-242642",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/242642",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J. Dilla uses the following samples:\nThe beat is built around “Footsteps in the Dark” by The Isley Brothers, from the opening drum break, vocals, and filtered musical elements\nhttps://www.youtube.com/watch?v=Dyq9zlYMw9g\n\nThe “bubbly” sounds come from Dick Hyman’s version of the jazz standard “Alfie” http://www.youtube.com/watch?v=OSCWLJV5ZkA",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-231220",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/231220",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "C-3P0 is a character from the Star Wars movies. His body was made of gold metal.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-530212",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/530212",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "No matter what the price is, if it looks good on his girl he’s buying it\nAlso a dig at Source magazine, saying that their reviews can be bought out",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468696",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468696",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Monogamous relationships are not ok with him, and even having 2 girls is not enough, he needs more than that to satisfy his insatiable appetite for women.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1505633",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1505633",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Raw refers to rawdogging, which is an expression for when you have sex with no condom on.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2219919",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2219919",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay Dee can’t stand women who don’t seem to shut up. Maybe if the girl he was with would quit it, he would have been more tolerant of her.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-605667",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/605667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In a recent interview, Dilla’s mother stated that he was with a lot of women in his lifetime",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468691",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468691",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He has so many girls that if one gives him a problem, he’ll just get rid of her and find another.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468701",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468701",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a pun on Smuckers Jelly, referring to their tongues hanging out in awe of his money showing from his blingin' jewelry.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468690",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468690",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They shopped alot at the prestigious Saks Fifth Avenue store.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468695",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468695",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J Dilla, was by religion a Muslim.\n\nIn Islamic Law, the maximum number of wives a man is allowed to have at any one time is 4 wives. The Qur'an, the holy book of Muslims speaks of the permissibility of having ‘two, three or four’ wives, and, if one is not able to provide economic and personal justice to them, then one wife is recommended.\n\nPerhaps it is then no coincidence that the chorus of this song speaks of: ‘nowadays everybody got two…I need another one (three)…yeah, and another one (four).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468688",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468688",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When he went to the mall, he didnt need to worry about price.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2219931",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2219931",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Women are game for Jay Dee. Picking up new girls or getting rid of them is all part of being a pimp.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468930",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468930",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hes jokingly saying that they need a 4th to keep the sexual foursome in line, as if one of the girls might need a fingerbanging or nipple suck in all the mix.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468699",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468699",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He focuses on writing/rapping beats and having sex with women.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-231218",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/231218",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "dont leave your girl round me because she will cheat on you",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1214391",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1214391",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The girl is ready to participate in a threesome or more.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468703",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468703",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He wants to hide the jewelry sometimes because of the annoying bitches that creep up on him when he wears it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468698",
+   "title": "Won't Do by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468698",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Do you have a 3rd girl we can add in the sexual mix?",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5698237",
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/wiki/The_Shining_(J_Dilla_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Won’t Do J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Shining is the third studio album by American hip-hop producer and rapper J Dilla, who died on February 10, 2006. The Shining was incomplete at the time of J Dilla's passing and was posthumously completed by producer Karriem Riggins. Discounting the instrumental album Donuts, The Shining was the first full-length solo release by J Dilla (featuring newly recorded vocals) since Welcome 2 Detroit five years earlier, and as such was highly anticipated. It was released on August 22, 2006, through BBE Records. It was his final album with his creative input, and an instrumental version of the album followed its release shortly afterward.\nIn the works for many years under working titles such as the rumored Welcome 2 LA, Dilla's manager, Tim Maynor, said in November 2005 that The Shining would come out in February 2006 on BBE and that the Dilla self-titled album would follow in the same year. While J Dilla underwent treatment at Cedars-Sinai Medical Center for complications brought on by TTP and a form of lupus, he worked on two albums: Donuts and The Shining using a Boss SP-303 sampler and a small 45 record player his friends brought him. Records his mother and friends would bring were used as sample sources. She recalled it in the Crate Diggers documentary:\nA few of the tracks on The Shining are vocal versions of previously heard material such as \"So Far to Go\" (Donuts track \"Bye\" revamped and extended to serve as an intended remix to Common's \"Go!\"). This song was originally to be released by Common during the last quarter of 2005, as part of a Be special edition package. In 2007, an alternate version of \"So Far to Go\" containing new verses and a new mix was released on Common's Finding Forever album.\nDilla features some of his past collaborators, such as the aforementioned Common on two songs, Busta Rhymes, D'Angelo, Madlib, and Black Thought on the LP. The closing track, \"Won't Do\", is the only song to feature Dilla rhyming solo. He also performs on \"Baby\" together with Madlib and Guilty Simpson and provide the chorus for \"E=Mc2\". \"Won't Do\" was also issued as a single (as The Shining EP2), accompanied by a video that premiered on December 12, 2006. The video included appearances by Common, Slum Village, will.i.am, Frank-N-Dank, Karriem Riggins, Black Thought, Talib Kweli, and J Dilla's younger brother, Illa J.\nThe advance copy of the album contains samples from The Shining over the tracks to prevent sharing. These samples are not in the retail version but the advance copy is available on the internet, leading many to believe that the samples are part of the album.\nAccording to J Rocc of the Beat Junkies, Dilla's original idea for the cover of The Shining was to use a photograph of him wearing the CPAP mask used to treat his thrombotic thrombocytopenic purpura at the time; the cover used instead was chosen after his death before the album's completion.\nAt the time of its release, The Shining was widely considered J Dilla's last opus as it showcased his broad set of talents, showcasing his ability to create distinct beats that would complement each performer that he worked with. The album showed off the growth that he made before his passing by showcasing his experimental nature in different ways throughout this album.\nAt Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream critics, The Shining received an average score of 80% based on 21 reviews, indicating \"generally favorable reviews\".\n”Footsteps in the Dark\" by The Isley Brothers\n”Alfie” by Dick Hyman",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7705971",
+   "title": "Footsteps in the Dark",
+   "url": "https://en.wikipedia.org/wiki/Footsteps_in_the_Dark",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Footsteps In the Dark The Isley Brothers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Footsteps in the Dark\" is a 1977 slow jam song recorded by American group The Isley Brothers as an album track featured on the group's album Go for Your Guns. It was the B-side to \"Groove with You\", which reached number 16 on the R&B singles chart. The song is noted for its unique guitar timbre which can be heard on other Isley Brother tracks such as \"Voyage to Atlantis\", as well as marking Ron Isley's growing transition into singing more ballads compared to the band's earlier funk approach.\nSince the 1990s, it has been sampled in numerous other songs, predominantly in the R&B and hip hop genres. Most famously, it was used in \"It Was a Good Day\" by California-based rapper Ice Cube.\n\n## Composition\nErnie Isley's playing on this track is heavily influenced by artists such as Jimi Hendrix, whose first recording session was actually with the Isley Brothers in 1964 with the track \"Testify\".\nErnie Isley not only played guitar but also played drums and wrote the lyrics to \"Footsteps in the Dark\". The verse of the song is written in the key of D major.\n\n## Credits and personnel\nWritten, composed and arranged by The Isley BrothersCo-produced by The Isley Brothers, Malcolm Cecil and Robert Margouleff\n\nRonald Isley – lead vocals, backing vocals\nRudolph Isley – backing vocals\nO'Kelly Isley, Jr. – backing vocals\nErnie Isley – backing vocals, congas, drums, guitars, 12-string guitar\nMarvin Isley – backing vocals, bass guitar\nChris Jasper – backing vocals, tambourine, piano, synthesizer\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

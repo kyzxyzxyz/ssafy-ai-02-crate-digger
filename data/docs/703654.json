@@ -1,0 +1,500 @@
+{
+ "song_id": 703654,
+ "full_title": "Know Yourself by Drake",
+ "queries": [
+  "Know Yourself Drake song",
+  "Tinted Glass Network (UK) song",
+  "Tinted Glass Network song",
+  "If You’re Reading This It’s Too Late album",
+  "Boi-1da",
+  "Vinylz"
+ ],
+ "candidates": [
+  {
+   "title": "If You're Reading This It's Too Late",
+   "url": "https://en.wikipedia.org/?curid=45386895",
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kanye West feud",
+   "url": "https://en.wikipedia.org/?curid=75617427",
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Know thyself (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=33744998",
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lift Yourself",
+   "url": "https://en.wikipedia.org/?curid=57259647",
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "History of glass",
+   "url": "https://en.wikipedia.org/?curid=26586160",
+   "query": "Tinted Glass Network (UK) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Clover season 1",
+   "url": "https://en.wikipedia.org/?curid=58623513",
+   "query": "Tinted Glass Network (UK) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hanson (band)",
+   "url": "https://en.wikipedia.org/?curid=102260",
+   "query": "Tinted Glass Network (UK) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brick",
+   "url": "https://en.wikipedia.org/?curid=4526",
+   "query": "Tinted Glass Network (UK) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cathode ray tube",
+   "url": "https://en.wikipedia.org/?curid=6014",
+   "query": "Tinted Glass Network (UK) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "If You’re Reading This It’s Too Late album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Preach (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=45412820",
+   "query": "If You’re Reading This It’s Too Late album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Energy (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=45412790",
+   "query": "If You’re Reading This It’s Too Late album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Young Money Entertainment",
+   "url": "https://en.wikipedia.org/?curid=10972664",
+   "query": "If You’re Reading This It’s Too Late album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Boi-1da",
+   "url": "https://en.wikipedia.org/?curid=18613626",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Boi-1da production discography",
+   "url": "https://en.wikipedia.org/?curid=27467724",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bizzle",
+   "url": "https://en.wikipedia.org/?curid=27869015",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 production discography",
+   "url": "https://en.wikipedia.org/?curid=28683058",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/?curid=48982820",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vinylz",
+   "url": "https://en.wikipedia.org/?curid=42888372",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Allen Ritter",
+   "url": "https://en.wikipedia.org/?curid=58433728",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bryson Tiller (album)",
+   "url": "https://en.wikipedia.org/?curid=76396670",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deja Vu (J. Cole song)",
+   "url": "https://en.wikipedia.org/?curid=52559586",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-703654",
+   "title": "Know Yourself by Drake — Genius 곡 설명",
+   "url": "https://genius.com/Drake-know-yourself-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake first used the phrase “know yourself” in “Jodeci Freestyle” – a single released in the lead-up to his album Nothing Was The Same. On the album, the phrase is also referenced in “From Time,” during a monologue by Baka. Over time Drake has made the line a recurring theme in songs such as “0 to 100.”\n\n“Know yourself”/know thyself is also an aphorism that has been attributed to a number of ancient Greek sages, including Socrates, Heraclitus and Pythagoras.\n\nCare first about the greatest perfection of the soul. – Socrates\n\nThe beat used throughout the song was also used without the vocals in the short film Jungle, which Drake released shortly before dropping IYRTITL.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2268522",
+   "title": "Know Yourself by Quentin Miller — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Quentin-miller-know-yourself-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the alleged reference track for Know Yourself off of Drake’s 4th album If You’re Reading This It’s Too Late. It was released on July, 30th 2015 by Funkmaster Flex.\nhttp://www.youtube.com/watch?v=Df2f00DBrOQ\nQuentin is credited for his contribution to the song. You can peep other alleged reference tracks by Quentin.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-8601700",
+   "title": "Raindrops (Insane) by Metro Boomin & Travis Scott — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Metro-boomin-and-travis-scott-raindrops-insane-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Raindrops” (alternatively titled “Insane”), sees Travis Scott and Metro Boomin contrast heroic sounds heard on HEROES & VILLAINS with a much darker mood. Set against a backdrop of a rainy day, Scott highlights his fast life, with many emotional ups and downs, that seem to be eased by drug use.\n\nOn physical versions of HEROES & VILLAINS, a version of this track with slightly altered lyrics and vocal mixing can be heard.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2301176",
+   "title": "History of Rap 6 by Jimmy Fallon (Ft. Justin Timberlake) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jimmy-fallon-history-of-rap-6-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As the title suggests, this is the sixth installment of Jimmy Fallon & Justin Timberlake’s History of Rap  series featured on The Tonight Show Starring Jimmy Fallon. Like all of the other parts, Jimmy & Justin rap through a collection of popular hip-hop songs. You can check out Jimmy Fallon & JT’s other “History of Rap” songs here.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-2fda5a53-e685-473f-b990-07f63ba9de7d",
+   "title": "Know Yourself by Drake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/2fda5a53-e685-473f-b990-07f63ba9de7d",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Know Yourself (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Tinted Glass - Network (UK): Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4898338",
+   "title": "Know Yourself by Drake — Genius 아티스트 검증 주석 (6ixMusic)",
+   "url": "https://genius.com/4898338",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: 6ixMusic (Genius 검증 아티스트, 본인 설명)\nThe hook does not say “You know how that shit go” He is saying “You know how that should go” Listen to it carefully. I also have the clean version of the Album it does not get edited out because he’s not saying “shit”. Also for more clarification Noah “40” Shebib tweets the Line on his Twitter https://twitter.com/OVO40/status/566096453186363393\nOnly In the 5th Line in the Verse 2 he says “You know how that shit go”\n\nAlso Woes DOES NOT! mean working on Excellence its a south slang word Woadie Meaning “my Friend” “My Nigga” for example. So he took a short form of it and said woes. Running through the 6 with my working on excellence makes 0 sense.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4888996",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4888996",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "416 and 647 are two of three area codes for the city of Toronto. Referring to Toronto as “the 6” is something Drake invented and was not a widely used metonym before he tried to popularize it. Torontonians did not react positively.\n\n“Woes” is an abbreviation of the word “Woadie,” which is New Orleans slang for people from the same ward (which sounds like “WHOA-dee” when pronounced with a New Orleans accent). Drake’s home city of Toronto is divided into 44 wards, each with its own city councillor so even though the slang is southern, it still makes sense for the 6.\n\nFellow Toronto rapper and OVO affiliate Devontée has said that “woe” also stands for “working on excellence,” although Drake has never confirmed it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4887951",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4887951",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://twitter.com/OVO40/status/566096453186363393\n\nDrake was really out in his city (Toronto’s area codes are 416 and 647) grinding with his crew before he made it to the level of stardom he is at now. Toronto is also divided into six boroughs (like New York City) and include Old Toronto, York, North York, East York, Etobicoke and Scarborough.\n\n“Woes” is an abbreviation of the word “Woadie,” which is New Orleans slang for people from the same ward (which sounds like “WHOA-dee” when pronounced with a New Orleans accent). Drake’s home city of Toronto is divided into 44 wards, each with its own city councillor so even though the slang is southern, it still makes sense for the 6.\n\nFellow Toronto rapper and OVO affiliate Devontée has said that “woe” also stands for “working on excellence,” although Drake has never confirmed it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4894270",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4894270",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This part of the intro is taken from a clip of the OVO crew in Jamaica. The person is speaking in Patois. “Hol it” means pay attention. He grabs the attention of a man passed out on the corner and tells him he can’t sleep in the streets. Check out the 3:38 mark:\n\nhttps://vimeo.com/116727998\n\n“Shaky Warrior” means someone is acting suspect. It’s also a song by Jamaican artist Popcaan, who appears on the outro of this track.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4887895",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4887895",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake wants to buy a Ferrari and Bugatti just make an impression on his haters. Since Drizzy’s worth about $75 million, he has more than enough money to blow on these lavish vehicles, which cost up to $3 million and $2.7 million respectively.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4887766",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4887766",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "TechnoMarine is a brand of watch that was popular with rappers in the early 2000s. Kanye refers to them as outdated on “Last Call.”\n\nKanye went onto popularize the Ralph Lauren Polo and backpack “prep-rapper” look when he (and The College Dropout) blew up in 2004.\n\nOn his Chicago tour stop of the Aubrey & the Three Migos Tour promoting his fifth album Scorpion, Drake performed this lyric as “Kanye flopped” rather than “Kanye dropped.” Kanye and Drake both released albums in June 2018: ye and Scorpion respectively. Both albums debuted at number 1 on the Billboard 200, but Kanye bowed with a paltry 208,000 album-equivalent units compared to Drake’s 732,000. Prior to this, Drake had been taking shots at Kanye over what he perceived to be a betrayal since immediately after the release of Pusha-T’s DAYTONA, notably on “Duppy Freestyle” and “Behind Barz.”\nhttps://www.youtube.com/watch?v=EdvqKuzc4r8",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4932510",
+   "title": "Know Yourself by Drake — Genius 아티스트 검증 주석 (simplecomplex)",
+   "url": "https://genius.com/4932510",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: simplecomplex (Genius 검증 아티스트, 본인 설명)\nAccording to Noisey Interview of Devontée (OVO Sound affiliate) WOES= working on excellence\n\n\n\nExcerpt from Interview: http://noisey.vice.com/en_ca/blog/devontee-woe-interview-2014\n\nWhat is Woe?\nWoe is my crew. It stands for “working on excellence.” It’s just my whole brand and my whole movement and my way of life for everyone. I want everyone to work on excellence. So, all my friends are my Woes and I feel anybody working on excellence in life is a Woe in life as well.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4889377",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4889377",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake expresses a similar sentiment to A$AP Rocky’s banger “Multiply” with a strike at the many rappers who have lied about their past experiences. Drake explains on “You & The 6”:\n\nCause I’m not acting tough\nOr making stories up ‘bout where I’m actually from\n\n\n\nThis lyric became rather ironic when Quentin Miller’s reference track was leaked during the Meek Mill vs Drake beef.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7473969",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7473969",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song sampled here is a 1980 instrumental called “Tinted Glass” by Network. The group was one of many formed by prolific Dutch stock-music composer Jan Stoeckart, who recorded over 1300 songs for commercial libraries.\n\nhttps://www.youtube.com/watch?v=knR8rsGW0iU",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4888303",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4888303",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "15 Fort York Blvd is the condo in Toronto where Drake’s longtime friend and producer 40 used to live. It’s also where Drake’s first projects were put together.\n\n\n\nOliver El-Khatib is the creative director and brand manager of OVO, while Niko is Drake’s right hand man and responsible for OVO’s merchandise. Niko and Drake have been friends since Drake was on Degrassi. They both helped Drake find OVO.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4888232",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4888232",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Baka is Drake’s friend who reps Scarborough, Toronto’s eastern region. He was charged for Human Trafficking in June 2014 and served an 11 month sentence.\n\nBaka tweeted “#knowyourself” in May 2014, so this song may be paying homage to him, or Drake may have been cooking this tape since that time.\nhttps://twitter.com/BakaAKAnotnice/status/472184374822060033\n\nIn April 2015, Baka was released from jail. While there was no indication that Drake actually did declare that day a holiday, there were 11 prayer hand emojis in the Instagram post announcing his friend’s return.\n\nhttps://instagram.com/p/1MTDldjQPk/?taken-by=champagnepapi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4887973",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4887973",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Its interesting that Drake is only just now admitting to thinking about money and women, since both have been subjects in Drake’s music since his So Far Gone days. He even had hearts and dollar bills on the cover of the mixtape.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4935379",
+   "title": "Know Yourself by Drake — Genius 아티스트 검증 주석 (marcuscapwilliams)",
+   "url": "https://genius.com/4935379",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: marcuscapwilliams (Genius 검증 아티스트, 본인 설명)\nI’m gonna offer a rebuttal to this lyric. So far those who I’ve discussed the song with believe that “woes” is his New Orleans homage to whoadie, but I believe it’s less a reference to Weezy as it is simply his woes. Drake has always been known for his emotional output on his songs, wearing his heart on his sleeve, his trouble with current bitches and past relationships, so he’s running thoo the 6 with his troubles, the blues that illuminate his life. It’s a handsomely ambiguous lyric.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4892670",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4892670",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A quick shoutout to Toronto-bred producer Boi-1da who is Drake’s good friend and OVO label-mate. He also produced this track along with SkySense & Vinylz.\n\n\n\nBoi-1da is pictured left.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4889039",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4889039",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "All the events Drake discusses take place in an era before the world was consumed by smartphones and hashtags (pre-2007). He made a similar reference on “0 to 100/The Catch Up”:\n\nMe and Noel been at it before Twitter names",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4888162",
+   "title": "Know Yourself by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4888162",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Reps Up Entertainment is the Toronto record label Drake’s homeboy and OVO affiliate P Reign is signed.\n\nChubby or Chubbs is Drake’s bodyguard. He literally plays Drake’s right hand man in the “Hold On We’re Going Home” video as he is mostly Drake’s right side for the video.\n\nWinnie is a member of Reps Up Records and is a close affiliate of Drake’s. He appears in the “Energy” music video alongside Drake as he raps the line:\n\nY’all don’t wanna see Win Win, 50 or Whoa\n\n\n\nPictured left",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4904157",
+   "title": "Know Yourself by Drake — Genius 아티스트 검증 주석 (Drxw)",
+   "url": "https://genius.com/4904157",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Drxw (Genius 검증 아티스트, 본인 설명)\nhttps://www.thefader.com/2015/02/13/what-does-drake-really-mean-when-he-talks-about-his-woe\n\nDrake talks about what his woes mean here.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-45386895",
+   "title": "If You're Reading This It's Too Late",
+   "url": "https://en.wikipedia.org/wiki/If_You%27re_Reading_This_It%27s_Too_Late",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Know Yourself Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "If You're Reading This It's Too Late is the fourth mixtape by Canadian rapper Drake. It was surprise released on February 13, 2015 through OVO Sound, Young Money, Cash Money and Republic Records. The mixtape was primarily produced by Drake's longtime collaborators Boi-1da and 40, with additional production contributed by OVO signee PartyNextDoor, among others. Features include PartyNextDoor, Travis Scott, and Lil Wayne.\nIn July 2014, Drake announced the title of his fourth studio album to be Views from the 6, upon which recording had reportedly not begun in session. In November 2014, in an interview, Toronto Raptors basketball player DeMar DeRozan mentioned that Drake was intending to release a mixtape in January 2015. On February 12, 2015, Drake released a short film titled Jungle, which featured snippets of new songs such as \"Know Yourself\" and \"Jungle\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

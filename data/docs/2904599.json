@@ -1,0 +1,508 @@
+{
+ "song_id": 2904599,
+ "full_title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar)",
+ "queries": [
+  "Conrad Tokyo A Tribe Called Quest song",
+  "Gimme Some More The J.B.’s (Band) song",
+  "Gimme Some More The J.B.'s song",
+  "We got it from Here... Thank You 4 Your service album",
+  "Q-Tip music producer",
+  "Blair Wells music producer"
+ ],
+ "candidates": [
+  {
+   "title": "Q-Tip production discography",
+   "url": "https://en.wikipedia.org/?curid=52563340",
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/?curid=52185576",
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "2024 in music",
+   "url": "https://en.wikipedia.org/?curid=75138961",
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Keone Young",
+   "url": "https://en.wikipedia.org/?curid=3018435",
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2026 deaths in popular music",
+   "url": "https://en.wikipedia.org/?curid=82003847",
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Some More (The J.B.'s song)",
+   "url": "https://en.wikipedia.org/?curid=38394036",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Gimme Some Truth",
+   "url": "https://en.wikipedia.org/?curid=8906023",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/?curid=1224845",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Shelter",
+   "url": "https://en.wikipedia.org/?curid=5762660",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Spike and the Gimme Gimmes",
+   "url": "https://en.wikipedia.org/?curid=592729",
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gimme Some More (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=70142589",
+   "query": "Gimme Some More The J.B.'s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thank You for Your Service",
+   "url": "https://en.wikipedia.org/?curid=70593523",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Dresses",
+   "url": "https://en.wikipedia.org/?curid=63795364",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Melatonin (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=79885749",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We the People.... (song)",
+   "url": "https://en.wikipedia.org/?curid=52575607",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip (musician)",
+   "url": "https://en.wikipedia.org/?curid=538550",
+   "query": "Q-Tip music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip discography",
+   "url": "https://en.wikipedia.org/?curid=21368978",
+   "query": "Q-Tip music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Amplified (Q-Tip album)",
+   "url": "https://en.wikipedia.org/?curid=2767872",
+   "query": "Q-Tip music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Renaissance (Q-Tip album)",
+   "url": "https://en.wikipedia.org/?curid=12068363",
+   "query": "Q-Tip music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Terre Blair",
+   "url": "https://en.wikipedia.org/?curid=52108629",
+   "query": "Blair Wells music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dear Zoe (film)",
+   "url": "https://en.wikipedia.org/?curid=64412959",
+   "query": "Blair Wells music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blair Witch (film)",
+   "url": "https://en.wikipedia.org/?curid=50516736",
+   "query": "Blair Wells music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Steve Buckingham (music producer)",
+   "url": "https://en.wikipedia.org/?curid=24061003",
+   "query": "Blair Wells music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blair Witch Project",
+   "url": "https://en.wikipedia.org/?curid=18841979",
+   "query": "Blair Wells music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2904599",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-conrad-tokyo-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Conrad Tokyo” is A Tribe Called Quest’s reflection on the economical and political situation of the United States in the 2010’s, including the general acceptance of political figures such as Donald Trump.\n\nThe track is part of the long awaited final album We Got It From Here… Thank You 4 Your Service and features a guest appearance of Kendrick Lamar.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-7c028880-85ec-4e43-b5e0-d8fbcb93e5b3",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/7c028880-85ec-4e43-b5e0-d8fbcb93e5b3",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Conrad Tokyo (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Gimme Some More - The J.B.’s (Band): Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10832219",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10832219",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Conrad Tokyo is a five star hotel in Tokyo, Japan. Given the song’s commentary on the US economy, here it represents the luxurious benefits that wealthier classes reap from the financial infrastructure while poorer groups struggle.\n\n\n\nSapparo is a popular Japanese beer, often served with nuts such as pistachios (which are common in Japan). The Tribe enjoy such luxuries in the Conrad, although they realise they’re contributing to this classist system. They continue regardless due to being so disheartened by the detrimental state of political affairs. Sapporo is also the name of an affluent Japanese city, further reinforcing the Tribe’s critical stance on economics, while pistachios' green color symbolises wealth.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10831241",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10831241",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick is telling us to look around at all the ignorance, disorder and chaos that exists in our society. When one actually does stop and look around and see things as they are, it is evident that the future looks pretty bleak. We seem content to destroy ourselves at this rate.\n\nAlso, since “Sayonara” is Japanese for “goodbye,” this line is both a direct reference to the song’s title, and saying goodbye to tomorrow since it is dead and bloody on the ground.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10816974",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10816974",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A coroner is an official who investigates violent, sudden or suspicious deaths.  Basically, Kendrick is saying all countries, including America are responsible for the deaths of many.\n\nNotice the clever wordplay Kendrick makes us of here on “Obama nation,” which is a homophone for abomination.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10818532",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10818532",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Whether the “red or blue” of the line refers to Democrats and Republicans or to the gang colors of Bloods and Crips, it more importantly points to the divisions created between groups of people in this country that lead to violence and bloodshed. It also highlights the actual similarities between these two seemingly different group: both are fighting for power while simultaneously trying to lay claim to having the upper moral hand. Lamar made much the same point in “Hood Politics” on TPaB:\n\nFrom Compton to Congress, set trippin’ all around\nAin’t nothin' new, but a flu of new Demo-Crips and Re-Blood-licans\nRed state versus a blue state, which one you governin’?\n\nKendrick Lamar also had a shoe in collaboration with Reebok which has blue and red features to protest against gang violence.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815368",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815368",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this series of lines, Phife offers a weighty contemplation on the pre-election state of political affairs.\n\nIn a statement that will likely echo with greater gravity since The Donald’s election on November 8, 2016, Phife has trouble reconciling why there isn’t a greater outrage or disdain towards the prospect of Trump becoming President of the United States.\n\nPeople instead accept the idea and use it as fodder for humor. Alec Baldwin plays Donald Trump in the American sketch comedy television show  Saturday Night Live and often it’s hard to decipher the difference between Baldwin’s parodied lines and actual comments Trump has made. Coincidentally, A Tribe Called Quest was the musical guest on the first SNL since Trump’s victory.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10882205",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10882205",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Modern society has grown accustomed a state perpetual war, war that causes a great deal of pain and devastation to large pockets of humanity. Yet, society has remained apathetic to the prospect of achieving peace and harmony. War is simply assumed to be a natural state of affairs and is thus generally condoned by the public.\n\nThis sort of cultural mindset invariably leads to tribalistic attitudes and a fear of “the other”. Thus, people develop desires to harm opposing groups or nations – a hunger for sin.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815350",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815350",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The nucleus is atomic terminology for the positively charged central core of an atom, containing nearly all of it’s mass. The nucleus can also be used figuratively to identify the central or most important part of a movement or group, forming the basis for its activity or movement.\n\nHence, Phife issues a final warning and proclamation that ATCQ (one of the most central and pivotal rap groups in history) are back, and not to be trifled with.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815336",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815336",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Though on the surface Phife is probably none too pleased with the growing contingent of “mumble rappers” with less skill than rappers who came before their generation. He goes so far as to say that they’re degrading the art-form.\n\nHowever, there is the political undertone that the line may refer to less-educated but no-less-haughty conservatives who “swear they are the greatest.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10817001",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10817001",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These are all elements of Christianity. The Book of Deuteronomy is in the Old Testament and consists of three sermons or speeches delivered to the Israelites by Moses on the plains of Moab, shortly before they enter the Promised Land.\n\nThis also refers to the affirmation of the Sabbath (Deuteronomy 5:12-15). Kendrick also uses it to call back to Phife Dawg’s first verse, the “Genesis” of Conrad Tokyo, in which he takes a “sabbatical”.\n\nThis wouldn’t be the last time Kendrick mentioned Deuteronomy. It is mentioned several times and a major thematic element on his fourth studio album, DAMN., which came out half a year after this.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10819650",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10819650",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To fumigate something means to disinfect or purify an area using chemicals. Kendrick wants to purify the economy, which means he wants to either make the distribution of wealth cleaner, or get rid of all the dirty tactics involved with the corrupt upper class.\n\nIf fumigating means to purify with fumes of chemicals, these chemicals could either be drugs, or music itself.\n\n“Illuminate broken dreams” is a reference to Kendrick’s song “Illuminate” with Ab-Soul, but in this line he’s talking about picking yourself back up and striving to fullfill your goals once more.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12291048",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12291048",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife Dawg makes a lot of important political and hip-hop commentary that was going on before his death. Despite this verse being likely created in 2015, much of it is still relevant following the release of this album in November of 2016.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815337",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815337",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After having established his dislike for ‘mumble rappers’ Phife goes on to make a commentary on the commentary on such rappers.\n\nThere is a heightened hostility in online communities of ‘old heads’ vs ‘mumble rap supporters’ whereby if you support one side that automatically makes you a ‘hater’ of the other.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11800755",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11800755",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife would rather be part of a nation led by a President who bugged the headquarters of the opposition party before an upcoming election only to be caught and admit defeat, than to witness the absurd lies and bullshit that spew from the mouths of politicians as they politic.\n\nHe died in March of 2016, and presumably wrote this months before then. Imagine what he would say if he were alive to see the rest of the election cycle… and the president who emerged victorious…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13880070",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13880070",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Songs Of Revelation are twelve passages from the Book of Revelation in the Bible. Each excerpt provides a different idea of religion and praise, and also give certain ‘instructions’ as to how to recite God’s word and praise him. This is similar to the 10 Commandments.\n\nThere have also been many different tracks inspired by the Songs Of Revelation. On this one Kendrick is providing more religious background to the track, now stating it’s similar to the word of God, as an excerpt, or “song” of Revelation. Kendrick has got quite a few like this himself, such as on “YAH”, where he speaks from the perspective of a man facing damnation and referring to god God, Yahweh.\n\nThe song this lyric is most likely referencing is Revelation 10 (11:17-18):\n\nSaying, We give thee thanks, O LORD God Almighty, which art, and wast, and art to come; because thou hast taken to thee thy great power, and hast reigned. And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.\n\nIt could be a nod to this because this song and the majority of We Got It from Here…Thank You 4 Your Service are politically focused, such as earlier in the song, where Phife states:\n\nBlood clot, you doing, bullshit you spewing\nAs if this country ain’t already ruined\n\nThe revelation claiming “the nations were angry” due to their own sins is similar to Tribe and Kendrick reflecting on their disappointment with America for voting in someone unfit to be president, and then getting upset afterwards.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10818731",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10818731",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife is taking CNN to task, as many media critics have, for not providing equal coverage of Donald Trump. Specifically, CNN hired Corey Lewandowski while he was still under an non-disclosure agreement with Donald Trump.\n\nHe is taking it out on CNN because they fail to provide actual news to citizens in a time when we most desperately need to see reality. Instead, they broadcast “fuckery.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10918112",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10918112",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Manifest” draws both upon the definition of manifest, as in to make clear, visible, or explicit, as well as the phrase Manifest Destiny, the logic of westward expansion used by the United States to justify the continued colonization of territory between the eastern borders of the country and the Pacific Ocean. Manifest Destiny also invokes God’s sanction for this growth, making subsequent colonial endeavors merely a pursuit of Divine Will.\n\nAs this line (and verse as a whole) make clear, the logic connected to this type of growth and expansion is “insanity,” i.e. it is not sustainable or maintainable, as it replaces long term health and viability with short terms solutions that imperil the future.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10915838",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10915838",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This could be referencing Phife Dawg being on sabbatical after complications following a kidney transplant, or this could reference the 18 year hiatus A Tribe Called Quest was on since they broke up following The Love Movement.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10880214",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10880214",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Now that The Tribe has reunited (also, “the sabbatical” Phife mentioned earlier is over) and “the Dawg,” aka Phife, is looking for fodder to rap about.\n\nThe “dogs looking for food” could refer figuratively to ATCQ’s renewed “hunger,” or creative drive, to rhyme and record again after so many years inactive.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10905288",
+   "title": "Conrad Tokyo by A Tribe Called Quest (Ft. Jack White & Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10905288",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Might refer to Tribe’s reunion on The Tonight Show, on Friday, November 13, 2015 which inspired them to make a final album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52185576",
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/wiki/We_Got_It_from_Here..._Thank_You_4_Your_Service",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Conrad Tokyo A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Got It from Here... Thank You 4 Your Service (stylized as We got it from Here... Thank You 4 Your service) is the sixth and final studio album by American hip-hop group A Tribe Called Quest. It was released on November 11, 2016, by Epic Records.\nWe Got It from Here... Thank You 4 Your Service is an East Coast hip-hop and jazz rap album influenced by conscious rap. Lyrically, the album features political commentary.\nWe Got It from Here... Thank You 4 Your Service was met with widespread critical acclaim. At Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream publications, the album received an average score of 91, based on 26 reviews; it was the year's best-reviewed hip-hop album and fourth best-reviewed album overall, according to the website.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38394036",
+   "title": "Gimme Some More (The J.B.'s song)",
+   "url": "https://en.wikipedia.org/wiki/Gimme_Some_More_(The_J.B.%27s_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Gimme Some More The J.B.’s (Band) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Gimme Some More\" is a 1971 song written by James Brown and recorded by his band, The J.B.'s. Released as a single on People Records, \"Gimme Some More\" also appeared on the 1972 album Food for Thought.\nA 1972 live performance of \"Gimme Some More\" is included on The J.B.'s' 1995 compilation album Funky Good Time: The Anthology. Additionally, the song was reworked by Brown into \"Happy For The Poor\" for the soundtrack of the 1973 blaxpoitation film Slaughter's Big Rip-off.\n\n## Background\nThe song's lyrics consist solely of the song title, chanted by the whole band throughout the record.\n\n## Personnel\nCredits per liner notes by Alan Leeds.\n\nJerone \"Jasaan\" Sanford, Russell Crimes, Isiah \"Ike\" Oakley – trumpet\nFred Wesley – trombone\nJimmy Parker, St. Clair Pinckney – tenor saxophone\nBobby Byrd – electric organ, tambourine\nRobert Coleman, Hearlon \"Cheese\" Martin – electric guitar\nFred Thomas – bass guitar\nJohn \"Jabo\" Starks – drums\nentire band – vocals\n\n## Chart performance\n\"Gimme Some More\" charted No. 11 R&B and No. 67 Pop in the US.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,213 @@
+{
+ "song_id": 1563301,
+ "full_title": "Demons by Fatboy Slim (Ft. Macy Gray)",
+ "queries": [
+  "Demons Fatboy Slim song",
+  "I Can’t Write Left-Handed Bill Withers song",
+  "Halfway Between the Gutter and the Stars album",
+  "Fatboy Slim producer",
+  "Demons Fatboy Slim sample",
+  "Fatboy Slim copyright disputes"
+ ],
+ "candidates": [
+  {
+   "title": "Demons (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=10610890",
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Essential Bill Withers",
+   "url": "https://en.wikipedia.org/?curid=59672308",
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Live at Carnegie Hall (Bill Withers album)",
+   "url": "https://en.wikipedia.org/?curid=49642198",
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "True (Spandau Ballet song)",
+   "url": "https://en.wikipedia.org/?curid=2820377",
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/?curid=571634",
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/?curid=12903134",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=11090484",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunset (Bird of Prey)",
+   "url": "https://en.wikipedia.org/?curid=10470143",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Late Night Tales: Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=14208807",
+   "query": "Fatboy Slim producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Remix",
+   "url": "https://en.wikipedia.org/?curid=156547",
+   "query": "Fatboy Slim copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Criminal Justice and Public Order Act 1994",
+   "url": "https://en.wikipedia.org/?curid=3636457",
+   "query": "Fatboy Slim copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Calvin Harris",
+   "url": "https://en.wikipedia.org/?curid=9424472",
+   "query": "Fatboy Slim copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Greta Thunberg",
+   "url": "https://en.wikipedia.org/?curid=59214935",
+   "query": "Fatboy Slim copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thom Yorke",
+   "url": "https://en.wikipedia.org/?curid=273484",
+   "query": "Fatboy Slim copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "musicbrainz-d9069226-5e53-4ce8-88c7-4d15d957f883",
+   "title": "Demons by Fatboy Slim (Ft. Macy Gray) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d9069226-5e53-4ce8-88c7-4d15d957f883",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Demons (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: I Can’t Write Left-Handed - Bill Withers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, pop soul)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10610890",
+   "title": "Demons (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/wiki/Demons_(Fatboy_Slim_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Demons Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Demons\" is a song by English big beat musician Fatboy Slim, featuring Grammy Award-winning American R&B-soul singer Macy Gray. The song was released as a single from Slim's 2000 album Halfway Between the Gutter and the Stars, and later appeared on Gray's 2004 greatest hits compilation The Very Best of Macy Gray as well as Slim's 2006 greatest hits compilation The Greatest Hits - Why Try Harder. It contains elements of Bill Withers' 1973 song \"I Can't Write Left-Handed\". The gospel group The Blind Boys of Alabama covered the song on their 2005 album Atom Bomb. Recently, the song was featured in the Netflix series Sense8.\n\n## Music video\nThe DVD single includes the \"Demons\" music video (with multiple angles), a \"making-of\" featuring an interview with Macy Gray, and a TV spot for the album. The video portrays a miniature man trying to rescue a woman being caught in the menacing metallic jaws of a piano in a cathedral. There are also intercut shots of Macy Gray performing the song herself in the sanctuary.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-59672308",
+   "title": "The Essential Bill Withers",
+   "url": "https://en.wikipedia.org/wiki/The_Essential_Bill_Withers",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Essential Bill Withers is a 34-track anthology of American recording artist Bill Withers. First released on August 20, 2013, it features all of Withers' notable singles, along with other highlights from the singer's albums for the Sussex and Columbia labels, from his debut Just as I Am (1971) through his final album Watching You, Watching Me (1985), and including \"Ain't No Sunshine\", \"Lean on Me\", \"Use Me\", \"Lovely Day\", and \"The Same Love That Made Me Laugh\".\n\n## Reception\nJack Goodstein from Blogcritics says: \"His songs are sometimes highly personal, whether he seems to be looking back on his West Virginia boyhood in 'Grandma’s Hands,' or looking for love in the lyrical 'Let Me in Your Life'. He can create a persona to voice his concerns with greater social issues as he does with the alcoholic speaker in the grimly tragic 'Better Off Dead', or the disabled veteran in 'I Can't Write Left-Handed'. But of course it is love in all its forms (especially unrequited, the theme of all the great soulful blues) that is his most common theme.\"\nSoul Tracks Reviewer Howard Dukes says that: \"So hearing the tune on the compilation The Essential Bill Withers brought back some memories. Hearing that song also got me thinking about Withers as a songwriter. Withers is a great lyricist, so it's not surprising that other artists cover his songs. Some of those covers come instantly to mind – the Club Nouveau cover of 'Lean on Me' or Meshell Ndegeocello's cover of 'Who Is He and What Is He to You'. Jon Lucien and Nancy Wilson remade 'Hello Like Before',” and several artists have covered 'Grandma's Hands', including Gil-Scot Heron.\"\n\n## Personnel\nMark Larson – Art Direction\nLeo Sacks, Marcia Withers – Compilation Producer\nCompiled By – Leo Sacks, Marcia Withers\nDirected By [Project] – Mike Cimicata\nMastered By – Mark Wilder",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571634",
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/wiki/Halfway_Between_the_Gutter_and_the_Stars",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "I Can’t Write Left-Handed Bill Withers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Halfway Between the Gutter and the Stars is the third studio album by English electronic music producer Fatboy Slim. It was first released on 6 November 2000 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album features contributions from Macy Gray, Ashley Slater, Bootsy Collins, Roland Clark, and Roger Sanchez, and its title, referenced in the song \"Weapon of Choice\", is an allusion to the Oscar Wilde quote \"We are all in the gutter, but some of us are looking at the stars.\"\nHalfway Between the Gutter and the Stars received generally positive reviews. Robert Christgau of The Village Voice wrote \"this is where Norman Cook achieves the nonstop stupidity breakbeats alone could never bring him\", calling it \"All shallow, all pure as a result—pure escape, pure delight, and, as the cavalcade of gospel postures at the end makes clear, pure spiritual yearning. Transcendence, we all want it.\" The A.V. Club called it \"a big load of disposable fun and funk that's fluffier than cotton candy and just as weighty\".\nPitchfork wrote, \"After enjoying a few years of relative popularity, it seems big-beat's appeal and relevance are waning. [...] After listening to Slim's latest, Halfway Between the Gutter and the Stars, it seems we've reached come-down time. And surprise! It's no fun at all ... The problem lies more with the everchanging landscape of electronic music and the dying big-beat genre than it does with his technical skill.\" Entertainment Weekly called it \"Melodically repetitive, the songs only intermittently approach the energizing highs of earlier Fatboy cuts.\" Spin called it a \"post-masterpiece puzzler where the kicks just keep getting harder to find, spread-eagle between pop limitations and artistic aspirations.\" In 2006, Tim O'Neil of PopMatters said the album was \"extremely underrated\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

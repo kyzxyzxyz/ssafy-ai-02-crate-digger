@@ -1,0 +1,613 @@
+{
+ "song_id": 74,
+ "full_title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna)",
+ "queries": [
+  "Run This Town JAŸ-Z song",
+  "Someday in Athens The 4 Levels of Existence song",
+  "The Blueprint 3 album",
+  "Kanye West producer",
+  "No I.D. producer",
+  "Run This Town copyright lawsuit"
+ ],
+ "candidates": [
+  {
+   "title": "Run This Town",
+   "url": "https://en.wikipedia.org/?curid=23730498",
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "On the Run II Tour",
+   "url": "https://en.wikipedia.org/?curid=56819711",
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z albums discography",
+   "url": "https://en.wikipedia.org/?curid=1409392",
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Murmur (album)",
+   "url": "https://en.wikipedia.org/?curid=417574",
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blueprint 3",
+   "url": "https://en.wikipedia.org/?curid=18755674",
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Robot",
+   "url": "https://en.wikipedia.org/?curid=25781",
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1999 in music",
+   "url": "https://en.wikipedia.org/?curid=160810",
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "History of Poles in the United States",
+   "url": "https://en.wikipedia.org/?curid=38965731",
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blueprint",
+   "url": "https://en.wikipedia.org/?curid=518542",
+   "query": "The Blueprint 3 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blueprints (album)",
+   "url": "https://en.wikipedia.org/?curid=57055862",
+   "query": "The Blueprint 3 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blueprint 2: The Gift & The Curse",
+   "url": "https://en.wikipedia.org/?curid=1716865",
+   "query": "The Blueprint 3 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blueprint (Rory Gallagher album)",
+   "url": "https://en.wikipedia.org/?curid=10377741",
+   "query": "The Blueprint 3 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "WW3 (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=79925672",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D.",
+   "url": "https://en.wikipedia.org/?curid=2398026",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D. production discography",
+   "url": "https://en.wikipedia.org/?curid=24225610",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From the Private Collection of Saba and No I.D.",
+   "url": "https://en.wikipedia.org/?curid=79425431",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life Is Good (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=32995829",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Record producer",
+   "url": "https://en.wikipedia.org/?curid=53207",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Hurt Locker",
+   "url": "https://en.wikipedia.org/?curid=16733548",
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Room Full of Spoons",
+   "url": "https://en.wikipedia.org/?curid=63863601",
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Intellectual property protection of video games",
+   "url": "https://en.wikipedia.org/?curid=53955866",
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Enola Holmes (film)",
+   "url": "https://en.wikipedia.org/?curid=59894064",
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-74",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-run-this-town-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The three principal artists of Jay-Z’s newly-formed Roc Nation record label—Kanye West, Rihanna, and the Hov himself—announce to the world that they “run the town.” Jay explained the clear nature of the track in an interview with Tim Westwood, saying:\n\nWe basically run this town. It’s myself, Rihanna and Kanye. [That’s] pretty much it.\n\nThe song made its radio debut on July 24, 2009 at 9:11am to coincide with the album’s planned release date of September 11, 2009. Rihanna’s contribution was her first musical appearance following a domestic violence altercation with her ex-boyfriend Chris Brown earlier that year.\n\n“Run This Town” was a highly successful single for Hov, peaking at #2 on the Billboard Hot 100 and topping the charts in the United Kingdom. Officially it has been certified 2x Platinum by the RIAA, with Billboard estimating sales of 3,490,000. RTT won two Grammy Awards in 2010, for “Best Rap/Sung Collaboration” and “Best Rap Song.” The video game Battlefield 4 used the track as its theme song in 2013.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-283",
+   "title": "Guess Who's Back by Scarface (Ft. Beanie Sigel & JAŸ-Z) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Scarface-guess-whos-back-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Guess Who’s Back,” JAY-Z, Scarface, and Beanie Sigel talk about creating and distributing dope products. This song was produced by Kanye West in 2002, two years before the release of his debut album, The College Dropout.\n\nScarface spoke about his relationship with the Roc-A-Fella crew in a 2013 interview with Complex:\n\nI spent a lot of time with Kanye when Kanye was doing a lot of beats. Kanye stepped in on that album. It’s funny how that shit works. Me and JAY-Z would talk for hours. That’s my dog. We’re homies. I fuck with ‘em all. Guru, Kanye, JAY-Z, Beanie, everybody over there at Roc-A-Fella was family. The whole New York was like my extended family.\n\nFace also spoke about JAY-Z’s creative process:\n\nFor the longest I thought he had pre-written shit and he would drop that down. But as time went on, I realized he was a freak of nature. He can hear a beat three times, listen to the beat ride once all the way through, and then lay his verse. I’ll be at the board writing my verse and he’ll already be gone. He’ll come in there sit, chat, and laugh, and then the beat will come on and he’ll write that shit in the middle of a conversation. The music will be playing and he’ll zero in and be like, ‘Ooh, ooh,’ and then lay that shit.\n\nKanye mixed the drums from Dr. Dre’s “Xxplosive” with a sample from “Sunrise” by The Originals:\nhttps://www.youtube.com/watch?v=6wGgDgrSrMU",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-252",
+   "title": "Run This Town by Lil Wayne — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lil-wayne-run-this-town-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Weezy’s “super”-freestyle uses the beat from Jay-Z’s Grammy-winning sensation!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-336448",
+   "title": "Explaining To Do (Jay-Z Expos'e) by Bizzle — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Bizzle-explaining-to-do-jay-z-expose-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "whats Going On  Secretly in Hollywood",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-dfd5ad95-1e76-4783-96c3-1d17915eccab",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/dfd5ad95-1e76-4783-96c3-1d17915eccab",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Run This Town (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Someday in Athens - The 4 Levels of Existence: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Κάποια μέρα στην Αθήνα - Τα 4 Επίπεδα της Ύπαρξης: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3586",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3586",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These opening lines presage a whole verse about what it’s like to become famous quickly, and how Kanye’s taken advantage of the fact that he’s done it.\n\nWhat happened to the days when you could say things like “so many niggas on my nuts I thought I lost my dick” without having to plead “no homo”?\n\nIt’s also worth noting that Kanye is using the “no homo” trope just to set up the no Volvo joke: Kanye is on the record saying that rap is too homophobic and the use of “no homo” in a Kanye verse is completely out of character if not understood as a set-up for the joke.\n\nThe phrase “Joe Blow” means a hypothetical average man. So Kanye is simply saying it’s crazy how you can go from being classed as average to being classed as super-star and having everybody on you and buzzing off you which in his terms is “everybody on your dick”. The “no homo” bit was just him adding flair to the bar and setting up the line to rhyme with the next bar.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2612",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2612",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He raps to ball hard, not to drive some shitty Toyota SUV. This line was inspired by a guy who was working on Kanye’s album in Hawaii who also drove Kanye around Hawaii in a Rav 4. {citation needed}\n\n\n\nAlso a shoutout to Scarface’s line in “Guess Who’s Back” (produced by Kanye West, he also sings the hook)\n\nFuck you think I slang for, to go against the grain, no",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-35573",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/35573",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A bit before this song came out Kanye’s mother (Donda West) passed away, and classless paparazzi still tried to snap pics of him while in mourning",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1995625",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1995625",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye’s verse, rather than being about cementing his place at the top, is about how it feels to be there, and the good and the bad about it (something he was pondering a lot around the time of this song’s release – hence 808s and Heartbreak).\n\nTo help paint the medium for his lyrics, he lets the beat switch out for a bit to a more laid-back, melodic soundscape for the first part of his verse.\n\n\n\nOn a leaked tape:\n\nI’m pushing the envelope! I wrote my fuckin' ‘Run This Town’ verse for a fuckin' month! When I heard Eminem’s verse on the Drake shit, I went back and rewrote my shit for two days. I canceled appointments to rewrite! I fuckin' care!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2615",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2615",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "I could’ve tried to be a good guy my whole life – stayed poor, bought all of my clothes at thrift shops and Goodwill donation shops – but now that I’m rich I’m going to have a lot of sex instead!\n\n\n\nAlso, if Mr. West had decided to be the “good guy” and not use his abilities like Matt Damon in the film “Good Will Hunting”, he wouldn’t have the cars, money, girls and the shows. Despite that, he still thinks he would be getting it in. Before Will had an intervention, he was wasting his talent, this is not going to happen to Kanye.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-160614",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/160614",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The whole hook indicates the loss of control, and now everything is for the taking. The song  refers to the rap game about to be overthrown and taken over by Roc Nation, but in the video for the song, Jay-Z and Kanye tried to capture the actual falling apart of nations\n\nKanye says:\n\nI showed Jay some references from the classic rebellious zones of the world. We live in very orderly society in America, but when you get into Brazil, you get into the Middle East, you get into Africa, you get into Eastern Europe, when you get into places like that, there’s a different sort of ‘we run this town’ going on. There’s less order and more chaos.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3392",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3392",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye’s buying some expensive high heels for a girl who’s only ever worn slummy sneakers for footwear\n\nYe could also be referring to Margiela sneakers/shoes that often come with no laces.\n\n\n\nAlso a possible nod to inmates. In prison they remove their strings as a safety measure, hence why Run DMC used to remove the laces in their Adidas",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2611",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2611",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Apparently Kanye is not overly concerned with the safety of his loved ones, but he does want them to have fast, expensive cars (“whips”).\n\n\n\nFurthermore, Kanye plays on the meaning of “family whips”. Volvos are from Sweden, where they are the stereotypical family car. There’s even a saying: “Volvo, villa, vovve,” meaning “Volvo, house, dog,” implying a very average life.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3577",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3577",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a clever play on a line from “Public Enemies”, the movie about the famous bank robber John Dillinger.  In the movie, Dillinger’s dying words are to tell his girlfriend “Bye bye blackbird”\n\nJay-Z is taking the affectionate term blackbird literally: his crew’s girlfriends/wives are all black birds (bird being a term for girl).  He’s using the term as a way of casting himself and his friends as Dillinger-esque gangsters\n\n\n\nA Derringer pistol is sometimes referred to as a Dillinger.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3386",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3386",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Maison Martin Margiela is a high-end fashion boutique that makes stuff like this:\n\n\n\nJay, however, pronounces it more like “Mason” (The French word “maison” would be pronounced more like “maize-on”), presumably to fuck with the Freemason/Illuminati conspiracy theorists.\n\nThe “Ah” is crucial to this line working. It’s supposed to be a misleading line, with “I’m in mason” referencing the theories about his masonic ties, then by slipping in the “ah” he changes the meaning to say he’s actually “in” (Wearing) his clothes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3041285",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3041285",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On the production side, Mr. West sampled the song “Someday in Athens” by The 4 Levels Of Existence, providing the drums.\n\nhttps://www.youtube.com/watch?v=ZZEK4WiQTFM",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4121",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4121",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "We beat you to it, buddy!\n\nThough he did keep his word, and do so on the song La Familia from Magna Carta Holy Grail.\n\nIt’s not the first time he’s pulled that trick either, since he hinted at the Throne’s Welcome to the Jungle on Kanye West’s Power (Remix).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2838",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2838",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A Maybach is a very expensive sub-brand of Mercedes that’s popular among rappers:\n\n\n\nSee Fat Joe’s verse in “Make it Rain” and also Jay-Z in “Allure”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3574",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3574",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z likens Roc Nation to the army, incorporating the “Pledge of Allegiance” – a marker of patriotism in America – into his devotion to his new label.\n\nHe felt the same way about his previous label Roc-A-Fella Records. On “Takeover” he raps:\n\nRoc-A-Fella is the army, better yet, the navy\n\n“All Black Everything” has become a common saying, appearing in “Murder To Excellence” and even a namesake song by Lupe Fiasco.\n\nAfter all, Jay said he was a trendsetter.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3383",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3383",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay gave then-Universal CEO Doug Morris, now with Sony, $5 million to buy out his contract and start the Roc Nation label.\n\nThe ‘lost a flip’ refers to his unusual negotiations with Morris, which included a coin toss to decide certain financial details.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3587",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3587",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Small breasts, usually found on skinny girls. Kanye’s girl may have a big booty, but she’s still skinny, the advantage for him of being rich and famous\n\nHe may also be referring to bee stung lips, a new trend in fashion and plastic surgery:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3590",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3590",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Popular in the 60s and 70s, a mood ring supposedly changed color to reflect the mood of of the person wearing it. This was a hoax – the rings actually changed to reflect the temperature.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-44989",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/44989",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The life that successful rappers live allow them to be escorted from place to place by the police – which is a symbol of the status that you’re at when you can hire government workers as personal bodyguards\n\nAnd not only do they all have passports (since they travel internationally so often) but they’re always passing ports, most likely because they can afford personal yachts and rub it in all of our poor faces\n\nThere’s a third layer to this particular line, with Ye inferring that police escorts are necessary for anyone “past sports” i.e. anyone with sportsman levels of fame upwards (to include music and movie figures, dignitaries of various stripes etc.)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3390",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3390",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Quite popular in Central Europe, Riesling is a sweet white wine. Kanye sure likes it.\n\nKanye may also be comparing the girl from the line above to the shape of a Riesling bottle\n\n\n\nThis analogy helps explain why white girls like Riesling so much: “it’s sweet! and skinny!…like me!”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1928090",
+   "title": "Run This Town by JAŸ-Z (Ft. Kanye West & Rihanna) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1928090",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "La Familia is the group consisting of Jay-Z, Kanye West, Beyoncè and Rihanna. He’ll rep it later in his career as well.\n\nYeah, I’m talking Ye, yeah, I’m talking Rih\nYeah, I’m talking B, nigga, I’m talking me\n\nThis term, however, originated in Jay’s career from the album The Dynasty: Roc La Familia",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-23730498",
+   "title": "Run This Town",
+   "url": "https://en.wikipedia.org/wiki/Run_This_Town",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Run This Town JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Run This Town\" is a song by American rapper Jay-Z featuring Barbadian singer Rihanna and fellow American rapper Kanye West. Released on July 24, 2009, it was written by the artists alongside Athanasios Alatas, Jeff Bhasker, and No I.D., the latter producing it with West. \"Run This Town\" was released as the second single from Jay-Z's eleventh studio album, The Blueprint 3.\nReception to \"Run This Town\" was mixed; some music critics praised the song's production and the contributions of both Rihanna and West, while others noted that Jay-Z felt like a secondary presence on his own song, and criticized the lyrical choices as mismatched. The song was a commercial success, reaching number 2 on the Billboard Hot 100 and topping the charts in the United Kingdom. It additionally made top ten chartings in ten other countries including in Australia, Norway, Sweden, and Switzerland.\n\"Run This Town\" won Best Rap Song and Best Rap/Sung Collaboration at the 52nd Annual Grammy Awards. The song's accompanying music video, directed by Anthony Mandler, depicts the trio in a post-apocalyptic environment, featuring scenes involving angry protesters surrounding them. \"Run This Town\" was performed by Jay-Z, West, and Rihanna on the series premiere of The Jay Leno Show in the United States.\n\n## Background\n\"Run This Town\" is the second official single from the album The Blueprint 3. \"Off That\" featuring Drake was originally planned to be the next single but \"Run This Town\" was decided upon instead. Jay-Z confirmed the release in an interview with Tim Westwood, saying, \"We basically run this town. It's myself, Rihanna and Kanye. It's pretty much it.\" In an interview with Sound on Sound, Young Guru explained how Kanye West came to be featured on the song:\n\n\"The song was originally intended to feature just Jay and Rihanna, but he also wanted Kanye on it, because he felt that it would fit the texture of the song. So one day when Kanye was in New York, he came in at 10am and in two takes he was done.”\nThe song made its radio debut on July 24, 2009, at 9:11 am to coincide with the album's release date, September 11, 2009. \"Run This Town\" was officially released to urban radios in the United States on August 9, 2009 and was released via iTunes worldwide two days later on August 11. The CD single release followed on August 31, 2009, in the UK. Rihanna's contribution was her first musical appearance following her February 8 altercation with her ex-boyfriend Chris Brown earlier that year.\n\n## Critical reception\n\"Run This Town\" received mixed reviews from music critics. Following the leak of the song, Tom Breihan, Pitchfork gave a positive review. \"The new Jay-Z/Rihanna/Kanye West track from 'The Blueprint 3', leaked this morning, and it bangs. Jay's 'D.O.A. (Death of Auto-Tune)' left the impression that The Blueprint 3 might be a cantankerous grumpy-old-man rap album, but 'Run This Town' totally obliterates that. Thanks to a molten motivational Rihanna chorus, it's pop-friendly as ----, without compromising Jay's fundamental hardness. And Jay is actually rapping like he cares, something he's only done intermittently over the last few years. Still, Kanye gets the hottest line on the song: 'What you think I rap for, to push a ------' RAV 4?'\" Following the album's release, Pitchfork made another review of the song, again praising the track. \"There's something for everybody: Jay [-Z] sounds engaged in a way he rarely has since unretiring, Rihanna coos those \"ay ay\"s the radio loves, and Kanye West, as you may have read, once again upstages the guy he's producing. Rihanna's hook may not be Auto-Tune'd, but it's definitely autopilot.\"\nAbout.com felt that Jay-Z lacked presence, writing, \"It looks like someone finally got tired of being bullied by 'Big Brother'. Roc Nation dropped the ball on the song credit though; it was supposed to read 'Kanye West Featuring Rihanna,' because 'Ye murdered Jay on his own track. But that's not saying much because Jay was running this race on one foot. In other words, Kanye didn't win, Jay lost\". Digital Spy gave a mixed review of the song. \"Boasting three of the biggest stars from the worlds of hip-hop and R&B, 'Run This Town' was never going to be a flop, but neither is it a roaring success. Kanye's slick rapping (\"Reebok baby, you need to try some new things, have you ever had shoes without shoestrings?\") and Rihanna's \"hey-hey\" chorus hook make Jay-Z seem surplus to requirements, which surely can't have been the aim. The chaotic military march beats are impressive – and hats off to Jigga for snubbing Auto-Tune – but this track still doesn't seem fitting of an artist considered a groundbreaking rap legend.\n\n## Chart performance\n\"Run This Town\" entered the Billboard Hot 100 at number 88. Following its digital release and debut at number three on the Digital Songs chart, it soared from number 66 to three in its third week on the Hot 100 for the week ending August 16, 2009. The song eventually peaked at number two, marking Jay-Z's second-highest-charting song of his career as a lead artist. \"Run This Town\" reached number one on the Rap Songs chart on the date issued September 26, 2009, climbing from number four the previous week. It remained atop the chart for seven consecutive weeks. It also made an appearance on the R&B/Hip-Hop Songs chart at number three. Despite its genre of hip hop and R&B, the song managed to debut at number 38 on the Pop Songs chart on the issue dated September 12, 2009. It eventually reached the top ten at number eight. \"Run This Town\" additionally peaked at numbers two and three on the Radio Songs and Digital Songs charts. The song sold 2 million in paid downloads by early January 2010. \"Run This Town\" reached 3 million in digital sales in May 2012, becoming the third 3-million seller for Jay-Z, the sixth for West and a record ninth for Rihanna.\nIn Australia, \"Run This Town\" entered the Australian Singles Chart at number 35 on September 6, 2009. The following week it fell to number 39 but rebounded to a new peak of 25 in its third week. It reached the top ten of the chart on October 11, 2009, and made its peak of number nine in its seventh week. It has been certified Platinum by the Australian Recording Industry Association, denoting shipments of 70,000 copies.\nIn New Zealand, \"Run This Town\" debuted at number fourteen on the New Zealand Singles Chart on September 14, 2009, climbing to number ten the following week. In its third week, it fell to number thirteen but regained its peak position for the three weeks after. In its seventh total week on the chart, it made a new peak of number nine. It has received a Gold certification from the Recording Industry Association of New Zealand, for sales of 7,500 copies.\nIn Canada, the song peaked at number six on the Canadian Hot 100.\nIn the United Kingdom, \"Run This Town\" entered at number one on the UK Singles Chart on September 6, 2009 ― for the week ending date September 12, 2009 ― with sales of 62,000 copies. The feat gave Jay-Z his first number one single in Britain as a lead artist and fourth overall, following his feature on Rihanna's \"Umbrella\" (2007) and his wife Beyoncé's \"Déjà Vu\" (2006) and \"Crazy in Love\" (2003). It marked the third number one singles in that country for both Rihanna and Kanye West. For Rihanna, \"Run This Town\" gave her number ones on the chart in three consecutive years, following \"Take a Bow\" (2008) and \"Umbrella\" and followed West's chart leaders \"American Boy\" featuring Estelle (2008) and \"Stronger\" (2007).\nThroughout the rest of Europe, the song also performed well, reaching the top five in Ireland and Norway and the top ten in the Czech Republic, Sweden and Switzerland. It also reached the top twenty in Denmark and Germany, top thirty in Hungary and top forty in France.\n\n## Background\nThe video for \"Run This Town\" was directed by Anthony Mandler and was filmed on August 6, 2009, at Fort Totten Park in New York City. Mandler explained the production behind the video saying:\n\n\"There's a tone and feeling to the song, there's a militia, a march and a kind of rambunctious energy to it that, for me, I immediately wanted to tap into. I showed [Jay] some references from the classic rebellious zones of the world. We live in very orderly society in America, but when you get into Brazil, you get into the Middle East, you get into Africa, you get into Eastern Europe, when you get into places like that, there's a different sort of 'we run this town' [going on]. There's less order and more chaos. So we looked at a lot of those references, new photos and historical photos, to capture that kind of falling-apart feeling.\" \"We wanted you to feel uneasy throughout the piece,\" he said. \"We wanted there to be a constant layer of tension through the piece. Even in the way I shot — where the camera comes by Jay, it doesn't stop on him, it goes to Rihanna — there's kind of this chaos of revealing and covering and concealing. And things happen offscreen that you don't see. I think people are really gonna flip on this\".\nThe video was leaked on August 19, 2009, by MTV Germany. It premiered officially on August 20 on MTV, as well other MTV channels across the world. The video was released to iTunes on August 25, 2009.\n\n## Synopsis and reception\nThe music video involves crowds of protesters in masks, holding torches whilst walking. Rihanna takes a bandanna from covering her mouth and performs the intro of the song in a park area with explosions firing around her. Jay-Z then begins the second verse while in a temple-like area. Kanye West sings his verse in a cave-like area holding a torch and having a bandanna cover his face like Jay-Z and Rihanna. Throughout the video, the trio are on a stage platform with the mob of protesters previously shown surrounding them.\nDaniel Kreps of Rolling Stone called the video, \"a civilization that takes Jigga's lyrical motif of 'all black everything' very seriously.\" He further added, \"When we first heard 'Run This Town', we pictured Jay-Z and his posse staging a siege on Manhattan, or at least going to all the VIP spots most civilians only dream about like in the \"D.O.A. (Death of Autotune)\" video. Instead, we're introduced to a Mad Max-like landscape full of proto-biker gear, torches, face scarves and bombed-out buildings. Jay-Z and his gang of ruffians actually look like they're on a mission to slay Auto-Tune. Also, according to the video, Rihanna is the only female to survive the apocalypse, and West's verse about Reeboks, Rav4s and girls with two bee stings seem starkly out of place in the dismal future.\" It ranked at number eleven on BET's Notarized: Top 100 Videos of 2009 countdown.\n\n## Usage in media\n\"Run this Town\" has been used in the video games NBA 2K13 and NBA 2K26. The song was featured in the teaser trailer for 2013 video game Battlefield 4 and the trailer for the 2022 movie The 355. It was to be included in coverage of Thursday Night Football on CBS and the NFL Network in 2014, however, it was pulled from the opening segment in the first broadcast in the wake of a domestic violence controversy involving NFL player Ray Rice. After Rihanna took to Twitter to complain, the song was removed from further games. The song was performed at the closing ceremony at the 2012 Summer Paralympics in London with British rock band Coldplay and Rihanna. Rihanna performed the song as part of her set during the halftime show of Super Bowl LVII.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18755674",
+   "title": "The Blueprint 3",
+   "url": "https://en.wikipedia.org/wiki/The_Blueprint_3",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Someday in Athens The 4 Levels of Existence song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Blueprint 3 is the eleventh studio album by American rapper Jay-Z, released September 8, 2009, on Roc Nation; through distribution from Atlantic Records. It is the third album in the Blueprint series, preceded by The Blueprint (2001) and The Blueprint2: The Gift & The Curse (2002). Production for the album took place during 2008 to 2009 at several recording studios and was handled by Kanye West, No I.D., The Neptunes, Jeff Bhasker, Al Shux, Jerome \"J-Roc\" Harmon,  The Inkredibles, Swizz Beatz, and Timbaland. The album also features guest appearances by Kanye West and Swizz Beatz themselves, his wife Beyoncé, as well as Rihanna, Drake, Kid Cudi, Young Jeezy, J. Cole, Alicia Keys, Luke Steele, and Pharrell Williams.\nThe Blueprint 3 produced six singles: \"D.O.A. (Death of Auto-Tune)\", \"Run This Town\", \" \"Empire State of Mind\", \"On to the Next One\", \"Young Forever\" and \"A Star Is Born\". Each of which gained success on the Billboard Hot 100, excluding the latter. The album received generally positive reviews from music critics and was a commercial success. It debuted atop the US Billboard 200 chart, selling 476,000 copies in its first week. It became Jay-Z's eleventh US number-one album, breaking the record he had previously shared with Elvis Presley. The album received a nomination for Best Rap Album, while four of its singles \"D.O.A. (Death of Auto-Tune)\", \"Run This Town\", \"On to the Next One\", and \"Empire State of Mind\" won a combined number of six Grammys at both the 52nd Annual Grammy Awards and 53rd Annual Grammy Awards.\nThe earliest hype over The Blueprint 3 came when DJ Clue released in January 2008 a mixtape song called \"Ain't I\", produced by Timbaland. In the intro, Clue says, \"Off that Blueprint 3 baby!\" However, a spokesperson for Jay-Z said that it was an old, unreleased song and that the recording of The Blueprint 3 had not yet started. On July 20, Timbaland, a frequent contributor to previous Jay-Z albums, told MTV News that he would be producing the whole album.  But in an interview with the Rolling Stone magazine, Jay-Z called the statement \"premature\". In July 2009, Jay-Z confirmed The Blueprint 3 as the album's title during an interview with radio station Shade 45.\nThe album's first single \"D.O.A. (Death of Auto-Tune)\" was premiered on June 5, 2009, via New York radio station Hot 97. On June 7, 2009, Jay-Z made a guest appearance at Hot 97's Summer Jam concert, and performed D.O.A. live on stage, for the first time. On May 20, 2009, Jay-Z confirmed that he bought out the remainder of his contract from Def Jam Records in order to start his contract with Live Nation, as The Blueprint 3 was set to be released under Roc Nation and distributed by Atlantic Records. In August 2008, Jay-Z performed the Kanye West–produced song \"Jockin' Jay-Z\" during the latter's Glow in the Dark Tour.\nAccording to the review aggregator Metacritic, The Blueprint 3 received \"generally favorable reviews\" based on a weighted average score of 68 out of 100 from 12 critic scores. In his review for MSN Music, Robert Christgau called the album \"fairly superb\" and gave it an A− rating, indicating \"the kind of garden-variety good record that is the great luxury of musical micromarketing and overproduction\". AllMusic writer John Bush compared the album to its predecessors, describing it as \"somewhere between the two, closer to the vitality and energy of the original but not without the crossover bids and guest features of the latter (albeit much better this time)\". Leah Greenblatt of Entertainment Weekly commented that the album succeeds at its goal of \"reaching maximum commercial blast radius while maintaining its street bona fides\".\nThe Daily Telegraph gave the album four out of five stars and complimented its modern sound. The A.V. Club gave it a B+ rating and stated, \"Jay-Z sounds liberated by his legacy rather than weighed down by expectations\". Despite noting inconsistency in Jay-Z's rapping, Jon Caramanica of The New York Times complimented the album's varied musical elements and called it \"an unexpected blend of maturity and youth\". Pete Cashmore of NME commented that it \"delivers because of hefty beats and quality rapsmanship, nothing else. And, ultimately, that'll do just fine\". Kiilian Fox of The Observer commented that Jay-Z is \"maturing into a responsible elder statesman\". Zach Baron of The Village Voice viewed that \"much of Blueprint 3 is about the weird, meta-rap work of redefining what it is to be a boss\" and stated \"Jay-Z's midlife crisis is over. Which doesn't make The Blueprint 3 a classic. But we'll take it. For now\".\nIn a mixed review, Slant Magazine's William McBee found The Blueprint 3 \"predictable\", \"complacent\", and \"a hip-hop feast, for sure, filled to the brim with elite production and elite rapping, but it lacks the hungriness, the spirit, and the craziness that marks a classic album\". Rolling Stone's Jody Rosen called it \"a catchy, pop-friendly record\", but viewed that it lacks the \"electric char",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-78710051",
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Kanye_West_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Run This Town copyright lawsuit",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout the course of his career, American rapper Kanye West has been recognized for his frequent use of sampling, or the practice of taking of parts from other songs to incorporate into his own. Following the release of The Life of Pablo in 2016, Vice Media wrote: \"West's knack for picking samples, both obscure and unexpected, (and the right producers to turn them into chart-topping hits) remains unparalleled.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

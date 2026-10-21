@@ -1,0 +1,349 @@
+{
+ "song_id": 122579,
+ "full_title": "Face to Face by Daft Punk",
+ "queries": [
+  "Face to Face Daft Punk song",
+  "Tell Me to My Face Dan Fogelberg song",
+  "Lahaina Luna Dan Fogelberg song",
+  "Twins Theme Dan Fogelberg song",
+  "Homework Daft Punk album",
+  "Todd Edwards"
+ ],
+ "candidates": [
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Twin Sons of Different Mothers",
+   "url": "https://en.wikipedia.org/?curid=1330514",
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Russ Kunkel",
+   "url": "https://en.wikipedia.org/?curid=3552565",
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Hollies",
+   "url": "https://en.wikipedia.org/?curid=465901",
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Joe Walsh",
+   "url": "https://en.wikipedia.org/?curid=304518",
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "\"Weird Al\" Yankovic",
+   "url": "https://en.wikipedia.org/?curid=18938265",
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Power of Gold",
+   "url": "https://en.wikipedia.org/?curid=60140705",
+   "query": "Lahaina Luna Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tim Weisberg",
+   "url": "https://en.wikipedia.org/?curid=27837176",
+   "query": "Lahaina Luna Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dan Fogelberg",
+   "url": "https://en.wikipedia.org/?curid=1311795",
+   "query": "Twins Theme Dan Fogelberg song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Dan Fogelberg Live: Greetings from the West",
+   "url": "https://en.wikipedia.org/?curid=1330810",
+   "query": "Twins Theme Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Florence Warner",
+   "url": "https://en.wikipedia.org/?curid=3292876",
+   "query": "Twins Theme Dan Fogelberg song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Todd Edwards",
+   "url": "https://en.wikipedia.org/?curid=18362320",
+   "query": "Todd Edwards",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Elizabeth Todd Edwards",
+   "url": "https://en.wikipedia.org/?curid=55902109",
+   "query": "Todd Edwards",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Todd Edwards (screenwriter)",
+   "url": "https://en.wikipedia.org/?curid=30355381",
+   "query": "Todd Edwards",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cory Edwards",
+   "url": "https://en.wikipedia.org/?curid=11448874",
+   "query": "Todd Edwards",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hoodwinked! (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=83037079",
+   "query": "Todd Edwards",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-122579",
+   "title": "Face to Face by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-face-to-face-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The penultimate track on Daft Punk’s “Discovery” features American house producer Todd Edwards co-producing & on vocals describing how talking face to face in person is the best way to resolve what’s been broken. In this case, his pride got in the way and caused him to believe she was the problem, then he realizes it was him all along.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3545347",
+   "title": "Beautiful Light by Uppermost — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Uppermost-beautiful-light-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Beautiful Light” is a song by French producer Uppermost, and is featured on his 2012 album Control. The track incorporates vocals from “People Help The People” by UK singer-songwriter Birdy.\n\nIn 2017, the song was included in Uppermost’s compilation album, Origins.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-59038571-03ea-4ca4-965c-a57eae2aa138",
+   "title": "Face to Face by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/59038571-03ea-4ca4-965c-a57eae2aa138",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Face to Face (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Tell Me to My Face - Dan Fogelberg: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, folk rock, soft rock)\n- 샘플링: Lahaina Luna - Dan Fogelberg: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, folk rock, soft rock)\n- 샘플링: Twins Theme - Dan Fogelberg: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, folk rock, soft rock)\n- 샘플링: Silence and I - The Alan Parsons Project: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, art rock, soft rock)\n- 샘플링: Can’t Get It Out of My Head - Electric Light Orchestra: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: progressive rock, art rock, pop rock)\n- 샘플링: Old and Wise - The Alan Parsons Project: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, art rock, soft rock)\n- 샘플링: House at Pooh Corner - Loggins & Messina: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Evil Woman - Electric Light Orchestra: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, art rock, pop rock)\n- 샘플링: Be Free - Loggins & Messina: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: All Along the Watchtower - Dave Mason: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, pop rock, folk rock)\n- 샘플링: South City Midnight Lady - The Doobie Brothers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, soft rock, pop rock)\n- 샘플링: You Got Some Imagination - Boz Scaggs: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, adult contemporary, pop rock)\n- 샘플링: Everybody’s Next One - Steppenwolf: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, psychedelic rock)\n- 샘플링: Sometimes a Love Goes Wrong - Carrie Lucas: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Body and Soul - Firefall: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: country rock, rock, soft rock)\n- 샘플링: Jisco Dazz - Herbie Mann: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, soul jazz)\n- 샘플링: It Keeps You Runnin’ - The Doobie Brothers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, soft rock, pop rock)\n- 샘플링: Faith In The Families - Poco: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: country rock, soft rock, rock)\n- 샘플링: Nothing Like Love - Rockie Robbins: Genius와 MusicBrainz 모두 기록\n- 샘플링: The Letter - Deborah Washington: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: House at Pooh Corner - Kenny Loggins with Jim Messina: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546819",
+   "title": "Face to Face by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546819",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When two people are in a relationship, and there is poor communication about what one wants, or someone has unreasonable expectations about what each person is supposed bring to the relationship, things can quickly break down",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1547250",
+   "title": "Face to Face by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1547250",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "It’s much easier to reconcile with someone when you can see them and talk to them, especially if it’s someone you love and whom you’ve hurt badly",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1547240",
+   "title": "Face to Face by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1547240",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He failed to recognize that he was the source of the problems in their relationship (or failed to recognize his contributions if he wasn’t solely responsible). It took a breakup, some self-assessment, and a hard reunion to make him realize that she wasn’t in the wrong, and that he’d been making shit up to avoid self-analysis",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546822",
+   "title": "Face to Face by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546822",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "His prideful nature caused him to neglect his own faults and failings with regards to the relationship; the problems were further compounded when he makes unreasonable demands of the other party and magically wishes that he/she will suddenly turn into someone more agreeable",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1547244",
+   "title": "Face to Face by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1547244",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Things had been so badly screwed up that he couldn’t let their relationship end without first figuring out what exactly had gone wrong",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19540252",
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/wiki/Face_to_Face_(Daft_Punk_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Face to Face\" is a song by the French electronic music duo Daft Punk, featuring vocals and co-production by the American house music producer Todd Edwards. It was released on Daft Punk's second album Discovery (2001) and as a promotional single on 10 October 2003. As part of Discovery, the song appears in the film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem, and the section of the film in which the song appears serves as its music video.\nThe track uses Edwards' distinctive \"cut-up\" production style, incorporating over 20 uncredited samples from various soft rock and folk music songs. Daft Punk first successfully convinced Edwards to collaborate with them after the release of Homework (1997), meeting for two studio sessions to record and build the track.\nThe song achieved commercial success, reaching the number one spot on the Billboard Hot Dance Club Play chart in 2004. Two remixes by Cosmo Vitelli and Demon were made and included in Daft Punk's 2003 remix album Daft Club. Most of the samples remained unknown, being a subject of a search that continued until 2023, when fans used AI tools and asking Edwards to help uncover the remaining unknown samples.\n\n## Background and recording\nThomas Bangalter and Guy-Manuel de Homem-Christo of Daft Punk had met Todd Edwards prior to releasing their 1997 debut album, Homework. They wanted to collaborate with Edwards but struggled to convince him due to their then-unknown status. While the collaboration did not materialize, Daft Punk cited Edwards as an influence in their track \"Teachers\". They reconnected in 1999, meeting at Edwards' parents' house in New Jersey, where Edwards had his home studio.\nAfter gathering potential samples, the three worked on the track, with Bangalter adjusting the samples to the same key. Edwards and Bangalter played the samples over a set drum loop while Homem-Christo provided verbal input. One of the samples, featuring the lyrics \"Christopher Robin\", resembled the words \"face to face\" and inspired the song's title. After recording the base of the track, Daft Punk flew Edwards to Paris twice to complete the work at Bangalter's home studio. During the second trip, they instructed him to sing with a raspier tone, \"like the guy from Foreigner.\" The completed song contains Edwards' first two vocal takes, layered to create a doubling effect. Bangalter commented, \"Todd Edwards sings sometimes, but not like that. I think we were all very excited and surprised by the way he could sing this song.\"\nThe duo expressed gratitude for collaborating with Edwards, noting that it allowed them to branch out creatively. They remarked that \"we are free to explore other areas. It will be interesting to see what we'll do next. Now we can work with other people.\" They would later reunite with Edwards for the song \"Fragments of Time\", from their 2013 album Random Access Memories.\n\n## Composition\n\"Face to Face\" is composed in a common time of 4/4, with a tempo of 118 BPM in the key of G-sharp minor. As the album was originally conceived to accompany a live-action film, with \"Face to Face\" being intended for a battle scene, Edwards aimed to write lyrics that could resonate whether sung to another person, one's own reflection, or to God. According to Bangalter, the preceding track \"Short Circuit\" symbolized shutdown, with \"Face to Face\" symbolizing awakening thereafter to face reality.\n\n## Samples\nThe song features Edwards' distinctive \"cut-up\" production style, which involves editing samples and creating spaces between segments. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into the song. The song contains 20 known samples, which are uncredited in the Discovery liner notes. Most of the samples remained unknown for decades after its release. Early samples identified in the track included Electric Light Orchestra's \"Evil Woman\" and \"Can't Get It Out of My Head\", The Alan Parsons Project's \"Old and Wise\", and Loggins and Messina's \"House At Pooh Corner\". In 2016, Edwards released a video where he showed some of the isolated samples.\nIn late 2021, a user on a sample-related Discord server identified one of the unknown samples, \"South City Midnight Lady\" by The Doobie Brothers, using Google Assistant's 'hum to search' option. Another user utilized BlueStacks along with Google Assistant to input audio directly, successfully identifying the sample \"Sometimes a Love Goes Wrong\" by Carrie Lucas. In June 2023, Edwards hosted a TikTok livestream where he revealed a floppy disk containing all the samples gathered for the track. He explained that \"Face to Face\" primarily utilized folk music and soft rock samples because most of the songs came from his personal sample library. Later discoveries revealed additional samples in the track, including songs by Poco (\"Faith in the Families\"), Boz Scaggs (\"You Got Some Imagination\"), and Herbie Mann (\"Jisco Dazz\"), with Mann's song serving as the drum sample in the track. Later that month, a member of the server discovered the final unidentified sample from the song, identifying it as \"Nothing Like Love\" by Rockie Robbins.\n\n## Release and reception\n\"Face to Face\" was released as a limited promotional single in 2003, over 2 years after its inclusion on Discovery. It reached number one on the Billboard Dance Club Songs on 20 March 2004, before being overtaken by Britney Spears's \"Toxic\" the following week. The song stayed on the chart for a total of 16 weeks. Edwards received a framed Gold record for his contributions because of the song's inclusion in Discovery. Edwards himself was unaware that the single reached number one due to a strained relationship with his manager.\nThe song has been featured in several lists highlighting the top singles by Daft Punk and Todd Edwards. Mixmag placed it 30th among their top 33 songs, while Los Angeles Times ranked the song as the fourth greatest moment from the duo. In reviews of the album, John Bush of AllMusic described \"Face to Face\" as \"[twisting Edwards'] trademarked split-second samples and fully fragmented vision of garage into a dance-pop hit that could've easily stormed the charts in 1987,\" while Stephen Dalton of NME described the song as \"slice'n'dice Shannon-style clunk-funk.\"\n\n## Remix and cover versions\nDaft Punk commissioned two official remixes of the track by Cosmo Vitelli and Demon, both included in the 2003 remix album Daft Club. Promotional 12\" singles were released for those who pre-ordered the Daft Club album, and a CD single featuring Demon's remix of the song was released commercially. The remixes were unfavorably reviewed, with Nick Sylvester of Pitchfork criticizing Cosmo Vitelli for discarding the original's \"charming big-beat start/stops and jittery cut-ups\" and likening the Demon remix to a \"90s Detroit acidhouse treatment processed through the Oakenfold 'through the matrix' machine\". Ben Cardey of Vice commented that the Cosmo Vitelli remix, along with other tracks on the remix album, suffered from having producers unfamiliar to listeners. Dave Simpson of The Guardian said that the Cosmo Vitelli remix put \"a spectral sheen on the track's blue-eyed soul.\" Edwards created his own unofficial remix in 2003 featuring rerecorded vocals from himself, which he plays and sings along to in his live shows to this day.\n\n## Nickster's remix\nIn February 2024, producer Nickster covered the track using newer samples from the period of 1998 to 2012, including songs by Radiohead, Boards of Canada, LCD Soundsystem, MGMT, Carly Rae Jepsen, Lady Gaga, Estelle, and System of a Down. Viewers of the video praised Nickster's production skills and commended him for using different songs to create the same vibe as the original. DJ Mag described it as a \"masterclass is  [sic] sample chopping that also highlights the lengths to which Daft Punk went in the original track to create a new melody from old snippets.\"\n\n## Music video\n\"Face to Face\" is featured in the 2003 animated film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem, which serves as a visual realization of Discovery. The film was written by Daft Punk in collaboration with Cédric Hervet and directed by Kazuhisa Takenouchi, Hirotoshi Rissen, and Daisuke Nishio under the visual supervision of Leiji Matsumoto. The \"Face to Face\" segment follows the aftermath of the extraterrestrial pop band The Crescendolls seemingly subduing the villain, Earl de Darkwood, at his manor. Construction crews unearth the space vessel piloted by Shep, who had rescued the band from enslavement and brainwashing by Darkwood, who had disguised himself as their manager. Police investigate the record company the band had been signed to and search every part of Darkwood Manor. A news report depicts montage scenes of an operation to send The Crescendolls back to their home planet using Shep's ship. The report also explains the situation, revealing that The Crescendolls were not the only group to have experienced this. One of the band members, Octave, is shown in a hospital, recovering from an earlier altercation with security guards at the record company. As the band prepares to leave Earth, people wave goodbye to them from all over the world.\n\n## Credits and personnel\nCredits for \"Face to Face\" adapted from the 12\" Maxi single liner notes.\n\nThomas Bangalter – production, writing\nGuy-Manuel de Homem-Christo – production, writing\nTodd Imperatrice – production, vocals",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Face to Face Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\n\"Voyager\" has guitar riffs, harp-like 80s synths, and a funky bassline. \"Veridis Quo\" is a \"faux-orchestral\" synthesiser baroque song; according to Angus Harrison, its title is a pun on the words \"very disco\". \"Short Circuit\" is an electro-R&B song with breakbeats and programmed drum patterns. \"Face to Face\" is a dance-pop song featuring vocals from Todd Edwards and is more pop-oriented than the other tracks on Discovery. Bangalter noted that the preceding track \"Short Circuit\" represented the act of shutting down and that \"Face to Face\" represents regaining consciousness and facing reality. \"Too Long\", the final track, is a ten-minute-long electro-R&B song.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.\nDaft Punk initially planned to release every song on Discovery as a single, according to Orla Lee-Fisher, who was head of marketing for Virgin Records UK at the time, although this plan was eventually shelved. \"One More Time\" was released in 2000, ahead of the album's release. The album was released on 12 March 2001, followed by singles for \"Aerodynamic\", \"Digital Love\", \"Harder, Better, Faster, Stronger\", \"Something About Us\", and \"Face to Face\".\nAs of May 2013, Discovery had sold 802,000 copies in the US. \"One More Time\" was its most successful single, reaching number one on the French charts and the Billboard Hot Dance Club Songs charts and reaching the top ten on seven other charts. It remained Daft Punk's most successful single until the release of \"Get Lucky\" in 2013. The fifth single, \"Face to Face\", reached number one on the Billboard Hot Dance Club Songs chart in 2004. Discovery had sold at least 2.6 million copies as of 2005.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1330514",
+   "title": "Twin Sons of Different Mothers",
+   "url": "https://en.wikipedia.org/wiki/Twin_Sons_of_Different_Mothers",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Tell Me to My Face Dan Fogelberg song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Twin Sons of Different Mothers is a collaboration album by American singer-songwriter Dan Fogelberg and jazz flutist Tim Weisberg, released in 1978. It was the first of two collaborations between the pair; the second was No Resemblance Whatsoever.\nThe album peaked at number 8 on the Billboard 200, and at number 7 on the Cashbox Top 100 Albums. The album was a double-platinum seller. The closing track of the album, \"The Power of Gold\", was released as a single, reaching number 24 on the Billboard Hot 100 and number 51 in Canada.\n\n## Background\nAmerican music journalist Paul Zollo wrote that Fogelberg, after the success of his album Nether Lands, wanted to make his next album \"completely about music, without any commercial aspirations whatsoever\". Having previously worked with Weisberg on Nether Lands, Fogelberg invited him to make the album a duet. At the time, they both had long hair and beards, so they decided to title the album Twin Sons of Different Mothers. The single \"The Power of Gold\" was added to the album at the last minute, due to the initial track they had planned to use having the piano out of tune with the orchestra, and it having to be redone. To avoid the cost of that endeavor, Fogelberg quickly penned \"The Power of Gold\", which was instead added to the album. Little did he know, Zollo opines, that the single would become one of the \"biggest hits of his career\".\nZollo also wrote that Fogelberg wasn't really optimistic about the success of the duo's album, and \"expected it to be savagely attacked by the critics\", so he flew to Europe with some friends before the album was released. He was astounded when he received an \"excited call from his manager Irving Azoff informing him that the album had gone Top 20\". Zollo goes on to say that Fogelberg figured \"there was no sense in fighting it\", so he then returned to the United States, and \"went into the studio immediately to work on songs for his next album, Phoenix\".\n\nThis album constitutes a collaboration, experimental in nature, between Tim and myself. It is an attempt for both of us to move outside our own recognizable boundaries and try new directions - new forms of music which we rarely get to explore on our own. It is a chance to stretch, an opportunity to grow and a hell of a lot of fun.\n\n## Critical reception\nCash Box said the album \"combines the talents of two performers in an experimental way\" and \"interestingly blends the folk-rock, guitar flavored elements of Fogelberg's music with Weisberg's more airy, free-spirited, flute laden sound\". They pointed to \"Tell Me To My Face\" and \"The Power of Gold\" as \"standouts\" on the LP. Madeline Kind of The Jerusalem Post Magazine, was blunt in her assessment of the album, calling it \"rather boring\".\nAuthor Dave DiMartino from Billboard Books, highlighted the \"extraordinary version\" of the Hollies' \"Tell Me to My Face\", that \"revealed an aspect of Fogelberg's rock roots that hasn't been on display since\". In 2003, Blender rated Twin Sons of Different Mothers as the \"worst CD\" of Fogelberg's, with Fogelberg additionally being listed number 19 on \"The 50 Worst Artists In Music History\".\nThe San Francisco Bay Guardian said the album was \"generally satisfying\", remarking that Fogelberg \"dominated most of the album\", and praised the tracks \"Hurtwood Alley\" and \"The Power of Gold\" as \"especially propelling\". They also noted that the album had an \"occasional tendency toward musical cliche\". They criticized \"Guitar Etude No. 3\" as sounding like a \"warped version of 'Girl From Ipanema'\".\nAmerican music critic Dave Marsh wrote in The Rolling Stone Record Guide that the album reminded him of \"smooth post-rock cocktail-lounge Muzak\". He criticized Fogelberg for being \"bland\", but said Weisberg made up for it in \"spades\". He also said the \"combination ought to be marked as an insomnia cure\".\nIn 2001, French duo Daft Punk, along with American producer Todd Edwards, sampled the tracks ''Twins Theme'', ''Tell Me to My Face'' and ''Lahaina Luna'' on their song Face To Face from their album Discovery.\n\n## Production\nDan Fogelberg – producer\nTim Weisberg – producer\nMarty Lewis – engineer, mixing\nGlenn Meadows – mastering\nJohn Kosh – art direction, design\nNorman Seeff – photography\nFront Line Management – management\nStudios\n\nRecorded at Record Plant (Sausalito, California); A&M Studios and Sunset Sound (Hollywood, California); The Village Recorder, Wally Heider Recording Studios and United Studios (Los Angeles, California).\nMixed at Quadraphonic Sound Studios (Nashville, Tennessee).\nMastered at Masterfonics (Nashville, Tennessee).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1311795",
+   "title": "Dan Fogelberg",
+   "url": "https://en.wikipedia.org/wiki/Dan_Fogelberg",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Twins Theme Dan Fogelberg song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Daniel Grayling Fogelberg (August 13, 1951 – December 16, 2007) was an American singer, songwriter, and multi-instrumentalist widely known for his 1970s and 1980s soft rock hits, including \"Longer\" (1979), \"Same Old Lang Syne\" (1980), \"Leader of the Band\" (1981) and \"Run for the Roses\" (1982).\n\n## Early life and family\nDan Fogelberg was born in Peoria, Illinois, on August 13, 1951. He was the youngest of three sons born to Margaret (née Irvine, 1920–2015), a classically trained pianist, and Lawrence Peter Fogelberg (1911–1982), a band director at Woodruff High School in Peoria, at Pekin Community High School in Pekin, Illinois, and at Bradley University in Peoria. Fogelberg's mother was a Scottish immigrant and his father was of Swedish descent.\nFogelberg often related his story of his father having allowed him to \"conduct\" the Bradley University school band at age 14. In 1981, Fogelberg released the song \"Leader of the Band\", which was written for and inspired by his father.\nUsing a Mel Bay course book, Fogelberg taught himself to play a Hawaiian slide guitar that his grandfather had given him. He also learned to play the piano. At age 14, he joined a band, the Clan, which covered the Beatles. His second band was another cover band, the Coachmen, who released a single in 1967 with both tracks written by Fogelberg, recorded at Golden Voice Recording studio in South Pekin, Illinois, and released on the Ledger Record label: \"Maybe Time Will Let Me Forget\" and \"Don't Want to Lose Her\".\nAfter graduating from Woodruff High School in 1969, Fogelberg studied theater arts and painting at the University of Illinois at Urbana-Champaign. He began performing as a solo acoustic player at a coffeehouse, \"The Red Herring\", where he made his first solo recordings as part of a folk festival in 1971. He was discovered by Irving Azoff, who started his music management career promoting another Champaign-Urbana act, REO Speedwagon. Azoff sent Fogelberg to Nashville, Tennessee, to hone his skills. There he became a session musician and recorded his first album with producer Norbert Putnam. In 1972, Fogelberg released his debut album Home Free to a lukewarm response, although it eventually reached platinum status.\nHe performed as an opening act for Van Morrison in the early 1970s.\n\n## Career\nWZZQ, a radio station in Jackson, Mississippi, gave Home Free a lot of airplay and some local promoters secured the City Auditorium in Jackson for a concert. They sold out the show in ten days and when they called Fogelberg's agent to let him know the show had sold out, he was in disbelief because Fogelberg had been playing in clubs with fewer than 100 people in attendance, whereas the City Auditorium had 2,500 seats. On February 22, 1974, this show was broadcast and recorded by WZZQ.\nFogelberg's second effort was successful – the 1974 Joe Walsh-produced album Souvenirs. The song \"Part of the Plan\" became his first hit. Fogelberg also received contributions from the Eagles throughout the album. He had toured with the Eagles during this time. After Souvenirs, he released a string of gold and platinum albums, including Captured Angel (1975) and Nether Lands (1977).\nHis 1978 Twin Sons of Different Mothers was the first of two collaborations with jazz flutist Tim Weisberg, which found commercial success with songs such as \"The Power of Gold\".\nPhoenix, from 1979, reached the top 10, with \"Longer\" becoming a #2 pop hit in 1980 and peaking at number 59 on the UK Singles Chart – his sole entry on that chart. This LP eventually sold two million copies. It was followed by a Top 20 hit \"Heart Hotels\". The album also reached number 42 on the UK Albums Chart, likewise his only entry on that chart.\nIn 1980, Fogelberg appeared on the soundtrack to the film Urban Cowboy with his song \"Times Like These\". He performed live on television for the first time.\nThe Innocent Age, released in October 1981, was Fogelberg's critical and commercial peak. The double album included four of his biggest hits: \"Same Old Lang Syne\", \"Hard to Say\", \"Leader of the Band\", and \"Run for the Roses\". He drew inspiration for The Innocent Age from Thomas Wolfe's novel Of Time and the River. A 1982 greatest hits album contained two new songs, both of which were released as singles: \"Missing You\" and \"Make Love Stay\". In 1984, he released the album Windows and Walls, containing the singles \"The Language of Love\" and \"Believe in Me\".\nFogelberg released High Country Snows in 1985. Recorded in Nashville, it showcased his and some of the industry's best talent in bluegrass. Vince Gill, Ricky Skaggs, Doc Watson, Jerry Douglas, David Grisman, Chris Hillman, and Herb Pedersen contributed to the record. In a world he defined as \"life in the fast lane\", Fogelberg described the music as \"life in the off-ramp\". In late 1985, he switched gears and took to the road with a group of musician friends, including Joe Vitale, Paul Harris, Tino Gonzales, Jeff Grossberg and Rick Rosas, playing blues in small clubs throughout Colorado as Frankie and the Aliens, covering songs by Cream and Muddy Waters, among others. 1987 heralded a return to rock with Exiles, an album that contained \"What You're Doing\", a throwback to the old Stax Records sound made famous in Memphis during the 1960s. The Wild Places, an album whose theme was the preservation of nature, was released in 1990 followed by a tour. His live Greetings From The West album, and full-length concert film (with interview segments) of the same name, were released in 1991.\nRiver of Souls, released in 1993, was Fogelberg's last studio album for Sony Records. In 1997, the box set Portrait encompassed his career with four discs, each highlighting a different facet of his music. In 1999, he released a Christmas album, The First Christmas Morning, and in 2003, Full Circle showcased a return to the folk-influenced 1970s soft rock style of music.\nIn May 2017, a live album of Fogelberg's performance at Carnegie Hall, championed by his wife, sourced from a 1979 tape made by his touring sound company, was released. It peaked at No. 71 on the Billboard album chart on June 10, 2017, becoming the first of Fogelberg's live albums to chart on the Billboard Top 200 chart.\n\n## Personal life\nFogelberg was married three times: to Maggie Slaymaker from 1982 to 1985, to Anastasia Savage from 1991 to 1996 and to musician Jean Marie Mayer from 2002 until he died in 2007.\nFrom the early 1980s until his cancer diagnosis, Fogelberg lived near Pagosa Springs, Colorado, on a working ranch, which housed a recording studio that he built. He also owned a home in Maine on Deer Isle, overlooking Eggemoggin Reach.\n\n## Cancer diagnosis and death\nIn May 2004, Fogelberg was diagnosed with advanced prostate cancer. After undergoing therapy, his cancer went into partial remission. In August 2005, Fogelberg announced the success of his cancer treatments. However, his cancer returned and on December 16, 2007, Fogelberg died at his  home in Deer Isle, Maine, at the age of 56. Fogelberg was cremated and his ashes were scattered on Eggemoggin Reach (from his song \"The Reach\") off the coast of Maine.\nIn 2009, Fogelberg's widow, Jean Fogelberg, produced Love in Time, a collection of 11 previously unpublished songs that Fogelberg had asked her to release after his death. Love in Time became the first Dan Fogelberg album to chart since River of Souls in 1993, reaching number 117 on the Billboard Top 200 on October 10, 2009.\n\n## Legacy\nIn tribute to Dan and his father Lawrence Fogelberg, Peoria renamed Abington Street in the city's East Bluff neighborhood \"Fogelberg Parkway\". The street runs along the northeast side of Woodruff High School, Fogelberg's alma mater and where his father was a teacher and bandleader. Fogelberg Parkway continues to the intersection of N. Prospect and E. Frye, the location of the convenience store where Fogelberg ran into his high school sweetheart one Christmas Eve – as described in the song \"Same Old Lang Syne\". A group of Fogelberg fans created a memorial garden in Riverfront Park in 2010.\nIn 2017, ten years after the singer's death, Jean Fogelberg released Dan Fogelberg - Live at Carnegie Hall which immediately became a fan favorite. That same year, she released a CD tribute to Dan's work, A Tribute to Dan Fogelberg, with performances by his old friend and producer Joe Walsh with Eagles, Garth Brooks, Trisha Yearwood, Vince Gill, Amy Grant, Jimmy Buffett, Michael McDonald, Randy Owen, Donna Summer, Boz Scaggs, Dobie Gray, the Zac Brown Band, and other artists. Seven years in the making, the tribute CD was co-produced by Jean, with major assistance from Dan Fogelberg's friend, producer and arranger Norbert Putnam; Fogelberg's longtime friend and manager, Irving Azoff; and Denver music promoter Chuck Morris. In conjunction with the tribute CD, Fogelberg was inducted into the Colorado Music Hall of Fame at its \"Rocky Mountain Way\" induction concert at Fiddler's Green Amphitheater on Fogelberg's birthday, August 13, 2017.\nPart of the Plan is a musical using the music of Fogelberg. Starring Harley Jay and Kate Morgan Chadwick, it opened on September 8, 2017, at the Tennessee Performing Arts Center (TPAC) in Nashville. Written by Kate Atkinson & Karen Harris of K-Squared Entertainment, the new musical played nineteen performances in TPAC's James K. Polk Theatre in September 2017 and swept the 2017 Broadway World Regional Awards with 15 wins including BEST NEW WORK\nand BEST MUSICAL.\nMy Morning Jacket frontman Jim James has cited Fogelberg as a musical favorite and an influence, with \"Leader of the Band\" being the first single he ever bought. James' home studio features a Trident Series 80 recording console that formerly belonged to Fogelberg. Garth Brooks has stated that Fogelberg influenced his music. \"There are songs that people say are the soundtrack of your life... In college, I would take out my Dan Fogelberg records and would read a passage (of lyrics) from Fogelberg's work and go about my day. That was an artist who changed my life, who made me change where I wanted to go and the music I wanted to play and thus, led me here.\"\n\n## Studio albums\nHome Free (1972)\nSouvenirs (1974)\nCaptured Angel (1975)\nNether Lands (1977)\nPhoenix (1979)\nThe Innocent Age (1981)\nWindows and Walls (1984)\nHigh Country Snows (1985)\nExiles (1987)\nThe Wild Places (1990)\nRiver of Souls (1993)\nThe First Christmas Morning (1999)\nFull Circle (2003)\n\n## with Tim Weisberg\nTwin Sons of Different Mothers (1978)\nNo Resemblance Whatsoever (1995)\n\n## Posthumous\nLove in Time (2009)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

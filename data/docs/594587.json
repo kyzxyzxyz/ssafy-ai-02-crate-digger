@@ -1,0 +1,392 @@
+{
+ "song_id": 594587,
+ "full_title": "Frontier Psychiatrist by The Avalanches",
+ "queries": [
+  "Frontier Psychiatrist The Avalanches song",
+  "My Way of Life The Enoch Light Singers song",
+  "Overture Maurice Jarre song",
+  "La Chaparrita Percy Faith & His Orchestra song",
+  "La Chaparrita Percy Faith song",
+  "Since I Left You The Avalanches album"
+ ],
+ "candidates": [
+  {
+   "title": "Frontier Psychiatrist",
+   "url": "https://en.wikipedia.org/?curid=3617548",
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Electricity (The Avalanches song)",
+   "url": "https://en.wikipedia.org/?curid=34960980",
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/?curid=597684",
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "My Way of Life",
+   "url": "https://en.wikipedia.org/?curid=76278760",
+   "query": "My Way of Life The Enoch Light Singers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Ray Conniff",
+   "url": "https://en.wikipedia.org/?curid=457156",
+   "query": "My Way of Life The Enoch Light Singers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Carousel (musical)",
+   "url": "https://en.wikipedia.org/?curid=7566",
+   "query": "My Way of Life The Enoch Light Singers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dick Van Dyke on screen and stage",
+   "url": "https://en.wikipedia.org/?curid=57146910",
+   "query": "My Way of Life The Enoch Light Singers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lara's Theme",
+   "url": "https://en.wikipedia.org/?curid=7432075",
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Doctor Zhivago (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=73810801",
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Lawrence of Arabia (film)",
+   "url": "https://en.wikipedia.org/?curid=43452",
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Voice of the Guns",
+   "url": "https://en.wikipedia.org/?curid=4516295",
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "God Save the Tsar!",
+   "url": "https://en.wikipedia.org/?curid=160574",
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You (song)",
+   "url": "https://en.wikipedia.org/?curid=12915908",
+   "query": "Since I Left You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "Since I Left You The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-594587",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-frontier-psychiatrist-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Frontier Psychiatrist” is the most well-known song by the Australian electronic/sampledelia group The Avalanches. The song fits into the relatively unknown genre of “plunderphonics”–a song entirely made up of components of other songs, movie and film dialogue and sound effects.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-ea8095ef-700b-4a06-9f40-9b22120c3d32",
+   "title": "Frontier Psychiatrist by The Avalanches — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/ea8095ef-700b-4a06-9f40-9b22120c3d32",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Frontier Psychiatrist (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: My Way of Life - The Enoch Light Singers: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Overture - Maurice Jarre: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soundtrack, conductor, score)\n- 샘플링: La Chaparrita - Percy Faith & His Orchestra: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Lover and a Friend - Eddie Bo & Inez Cheatham: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Frontier Psychiatrist - Wayne and Shuster: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: (You Are) My Way of Life - Bert Kaempfert & His Orchestra: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: A Gray Line Tour of Historic Boston (B-side) - The Gray Line: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4439542",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4439542",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Nearly everything in this section is sampled from 20th Century comedy duo Johnny Wayne and Frank Shuster’s “Frontier Psychiatrist” sketch.\n\nIt both lends itself to the name of the song as well as deepens the doubts about the protagonist’s mental state.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4439459",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4439459",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This dialogue is lifted straight from the 1981 film Polyester, written and directed by John Waters. In the scene, the main character, Francine Fishpaw, is informed by her son’s principal that he’s been expelled from school.\n\nThroughout the song, the character’s mental state is questioned, a doubt created by introducing the song with this snippet of dialogue.\n\nhttps://youtu.be/Feb5D3SCdew?si=jyVETv2ngVpAA_wU&t=9s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4723438",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4723438",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample comes from the 1953 documentary The Conquest of Everest, covering the first successful summit of Everest by Edmund Hillary and Tenzing Norgay that same year. In the 36th minute of the movie, narrator Meredith Edwards introduces a scene:\n\nAvalanches above, business continues below. At one of the icefall camps, they have just received their last supplies of oxygen…\n\nThe use of the sample may be a take on the character’s mental state. The “avalanche above” could refer to his head being mixed up, while “business continues below” is how it would not appear so on the outside.\n\nAlso because they’re called The Avalanches? Get it? Ba-dum-tiss.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5152851",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/5152851",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample is taken the story “The Piece of Wood That Talked” from a 1966 childrens' album by Theresa Worman (as “Aunt Theresa”) called Please Tell Me a Story.\n\nThis verse could be taken a few ways. The lady is just having a fun conversation with someone who she knows will give silly little answers.\n\nOr, in the frame of the song, she could actually be interviewing the little girl to see if she’s mentally ill. Once she says “a bird?” the lady corrects her with a specific bird, a parrot.\n\nThe mariachi song in the coda passage is sampled from the 1951 Italian movie “Anna”. The song is called “El negro zumbon” (The Jolly Black Man), written by Armando Trovajoli.\n\nhttps://www.youtube.com/watch?v=j-HNZLg6ntI",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14531069",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14531069",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The hook comes from My Way Of Life by Enoch Light and The Enoch Lights Singers\nhttps://www.youtube.com/watch?v=EkiYXxEg1rI",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-24891797",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/24891797",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another sample that represents the scrambled, confusing, and whimsical mind state of the song’s protagonist and another sample from Johnny Wayne and Frank Shuster’s comedy sketches.\n\nThe disoriented and delusional mind sees random shapes, archetypes, and from it’s perspective a world that is completely unrecognizable.\n\nThis section is from the 1959 radio broadcast of “I Was A TV Addict”\n\nhttps://www.youtube.com/watch?v=EY4wI1Lwc1w",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32481542",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32481542",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The first sample here is taken from the story “The Leopard” from a 1966 album called “Aunt Theresa, Please Tell Me a Story”.\n\nThe inclusion of these particular samples evoke imagery of witness reports, further mystifying the protagonist with comments about his off-kilter hobbies and skin complexion.\n\nThe second sample is taken from a 1962 record called “The Gray Line Sound Tour of Historic Boston” (specifically a section on Paul Revere and the Paul Revere House). This record is also the source of the ‘Massachusetts Institute of Technology’ sample in “ETOH”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32061885",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32061885",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A sample from the 1967 comedy sketch “Riot Suit” by Flip Wilson.\n\nFlip jokes that he stole the suit he’s wearing while in Cleveland during the 1966 Hough Riots:\n\nI got this suit in Cleveland, right out of the window… There was a vest that went with the suit, I wanted to get that too. And a pair of shoes, I liked those, and I promised my girlfriend I’d get her a colour television. I couldn’t carry all that stuff. I had to leave some of it so I could help my uncle carry a couch.\n\nThe television in a window ties this sketch into the “I Was a TV Addict” samples earlier in the verse.\n\nhttps://www.youtube.com/watch?v=cgfPiUla47U",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32061867",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32061867",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample comes from Wayne and Shuster’s comedy radio sketch “A Shakespearean Baseball Game”.\n\nCaptain: Lay on, Macduff! And nuts to him\ncries “Hold, enough”!\nManager: A hit! A very palpable hit!\nUmpire: Foul ball!\nManager: Foul ball? He called that foul! A\nplague upon him! That ball was fair.\nCaptain: Fair it was indeed. You, sirrah, that\nball was fair.\nUmpire: That ball was foul.\nCaptain: So fair a foul I have not seen.\nAccursed knave, with heart as black\nAs coat you wear upon your back\nGet thee a pair of glasses.\nGet thee to an optometrist!\nUmpire: Now look here I gotta call ‘em the way I see 'em, not the way, I feel and I know that ball, that call was right.\nCaptain: I would the gods had made thee more\npoetical.\n\nThe line is a reference to Shakespeare’s Hamlet, Act III Scene I, in which the titular character despairs about women:\n\nBe thou as chaste as ice, as pure as snow, thou shalt not escape calumny. Get thee to a nunnery, go: farewell. Or, if thou wilt needs marry, marry a fool; for wise men know well enough what monsters you make of them.\n\nhttps://www.youtube.com/watch?v=5GTr082S1ds",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31518938",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31518938",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A sample of Laurie Anderson from a 1986 interview for the soundtrack of  Home of the Brave\nhttps://www.youtube.com/watch?v=9GrFDRtPZNU&t=639s\n\nThe violin melody itself comes from Ron Goodwin and His Orchestra’s 1968 recording of William Walton’s “Spitfire Prelude and Fugue”.\nhttps://youtube.com/watch?v=Z-7s66R15PA&t=3m50s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32481530",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32481530",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Some playful sampling to hype up the following refrain, allusion to “fasten your seatbelts”.\n\nThe “juice” sample is taken the story “Picking Berries” from a 1966 album called “Aunt Theresa, Please Tell Me a Story”:\n\nYou don’t need to count [my berries]. I can see I don’t have as many as Billy and Mary do.\nBut you have a lot more juice on your chin than we do!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32061879",
+   "title": "Frontier Psychiatrist by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32061879",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As with earlier samples in this verse, this is lifted from the radio sketch “I Was a TV Addict” on The Wayne and Shuster Show, which was broadcast on CBC radio in the late 1940s and early 1950s. Jonny Wayne narrates a film-noir story in which he visits a store with Frank Shuster to buy a TV:\n\n\nThere it was in front of me: the little square box with the screen that was going to ruin my life. I didn’t know it then but I was soon to become the man with the golden eyeball…\n\nAs the screen lit up, I felt strangely hypnotized; the images seemed to dance into my brain. I was in another world – a world of cowboys, private eyes, and musketeers. It was wonderful. I felt as if I were in a dream.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3617548",
+   "title": "Frontier Psychiatrist",
+   "url": "https://en.wikipedia.org/wiki/Frontier_Psychiatrist",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Frontier Psychiatrist\" is a song by Australian electronic music group The Avalanches. It was released on 21 August 2000 as the second single from the group's debut album Since I Left You. Produced by Avalanches members Robbie Chater and Darren Seltmann, under their production alias Bobbydazzler, the track is built around many sampled elements, much like other tracks from its parent album. Samples include prominent vocal samples of the sketch \"Frontier Psychiatrist\" by comedy duo Wayne and Shuster, and an orchestral background sourced from an Enoch Light version of the composition \"My Way of Life\" (1968).\nUpon release, it peaked at number 18 on the UK Singles Chart and number 49 in the group's native Australia, becoming their first single to enjoy commercial success. \"Frontier Psychiatrist\" was well received by music critics, who praised the Avalanches' use of samples.\n\n## Background\nAccording to group members, \"Frontier Psychiatrist\" was not planned beforehand by the group and in their words, \"happened from us just messing around.\" Group members Robbie Chater and Darren Seltmann were driving figures in the production of the album, spending months scouring Melbourne's \"old record stores for old records\" and spending hours sampling music from the records they found to create. The duo primarily worked with a Yamaha Promix 01 and Akai S2000 samplers. Dexter Fabay, turntablist and keyboardist for the band, brainstormed the idea for \"Frontier Psychiatrist\", and his scratching is heard prominently on the track.\n\n## Composition\n\"Frontier Psychiatrist\" is built around several elements sampled from other music; Chater and Seltmann, who produced the track, sampled music from several vinyl records in the production and creation of Since I Left You. The track also makes prominent use of scratching done by the band's turntablist Dexter Fabay.\nThe prominent orchestral sample heard throughout the track is sourced from a recording by the Enoch Light Singers of the 1968 composition \"My Way of Life\", originally composed by Bert Kaempfert, Herbert Rehbein and Carl Sigman.\nThe track also contains several vocal samples of Canadian comedy duo Wayne and Shuster, the most prominent of these samples taken from the duo's comedy routine \"Frontier Psychiatrist\", as well as the John Waters movie Polyester.\nOnly the aforementioned three samples are credited in the liner notes of Since I Left You; various other uncredited samples are used in the track, with sources ranging from Harvey Mandel's 1968 cover of the spiritual \"Wade in the Water\" and comedy routines by Flip Wilson, to sketches from Sesame Street and Maurice Jarre's main theme from Lawrence of Arabia.\nThe closing mariachi band plays \"El Negro Zumbón\", first performed by Flo Sandon's, who doubles Silvana Mangano in the 1951 movie Anna.\n\n## Critical reception\nCritics acclaimed \"Frontier Psychiatrist\". Marc Savlov of The Austin Chronicle said it was \"hands down the best example of the sheer giddy pleasure of turntablist art you've likely ever heard.\" Matt LeMay of Pitchfork described the track as \"one of the funniest songs I've heard in ages\", praising its vocal samples, including \"brilliant scratching on a sample of a parrot\". Christine Hsieh of PopMatters wrote: \"Most impressively, though, is the way the Avalanches make things like whinnying horses and spoken word sound kooky and fresh instead of recycled and stale.\" She cited \"Frontier Psychiatrist\" as a \"perfect example of this aesthetic\". Matthew Horton, writing for the book 1001 Songs You Must Hear Before You Die, described it as \"the album [Since I Left You] in microcosm—busy, daft, composed of countless unconnected parts, yet somehow entirely natural as a whole.\"\n\"Frontier Psychiatrist\" and Soulwax's \"No Fun / Push It\" were the subjects of a short essay written by English writer Nick Hornby as a part of his book Songbook, a collection of short essays on tracks with particular emotional resonance to Hornby.\nIn 2025, the song placed 58 on the Triple J Hottest 100 of Australian Songs.\n\n## Music video\nThe \"Frontier Psychiatrist\" music video, directed by Tom Kuntz and Mike Maguire, features characters re-enacting and musicians playing elements of the track, including vocal samples, violins, horns, serpents and drums.\nThe video was released to critical acclaim. It was the runner-up in the \"Best Music Video\" category at the 2002 Rushes Soho Shorts Film Festival. Pitchfork Media placed the video at No. 19 on their list of the \"Top 50 Music Videos of the 2000s\".\nAn alternative video was made, featuring actors acting out the \"dialogue\" of the track in various scenes, including a psychiatrist's office and \"Dexter's\" bedroom. In addition, Rorschach ink-blots are animated to reflect various samples in the track.\n\n## Release\n\"Frontier Psychiatrist\" was released as the album's second single on 21 August 2000. Tracks included on \"Frontier Psychiatrist\" singles in Australia and the United Kingdom included remixes of \"Frontier Psychiatrist\" by Mario Caldato, Jr., \"With My Baby\", \"Slow Walking\" and \"Yamaha Superstar\", the latter two having been previously released on the Avalanches' 1997 single \"Undersea Community\". The single peaked at number 18 on the UK Singles Chart on the week ending 21 July 2001 and peaked at number 49 in Australia on the week ending 15 October 2000. In the United States, \"Frontier Psychiatrist\" was released on 6 November 2001 as the group's debut single.\nVarious promotional DVD singles containing the music video were also released.\n\n## Credits and personnel\nPersonnel\nBobbydazzler (aka Robbie Chater and Darren Seltmann) – producer, mixing, arrangement\nRobbie Chater – arrangement, producer, songwriter, mixing, Yamaha Promix 01 and Akai S2000 samplers\nTony Diblasi – songwriter\nDexter Fabay – songwriter, turntables\nBert Kaempfert – songwriter\nMike Marsh (aka Mike's) – mastering\nGordon McQuilten – songwriter\nHerbert Rehbein – songwriter\nDarren Seltmann – arrangement, producer, songwriter, mixing, Yamaha Promix 01 and Akai S2000 samplers\nCarl Sigman – songwriter\nCredits adapted from CD single liner notes and Since I Left You liner notes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-597684",
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/wiki/Since_I_Left_You",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Frontier Psychiatrist The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Since I Left You is the debut studio album by Australian electronic music group The Avalanches, released on 27 November 2000 by Modular Recordings. It was produced by group members Robbie Chater and Darren Seltmann (under the pseudonym Bobbydazzler), and samples extensively from various genres. The album was recorded and produced at two separate, near-identical studios by Chater and Seltmann, exchanging audio mixes of records they sampled.\nAfter the album's positive reception in Australia, the duo considered an international release – its date was held back until 2001 in the United Kingdom and North America and appeared in slightly altered forms. The delay and changes occurred so that the group could obtain permission to use the samples or use replacements. Four singles were released from the album: \"Electricity\", \"Frontier Psychiatrist\", \"Since I Left You\", and \"Radio\". The group promoted the album by organising headlining tours in Australia, Europe and the United States.\nSince I Left You was acclaimed by critics. It peaked in the top 30 on the ARIA Albums Chart, number 12 in Norway, number eight on the UK Albums Chart and, in the United States, at number ten on the Top Electronic Albums chart and in the top 40 on the Top Heatseekers chart. At the ARIA Music Awards of 2001, it won in four categories: Breakthrough Artist – Album, Best Dance Release, Producer of the Year for Bobbydazzler, and Breakthrough Artist – Single for \"Frontier Psychiatrist\". Since I Left You became one of the best-reviewed albums of the 2000s, and was listed at number ten in the book 100 Best Australian Albums.\nInitially, Seltmann and Chater were not planning for an international release. They were not concerned with copyright restrictions and so did not keep a list of which tracks were being sampled. According to Chater, they \"were really unorganised and were just sampling on the fly as tracks progressed ... We had no idea the record would get such a wide-scale release so we saw no need to keep track of what we were using – we were definitely guilty of harbouring a 'No-one's going to listen to it anyway' sort of attitude.\" The sources span many different styles of music, sampling artists such as Françoise Hardy, Blowfly, Sérgio Mendes, Raekwon, Wayne and Shuster, and Madonna. Seltmann felt that \"[t]he more rejected and unwanted the record that a sample comes from, the more appealing it is, I guess it's almost a reaction to rare record finding, but occasionally things like 'Holiday' come up\". He described how making sample tapes for each other created some samples which were intended as \"funny samples\" that they had no original intention to get clearance for. In particular, Madonna's song \"Holiday\" was \"one of those where we put something together, ended it with \"Holiday\" and all had a big laugh. It ended up where we couldn't live without it so I guess we just had to make that one work\". Later, Seltmann and Chater had a few problems when trying to clear all the samples. One sample that had to be removed was from Rodgers and Hammerstein in the intro that featured harps and girls singing. After checking clearances, \"[t]he album is slightly different to its original form in that it had a whole new introduction, which apparently was really recognisable, so we had to take that off straight away\". The Avalanches worked with sample-clearance expert Pat Shannahan to clear the thousands of samples in the record. The group played their songs to flatmates to get input on which tracks were worth including on the album. \"Electricity\" was the first song the group felt that worked; it was a last-minute addition to the album as The Avalanches felt the song \"still sounds good\". In February 2000, Seltmann (as Dazzler) and Chater (as Bobby C) finished production on the album under the pseudonym Bobbydazzler, and its official title was revealed as Since I Left You in March 2000.\nSince I Left You was originally developed to be a concept album. Chater described its initial theme as a love story, \"an international search for love from country to country. The idea of a guy following a girl around the world and always being one port behind. And that was just because we had all these records from all over the world, and we'd like to use all that stuff.\" The idea was ultimately abandoned when the group felt they should not make their themes too obvious. The album's sound was in response to dance music at that time, that Chater felt was \"about big drums, big production: think of a record like the Chemical Brothers' 'Block Rockin' Beats', with those amazing drums, and how huge those records sounded\". The group felt their early music could not compare to that sound and desired a recording with less bass that was influenced by 1960s music such as the Beach Boys and Phil Spector.\nWhen Since I Left You was being recorded, The Avalanches had trouble choosing songs to be released as singles, finding them not sounding as good outside the context of the album. On 13 Sep",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-76278760",
+   "title": "My Way of Life",
+   "url": "https://en.wikipedia.org/wiki/My_Way_of_Life",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "My Way of Life The Enoch Light Singers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"My Way Of Life\" is a song written by Bert Kaempfert, Herbert Rehbein, and Carl Sigman, appearing in Kaempfert's 1968 album of the same name. The instrumental peaked at #17 on the Billboard Adult Contemporary Chart.\n\n## Frank Sinatra version\nKaempfert, Rehbein and Sigman were regular songwriters of works sung by Frank Sinatra, with all three writing Sinatra's 1967 hit \"The World We Knew (Over and Over)\", and Kaempfert having additionally composed his number-one hit \"Strangers In The Night\" the year prior. Sinatra covered the song in his November 1968 album Cycles, his first recorded music since the release of Francis A. & Edward K. ten months prior; the longest period in Sinatra's Reprise years in which he did not commercially record music (barring his contributions to The Sinatra Family Wish You a Merry Christmas). The single peaked at #64 on the Billboard Hot 100 during the week of September 28, 1968.\n\n## In popular culture\nA 1968 recording of the song by the Enoch Light Singers was sampled by the Avalanches in their 2000 single \"Frontier Psychiatrist\".\nThe Frank Sinatra version appeared in a post-credits scene in the finale episode of the 2022 Marvel Studios television miniseries Moon Knight, garnering renewed interest in the song on the social media video app TikTok.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7432075",
+   "title": "Lara's Theme",
+   "url": "https://en.wikipedia.org/wiki/Lara%27s_Theme",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Lara's Theme\" is the name given to a leitmotif written for the 1965 film Doctor Zhivago by composer Maurice Jarre. Soon afterward, the leitmotif became the basis of the song \"Somewhere, My Love\". Numerous versions, both orchestral and vocal, have been recorded; among the most popular was the version by Ray Conniff Singers.\n\n## Composition and recording\nMaurice Jarre was asked by director David Lean to write the score for Doctor Zhivago, including a theme for the character of Lara, played by Julie Christie. Initially Lean had desired to use a well-known Russian song but could not locate the rights to it, and delegated responsibility to Jarre. Lean informed Jarre he was working under time constraint and that the score needed to be composed and recorded in a few weeks.\nJarre wrote a number of themes for the film, however, Lean was dissatisfied with the theme for Lara. Lean suggested to Jarre that, rather than thinking about Zhivago or Russia, he should go to the mountains with his girlfriend and write a love theme for her. Lean said the theme should not be specifically about Russia, rather it should be a universal theme. Jarre spent the weekend in the mountains above Los Angeles, and by Monday, he found \"Lara's Theme\" when composing on the piano in an hour.\nIn editing Zhivago, Lean and producer Carlo Ponti reduced or outright deleted many of the themes composed by Jarre; Jarre was unhappy because he felt that an over-reliance on \"Lara's Theme\" would ruin the soundtrack.\n\n## Use of theme in film\nOn the Doctor Zhivago soundtrack album, there is no track listed as \"Lara's Theme\".  A variation of the piece appears in numerous sections, however.  Some tracks briefly include it, while others are composed entirely from the motif.  The orchestration is varied, most notably with balalaika and orchestra.\nOne of the main reasons the theme is featured in so many tracks is that an impromptu balalaika orchestra was hired from several Russian Orthodox Churches in Los Angeles; the musicians could only learn 16 bars of music at a time and could not read written music.  Edgar Stanistreet, a street musician from Philadelphia, claimed that he was asked to play the song over the telephone to an MGM executive and was later taken into the studio to record.  He was not credited, however. \nTracks which feature it include (from the 1995 Extended Soundtrack release):\n\n1) Overture – a fast-paced march version of it plays during part of the pre-credits overture\n2) Main Title – a significant portion of the Main Theme is devoted to \"Lara's Theme\" arranged with balalaika, strings and accordion.\n3) Kontakion/Funeral Song – briefly cited at the end of the piece\n12) After Deserters Killed The Colonel – again, a brief \"quote\" from it appears at the end of the song\n14) Lara Says Goodbye To Yuri – The first extensive use of \"Lara's Theme\" is a sad version played with heavy balalaika and violin sections\n23) Yuri Follows the Sound of the Waterfall\n24) Tonya and Yuri Arrive At Varykino – briefly cited in the middle of the track\n27) Yuri and the Daffodils – plays during the \"changing of seasons\" part of the film, the monotonous winter theme builds into a full-fledged rendition of \"Lara's Theme\"\n28) On A Yuriatin Street – a complete rendition with full orchestral backing\n29) In Lara's Bedroom\n30) Yuri Rides To Yuriatin\n33) Yuri Is Escaping – a gloomy military march is punctuated by a quote from \"Lara's Theme\" which ultimately turns into a climax\n37) Yuri Is Trying To Write\n39) Lara Reads Her Poem\n42) Then It's A Gift (End Title) – very similar to \"On A Yuriatin Street\", a complete, triumphant final rendition of the song\nThis soundtrack also includes jazz, rock 'n' roll, and swing versions of \"Lara's Theme\" which were performed by the MGM Studio Orchestra between takes.\n\n## Early vocal recordings\nJarre's aesthetic fears notwithstanding, the theme became an instant success and gained fame throughout the world. Paul Webster took the theme and added lyrics to it to create \"Somewhere, My Love\". Connie Francis was initially interested in recording the song, but withdrew from the project when the lyrics were presented to her because she thought of them as too \"corny\". A few weeks later, Francis reconsidered her position and recorded the song nonetheless, but by then Ray Conniff had also recorded a version of his own, and his version reached No. 9 on the Billboard Hot 100 chart in 1966. Conniff's version of the song also topped the \"Easy listening\" chart in the U.S. for four weeks. Despite Conniff's success, Francis also had her version released as a single, and although it failed to chart in the US, it became one of her biggest successes internationally, reaching \"Top 5\" in territories such as Scandinavia and Asia. In the UK Mike Sammes Singers released a vocal version in 1966, which peaked at number 14 on the British chart in 1967.\nVarious other versions of the song have since been released, including many in different languages. Six different French language versions (and 16 French orchestral versions) of \"La Chanson de Lara\" were released in France and Belgium in 1966–1967, with the best-selling ones by Ivorian-French singer John William (over 260,000 copies) and the French group Les Compagnons de la chanson (nearly 300,000 sold), and all versions sold a total of over a million copies in France. In Italy, 44 different versions were released, among them were vocal versions titled \"Dove non so\" recorded by Orietta Berti, Rita Pavone and Connie Francis. Other languages included German, \"Schiwago Melodie (Weißt du wohin?)\" by Karel Gott; Swedish, \"Nå'nstans, nå'ngång\" (\"Somewhere, Sometime\") by Country Four and Marianne Kock; and Danish, \"Et Sted Min Ven\" (\"Somewhere My Friend\") by Poul Bundgaard.\n\n## Charting versions\nRay Conniff had a hit around the world with \"Somewhere My Love\" in 1966. It reached No, 9 on Billboard Hot 100, and No. 1 on the Easy Listening chart.  and No. 1 in Australia and South Africa, No. 7 in Canada, as well as No. 15 in Netherlands and No. 25 in West Germany.\nMaurice Jarre's version was also very successful, reaching No. 1 in Austria, No. 3 in Belgium, and No. 4 in West Germany.\nRoger Williams instrumental version of \"Lara's Theme\" reached No. 65 on the Hot 100, and No. 5 on the Easy Listening chart in 1966 (US).\nThe Brass Ring's instrumental version reached No. 36 on the Easy Listening chart, and No. 126 on the Bubbling under Hot 100 chart.\nMGM Strings reached No. 19 on Canada's AC  charts, January 24, 1966.\nMike Sammes Singers' vocal version of \"Somewhere My Love\" was released in 1966 and peaked at No. 14 in 1967 in the UK.\nManuel & the Music of the Mountains' orchestral version reached No. 42 in the UK in 1966.\nCharlie Matthews & The Royal Showband had a No. 1 hit with \"Somewhere My Love\" in Ireland in 1966.\nLes Compagnons de la chanson and John William (Ernest Armand Huss) both released a French version as \"La Chanson de Lara\". Les Compagnons charted in top 3 in France, and both Les Compagnons and William reached No. 3 in Belgium in 1966.\nKarel Gott released a German version as \"Schiwago Melodie (Weißt du wohin?)\" in 1967 which reached No. 9 in Germany.\nRed Steagall had a US Top 40 Country hit with \"Somewhere My Love\" in 1973. It reached No. 65 in Canada.\n\n## Other recordings\nVocal versions include recordings by:\n\nConnie Francis (in English as Somewhere, My Love, in Spanish as Sueño de Amor, and in Italian as Dove non so.\nIvan Rebroff in Russian and English\nPeter Alexander in German as Weißt du, wohin.\nTereza Kesovija, Nada Knežević and Marjana Deržaj also recorded Lara's Theme in Yugoslavia as Larina pjesma (in Croatian), Larina pesma (in Serbian) and Larina pesem (in Slovenian) respectively.\nAndy Williams released a version in 1967 on his pop top-10 album, Born Free.\nIn 1966 Mrs. Miller covered the song in her second Capitol Records album Will Success Spoil Mrs. Miller?\nFrank Sinatra covered the song with an Ernie Freeman arrangement for his \"That's Life\" album in 1966.\nItalio-American tenor, Sergio Franchi covered the song as \"Somewhere, My Love\" in his 1967 RCA Victor album From Sergio – With Love.\nInstrumental versions include:\n\nRonnie Aldrich covered the song in Ronnie Aldrich And His Two Pianos for his 1967 Decca LP \"Two Pianos In Hollywood\" under the title Lara's Theme (From \"Dr. Zhivago\").\nHarry James recorded a jazz version on his album The King James Version (Sheffield Lab LAB 3, 1976).\nA music box plays \"Lara's Theme\" at the beginning of the film The Spy Who Loved Me (1977).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-73810801",
+   "title": "Doctor Zhivago (soundtrack)",
+   "url": "https://en.wikipedia.org/wiki/Doctor_Zhivago_(soundtrack)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Overture Maurice Jarre song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Doctor Zhivago: The Original Sound Track Album is the soundtrack album composed by Maurice Jarre for the 1965 film Doctor Zhivago. The soundtrack garnered critical acclaim and won the Academy Award for Best Music Score—Substantially Original and the Grammy Award for Best Original Score Written for a Motion Picture or Television Show.\n\n## Background\nComposer Maurice Jarre had previously worked with director David Lean, scoring Lean's 1962 film Lawrence of Arabia and winning the Academy Award for Best Music Score - Substantially Original in 1963. Although the two had not been in contact since Lawrence of Arabia, Lean summoned Jarre to the Doctor Zhivago set in Madrid in 1965. MGM Records's music director was initially hesitant about Lean's choice of Jarre as composer, stating that, \"Jarre is very good for open spaces and sand. We have better composers here in Hollywood for Russia and snow.\"\n\n## Production\nJarre drew inspiration from Russian composers Tchaikovsky and Rimsky-Korsakov to score the film. To give the soundtrack its exotic feel, in addition to a traditional orchestra Jarre utilized a harpsichord, a zither, a koto, two shamisens, a 6-foot gong, a sonovox, a Novachord, an electric piano, and 24 balalaikas; however, since no member of the MGM Studio Orchestra could play the balalaika, Jarre had to recruit players from a Russian Orthodox church in downtown Los Angeles. The Moog synthesizer, which had very recently been invented at the time of the film's release in 1965, was also used by Jarre in composing the soundtrack. In addition to his unique instrumentation, Jarre also utilized a chorus of 40 voices that required 20 microphones and six audio engineers to record the score.\nPerhaps the most well-known aspect of the soundtrack is \"Lara's Theme\". \"Lara's Theme\" is used as a leitmotif and appears in various sections throughout the film. It was quickly composed by Jarre after it was discovered that a Russian folk song that Lean wanted to include in the film was not in the public domain as Lean had originally thought. On Jarre's first attempts at composing a love theme for the film, director David Lean was dissatisfied and instructed Jarre to \"Forget about Zhivago; forget about Russia. Go to the mountains with your girlfriend and think about her and write a love theme for her.\" Lean was adamant that the love theme not be specifically Russian, but rather a universal theme.\nJarre conducted a 110-piece orchestra for ten days to record the soundtrack. He finished recording the soundtrack on 14 December 1965, only eight days before the film's world premiere.\n\n## Legacy and accolades\nAt the 38th Academy Awards, the soundtrack won the Academy Award for Best Music Score—Substantially Original, and at the 9th Annual Grammy Awards, it won the Grammy Award for Best Original Score Written for a Motion Picture or Television Show. It was also nominated for the Grammy Award for Album of the Year. According to Billboard in 1967, the album sold more than 1.4 million copies.\nThe soundtrack debuted at No. 139 on the Billboard 200 on March 19, 1966. It reached the Billboard 200 number-one position on November 5, 1966, almost one year after the film's release. In 2015, Billboard 200 ranked the soundtrack eighth on their \"Greatest Billboard 200 Albums of All Time\" list. In Canada the album peaked at No. 2, and was in the top 5 for 17 consecutive charts (January 2–April 29).\nIn 2013, the soundtrack ranked sixth on the ABC Classic FM Classic 100 Music in the Movies.\nDoctor Zhivago is frequently used in competitive figure skating programs. South Korean figure skater Choi Da-bin used a medley from the soundtrack for her free skate at the 2018 Winter Olympics.\n\n## Personnel\nCredits are adapted from LP booklet notes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,392 @@
+{
+ "song_id": 2890553,
+ "full_title": "Fake Love by Drake",
+ "queries": [
+  "Fake Love Drake song",
+  "Pony Ginuwine song",
+  "More Life album",
+  "Vinylz",
+  "Frank Dukes",
+  "Fake Love copyright lawsuit"
+ ],
+ "candidates": [
+  {
+   "title": "Fake Love (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=52117338",
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fake Love",
+   "url": "https://en.wikipedia.org/?curid=57533808",
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sneakin'",
+   "url": "https://en.wikipedia.org/?curid=52126779",
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pony (Ginuwine song)",
+   "url": "https://en.wikipedia.org/?curid=7151664",
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Ginuwine",
+   "url": "https://en.wikipedia.org/?curid=235842",
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ginuwine discography",
+   "url": "https://en.wikipedia.org/?curid=19936217",
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pony (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=3207425",
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Differences (song)",
+   "url": "https://en.wikipedia.org/?curid=6961009",
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "More Life",
+   "url": "https://en.wikipedia.org/?curid=52078621",
+   "query": "More Life album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "More (Pulp album)",
+   "url": "https://en.wikipedia.org/?curid=79677483",
+   "query": "More Life album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "More Than Life",
+   "url": "https://en.wikipedia.org/?curid=1620196",
+   "query": "More Life album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "More to This Life",
+   "url": "https://en.wikipedia.org/?curid=2189616",
+   "query": "More Life album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Life (album)",
+   "url": "https://en.wikipedia.org/?curid=3380071",
+   "query": "More Life album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vinylz",
+   "url": "https://en.wikipedia.org/?curid=42888372",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Allen Ritter",
+   "url": "https://en.wikipedia.org/?curid=58433728",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Boi-1da production discography",
+   "url": "https://en.wikipedia.org/?curid=27467724",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bryson Tiller (album)",
+   "url": "https://en.wikipedia.org/?curid=76396670",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deja Vu (J. Cole song)",
+   "url": "https://en.wikipedia.org/?curid=52559586",
+   "query": "Vinylz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Dukes",
+   "url": "https://en.wikipedia.org/?curid=45401527",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Dukes discography",
+   "url": "https://en.wikipedia.org/?curid=58999399",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chester Hansen",
+   "url": "https://en.wikipedia.org/?curid=64442871",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Matthew Tavares",
+   "url": "https://en.wikipedia.org/?curid=64442940",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fictitious entry",
+   "url": "https://en.wikipedia.org/?curid=535329",
+   "query": "Fake Love copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Use of copyrighted works by the second Trump administration",
+   "url": "https://en.wikipedia.org/?curid=82135112",
+   "query": "Fake Love copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daniel Lyons",
+   "url": "https://en.wikipedia.org/?curid=7976984",
+   "query": "Fake Love copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Musicians who oppose Donald Trump's use of their music",
+   "url": "https://en.wikipedia.org/?curid=64403853",
+   "query": "Fake Love copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No Fakes Act",
+   "url": "https://en.wikipedia.org/?curid=81833761",
+   "query": "Fake Love copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2890553",
+   "title": "Fake Love by Drake — Genius 곡 설명",
+   "url": "https://genius.com/Drake-fake-love-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Fake Love” finds Drake criticizing friends and associates who only show him love because of his incredible success. He identifies their false emotions and explains how he deals with them. The song was released during Drake’s birthday episode of OVO Sound Radio.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1612",
+   "title": "Pony by Ginuwine — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Ginuwine-pony-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Pony” is Ginuwine’s debut and breakout single, released 3 months before his debut album Ginuwine… the Bachelor in August 1996. The song was a huge commercial and critical success and is considered one of the greatest R&B songs.\n\nIt was also an important record for producer Timbaland as it became his first successful foray into R&B production, a genre he would have further success in with the likes of Aaliyah, Brandy and Justin Timberlake.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1325568",
+   "title": "Back Stabbers by The O'Jays — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-ojays-back-stabbers-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song starts with a piano roll that Leon Huff played. He explained in an interview with National Public Radio: “‘Back Stabbers sounds like something eerie, so that roll was like something horrible, because that’s what back stabbers are. It reflected that type of drama.”\n\nThe O'Jays were formed in 1958 and named after Cleveland DJ Eddie O'Jay. This was their first Top-40 hit.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-9108e99f-2008-4ee8-90f3-e769fb0be389",
+   "title": "Fake Love by Drake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/9108e99f-2008-4ee8-90f3-e769fb0be389",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Fake Love (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Pony - Ginuwine: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, r&b, hip hop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10710162",
+   "title": "Fake Love by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10710162",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake juxtaposes being down (depressed) with being physically down (lower than others). Even while he’s depressed, there are those who “look up” to him, idolizing his artistry.\n\nThe first line is taken from the title of several pieces such as The Doors' song “Been Down So Long” and Richard Fariña’s novel Been Down So Long It Looks Like Up to Me, but 20th century blues singer Furry Lewis was its originator with his song “I Will Turn Your Money Green”:\n\nI been down so long, it seem like up to me\nI been down so long, it seem like up to me\nWoman I love, she done quit, poor me",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10710329",
+   "title": "Fake Love by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10710329",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Odell Beckham Jr. is an American football wide receiver for the New York Giants who wears the number 13. He became popular after his catch in a November 2014 game against the Dallas Cowboys—the ball looked like it was too far behind him to catch, but at the last moment he lunged backwards and grabbed it above his head with one hand.\n\nLike Odell’s catch, Drizzy’s willing to stretch to accomplish an important goal. Drake and Odell have been friendly in the past, and Odell even spent a good amount of time at the OVO Compound in Calabasas over the summer of 2016.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10710258",
+   "title": "Fake Love by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10710258",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake interpolates lyrics from the chorus of the 1972 R&B song “Back Stabbers” by The O'Jays:\n\n(They smilin' in your face)\nAll the time they want to take your place",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11709315",
+   "title": "Fake Love by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11709315",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This segement is sampled from Drake’s acceptance speech after winning the “Favorite Artist Award” at the 2016 American Music Awards show.\n\nDrake states in Jamaican Patois that he has more tunes (“chune”) coming for your head (“headtop”) and warns people to show him respect.\n\nThis statement was said as a promotion and eventually became a slogan for the then upcoming More Life playlist.\n\nhttps://twitter.com/AMAs/status/800532136876871680\n\nThe sample can only be heard on the digital version of “Fake Love.” It can also be heard on “Free Smoke” and “Jorja Interlude.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52117338",
+   "title": "Fake Love (Drake song)",
+   "url": "https://en.wikipedia.org/wiki/Fake_Love_(Drake_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Fake Love Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Fake Love\" is a song by Canadian rapper Drake, released as the lead single from his 2017 mixtape, More Life. It was co-written by Drake with Starrah, Vinylz, and Frank Dukes, while the latter two handled the song's production. The song was released for digital download on October 29, 2016, through Young Money Entertainment and Cash Money Records.\n\n## Composition and lyrics\n\"Fake Love\" features an R&B beat. Lyrically, it focuses on peers who only appreciate Drake for his success, and would not care for him otherwise, hence the lyric, \"fake people showing fake love to me\".\nThe lyrics \"That's when they smile in my face/Whole time they wanna take my place\" are an interpolation of The O'Jays' song \"Back Stabbers\".\n\n## Critical reception\nSheldon Pearce of Pitchfork compared the song to \"Hotline Bling\" and called it \"infectious and vaguely familiar, with top notes of several songs in the Drake canon\".\n\n## Commercial performance\nAs of March 27, 2017, \"Fake Love\" has sold 784,000 copies in the United States.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7151664",
+   "title": "Pony (Ginuwine song)",
+   "url": "https://en.wikipedia.org/wiki/Pony_(Ginuwine_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Pony Ginuwine song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Pony\" is a song by American singer and songwriter Ginuwine, released in July 1996, by 550 and Epic Records, as the debut single from his first album, Ginuwine... the Bachelor (1996). Ginuwine co-wrote the song with Swing Mob associates Static Major and Timbaland; the latter made his breakthrough as a producer with the song. Upon its release, the song was met with acclaim from music critics, and it peaked at number six on the US Billboard Hot 100 and number one on the Billboard Hot R&B Singles chart. The accompanying music video was directed by Michael Lucero.\n\n## Production\nTimbaland, the song's producer, revealed in a MasterClass lecture that the song's instrumental was created in 1989, and that the song was written and recorded in 1994, two years prior to its release.\n\n## Critical reception\n\"Pony\" was met with critical acclaim. Larry Flick from Billboard magazine wrote, \"This sex jam, played out through horse-riding metaphors, is an even-metered gallop through lovely backing vocals and machine-generated music.\" He added, \"While lead vocal elements are indistinguishable from several similar jams receiving heavy play, 'Ginuwine' makes up for it with endearing style and funk. Added vocals run though a synthesizer provide a unique supplemental element to the bassline and act as an interesting refrain.\" The song received an A− from Matt Diehl for Entertainment Weekly, who said that its \"irresistible funk grooves lope at an easy gait, seducing the listener with a velvety tenor and belching synthesizer hook\". Tony Farsides from Music Week's RM Dance Update gave it a full score of five out of five and named it Tune of the Week. He noted that \"given the downtempo mania that's dominated R&B in recent years, it's refreshing to hear a solid uptempo track instead. [...] All in all, a great track and hopefully a deserving hit as well.\"\n\n## Commercial performance\nThe song peaked at number one on the US Billboard Hot R&B Singles chart for two weeks from November 16, 1996, to November 30, 1996, and reached number six on Billboard's Hot 100 on November 23, 1996. Internationally, the song reached number three in Australia, peaked at number five in New Zealand, and charted within the top 40 in several European countries.\n\n## Music video\nThe official music video for the album version of the song, directed by American director Michael Lucero and filmed at the Cowboy Palace saloon in Chatsworth, California, depicts Ginuwine and his crew entering a Western bar as strangers and gradually gaining the favor of the cowboy-patrons. The music video for the remix version of the song (the \"Ride It\" mix) was directed by Christopher Erskin and shot in a factory.\n\n## Live performances\nGinuwine performed the song live on Soul Train on November 23, 1996.\n\n## Legacy\nAlong with his concurrent work for Aaliyah's One in a Million album, \"Pony\" and Ginuwine...the Bachelor marked the emergence of Timbaland as a successful R&B producer. The song experienced a resurgence in popularity after being featured in the 2012 film Magic Mike, its 2015 sequel Magic Mike XXL, and its 2023 sequel Magic Mike's Last Dance. On November 2, 2019, the song was featured in the sketch \"Hungry Jury\" on Saturday Night Live.\nIn 2021, the duo Altégo posted a snippet of a mashup of \"Pony\" and Britney Spears's \"Toxic\" on TikTok, which quickly went viral. In January 2022, the mashup was completed and officially released through Sony Music Entertainment under the title \"Toxic Pony\", being credited to Altégo, Spears and Ginuwine. The mashup reached number 40 on the Billboard Pop Airplay chart.\nIn 2023, the alternative rock band Slothrust released a cover of the song on their album “I Promise”. This included an extended version, an a cappella version, and an instrumental version.\nThe song was briefly featured in a sneak peek of the 2025 Marvel Studios film Thunderbolts*.\n\n## \"Pony (Jump on It)\"\nBritish house music duo Tough Love collaborated with Ginuwine and revamped the song, which was released on August 7, 2015, as their second single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52078621",
+   "title": "More Life",
+   "url": "https://en.wikipedia.org/wiki/More_Life",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "More Life album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "More Life is the fifth commercial mixtape by Canadian rapper Drake. It was released on March 18, 2017, through Young Money Entertainment, Cash Money Records, and Republic Records. Described and marketed as a playlist, some publications have referred to it as a mixtape. Production of More Life was handled by a variety of record producers, including 40, Frank Dukes, Boi-1da, Murda Beatz, T-Minus, Nineteen85, and Kanye West, among others. An ensemble of guest vocalists also appear, including West, Young Thug, Giggs, Skepta, Quavo, Travis Scott, 2 Chainz, Jorja Smith, Sampha, and PartyNextDoor.\nThe songs on the mixtape feature a broad range of genres, including R&B, dancehall, grime, trap and Afrobeats. Supported by the singles \"Fake Love\", \"Passionfruit\", \"Free Smoke\", \"Portland\", and \"Glow\", More Life received generally positive reviews and debuted at number one on the US Billboard 200, earning 505,000 album-equivalent units. It was Drake's seventh consecutive number one album, and also broke several streaming records. Though a mixtape, it was named one of the best albums of 2017 by several publications. By the end of 2017, the mixtape had accumulated over two million album-equivalent units in the US.\nFollowing the project's announcement, Drake described More Life as \"a body of work [he's] creating to bridge the gap between [any] major releases\". He further commented on the project during an interview with Complex, detailing his intention to \"[create] a playlist to give you a collection of songs that become the soundtrack to your life\". More Life was subject to many speculative release dates, with it initially set for December 2016. However, it was pushed back to January after Drake suffered an ankle injury on the Summer Sixteen Tour. Further dates were also rumored up until the official announcement in March 2017 of the project's release.\nMore Life borrows its name from a Jamaican slang phrase to wish someone well, popularized by dancehall artist Vybz Kartel, whom Drake has called one of his \"biggest inspirations\" for his own dancehall-inflected sound.\nMore Life has been characterized as hip hop, R&B, and dancehall with elements of grime, trap, Afrobeats, and pop.\nMore Life was preceded by three singles: \"Fake Love\", \"Sneakin'\" featuring 21 Savage, and \"Two Birds, One Stone\". The songs premiered on October 23, 2016, during Drake's thirtieth birthday edition of OVO Sound Radio. The episode also housed Drake's collaboration with Dave on \"Wanna Know (Remix)\".\nThe mixtape's lead single, \"Fake Love\", was released for digital download on October 29, 2016. The song was produced by Vinylz and Frank Dukes. The song peaked at number eight on the US Billboard Hot 100.\nMore Life was met with generally positive reviews. At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream publications, the mixtape received an average score of 79, based on 25 reviews. Aggregator AnyDecentMusic? gave it 7.5 out of 10, based on their assessment of the critical consensus.\nDan Weiss of Consequence said, \"The singing and melodies are massaged with a care unheard in the prior Drake discography; this album flows as improbably as The Life of Pablo, with more assured lyrics and smoother sequencing, to offset the lack of a certifiable genius at the helm\". Erin Lowers of Exclaim! said, \"Excluding its minor gaffes, More Life cements a place for genres long-overlooked by mainstream media; dancehall, grime, Afrobeat, house, trap and, of course, rap, and takes Toronto on a world tour to celebrate life—More life\". David Turner of The Guardian said, \"Even if the album lacks the humor of the Views songs \"9\" or \"Childs Play\"—no line here bests \"Why you gotta fight with me at Cheesecake / You know I love to go there\"—the breadth of styles recalls his 2012–2015 SoundCloud that found space for both Fetty Wap and James Blake remixes\". Clayton Purdom of The A.V. Club said, \"More Life is light, often weightless. Despite its playlist tag, it is unmistakably a Drake album—it even has a Blueprint highball closer like each of its predecessors—and as an album, it is probably Drake's worst. But as a collection of totally atomized songs and ideas, it's up there with anything he's released\". Preezy of XXL said, \"While fans and critics argue over whether or not he's one of the greatest MCs of his generation, let alone among the greatest of all-time, Drake continues to prove his worth as an elite talent with More Life, another blockbuster from rap's golden child with the midas touch\".\nAndy Gill of The Independent said, \"Pleasingly, two of the best [guests] are British, Sampha capping \"4422\" with an emotive outburst, and Skepta getting an entire \"Skepta Interlude\" to himself to muse about how he \"died and came back as Fela Kuti\". Elsewhere, the likes of Giggs, Young Thug and 2 Chainz add furtive but menacing sketches of thug life to tracks like \"No Long Talk\" and \"Sacrifices\", the latter offering Drake's most elegant mea culpa for past tran",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

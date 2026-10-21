@@ -1,0 +1,623 @@
+{
+ "song_id": 9429,
+ "full_title": "An Open Letter to NYC by Beastie Boys",
+ "queries": [
+  "An Open Letter to NYC Beastie Boys song",
+  "Sonic Reducer Dead Boys song",
+  "N.Y. State of Mind Pt. II Nas song",
+  "To the 5 Boroughs Beastie Boys album",
+  "Beastie Boys producer",
+  "An Open Letter to NYC sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "An Open Letter to NYC",
+   "url": "https://en.wikipedia.org/?curid=12890932",
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "David Cross",
+   "url": "https://en.wikipedia.org/?curid=2316263",
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=3735",
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Sonic Reducer",
+   "url": "https://en.wikipedia.org/?curid=6494122",
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Dead Boys",
+   "url": "https://en.wikipedia.org/?curid=254310",
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "James Marsden",
+   "url": "https://en.wikipedia.org/?curid=1061378",
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Beach Boys",
+   "url": "https://en.wikipedia.org/?curid=4477",
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stiv Bators",
+   "url": "https://en.wikipedia.org/?curid=363896",
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "N.Y. State of Mind",
+   "url": "https://en.wikipedia.org/?curid=4979084",
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Empire State of Mind",
+   "url": "https://en.wikipedia.org/?curid=23969660",
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Am... (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=47747509",
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Illmatic",
+   "url": "https://en.wikipedia.org/?curid=6533956",
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nas discography",
+   "url": "https://en.wikipedia.org/?curid=4194808",
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "To the 5 Boroughs",
+   "url": "https://en.wikipedia.org/?curid=629351",
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beastie Boys Music",
+   "url": "https://en.wikipedia.org/?curid=65216921",
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hello Nasty",
+   "url": "https://en.wikipedia.org/?curid=710794",
+   "query": "Beastie Boys producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Beastie Boys producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Girls (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=22821732",
+   "query": "Beastie Boys producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Beastie Boys producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Mix-Up",
+   "url": "https://en.wikipedia.org/?curid=10978780",
+   "query": "Beastie Boys producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Condom",
+   "url": "https://en.wikipedia.org/?curid=5374",
+   "query": "An Open Letter to NYC sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brooklyn Bridge",
+   "url": "https://en.wikipedia.org/?curid=47742",
+   "query": "An Open Letter to NYC sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homelessness in New York",
+   "url": "https://en.wikipedia.org/?curid=64988993",
+   "query": "An Open Letter to NYC sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2026 FIFA World Cup controversies",
+   "url": "https://en.wikipedia.org/?curid=83181783",
+   "query": "An Open Letter to NYC sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Apollo 11",
+   "url": "https://en.wikipedia.org/?curid=662",
+   "query": "An Open Letter to NYC sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-9429",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-an-open-letter-to-nyc-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "An Open Letter to NYC is the 12th track in To the 5 Boroughs. It also talks about the 5 boroughs in New York, but only 4, that being Bronx, Brooklyn, Queens, and Staten.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-121204",
+   "title": "Sonic Reducer by Dead Boys — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Dead-boys-sonic-reducer-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track made its recorded debut on the first album by the Dead Boys, released in 1977: Young, Loud and Snotty. It’s the first track. However, it was written by the members of Rocket from the Tombs, one of the two bands that gave origin to the Dead Boys (along with Frankenstein), including David Thomas, who would go on to be the main component of the very influential Pere Ubu.\nThe song was covered by many more well-known rock bands such as Pearl Jam, Soundgarden, Guns N' Roses and Die Toten Hosen, and sampled by The Beastie Boys and Yo La Tengo.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1066",
+   "title": "N.Y. State of Mind Pt. II by Nas — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Nas-ny-state-of-mind-pt-ii-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The sequel to the classic opener off Illmatic. A mellow Preemo instrumental immerses you in Nas' soft, emotional words, making these scenes young Nas witnessed feel most tangible. One of his most underrated songs, and more than worthy to be the successor to the original.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-ba8bc8f9-b8a3-4dc5-916a-fd1d8e974a55",
+   "title": "An Open Letter to NYC by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/ba8bc8f9-b8a3-4dc5-916a-fd1d8e974a55",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 An Open Letter to NYC (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Sonic Reducer - Dead Boys: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: punk rock, punk, new wave)\n- 샘플링: N.Y. State of Mind Pt. II - Nas: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop, boom bap)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-760132",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/760132",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Racial and ethnic diversity is one of the most profound and powerful characteristics of New York City. The melting pot effect is a big element of New York’s greatness.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203227",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203227",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mike D attended St. Ann’s School, a private K-12 school in Brooklyn Heights.  Beginning in their 8th grade year, post-Thanksgiving Break, students are allowed to leave campus for lunch.  There used to be a Blimpie’s on Montague street which is one block away from the main building of St. Ann’s.  (It is now one of the worst Pizza places in all of Brooklyn). St. Ann’s is also located very close to Fulton Mall (where all downtown Brooklyn kids know to get their sneakers)…\n\n\n\nsource: Brooklyn Heights Blog",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203217",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203217",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Deuce” or 42nd street (and the Times Square area) used to be full of porno theaters and seedy characters before becoming the Disneyfied tourist trap that it is today.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-760135",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/760135",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Four of New York’s five boroughs.\n\n\n\n source: John Hendrix via SPD: Society of Publication Designers",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203198",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203198",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Battery is at the southernmost tip of the island of Manhattan, so named for the artillery batteries that were positioned there to protect the settlement behind them.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8294228",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8294228",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Also the opening line from Robert Goulet’s “New York’s My Home”:\n\nhttps://www.youtube.com/watch?v=LrfAOJ30tNU",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-378895",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/378895",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bleecker Bob’s is a well known record store in Greenwich village, Manhattan.\n\n\n\nWhat sort of behavior got him thrown out is left up to our imagination—but the Beastie Boys have been getting thrown out of places since their first album!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203223",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203223",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Running home to watch channel 11, The CW in NY, which used to be (and is now once again) WPIX.\n\n\n\n“Playing PIXX” refers to the station’s 80s promotion.  Kids sent in a post card, and the station would call them to participate in a tv-video game, where you “shot” by saying,“PIXX! PIXX! PIXX!” to win prizes. This was the time of Atari, so it was awesome.\nhttp://www.youtube.com/watch?v=_BkmQ54bYW4",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-884651",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/884651",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 9/11 terrorists failed in their mission to destroy America, but the Beasties, ever optimistic, focus on the lives and love of NYC residents rather than shit-talking the killers. https://www.youtube.com/watch?feature=player_embedded&v=DW-dUP7M7vI",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-209764",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/209764",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "All Iconic features of life in NYC\n\nIn almost any neighborhood in NYC, the views and skyline will be defined by these elements.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-207923",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/207923",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "New York has a VERY diverse population of over 8 million people.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-207922",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/207922",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Again, referring to the events of September 11, 2001",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203206",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203206",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The L train runs from 8th avenue in Manhattan, east along 14th street and on to Canarsie, Brooklyn",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203205",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203205",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 1/9 is a train line running from lower Manhattan up to the Bronx. The 9 train no longer exists but many New Yorkers still refer to the line as “The one nine”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11879204",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11879204",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Reference to the 1977 blackout and the looting which took place.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1010169",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1010169",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In October, 2001, as the world was still reeling from 9/11, Beastie Boys organized a benefit concert at NYC’s Hammerstein Ballroom. It had been over two years since they last performed live, at 1999’s Tibetan Freedom Concert.  When the first “New Yorkers Against Violence” concert sold out, the BBoys added a second night…\n\nThe NYAV Concerts aimed to kindle support for nonviolent resolutions to foreign conflicts. In addition to the musical acts, the shows featured Benjamin R. Barber — whose treatise Jihad Vs. McWorld correlates aggression in the Middle East with the anti-US sentiment that spurred the terrorist attacks:\n\nBesides bringing the terrorists to justice, we need to take on the climate that creates terrorism.‘ Economic globalization, Barber said, benefits the privileged few while imposing suffering on others, which results in injustices that have triggered ill will toward the U.S. and other Western nations. Barber also contended that, for the long-term good of all, other nations should share in the prosperity of the West.\n\nDepending on the night, the lineup also included: The Strokes, Saul Williams, Rival Schools, Cibo Matto, B-52’s, Afrika Bambaataa, Mos Def, The Roots, Jon Spencer Blues Explosion and Beastie Boys.  Concert proceeds benefited the New York Association for New Americans, which aided refugees & immigrants and the New York Women’s Foundation, an organization that continues to empower impoverished women.  Presenters shared the mic to foster conversations about global justice, personal awareness & involvement, and most of all–healing…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-207921",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/207921",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "New York is often referred to as a “melting pot” of cultures and people from all over the world. It can also be quite a test to live there.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-205199",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/205199",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "V.I.M. “The best jeans and sneaker store in the nation, est. 1977”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203244",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203244",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "1010AM is an all news radio station in NYC.\n\n\n\nLive at 5 was the evening news on NBC.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-203243",
+   "title": "An Open Letter to NYC by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/203243",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "the Long Island Expressway and the Brooklyn-Queens Expressway",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-12890932",
+   "title": "An Open Letter to NYC",
+   "url": "https://en.wikipedia.org/wiki/An_Open_Letter_to_NYC",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"An Open Letter to NYC\" is a song by American hip-hop group Beastie Boys. It was released in November 2004 by Capitol Records as the fourth and final single from their sixth studio album, To the 5 Boroughs (2004). The single entered and peaked at number 38 on the UK Singles Chart. The song was used during the opening credits of an episode of HBO's Taxicab Confessions, and is also included in the video game NBA Street V3. The group performed the song live during the 2004 MTV Europe Music Awards, on November 18, 2004 at the Tor di Valle Hippodrome, in Rome.\n\n## Composition\nThe song's lyrics talk about the group's affection for their hometown, New York City. It alludes to the 9/11 terrorist attacks but also implies there are deeper flaws in the system people need to acknowledge and come together as a community, or suffer as a whole.\n\n## 12\" vinyl\nCapitol — 7243 8 16523 1 2\n\n## CD\nCapitol — 6189572, EMI/Parlophone — 70876 19857 2 8\n\n## In popular culture\nIn the pilot of Succession one of the main characters, Kendall Roy, is introduced singing along to the song on headphones.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6494122",
+   "title": "Sonic Reducer",
+   "url": "https://en.wikipedia.org/wiki/Sonic_Reducer",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Sonic Reducer\" is a punk rock song written by Cheetah Chrome and David Thomas during their tenure in Rocket from the Tombs, which made its recorded debut on the Dead Boys 1977 album Young, Loud and Snotty with lyrics rewritten by Stiv Bators.\nThe song has been covered by Guns N' Roses, Overkill,  Pearl Jam, Foetus, Dozer, Leeway, Die Toten Hosen, Bad Religion, and Saves the Day. The song appeared on the UK compilation album New Wave.\nIt was sampled on the Beastie Boys song \"An Open Letter to NYC\" on their 2004 album To the 5 Boroughs. It is also featured on the skateboarding video game Tony Hawk's Underground 2 and Tony Hawk's American Wasteland (by Saves the Day). It was performed by fictional punk rock outfit Hard Core Logo in Bruce McDonald's 1996 mockumentary Hard Core Logo.\n\n## Formats and track listing\nUS 7-inch single\n\n\"Sonic Reducer\" – 3:04\n\"Down in Flames\" – 2:13\nUK 7- and 12-inch singles\n\n\"Sonic Reducer\"\n\"Little Girl\"\n\"Down in Flames\"\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-254310",
+   "title": "Dead Boys",
+   "url": "https://en.wikipedia.org/wiki/Dead_Boys",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Sonic Reducer Dead Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Dead Boys were an American punk rock band from Cleveland, Ohio. The band was among the first wave of punk, and regarded by many as one of the rowdiest and most violent groups of the era. They were formed in 1975 by vocalist Stiv Bators, rhythm guitarist Jimmy Zero, bassist Jeff Magnum, lead guitarist Cheetah Chrome, and drummer Johnny Blitz—the latter two having splintered from the band Rocket from the Tombs. The original Dead Boys released two studio albums: Young, Loud and Snotty and We Have Come for Your Children.\nThe Dead Boys were active from 1975 to 1980, briefly reunited a few times in the mid-1980s, and regrouped in 2004 and 2005 for the first time without Bators, who had died in 1990. In September 2017, Chrome and Blitz reunited the band with a new line-up for a 40th anniversary tour along with a new album, Still Snotty: Young, Loud and Snotty at 40, a re-recording of their debut album. This lineup included Chrome and Blitz with vocalist Jake Hout, guitarist Jason \"Ginchy\" Kottwitz and bassist Ricky Rat. Hout quit in November 2024 over plans for a new Dead Boys album with an AI-synthesized Bators vocal.\n\n## Formation and 1970s punk rock era\nChrome and Blitz joined Cleveland proto-punk band Rocket From The Tombs in late 1974. Chrome invited his friend Steve Bator (a.k.a. Stiv Bators) on stage to sing a few songs at a show in August 1975. This caused most of the other band members to walk off stage and they broke up. Shortly thereafter, Bators, Chrome, and Blitz recruited Magnum and Zero to form Frankenstein who recorded demos in October but they broke up in January 1976.\nIn July 1976, the band's members moved to New York City at the encouragement of Joey Ramone, the Ramones' lead singer. Taking the name Dead Boys from a line in the RFTT song \"Down in Flames\", the Dead Boys quickly gained notoriety for their outrageous live performances. Lewd gestures and profanity were the norm. They frequently played at the rock club CBGB (the band was briefly managed by club owner Hilly Kristal) and in 1977 they released their debut album, Young, Loud and Snotty, produced by Genya Ravan. Their song \"Sonic Reducer\" is often regarded as one of the classics of the punk genre, with AllMusic calling it \"one of punk's great anthems.\"\nTheir second album, We Have Come for Your Children, produced by Felix Pappalardi, was recorded in Miami in early 1978 and released later that year. Sire Records pressed the group to change their look and sound to appeal more to the U.S. mainstream (which had yet to embrace punk on the level seen in the UK) and this contributed to Dead Boys breaking up in 1979.\nShortly after returning from Miami, Johnny Blitz and a group of his friends got into an altercation on Second Avenue in Manhattan which led to Blitz being stabbed in the chest five times. While he was recovering in the hospital, a benefit was held for him at which the Dead Boys performed with John Belushi and former New York Dolls and Johnny Thunders & the Heartbreakers drummer Jerry Nolan filling in for Blitz on drums.\nSeveral 1979 performances were featured in the 1980 film, D.O.A.. A few months after the breakup, the band had to reunite to record a live album and thus fulfill their contractual obligations. To exact revenge on the label, Bators purposely sang off-mic and the resulting recording was unusable. When the material eventually surfaced on Bomp! Records, Bators had re-recorded the vocals in a studio. They booked a 1979 - 80 tour but Magnum, then Chrome, Blitz and finally Zero left, leaving Bators as the only original member. He recorded his first solo album with the final (until later reunions) Dead Boys lineup.\n\n## Bators' and Chrome's subsequent careers\nIn 1979, Bators recorded some singles including a cover of \"It's Cold Outside\" by the Choir and a solo album, Disconnected, for BOMP! Records. Bators later joined The Wanderers with former members of Sham 69 and shortly thereafter formed Lords of the New Church with Brian James from The Damned and Dave Tregunna from Sham 69. They released several albums on IRS Records, including the keyboard-laden hit single \"Open Your Eyes\" and a cover of \"Like a Virgin\".\nAfter the Dead Boys dissolved, Cheetah Chrome played around New York City (mostly at Max's Kansas City) doing shows with The Stilettos as well as his own band Cheetah Chrome and the Casualties. He recorded a single for ORK Records, \"Still Wanna Die\" / \"Take Me Home\", recorded with Atlantic Records co-founder Herb Abramson. Shortly thereafter, he played on Ronnie Spector's debut solo album Siren. He appeared on several recordings during the 1980s, and rejoined the Dead Boys for their ill-fated reunions of the late 1980s.\nIn 2003, after the release of The Day the Earth Met the Rocket from the Tombs, Chrome reformed Rocket from the Tombs with David Thomas, Craig Bell, with Steve Mehlman (Pere Ubu) on drums and Richard Lloyd (Television) replacing the late Peter Laughner. This reincarnation of the group toured in 2003 and 2006.\nIn summer 2003, they entered the studio to record some of the band's old material for the first time. The recordings were released as Rocket Redux. In 2005, the members of Rocket from the Tombs flew to Germany to headline one night (Buzzcocks headlined the other) of the International Punk Kongress in Kassel; then, in 2006, they reconvened in Cleveland, Ohio to write material for a new record. This material became the single \"I Sell Soul\"/\"Romeo and Juliet\", released in 2010, and the album Barfly, released in 2011.\nIn early 2010, Chrome formed a short lived band called Batusis with Syl Sylvain of the New York Dolls. They recorded at least 10 songs  but released only four on an EP.  In September 2010, Cheetah Chrome: A Dead Boy's Tale from the Front Lines of Punk Rock was published. At the end of a week-long Rocket from the Tomb tour in December 2011, Chrome announced to the band that he had decided to stop touring extensively after 2012. He currently works for Plowboy Records in Nashville, Tennessee, mainly in production and promotion.\n\n## Reformation, death of Bators, 40th and 50th anniversary tours, death of Chrome\nThe Dead Boys reformed for several gigs in the 1980s. They re-released their first album as Younger, Louder and Snottier in 1989, mastered from a cassette tape of rough mixes, attributed to a young Bob Clearmountain, a studio assistant at the time.\nIn June 1990, Bators died in France due to injuries sustained after having been hit by a taxi. In September 2004, the remaining members of the band re-formed for a one-off gig in Cleveland. In 2005, they played a benefit show for CBGB and another reunion show on Halloween.\nOn April 25, 2017, Chrome and Blitz played six shows in Canada as a tribute to the 40th anniversary of Young, Loud and Snotty. The band played the record in its entirety. Chrome and Blitz then announced in 2017 that the band would go on a full reunion tour.\nOn September 8, 2017, Still Snotty: Young, Loud and Snotty at 40 was released. The album is a re-recording of their debut album and the first studio album by the Dead Boys in 39 years. Along with Chrome and Blitz, the tour and album featured Jason \"Ginchy\" Kottwitz (Bulemics, Sylvain Sylvain and the Sylvains, Cheetah Chrome solo band) on guitar, Ricky Rat (Trash Brats) on bass, and vocalist Jake Hout from zombie-themed Dead Boys tribute band the Undead Boys.\nChrome said of the tour \"(w)ith the 40th anniversary of the Dead Boys on the horizon and a solid band that could interpret and deliver the performance and sound needed to maintain the authenticity of the Dead Boys, I reached out to Johnny Blitz about an anniversary tour and he said yes and we began the journey of what would become Still Snotty. I've been singing the Dead Boys songs myself for 20 years because I couldn't find another singer I trusted enough to hand it to. The first gig with Jake, it was like, 'You got it, man!' I think Stiv would be very proud of our choice.\" A photobook, Dead Boys 1977: The Lost Photographs of Dave Treat, was also released on September 29, 2017.\nOn September 13, 2026, Chrome, who was the only remaining original member still with the band, had passed away at the age of 71. The band were planning to do a 50th anniversary tour of their debut album in 2027 however it is unknown if those plans will change following Chrome's death.\n\n## In popular culture\nIn 2013, the American biographical drama film CBGB about the former New York music venue of the same name was released. Bators is portrayed by actor Justin Bartha, best known for his roles in The Hangover films and the National Treasure films, while Rupert Grint, best known for his work in the Harry Potter film series as Ron Weasley, portrays Cheetah Chrome. Chrome also makes a cameo appearance in the film.\n\n## Band members\nTimeline",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4979084",
+   "title": "N.Y. State of Mind",
+   "url": "https://en.wikipedia.org/wiki/N.Y._State_of_Mind",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "N.Y. State of Mind Pt. II Nas song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"N.Y. State of Mind\" is a single by American rapper  Nas from his debut studio album Illmatic (1994). The song's production was handled by DJ Premier who sampled two jazz songs: \"Mind Rain\" by Joe Chambers and \"Flight Time\" by Donald Byrd. Additionally, Premier scratched up vocal samples from \"Mahogany\" by Eric B. & Rakim and Nas' vocals from his appearance on \"Live at the Barbeque\" by Main Source co-featuring Joe Fatal and Akinyele. Nas raps two verses on the song in which he talks about his rapping talent and describes the dangerous environment that is the city of New York over a drum break sample of \"N.T.\" by Kool & the Gang. Nas has attributed the song \"Streets of New York\" by Kool G Rap as one of the song's primary influences (Kool G Rap would later sample this song, and give Nas a guest spot on his album 4,5,6). Sequels to \"N.Y. State of Mind\" can be found on Nas' 1999 album I Am... and on Nas' and DJ Premier's 2025 album Light-Years. On January 28, 2019, it was certified gold by the Recording Industry Association of America (RIAA).\n\n## Recording\n\"N.Y. State of Mind\" was produced by DJ Premier, who stated that the song was created in the studio with Nas writing his verses on the spot. Premier recalled that Nas recorded the first verse in a single take. Before stepping to the mic, Nas would quietly mumble his lines to himself, a process Premier described as him formatting the verse. The song begins with Nas saying, \"I don't know how to start this shit,\" which Premier explained was a genuine moment captured as Nas prepared to deliver his verse. After recording, Nas asked, \"How was that? Did that sound all right?\" to which Premier and others in the studio reacted enthusiastically.\n\n## Music\nThe beat for \"N.Y. State of Mind\" was created from scratch, incorporating samples from multiple sources. Its built on a drum break that comes from Kool & the Gang's \"N.T.\" along with a piano loop sampled from Joe Chambers' \"Mind Rain\", a track from his 1978 album Double Exposure. The \"monotone chirps\" heard in the song are taken from Donald Byrd's \"Flight Time\", the opening track of his 1972 album Black Byrd. Billboard describes the song's production as representative of the classic New York underground boom bap sound of the mid-1990s, while Revolt's Jon Powell described it as \"haunting and minimalist\". Roisin O'Connor of The Independent refers to the piano sample as a \"menacing chop\", while Billboard calls it \"sinister.\"\n\n## Legacy\n\"N.Y. State of Mind\" ranks #74 on About.com's Top 100 Rap Songs.\nRolling Stone magazine ranked the song at #31 on its list of \"100 Greatest Hip-Hop Songs of All Time.\"\nRock the Bells ranked the beat of the song at #5 on their list of the greatest hip-hop beats of all time.\n\nMarc L. Hill of PopMatters describes \"N.Y. State of Mind\" as a standout track on Illmatic claiming that it \"provides as clear a depiction of ghetto life as a Gordon Parks photograph or a Langston Hughes poem.\" The song is also one of a few rap songs to be featured in the Norton Anthology of African American Literature. It is featured on Nas' 2007 greatest hits album as the only non-single song in the album, and on the 1999 compilation Best of D&D Studios, Vol. 1. Steve 'Flash' Juon of RapReviews.com states: \"[Illmatic] was to be an album steeped in the rich traditions of hip-hop history, mixed with the most advanced verbal styles and fat beats that could be put on wax. And if it couldn't be set off any more right already, the DJ Premier produced \"N.Y. State of Mind\" was designed to knock you right off your feet. Primo's knack for finding the illest piano loops and matching them to pounding beats was perfected in this track, and paired with a Rakim sample on the chorus that provided the mental link for an analogy most rap heads had already made by now: Nas was the NEW Rakim on the block.\nThe song is included on the soundtrack of video games True Crime: New York City and Saints Row 2, and was featured and discussed in Season 4 Episode 8 of the Netflix show Ozark, which borrowed its title \"Cousin of Death\" from a lyric in the song. The episode features one of its main characters discussing the merits of creating the song versus the pain necessary to create it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-629351",
+   "title": "To the 5 Boroughs",
+   "url": "https://en.wikipedia.org/wiki/To_the_5_Boroughs",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "To the 5 Boroughs is the sixth studio album by the American hip-hop group Beastie Boys, released on June 14, 2004, internationally, and a day later in the United States. It sold 360,000 copies in its first week of release, becoming the group's third consecutive album to debut at number one on the Billboard 200, and has been certified Platinum by the Recording Industry Association of America for sales of over 1,000,000 copies in the U.S. The album is the first major Beastie Boys release since 1998's Hello Nasty, and it reflects on the aftermath of the September 11 attacks on New York City.\nThe album's first single \"Ch-Check It Out\" was released on April 28, 2004. The album's second single \"Triple Trouble\" was released in July 2004. The album's third single \"Right Right Now Now\" was released in 2004. The album's fourth single \"An Open Letter to NYC\" was released in November 2004.\nAccording to the review aggregator Metacritic, To the 5 Boroughs received \"generally favorable reviews\" based on a weighted average score of 71 out of 100 from 25 critic scores. Playlouder said \"To the 5 Boroughs is a triumph.\" Rolling Stone said \"To the 5 Boroughs is an exciting, astonishing balancing act: fast, funny and sobering.\" Jason Thompson of PopMatters called To the 5 Boroughs \"their best album since Paul's Boutique\". Tom Sinclair of Entertainment Weekly wrote, \"The beats are[...] simple and effective, with a welcome lack of bells and whistles that made Hello Nasty so distracting.\" AllMusic said: \"It's rather impressive that they're maturing gracefully turning into expert craftsmen who can deliver a satisfying listen like this\". The NME said: \"Like Missy Elliott, the Beasties are re-examining hip hop—what it was, what it is, what it can be\". The Onion AV Club said: \"With To the 5 Boroughs, Beastie Boys' members discover a musical entryway to an earlier, more innocent era, affording listeners the exuberance of youth along with the hard-won wisdom that can only come with experience.\" E! Online rated the album as a B− saying it was \"fun but hardly fresh\".\nPersonnel taken from To the 5 Boroughs liner notes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3735",
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/wiki/Beastie_Boys",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "An Open Letter to NYC Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Beastie Boys were an American hip-hop and rock group formed in New York City in 1981. Their main line-up consisted of Adam \"Ad-Rock\" Horovitz (vocals, guitar), Adam \"MCA\" Yauch (vocals, bass), and Michael \"Mike D\" Diamond (vocals, drums).\nThe Beastie Boys toured with Madonna in 1985, after she discovered them while frequenting Danceteria. In 1986, they released their debut album, Licensed to Ill. It was the first rap album to top the Billboard 200 chart and was influenced by their beginnings in rock. Their second album, Paul's Boutique (1989), was made with the Dust Brothers and consisted almost entirely of samples. It was a commercial failure but received critical and cult acclaim. Check Your Head (1992) and Ill Communication (1994) found mainstream success, followed by Hello Nasty (1998), To the 5 Boroughs (2004), the entirely instrumental album The Mix-Up (2007), and Hot Sauce Committee Part Two (2011), their final album.   \n## 2002–2008: To the 5 Boroughs and The Mix-Up\nTo the 5 Boroughs was released worldwide on June 15, 2004. It was the first album the band produced themselves and reached number 1 on the Billboard albums chart, number 2 in the UK and Australia, and number 3 in Germany. The first single from the album, \"Ch-Check It Out\", reached number 1 in Canada and on the US Modern Rock Tracks chart.\nThe Beastie Boys have had four albums reach the top of the Billboard album charts (Licensed to Ill, Ill Communication, Hello Nasty and To the 5 Boroughs) since 1986. In the November 2004 issue, Rolling Stone named \"Sabotage\" the 475th song on their 500 Greatest Songs of All Time list.\nTo the 5 Boroughs (2004)\nTo the 5 Boroughs Tour (2004)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,286 @@
+{
+ "song_id": 158635,
+ "full_title": "Veridis Quo by Daft Punk",
+ "queries": [
+  "Veridis Quo Daft Punk song",
+  "Supernature Cerrone song",
+  "Oh Mama Jeanne Mas song",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Daft Punk"
+ ],
+ "candidates": [
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Supernature (song)",
+   "url": "https://en.wikipedia.org/?curid=23097260",
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Cerrone",
+   "url": "https://en.wikipedia.org/?curid=1112913",
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Supernature",
+   "url": "https://en.wikipedia.org/?curid=2291239",
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Goldfrapp",
+   "url": "https://en.wikipedia.org/?curid=749890",
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cerrone discography",
+   "url": "https://en.wikipedia.org/?curid=63135325",
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "George Baker Selection",
+   "url": "https://en.wikipedia.org/?curid=4115303",
+   "query": "Oh Mama Jeanne Mas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Natasha St-Pier",
+   "url": "https://en.wikipedia.org/?curid=1933792",
+   "query": "Oh Mama Jeanne Mas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Sinatra",
+   "url": "https://en.wikipedia.org/?curid=11181",
+   "query": "Oh Mama Jeanne Mas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music (Madonna song)",
+   "url": "https://en.wikipedia.org/?curid=2231718",
+   "query": "Oh Mama Jeanne Mas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of disco artists",
+   "url": "https://en.wikipedia.org/?curid=415276",
+   "query": "Oh Mama Jeanne Mas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Discovery Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-158635",
+   "title": "Veridis Quo by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-veridis-quo-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Track 11 off of Discovery is an operatic disco jam.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-12564367",
+   "title": "4chan Stan by Lily Allen — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lily-allen-4chan-stan-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“4chan Stan” is the eighth track on Lily Allen’s fifth album, West End Girl. In it, she calls out her (now ex-) husband’s continued infidelity and mistreatment of her, as he has escalated from having unemotional hookups with strangers to now seemingly spending significant amounts of money and time with just one other, thereby replacing Allen.\n\n4chan is an online forum originally created in 2003. Due to the site’s format, which allows all users to remain anonymous, and its lack of censorship, it has largely become overrun with far right politics, bigotry (particularly sexism), and pornography.\n\nBy saying that he acts like a ‘4chan stan,’ she is calling out the way that his behavior is that of a sad, delusional, sex-obsessed man who treats women as if they are disposable, and ‘lesser’ in general. When he assumes Lily won’t find out about his mistress, and when he assumes that his mistress won’t find out (or care) that he has a wife at home, he is wronging them both, and relies on the fact that he finds them gullible or dumb simply because they are women; thereby acting like he ‘stans’ the website 4chan.\n\nIn the song’s visualizer, Allen is pictured next to a crying man dressed as a colorful pierrot, while she, in similar getup but in black and white, sits still and emotionless. She likely incorporates these costumes as, in Italian Commedia dell'arte, the pierrot is characterized by his longing for an unrequited love.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3115931",
+   "title": "OUTRO. 신곡 (神曲) (Divina Commedia) by G-DRAGON (지드래곤) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/G-dragon-outro-divina-commedia-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Entire KWON JI YONG EP was inspired by Dante’s Divine Comedy. The book is about redemption. And in this album, G-Dragon just wants to tell his story, he doesn’t want to produce a hit (but HE STILL DID, ALL KILL, PERFECT/CERTIFIED ALL KILL.. NUMBER 1 in 45+ COUNTRIES).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-8956165",
+   "title": "SEPTEMBER by Shindy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Shindy-september-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Der Track „September“ steht an 7. Stelle der Tracklist und bildet somit den Geburtstag Shindys, also den 07. September (1988).\n\nWährend Vocals in der Hook aus dem titelgebenden Soul-Hit „September“ von Earth, Wind & Fire übernommen sind, stammt die gesampelte Melodie von Daft Punks „Veridis Quo“.\n\nAm 29.12.2023 veröffentlichte Shindy Hintergrundinfos zur Entstehung des Songs in seinem WhatsApp-Kanal:\n\nWährend meines Sommerurlaubes 2022 im Amanzoe Hotel in Peloponnes, Griechenland habe ich diesen auf meinem iPhone gebauten Loop aus Mobb Deep & Nas – „It‘s mine“ und „September“ von Earth, Wind & Fire auf Dauerschleife gehört. Ich habe mich dort zwei Wochen lang äußerst inspiriert und wie ein Superheld gefühlt was dazu führte, dass ich an einem Nachmittag am Pool „September“ auf diesen Loop schrieb. Heute Morgen habe ich CAZ gebeten die finalen Vocals nochmal draufzulegen – für euch und weil ich es vermisst habe. Viel Spaß mit der Demo 🥂✨\n\nEbenso veröffentlichte er die angesprochene Demo des Songs auf Dropbox.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-2a220770-1150-4190-b0e0-57d89a0a7469",
+   "title": "Veridis Quo by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/2a220770-1150-4190-b0e0-57d89a0a7469",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Veridis Quo (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Supernature - Cerrone: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: disco, electronic)\n- 샘플링: Oh Mama - Jeanne Mas: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, synth-pop)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1841435",
+   "title": "Veridis Quo by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1841435",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Veridis Quo is a bit of clever wordplay on the Latin phrase “Quo vadis?”, which translates as\" “Whither goest thou?” or more simply “Where are you going?”, which links back to the previous track, “Voyager”.\n\nThe greater meaning of the phrase is, “To what purpose?” or, “To what end are you doing this?” There is Christian usage of this phrase, asked of Jesus.\n\n\n\nIn Interstella 5555 the phrase “Veridis Quo” appears as the title of a book during the track of the same name. The “Quo vadis?” meaning would seem to correspond very well to this.\n\nPhonetically, the title of the song can be interpreted as “very disco” (veri disquo), which reversed makes “disco very”. Joining the words results in, conveniently, the name of the album: Discovery.\n\nSee the video so you can relate.\n\nhttp://www.youtube.com/watch?v=HhZaHf8RP6g",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Veridis Quo Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\n\"Voyager\" has guitar riffs, harp-like 80s synths, and a funky bassline. \"Veridis Quo\" is a \"faux-orchestral\" synthesiser baroque song; according to Angus Harrison, its title is a pun on the words \"very disco\". \"Short Circuit\" is an electro-R&B song with breakbeats and programmed drum patterns. \"Face to Face\" is a dance-pop song featuring vocals from Todd Edwards and is more pop-oriented than the other tracks on Discovery. Bangalter noted that the preceding track \"Short Circuit\" represented the act of shutting down and that \"Face to Face\" represents regaining consciousness and facing reality. \"Too Long\", the final track, is a ten-minute-long electro-R&B song.\nSoft rock samples became commonplace in dance music, influenced by Discovery. Several artists have sampled Discovery. Kanye West's 2007 single \"Stronger\" features a sample of \"Harder, Better, Faster, Stronger\"; Daft Punk performed \"Stronger\" with West at the 2008 Grammy Awards. Wiley's 2008 single \"Summertime\" features a sample of \"Aerodynamic\". \"Veridis Quo\" was sampled in the 2009 Jazmine Sullivan single \"Dream Big\" and in the 2023 Maluma song \"Coco Loco\". \"One More Time\" was sampled in the 2022 single \"Circo Loco\" by Drake and 21 Savage.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-23097260",
+   "title": "Supernature (song)",
+   "url": "https://en.wikipedia.org/wiki/Supernature_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Supernature Cerrone song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Supernature\" is the title track of French disco drummer and composer Cerrone's 1977 album Supernature (Cerrone III). Along with the tracks \"Give Me Love\" and \"Love Is Here\", the song reached number one on the US disco/dance charts in early 1978. The single also crossed over to both the Billboard Hot 100, where it peaked at number 70, and the soul charts, where it peaked at number 72. In August 1978, \"Supernature\" peaked at number eight in the UK Singles Chart following heavy exposure on the first series of The Kenny Everett Video Show.\n\n## Background\nThe lyrics were written by a young Lene Lovich, though she was not credited. The song features an environmental theme, imagining a future where the use of artificial chemicals in agriculture has caused \"creatures down below\" to emerge and \"take their sweet revenge\" against mankind. The lyrics were inspired by The Island of Dr. Moreau. The uncredited vocalist is the session singer Kay Garner.\n\n## Reception\nIn 2016, Pitchfork ranked \"Supernature\" as the 187th best song of the 1970s, stating that it \"introduced an unprecedented strain of dystopian disco dread. Neither Kraftwerk nor Berlin-era Bowie had an immediate international dancefloor impact as profound as \"Supernature\". As the track grows more sinister, mutant monsters take their revenge until humanity reverts to a primitive state where it must once again earn its place.\" In 2020, Slant Magazine ranked the song number four in their list of \"The 100 Best Dance Songs of All Time\". In 2025, Billboard magazine ranked it number seven in their \"The 100 Best Dance Songs of All Time\" list.\n\n## Popular culture\nSynthpop duo Erasure released a cover version of \"Supernature\" in 1989.\nAn instrumental edit of the song is used in Gaspar Noé's 2018 film Climax, being used for its opening choreography.\nThe band Goldfrapp named their third studio album after the song.\nOn 26 July 2024, the 2024 Summer Olympics opening ceremony used the theme \"Supernature\" as one of the main songs played with an outstanding spectacle of lights coming from the Eiffel Tower and performed by a sign language artist.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

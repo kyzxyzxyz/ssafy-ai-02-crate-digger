@@ -1,0 +1,386 @@
+{
+ "song_id": 72011,
+ "full_title": "Digital Love by Daft Punk",
+ "queries": [
+  "Digital Love Daft Punk song",
+  "I Love You More George Duke song",
+  "Daft Punk",
+  "Homework album",
+  "Discovery album",
+  "Alive 1997 album"
+ ],
+ "candidates": [
+  {
+   "title": "Digital Love (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=2596518",
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Get Lucky (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=39146799",
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "George Duke",
+   "url": "https://en.wikipedia.org/?curid=328293",
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Duke Dumont",
+   "url": "https://en.wikipedia.org/?curid=38613125",
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "George Villiers, 1st Duke of Buckingham",
+   "url": "https://en.wikipedia.org/?curid=146842",
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "My Love Is Your Love (song)",
+   "url": "https://en.wikipedia.org/?curid=5153986",
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "On the Wings of Love (song)",
+   "url": "https://en.wikipedia.org/?curid=38814189",
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lil Louis",
+   "url": "https://en.wikipedia.org/?curid=2179791",
+   "query": "Homework album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Romanthony",
+   "url": "https://en.wikipedia.org/?curid=2591983",
+   "query": "Homework album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Discovery (album)",
+   "url": "https://en.wikipedia.org/?curid=31258905",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Metalite album)",
+   "url": "https://en.wikipedia.org/?curid=84399876",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Mike Oldfield album)",
+   "url": "https://en.wikipedia.org/?curid=1684674",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Electric Light Orchestra album)",
+   "url": "https://en.wikipedia.org/?curid=566676",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/?curid=1145348",
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Alive! (Kiss album)",
+   "url": "https://en.wikipedia.org/?curid=4231459",
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive II",
+   "url": "https://en.wikipedia.org/?curid=2227456",
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive",
+   "url": "https://en.wikipedia.org/?curid=229951",
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 2007",
+   "url": "https://en.wikipedia.org/?curid=12977010",
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-72011",
+   "title": "Digital Love by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-digital-love-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Track 3 on Daft Punk’s second studio album Discovery, “Digital Love” was released as the 3rd single from the album in August 2001.\n\nIt was a club hit in Europe, despite modest chart performance, but also received considerable airplay starting with a GAP advert from March 2001, featuring Daft Punk and Juliette Lewis dancing.\n\nhttps://www.youtube.com/watch?feature=player_embedded&v=GGJy822geAg\n\nThe song heavily samples “I Love You More” by George Duke.\n\nThe lyrics of “Digital Love” are about an unrequited love from afar. In the animated movie Interstella 5555: The 5tory of the 5ecret 5tar 5ystem, Daft Punk’s animated imagining of the album Discovery, the song illustrates a daydream fantasy by the space ranger Shep.\n\nhttps://www.youtube.com/watch?v=OnsnZvR4X68",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-90422",
+   "title": "I Love You More by George Duke — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/George-duke-i-love-you-more-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“I Love You More” is a 1979 George Duke track whose intro riff was famously sampled in the hit Daft Punk track Digital Love.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-111795",
+   "title": "I Don't Know What To Do by Packy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Packy-i-dont-know-what-to-do-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the 4th song off the “Familiar with Floss” mixtape by The Specktators (now known simply as Packy). The song is about a girl that Packy has been going at for a while, and really wants to get with her. He raps over “Digital Love” by Daft Punk.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-e76a9d91-498f-4c3d-ab5e-ff9c62f22ab8",
+   "title": "Digital Love by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/e76a9d91-498f-4c3d-ab5e-ff9c62f22ab8",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Digital Love (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: I Love You More - George Duke: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, jazz fusion, jazz-funk)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1818625",
+   "title": "Digital Love by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1818625",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The singer is in love with a girl and desires for her to feel the same, but she doesn’t pay him any attention. Playing the game just means to return the affections back to him, and to have the same dreams and feelings as he does.\n\n\n\nWhen asking why don’t you play the game?, the singer is asking why don’t you spend time with me?\n\nDaft Punk’s song “The Game of Love” from their album Random Access Memories, which came out 12 years after Discovery, could be referencing back to this song or building off of its narrative.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1052440",
+   "title": "Digital Love by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1052440",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kinda reverting back to the last part of the song, except instead of wishing it to come true he wants to work towards it and take steps to make it happen.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1052431",
+   "title": "Digital Love by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1052431",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "At the height of this dream he makes his moves and hugs her, and she responds the same way. now usually it would lead up to a kiss but he feels the sun’s  rays on his skin and he wakes up.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2584218",
+   "title": "Digital Love by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2584218",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Throughout the track, the sampled song “I Love You More” by George Duke can be heard.\n\nhttps://www.youtube.com/watch?v=IEibygqqLZc&t=4\n\nIn a deleted interview from 2013, Chilly Gonzales commented upon the unresolved chord progression derived from the sample, noting that the suspended harmonies contribute to the song’s sense of longing and desire.\n\nThat’s a classic harmony, the kind that never results as a good example of taking a piece of a chord progression. […] They just sampled the part that basic answer that never comes, and so you get this wonderful feeling of suspended harmony that never results.\n\nThe track is acclaimed for the solo featured prominently on its second half. Thomas Bangalter revealed that the solo was created using a mixture of elements, aided by music sequencers.\n\nNo one plays solos in their songs anymore, but we wanted to include some on the album.\"\n\nGuy-Manuel de Homem-Christo also noted the duo’s use of in-studio equipment to evoke the sound of a previous artist:\n\nOn “Digital Love”, you get this Supertramp vibe on the bridge. We didn’t sample Supertramp, but we had the original Wurlitzer piano they used, so we thought it would be more fun to have the original instrument and mess around with it. […] We didn’t use the Clavinet on Discovery, but I usually use it in my studio.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11802257",
+   "title": "Digital Love by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11802257",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The singer is dancing with the girl in his dream and both of them are having a lot of fun. This is where they get closer to one another, setting up the next set of lyrics.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2596518",
+   "title": "Digital Love (Daft Punk song)",
+   "url": "https://en.wikipedia.org/wiki/Digital_Love_(Daft_Punk_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Digital Love\" is a song by French electronic music duo Daft Punk, released as the third single from their second album, Discovery, on 11 June 2001. It reached number 33 in France, number 28 in Italy, and number 14 in the UK. It appears in the 2003 film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem.\n\n## Composition\n\"Digital Love\" features a sample of the 1979 song \"I Love You More\" by George Duke. The Daft Punk collaborator Chilly Gonzales said the sample contains an unresolved chord progression that contributes to the sense of longing and desire. Daft Punk adapted it into an electronic pop song about unspoken love, with lyrics by DJ Sneak and vocals by Daft Punk. \nFor the bridge, Daft Punk used a Wurlitzer electronic piano to create a sound they likened to the band Supertramp. The Daft Punk member Thomas Bangalter said that the guitar solo was created using a mixture of elements, aided by sequencers: \"No one plays solos in their songs anymore, but we wanted to include some on the album.\"\n\n## Music video\nThe video was released in 2001 and was later included in the 2003 anime film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem.\nFollowing the events that occurred in the \"Aerodynamic\" video, the alien planet's security guards regain enough consciousness to send a distress signal to a distant astronaut named Shep. At first, Shep is seen cleaning his spaceship's exterior while singing along with the song's lyrics. After completing the task, he returns to the ship and lounges around in his bedroom, filled with memorabilia of the alien band. He drifts into a daydream where he dances with his crush, the band's female bass player (later named Stella), in mid-air.\nShep's dream comes to an abrupt halt when he is awakened by the distress signal sent to him. To his horror, he learns of the band's abduction and current state of the alien planet, immediately pursuing after the kidnappers. After the chase leads through a warp hole, the kidnappers make a safe landing with the unconscious alien band at their base on Earth, with Shep crash-landing into a nearby forest, temporarily rendering him unconscious. The kidnappers take the sedated captives into the base's lab for the events that take place in the \"Harder, Better, Faster, Stronger\" video.\n\n## Reception\n\"Digital Love\" charted backed with \"Aerodynamic\" due to equal club play. It charted at number 14 on the UK singles chart and reached number nine on the Hot Dance Music/Club Play chart in the United States. It also reached number 67 in Australia, promoted along with its B-side, \"Aerodynamic\".\n\"Digital Love\" was featured in a GAP television advertisement. It featured both members of Daft Punk wearing their robotic helmets and gloves with GAP denim shirts and jeans. They appeared dancing with Juliette Lewis. The Daft Punk member Guy-Manuel de Homem-Christo said: \"It looks really simple to do, but when you're on a step with the crew, it's really not, even though the choreographer was really nice.\"",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Digital Love Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nOne of the first tracks to come out of the Discovery sessions, \"One More Time\", was completed in 1998 and was left \"sitting on a shelf\" until its single release in 2000. After completing \"Too Long\" early in the production, Daft Punk decided that they \"didn't want to do 14 more house tracks\" in the way the genre is usually defined and thus set out to incorporate a variety of styles for the record. The album features musical contributions from Romanthony, Todd Edwards, and DJ Sneak. Homem-Christo noted that Romanthony and Edwards were among the producers who significantly influenced Daft Punk. The duo had wanted to work with them on Homework but found it difficult to convince them to do so since Daft Punk were still relatively unknown. DJ Sneak wrote the lyrics to \"Digital Love\" and assisted in its production.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.\nDaft Punk initially planned to release every song on Discovery as a single, according to Orla Lee-Fisher, who was head of marketing for Virgin Records UK at the time, although this plan was eventually shelved. \"One More Time\" was released in 2000, ahead of the album's release. The album was released on 12 March 2001, followed by singles for \"Aerodynamic\", \"Digital Love\", \"Harder, Better, Faster, Stronger\", \"Something About Us\", and \"Face to Face\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-328293",
+   "title": "George Duke",
+   "url": "https://en.wikipedia.org/wiki/George_Duke",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Love You More George Duke song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "George Martin Duke (January 12, 1946 – August 5, 2013) was an American keyboardist, composer, singer-songwriter and record producer. He worked with numerous artists as arranger, music director, writer and co-writer, record producer and as a professor of music. He first made a name for himself with the album The Jean-Luc Ponty Experience with the George Duke Trio. He is known for his 32 solo albums, as well as for his collaborations with other musicians like Stanley Clarke and (his cousin) Dianne Reeves, but particularly with composer, guitarist and bandleader Frank Zappa.\n\n## Biography\nGeorge Martin Duke was born in San Rafael, California, United States, to Thadd Duke and Beatrice Burrell, and was raised in Marin City (CA). At four years of age, he became interested in the piano. His mother took him to see Duke Ellington in concert and told him about this experience. \"I don't remember it too well, but my mother told me I went crazy. I ran around saying 'Get me a piano, get me a piano!'\" He began his formal piano studies at the age of seven at a local Baptist church.\nHe attended Tamalpais High School in Mill Valley (CA) before earning a bachelor's degree in trombone and composition, with a minor in contrabass, from the San Francisco Conservatory of Music in 1967. He earned a master's degree in composition from San Francisco State University in 1975.\nAlthough Duke started playing classical music, he credited his cousin Charles Burrell for convincing him to switch to jazz. He explained that he \"wanted to be free\" and Burrell \"more or less made the decision for me\" by convincing him to \"improvise and do what you want to do\". He taught a course on jazz and American culture at Merritt College in Oakland.\nDuke recorded his first album in 1966. His second was with French violinist Jean-Luc Ponty, with whom he performed in San Francisco. After Frank Zappa and Cannonball Adderley heard him play, both invited him to join their bands. He spent two years with Zappa as a member of The Mothers of Invention, two years with Adderley, then returned to Zappa. Zappa, who never played or recorded other than for his own projects, played guitar solos on Duke's album Feel (1974), after Duke joined him on nine of his albums and toured with the Mothers. In 1975 he recorded with his original drummer Pete Magadini the album Polyrhythm on Ibis Recordings. He recorded I Love the Blues, She Heard My Cry with Zappa's bandmates Ruth Underwood, Tom Fowler, and Bruce Fowler and jazz guitarist Lee Ritenour.\n\nDuke occasionally recorded under the name Dawilli Gonga, possibly for contractual reasons, when appearing on other artists' albums.\nIn 1977, Duke fused jazz with pop, funk, and soul music on his album From Me to You. Later, that same year,  his album Reach for It entered the pop charts, and his audiences increased. \nIn 1981, he began a collaboration with bassist Stanley Clarke that would last through the 1980s, which combined pop, jazz, funk, and R&B. Their first album contained the single \"Sweet Baby\", which became a Top 20 pop hit, reaching Number 19 on the Billboard Magazine Hot 100 and Number 6 on the R&B charts.\nDuring the 1980s, Duke's career moved to a second phase as he spent much of his time as a record producer. He produced pop and R&B hits for A Taste of Honey, Jeffrey Osborne, and Deniece Williams. His clients included Anita Baker, Rachelle Ferrell, Everette Harp, Gladys Knight, Melissa Manchester, Barry Manilow, The Pointer Sisters, Smokey Robinson, Seawind, and Take 6.\nDuke worked as musical director at the 1988 Nelson Mandela 70th Birthday Tribute concert at Wembley Stadium in London. In 1989, he temporarily replaced Marcus Miller as musical director of NBC's late-night music performance program Sunday Night during its first season. He was a judge for the second annual Independent Music Awards (AIM).\nHe died on August 5, 2013 in Los Angeles, at the age of 67 from chronic lymphocytic leukemia.\n\n## Grammy awards\nThe Grammy Awards are awarded annually by the National Academy of Recording Arts and Sciences. Duke has received two awards out of nine nominations.\n\n## Other honors\nDuke was inducted into The SoulMusic Hall of Fame at SoulMusic.com\nAl Jarreau recorded the tribute album My Old Friend: Celebrating George Duke (Concord, 2014) with songs written by Duke. Appearing on the album were Gerald Albright, Stanley Clarke, Dr. John, Lalah Hathaway, Boney James, Marcus Miller, Jeffrey Osborne, Greg Phillinganes, Kelly Price, Dianne Reeves, and Patrice Rushen. The album received the 2015 NAACP Image Award for Outstanding Jazz Album.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1145348",
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/wiki/Alive_1997",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Alive 1997 album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Alive 1997 is the first live album by French electronic music duo Daft Punk, released on 1 October 2001 by Virgin Records. It contains a 45-minute excerpt of a live performance recorded during Daftendirektour at Birmingham's Que Club on 8 November 1997. It was later followed by Alive 2007.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

@@ -1,0 +1,341 @@
+{
+ "song_id": 71255,
+ "full_title": "One More Time by Daft Punk (Ft. Romanthony)",
+ "queries": [
+  "One More Time Daft Punk song",
+  "More Spell On You Eddie Johns song",
+  "Daft Punk",
+  "Romanthony",
+  "Homework album",
+  "Discovery album"
+ ],
+ "candidates": [
+  {
+   "title": "One More Time (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=30859453",
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Touch (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=53481813",
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Get Lucky (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=39146799",
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eddie Johns",
+   "url": "https://en.wikipedia.org/?curid=67602911",
+   "query": "More Spell On You Eddie Johns song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "100 Deeds for Eddie McDowd",
+   "url": "https://en.wikipedia.org/?curid=1247750",
+   "query": "More Spell On You Eddie Johns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Agatha All Along",
+   "url": "https://en.wikipedia.org/?curid=68916575",
+   "query": "More Spell On You Eddie Johns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Creedence Clearwater Revival (album)",
+   "url": "https://en.wikipedia.org/?curid=1122352",
+   "query": "More Spell On You Eddie Johns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Romanthony",
+   "url": "https://en.wikipedia.org/?curid=2591983",
+   "query": "Romanthony",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Instinctual (Romanthony album)",
+   "url": "https://en.wikipedia.org/?curid=2592177",
+   "query": "Romanthony",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roulé",
+   "url": "https://en.wikipedia.org/?curid=1871632",
+   "query": "Romanthony",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lil Louis",
+   "url": "https://en.wikipedia.org/?curid=2179791",
+   "query": "Homework album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Discovery (album)",
+   "url": "https://en.wikipedia.org/?curid=31258905",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Metalite album)",
+   "url": "https://en.wikipedia.org/?curid=84399876",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Mike Oldfield album)",
+   "url": "https://en.wikipedia.org/?curid=1684674",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Electric Light Orchestra album)",
+   "url": "https://en.wikipedia.org/?curid=566676",
+   "query": "Discovery album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-71255",
+   "title": "One More Time by Daft Punk (Ft. Romanthony) — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-one-more-time-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From Rolling Stone’s “Discovery” by Ben Ratliff:\n\n“Daft Punk’s single, ‘One More Time’, is that kind of song: a piece of superreligion with an invincible beat and a nailed-to-the-wall vocal by house singer Romanthony. It is stamina itself, an anthem to keep on dancing that’s already a huge hit in clubs and on the radio. All those knowing listeners who bought Homework and signed on for the pair’s rascally, nudge-wink grooves now have to figure out what part of ‘One More Time’ is for them. Is there a subversive part of ‘One More Time?’ If so, where does it begin?”\n\nThe music video serves as the intro to the animated version of the album Discovery, Interstella 5555: The 5tory of the 5ecret 5tar 5ystem. https://www.youtube.com/watch?v=FGBhQbmPwH8",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-6330185",
+   "title": "More Spell On You by Eddie Johns — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Eddie-johns-more-spell-on-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is famously known for being sampled in the Daft Punk hit “One More Time”, which was released in 2000.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-8524059",
+   "title": "Circo Loco by Drake & 21 Savage — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Drake-and-21-savage-circo-loco-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On a fast-paced beat backed by Daft Punk’s November 2000 classic, “One More Time,” Drake takes a sub at longtime rival, Kanye West while Savage raps about his opposition and how he stays ready for them.\n\nFollowing its release, the song received large amount of buzz due to a lyric Drake said in reference to Megan Thee Stallion, which many have perceived to be a sub at the Houston rapper.\n\nCircoloco is a dance party that is held at Ibiza’s iconic DC-10 nightclub, as well as other various locations globally. The event features DJ’s and electronic music artists such as The Martinez Brothers, and frequent Drake collaborators, Skepta and Black Coffee.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-5401175",
+   "title": "Shiny Collarbone by The 1975 — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-1975-shiny-collarbone-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Shiny Collarbone” is an song from The 1975’s album Notes On A Conditional Form.\n\nIn their album review, NME described the song as ‘the thrilling and mind-bending’.\n\nAt around 0:23, the song reuses a distinctive sample from the very beginning of It’s Not Living (If It’s Not With You), from their last album, A Brief Inquiry Into Online Relationships.\n\nIn an interview with Virgin Radio Matty stated this song was originally called “Being Funny In A Foreign Language”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-65773",
+   "title": "BasedGod Fucked My Bitches by Lil B — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lil-b-basedgod-fucked-my-bitches-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the later songs on the White Flame mixtape. Between verses, Based God takes on the persona of his fans begging him to fuck their bitches at a party and telling him how cool, funny and nonchalant he is. The beat sample’s Daft Punk’s hit “One More Time” to make a song similar to Lil B’s “Blue Flame” era which had songs like “Paris Hilton” & “Free Lil Wayne”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-57388",
+   "title": "LTFU (One More Time) by mgk — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Mgk-ltfu-one-more-time-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "MGK raps over an edited version of Daft Punk’s “One More Time” http://www.youtube.com/watch?v=n6RTF4OPzf8\nHe also adds in a screwed up sample of Pimp-C’s first bars on the legendary “Big Pimpin'”\nhttp://www.youtube.com/watch?v=Xb8T4xIa3o4",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3061328",
+   "title": "YouKnowIWantYou by BONES (Ft. Ricky A Go Go) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Bones-youknowiwantyou-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "save this shit",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d28cfc80-b16c-47c9-a370-f13f49732e75",
+   "title": "One More Time by Daft Punk (Ft. Romanthony) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d28cfc80-b16c-47c9-a370-f13f49732e75",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 One More Time (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: More Spell On You - Eddie Johns: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2584200",
+   "title": "One More Time by Daft Punk (Ft. Romanthony) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2584200",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The masters of dance returned with this radio-magnetic ballad about letting your favourite song play one more time.\n\nAs claimed by Guy-Manuel de Homem-Christo:\n\nWe thought the funkiness of [Romanthony’s] voice fit the funkiness of the music.\"\n\nThe song’s vocal features heavy processing and auto-tuning. When questioned on the effects, Thomas Bangalter stated:\n\nA lot of people complain about musicians using Auto-Tune. It reminds me of the late ‘70s when musicians in France tried to ban the synthesizer… What they didn’t see was that you could use those tools in a new way instead of just for replacing the instruments that came before.\"\n\nIn terms of samples, it takes its horns from Eddie Johns' More Spell On You however, Bangalter reportedly denied using any samples for the song, take a listen below and make your own judgement.\n\nhttp://www.youtube.com/watch?v=53p7ogqJqqs&t=2m23s",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30859453",
+   "title": "One More Time (Daft Punk song)",
+   "url": "https://en.wikipedia.org/wiki/One_More_Time_(Daft_Punk_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"One More Time\" is a song by French electronic music duo Daft Punk, released in November 2000 by Virgin Records as the lead single from their second studio album, Discovery (2001). It is a French house song featuring an auto-tuned vocal performance by Romanthony and a sample of \"More Spell on You\" by Eddie Johns. The music video forms part of the 2003 anime film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem. \"One More Time\" reached number one on the French Singles Chart, number two on the UK singles chart, and number 61 on the US Billboard Hot 100.\nThe Village Voice's Pazz & Jop annual year-end critics' poll named \"One More Time\" one of the best songs of the year. It was named one of the greatest songs of the decade by Pitchfork, and Rolling Stone named it one of \"The 500 Greatest Songs of All Time\". Mixmag readers voted it the greatest dance record of all time.\n\n## Background\nThomas Bangalter and Guy-Manuel de Homem-Christo of Daft Punk cited Romanthony as an influence on their track \"Teachers\" and met him at the 1996 Winter Music Conference, where they became friends. They sought to collaborate with him on their debut album Homework but initially faced difficulty convincing him due to their then-unknown status. Despite this, Romanthony expressed enthusiasm for their work. He later released the single \"Hold On\" on Bangalter's label, Roulé, prior to the release of Daft Punk's single.\n\n## Composition\n\"One More Time\" samples the obscure 1978 disco song \"More Spell on You\" by Eddie Johns. Daft Punk sampled the horn section and rearranged it to create the hook. The vocal part was written and performed by Romanthony. Guy-Manuel de Homem-Christo said \"we thought the funkiness of his voice fit the funkiness of the music\".\nThe song was considered an example of French house's use of audio filters, featuring processed auto-tuned vocals. Thomas Bangalter said: \"A lot of people complain about musicians using Auto-Tune. It reminds me of the late '70s when musicians in France tried to ban the synthesizer... What they didn't see was that you could use those tools in a new way instead of just for replacing the instruments that came before.\" According to Bangalter, Romanthony liked the effect and was interested in innovation. Bangalter said:\n\nWe care less now than we used to about what critics say about our music. We liked the track, Romanthony liked it, we can be disappointed about what they said about the song, but still we liked it. It's just music, it's just entertainment, and as long as we believe in it that's what is important. It's what we wanted to do. We love to be able to use instruments the way we want to. Criticising the Vocoder is like asking bands in the '60s, 'Why do you use the electric guitar?' It's just a tool... no big deal. Creation is interaction. The healthy thing is that people either loved it or hated it. At least people were not neutral. The worst thing when you make art is for people to not even be moved by it. Love and hate are interesting because it's deep and intense. It's one side of our music that people might be sensitive to and others might not.\nThe album version includes a two-minute breakdown. Bangalter said: \"The break is so long it's not even the break. The song itself is the breakdown.\" \nDaft Punk considered \"One More Time\" the link connecting their previous studio album Homework to Discovery. They completed it in 1998, where it remained \"sitting on a shelf\" until its release on 13 November 2000.\n\n## Sampling credit\nJohns did not receive credit for the sample of \"More Spell on You\". As of 2021, had never received payment and was living in assisted housing following a stroke that left him unable to work. He was previously homeless in Los Angeles for over a decade. A representative confirmed that Daft Punk paid royalties to the owner of \"More Spell on You\", the French record label and music publisher GM Musipro, and said that, per the agreement, it was GM Musipro's duty to pay royalties to Johns. The GM Musipro founder said they had never been able to locate Johns and that they would follow up after an investigation by the Los Angeles Times in 2021. The music attorney Erin M. Jacobson said it was common for rights owners to be untraceable and estimated that Johns could be owed a sum \"in the high six-to-seven-figure range\" based on streams alone.\n\n## Release\nThe single contains an eight-minute version of \"One More Time\" featuring extended vocals absent from the album version. An \"unplugged\" rendition was included in the 2003 remix album Daft Club. The remix album contains a remix of \"Aerodynamic\" by Daft Punk featuring elements of \"One More Time\". The \"short radio edit\" of \"One More Time\" from the single was later included in the 2006 compilation album Musique Vol. 1 1993–2005. Daft Punk performed \"One More Time\" on their Alive 2006/2007 tour; a performance was included on the live album Alive 2007.\n\n## Use in other works\n\"One More Time\" was sampled and incorporated in Miliyah Kato's song \"Future Lover (Mirai Koibito)\" from her album Liberty in January 2016. The song peaked at number 30 in Japan.. Singer and actor Anthony Ramos covered the song for the 2020 DreamWorks Animation movie Trolls World Tour for his character. The track was also sampled and interpolated in the Drake and 21 Savage song \"Circo Loco\" on their album, Her Loss (2022); however, the sample was heavily criticized by critics, with Paul A. Thompson of Pitchfork describing the song as having a \"hammily stupid Daft Punk flip\", while Josh Svetz of Paste wrote that the song's \"worst crime is butchering Daft Punk's classic \"One More Time\".\" 2023 Britain's Got Talent series 16 winner Viggo Venn used the song during his audition round.\n\n## Music video\n\"One More Time\" appears in the 2003 animated film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem, serving as a visual interpretation of Daft Punk's album Discovery. The film was co-written by Daft Punk and Cédric Hervet, and directed by Kazuhisa Takenouchi, Hirotoshi Rissen, and Daisuke Nishio, under the visual supervision of Leiji Matsumoto. The song opens the film, introducing a pop band of humanoid, blue-skinned aliens consisting of guitarist Arpegius, drummer Baryl, keyboardist Octave, and bassist Stella. They perform a concert in front of an auditorium filled with thousands of extraterrestrial spectators also sporting blue skin. Towards the video's conclusion, spaceships invade the venue under the command of a mysterious, darkly attired figure.\n\n## Other versions\nAn \"unplugged\" rendition by Romanthony was included in the 2003 remix album Daft Club. The remix album also features a remix of \"Aerodynamic\" by Daft Punk, incorporating elements of \"One More Time\". The \"unplugged\" rendition was unfavorably reviewed, with Ben Cardew of Vice saying that it was \"as celebratory as a party popper firing off a balcony\" and that it was \"like Daft Punk as played by David Brent, which sounds brilliant but really isn't.\" Nick Sylvester of Pitchfork sarcastically stated, \"It's not like Romanthony's gonna do something stupid like do an acoustic version of the song and actually sing without those vocal effects– that would be suicide!\" Additionally, a \"short radio edit\" of the song was included in the 2006 compilation album Musique Vol. 1 1993–2005. Daft Punk remixed the song during their Alive 2006/2007 tour, both with \"Aerodynamic\" and as part of a mix with \"Human After All\", \"Together\" and \"Music Sounds Better with You.\" This remixes were included on the live album Alive 2007.\n\n## Use in other works\n\"One More Time\" has been sampled and interpolated numerous times by various artists. In 2011, Machine Gun Kelly's album Rage Pack included the song \"LTFU (One More Time)\", which sampled \"One More Time\". In the following year, Lil B incorporated the track into \"BasedGod Fucked My Bitches,\" featured on his mixtape \"White Flame.\" In January 2016, \"One More Time\" was sampled and incorporated into Miliyah Kato's song \"Future Lover (Mirai Koibito)\", with the song peaking at number 30 on the Oricon charts and number 42 on Billboard Japan Hot 100.\nIn November 2022, Drake and 21 Savage sampled \"One More Time\" in their song \"Circo Loco\" from the album Her Loss. The sample was heavily criticized by critics, with Paul A. Thompson of Pitchfork describing the song as having a \"hammily stupid Daft Punk flip,\" while Josh Svetz of Paste wrote that the song's \"worst crime is butchering Daft Punk's classic 'One More Time.'\"\n\n## Chart performance\n\"One More Time\" was one of a few songs to debut at number-one on the Eurochart Hot 100 Singles chart. It topped the single sales charts of Daft Punk's native France, Canada, and Portugal, and the dance charts of the UK, Ireland, Flanders, and the United States. The song almost topped the UK and Scottish Singles Chart, as well as Australia's dance chart, but stalled at number two. Elsewhere in Europe, the song was in the top-ten of sales chart in ten countries and an airplay chart for Poland. On the Danish singles chart and the Dutch Top 40, it almost was, but stopped at number eleven. It also made the bottom position of the top-ten in the Oceanic countries of Australia and New Zealand. The song's lowest peak on a single sales chart was in Sweden, where it reached number 26 during a 14-week run on a top-60 chart.\nIn the United States, \"One More Time\" peaked at number 61 on a 16-week run on the Billboard Hot 100 (tying with previous Daft Punk hit, \"Around the World\"), which, unlike most other national singles charts at the time that were sales-only, factored in both sales and radio. Its appearance on the chart was mainly due to sales; on the component chart for the format, it reached number 17 on its 14th week and lasted 26 weeks, exiting at number 71. By June 2013 it had sold 1,052,000 digital copies there, and became Daft Punk's first million-seller. On the Hot 100's top-75 component chart for radio, however, it only spent one week at number 71.\n\n## Legacy\n\"One More Time\" was listed at number five on Pitchfork's top 500 songs of the 2000s, with the magazine writing that it \"distill[s] 25 years of pop and house into five and a half minutes of first-time joy.\" Rolling Stone listed it at number 33 of their top 100 songs of the decade (2000–2009) as well as number 307 on its amended \"The 500 Greatest Songs of All Time\" list in May 2010. It was voted by Mixmag readers as the greatest dance record of all time. The song was also ranked at number 11 on The Village Voice's Pazz & Jop annual year-end critics' poll. In 2021, Billboard magazine ranked it number one on its list of the 20 greatest Daft Punk songs. In 2022, Rolling Stone ranked \"One More Time\" number two in their \"200 Greatest Dance Songs of All Time\" list. In 2024, The Guardian named it the best French touch track. In 2025, Billboard ranked \"One More Time\" the third-best dance song of all time.\n\"One More Time\" was France's goal song during the 2026 FIFA World Cup.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "One More Time Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nBefore Discovery's release, Daft Punk adopted robot costumes. They also launched Daft Club, a website featuring exclusive tracks and bonus material. Discovery peaked high on several international charts upon release. Critics praised Daft Punk for innovating in house music as they had done with Homework. The album produced six singles: \"One More Time\" was the most successful, becoming a club hit.\nOne of the first tracks to come out of the Discovery sessions, \"One More Time\", was completed in 1998 and was left \"sitting on a shelf\" until its single release in 2000. After completing \"Too Long\" early in the production, Daft Punk decided that they \"didn't want to do 14 more house tracks\" in the way the genre is usually defined and thus set out to incorporate a variety of styles for the record. The album features musical contributions from Romanthony, Todd Edwards, and DJ Sneak. Homem-Christo noted that Romanthony and Edwards were among the producers who significantly influenced Daft Punk. The duo had wanted to work with them on Homework but found it difficult to convince them to do so since Daft Punk were still relatively unknown. DJ Sneak wrote the lyrics to \"Digital Love\" and assisted in its production.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.\nDaft Punk initially planned to release every song on Discovery as a single, according to Orla Lee-Fisher, who was head of marketing for Virgin Records UK at the time, although this plan was eventually shelved. \"One More Time\" was released in 2000, ahead of the album's release. The album was released on 12 March 2001, followed by singles for \"Aerodynamic\", \"Digital Love\", \"Harder, Better, Faster, Stronger\", \"Something About Us\", and \"Face to Face\".\nAs of May 2013, Discovery had sold 802,000 copies in the US. \"One More Time\" was its most successful single, reaching number one on the French charts and the Billboard Hot Dance Club Songs charts and reaching the top ten on seven other charts. It remained Daft Punk's most successful single until the release of \"Get Lucky\" in 2013. The fifth single, \"Face to Face\", reached number one on the Billboard Hot Dance Club Songs chart in 2004. Discovery had sold at least 2.6 million copies as of 2005.\nBen Ratliff from Rolling Stone wrote that few songs on Discovery matched the grandiosity of \"One More Time\". He found most of them \"muddled – not only in the spectrum between serious and jokey but in its sense of an identity.\" In The Guardian, Alexis Petridis felt Daft Punk's attempt to \"salvage\" older musical references resembled Homework but was less coherent and successful. The Pitchfork editor Ryan Schreiber found the \"prog and disco\" hybrid \"relatively harmless\" and said it was not \"meant to be ju",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-67602911",
+   "title": "Eddie Johns",
+   "url": "https://en.wikipedia.org/wiki/Eddie_Johns",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "More Spell On You Eddie Johns song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Foda Eddie Johns (born 1951) is a Liberian singer-songwriter in the disco, funk, soul, rock and soft rock genres. Johns did not find mainstream success during his career and became homeless upon suffering a stroke hindering his ability to make music. The French electronic duo Daft Punk used a sample of Johns's 1979 disco song \"More Spell on You\" in their 2000 song \"One More Time\".\n\n## Early life\nJohns was born in 1951 in Liberia. His father was an accountant and his mother was a nurse. Altogether, they had eight children. In an article in the Los Angeles Times, Johns stated that his mother \"was always singing or humming while doing housework.\" Staff writer August Brown stated in that same article that Johns, too, \"discovered he had a gift for singing.\" He \"fell in love with American rock and soul artists like Aretha Franklin, Johnnie Taylor, Jimi Hendrix and Eddie Floyd.\" Brown added that Johns \"moved to Paris in 1977 to make records\" and \"sometimes struggled to earn money, and experienced bouts of homelessness there.\" Johns has a daughter who lives in France.\n\n## Career\nJohns recorded two albums while living in Paris, More Spell on You and Paris Metro. After his music career ended in part due to management issues, he moved to the United States, eventually settling in Pasadena.\n\n## \"One More Time\"\nThe French electronic duo Daft Punk used a sample of Johns's 1979 disco song \"More Spell on You\" in their 2000 song \"One More Time\". Johns never received royalties for the sample, as the publishing company that owns the rights could not trace him. The song is estimated to generate royalties \"in the high six-to-seven-figure range\" based on streams alone.\nA representative for Daft Punk confirmed the use of the sample and that Daft Punk continued to pay royalties to GM Musipro, the French publishing company that owned the rights to \"More Spell on You\". A representative of GM Musipro said they had never been able to locate Johns, and that they would follow up on the matter after an investigation by the Los Angeles Times in 2021.\n\n## Studio albums\nMore Spell on You (1979)\nParis Métro (1980)\n\n## Singles\n\"Sag Warum\" (1978)\n\"I Put a Spell on You\" (with M. Diggo) (1978)\n\"More Spell on You\" (1979)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

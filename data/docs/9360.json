@@ -1,0 +1,613 @@
+{
+ "song_id": 9360,
+ "full_title": "Egg Man by Beastie Boys",
+ "queries": [
+  "Egg Man Beastie Boys song",
+  "You’re Gonna Get Yours Public Enemy song",
+  "Drop It In The Slot Tower of Power song",
+  "Sport Lightnin’ Rod song",
+  "Paul's Boutique album",
+  "Dust Brothers"
+ ],
+ "candidates": [
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Polly Wog Stew",
+   "url": "https://en.wikipedia.org/?curid=1626793",
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Spike Jonze",
+   "url": "https://en.wikipedia.org/?curid=26942",
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You're Gonna Get Yours",
+   "url": "https://en.wikipedia.org/?curid=22123842",
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Public Enemy discography",
+   "url": "https://en.wikipedia.org/?curid=9180524",
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Public Enemy",
+   "url": "https://en.wikipedia.org/?curid=22841",
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Yo! Bum Rush the Show",
+   "url": "https://en.wikipedia.org/?curid=1821680",
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Evolution (Dennis Coffey album)",
+   "url": "https://en.wikipedia.org/?curid=32958795",
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Twilight Zone Tower of Terror",
+   "url": "https://en.wikipedia.org/?curid=719340",
+   "query": "Drop It In The Slot Tower of Power song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tower of God season 2",
+   "url": "https://en.wikipedia.org/?curid=78243002",
+   "query": "Drop It In The Slot Tower of Power song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Everything's Eventual (novella)",
+   "url": "https://en.wikipedia.org/?curid=2287823",
+   "query": "Drop It In The Slot Tower of Power song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nirvanna the Band the Show the Movie",
+   "url": "https://en.wikipedia.org/?curid=75165538",
+   "query": "Drop It In The Slot Tower of Power song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "WSSP",
+   "url": "https://en.wikipedia.org/?curid=5308131",
+   "query": "Drop It In The Slot Tower of Power song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Method Man (song)",
+   "url": "https://en.wikipedia.org/?curid=7360144",
+   "query": "Sport Lightnin’ Rod song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rod Stewart",
+   "url": "https://en.wikipedia.org/?curid=105407",
+   "query": "Sport Lightnin’ Rod song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mack Daddy",
+   "url": "https://en.wikipedia.org/?curid=4648602",
+   "query": "Sport Lightnin’ Rod song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dah Shinin'",
+   "url": "https://en.wikipedia.org/?curid=4700672",
+   "query": "Sport Lightnin’ Rod song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Street's Disciple",
+   "url": "https://en.wikipedia.org/?curid=47760064",
+   "query": "Sport Lightnin’ Rod song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=3735",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sex (boutique)",
+   "url": "https://en.wikipedia.org/?curid=1892582",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/?curid=374136",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ricky Powell",
+   "url": "https://en.wikipedia.org/?curid=24435425",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dust Brothers",
+   "url": "https://en.wikipedia.org/?curid=146005",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  },
+  {
+   "title": "The Chemical Brothers",
+   "url": "https://en.wikipedia.org/?curid=31628",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Exit Planet Dust",
+   "url": "https://en.wikipedia.org/?curid=556988",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Chemical Brothers discography",
+   "url": "https://en.wikipedia.org/?curid=12224434",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beck",
+   "url": "https://en.wikipedia.org/?curid=149681",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-9360",
+   "title": "Egg Man by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-egg-man-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is Track 4 on Paul’s Boutique, released 7.25.1989 on Capitol Records.  Beastie Boys & Dust Brothers share writing and production credits.  Engineered by Mario Caldato, Jr. and assisted by Allen Abrahamson, “Egg Man\" was recorded at Mario G’s and mixed at Record Plant.\n\nThe song is inspired by the Beasties' love for throwing eggs at people, specifically an incident at the Mondrian Hotel in LA.  It’s a practice they indulged in from their early days as a NY Hardcore band right up until the recording of Paul’s Boutique, and possibly afterward…\n\nSamples\n\n\n“Superfly“ by Curtis Mayfield, from the Superfly soundtrack (1972)\n\nPsycho: The Complete Original Motion Picture Score by Bernard Hermann (1960)\n\nCheech & Chong’s Next Movie (1980)\n“You’re Gonna Get Yours“ by Public Enemy, from the album, Yo! Bum Rush the Show (1987)\n“Bring the Noise“ by Public Enemy, from the album, It Takes a Nation of Millions to Hold Us Back (1988)\n“Get Off Your Ass and Jam“ by Funkadelic, from the album, Let’s Take It to the Stage (1975)\n“Dance to the Music“ by Sly & the Family Stone, from the single, \"Dance to the Music” (1968)\n“Drop It in the Slot“ by Tower of Power, from the album, In the Slot (1975)\n\nJaws (Original Soundtrack) by John Williams (1975)\n“Pump It Up“ by Elvis Costello and the Attractions, from the album, This Year’s Model (1978)\n“I’m Ready“ by Commodores, from the album Caught in the Act (1975)\n“Sport“ by Lightnin’ Rod, from the album, Hustlers’ Convention (1970)\n\n\n\n“Egg Man” was performed in 85 known Concerts.\n\n\n1st Known Performance: 11.8.1992 — Livingston College Student Center, New Brunswick, NJ, US\nhttps://www.youtube.com/watch?feature=player_embedded&v=kcvz-eVPNvE#\nhttps://www.youtube.com/watch?feature=player_embedded&v=818_HnXO6hs#\nhttps://www.youtube.com/watch?feature=player_embedded&v=gHIKxf3XsbU#\nhttp://www.youtube.com/watch?v=jpaKdvR3Kqo&feature=share\nhttp://www.youtube.com/watch?v=S3mrieXn4wM&feature=player_embedded\n\nLast Known Performance: 9.5.2007 — Brixton Academy, London, England",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-36874",
+   "title": "You’re Gonna Get Yours by Public Enemy — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Public-enemy-youre-gonna-get-yours-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This was Public Enemy’s second single after the Public Enemy No. 1, Pt. 1/Timebomb 12\" and the first album Yo! Bum Rush The Show, both of which had only been moderate hits.\n\nThis is the record that established Public Enemy as a force to be reckoned with. Not so much because of this track (which was on the album) but because of the brand new b-side cut, Rebel Without a Pause. By the time their next record, Bring The Noise, was released the PE juggernaut was in full effect.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-92340",
+   "title": "Sport by Lightnin' Rod (Ft. Kool & the Gang & The Last Poets) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Lightnin-rod-sport-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This piece paints “Sport” as a reckless, larger-than-life hustler living fast and hard, blending swagger with raw street energy, and it kind of feels like the same gritty, nonstop vibe you catch while watching matches on sportzfy tv, where everything is intense, unfiltered, and always in motion.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-9418",
+   "title": "Egg Raid on Mojo by Beastie Boys — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Beastie-boys-egg-raid-on-mojo-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Egg Raid on Mojo” is Track 8 from Pollywog Stew EP, the Boys’ first studio effort, released 11.20.1982, originally by Ratcage Records.  It was recorded at 171A Studio, engineered by Scott Jarvis, and produced by Beastie Boys and Scott Jarvis in the winter of 1981.\n\n“Egg Raid on Mojo” was performed in 164 known concerts.\n\n\n1st known Performance: 11.20.1982 — CBGB’s, New York, US\nLast known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-10c16cdc-3a08-4d80-9b7c-6826d4c4aaea",
+   "title": "Egg Man by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/10c16cdc-3a08-4d80-9b7c-6826d4c4aaea",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Egg Man (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: You’re Gonna Get Yours - Public Enemy: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, east coast hip hop, conscious hip hop)\n- 샘플링: Drop It In The Slot - Tower of Power: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: funk, soul, jazz-funk)\n- 샘플링: Sport - Lightnin’ Rod: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: spoken word)\n- 샘플링: Main Title (Jaws) - John Williams: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soundtrack, classical, film composer)\n- 샘플링: Dance To The Music - Sly & the Family Stone: Genius와 MusicBrainz 모두 기록\n- 샘플링: The Murder - Bernard Herrmann: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soundtrack, classical, easy listening soundtracks and musicals)\n- 샘플링: Superfly - Curtis Mayfield: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, funk, r&b)\n- 샘플링: Bring the Noise - Public Enemy: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, east coast hip hop, conscious hip hop)\n- 샘플링: Pump It Up - Elvis Costello: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: new wave, pop, pop rock)\n- 샘플링: Egg Raid on Mojo - Beastie Boys: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, rap rock, east coast hip hop)\n- 샘플링: Think - Curtis Mayfield: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: I’m Ready - Commodores: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13136362",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13136362",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "According to Mike Simpson (one half of the production team Dust Brothers), “Egg Man” was inspired by an incident at the Mondrian Hotel in LA, which was across the street from the Comedy Store.\n\nOne family pulled up in front of the Comedy Store, and the dad got out to open the door for his kids when Yauch just threw an egg and hit the guy right in the head. The egg exploded all over him and his kids, so they just got back in the car and drove away.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-253180",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/253180",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sample of Public Enemy’s “Bring The Noise” (1988)\nhttp://www.youtube.com/watch?v=l_Jeyif7bB4\n\nAlso, a double meaning in that an egg is a single cell, holding a young organism until it is ready to hatch.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13142218",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13142218",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "If someone has egg on their face, they’ve said or done something they should feel very embarrassed about.\n\nHere, the Beasties tell a racist they should be ashamed.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1659687",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1659687",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another (potential) reference to Martin Scorsese’s Taxi Driver. Like the protagonist, Travis Bickle, he forgoes sleep to stay up all night on patrol.\n\n\n\nsource: Peter Glanting via Los Juevos via James Grange",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-180908",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/180908",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lines reference the earlier Beastie Boys track, “Egg Raid on Mojo” — from when they were a hardcore punk band.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16709882",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16709882",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The claim “I’m the Egg Man” is very likely a reference to the same lyric in The Beatles “I Am The Walrus”:\n\nI am the egg man, they are the egg men\nI am the walrus, goo goo g'joob",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13136384",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13136384",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“A dime a dozen” is an expression that means “extremely common.” Eggs are usually sold in a container that carries a dozen eggs. Adrock uses clever wordplay to link the ‘suckers’ he is hitting with eggs to the container that a dozen eggs comes in.\n\n\n\nMay also be referencing The Dozens, “a game of verbal combat typically played by young men. The participants match wits by exchanging humorous insults, usually before an audience. Some versions of the dozens incorporate rhyme; in the 1960s those were important to the development of rap.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12813825",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12813825",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This lyric is a play on the word ‘crack,’ which has several definitions. As a noun, it can be a slang term for a form of the illegal drug cocaine that is smoked through a glass pipe. As a verb, it can mean for something to break (like an egg, which would require some cleanup were it to crack open on someone’s forehead).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1510353",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1510353",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mike Simpson, half of the production team Dust Brothers, told KEXP that the Beastie Boys once pelted people from the window of a hotel with eggs. He also explained that the band seriously considered creating an official egg gun:\n\nYauch took it so far as to hire toy designers from Mattel to come up with prototypes for the Beastie Boys Egg Gun. Somewhere in the world, there are these amazing renderings of these potential egg guns with the Beastie Boys brand on it, which is hilarious.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-600359",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/600359",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lyric is sampled from Cheech & Chong’s Next Movie.  Directed by Tommy Chong, and released in 1980, it was the stoner comedy duo’s 2nd feature-length film.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1100489",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1100489",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=IFgwtip1mB0&feature=player_embedded\nEric Haze is a pioneering graffiti & graphic artist, who innovated the “tag”-style lettering that appears on the cover of Check Your Head.  HAZE remembers some times with Adam “MCA” Yauch here…\n\n\n\nsource: conoperative",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1036351",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1036351",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Dan LeRoy’s 33 1/3 Series book, Paul’s Boutique, Mike Simpson (one half of the production team Dust Brothers) says that egging “began to dominate our free time,” adding:\n\nYauch had purchased this super macked-out, crazy ass car from the seventies – a Lincoln Continental, or a Cadillac. So we would drive around town in that thing – it had a sunroof – and bring a couple dozen eggs.\n\nA reference is also being made to “drive-by shootings” which were becoming a mass media watchword for the gang violence, particularly in Los Angeles.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-796674",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/796674",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The egg symbolizes life as it contains half of the required biological elements needed to create life (whether humans or chickens).  Sperm is the other required half.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-594549",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/594549",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampled from “You’re Gonna' Get Yours” off Public Enemy’s Yo! Bum Rush the Show.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-180906",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/180906",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The literal meaning of Bloodclaat (which sounds like ‘bloodclot’) in Jamaican is a tampon, but it is also used as a general insult. In Jamaican Patois, “raasclaat” is another way to call someone a “bum cloth/ass-wipe” and “pussyclaat” or “bloodclaat”  is basically calling someone a sanitary napkin.\n\n\n\nPoster to promote the November 13, 1981 show in New York City.\n\nsource: beastiemania",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-180895",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/180895",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A popular cartoon character from the Warner Bros.-produced Looney Tunes and Merrie Melodies series.  The name is somewhat alliterative and is inspired by Yosemite National Park.\n\n\n\nYosemite Sam is commonly depicted as a grouchy gunslinging prospector/outlaw/cowboy, who harbors an intense hatred of rabbits, particularly Bugs Bunny.  Like the Beasties portray themselves in this song, Sam is notoriously trigger-happy…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13142273",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13142273",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Dan LeRoy’s 33 1/3 Series book, Paul’s Boutique, Mike Simpson (one half of the production team Dust Brothers) says that egging “began to dominate our free time,” adding that one incident involved hitting a father “on the side of the head with an egg, and it exploded all over his family.”\n\nAlso, Donovan Leitch was a frequent guest on these missions. He told LeRoy that some common targets were “clubgoers and wannabe rockers departing the Guitar Institute.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12813611",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12813611",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Humpty Dumpty is the main character of a nursery rhyme of the same name. In the story, Humpty, usually a personified egg, falls off of a wall and can not be reassembled. The modern version of the nursery rhyme is: “Humpty Dumpty sat on a wall. Humpty Dumpty had a big fall. All the king’s horses and all the king’s men couldn’t put Humpty together again.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1271460",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1271460",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rudy Ray Moore, known publicly as Dolemite, was a comedian, actor, and a progenitor of rap. He is most famous for his blaxploitation films.\n\nIn 2002, Dolemite told MTV News:\n\nWhen it comes to rappin', I was through with it before they knew what to do with it.\n\n\n\nThis is faaaar from the only rap song to mention him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1039132",
+   "title": "Egg Man by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1039132",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A three-minute egg is one that’s soft-boiled. It’s still runny and gooey but also hot – much more damaging than a simple raw egg. In the audio commentary to the album, Mike D reveals that the Beasties used to throw hot eggs out of their window at people – and that the idea came from Mike D’s future wife Tamra.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197569",
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/wiki/Paul%27s_Boutique",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Egg Man Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Paul's Boutique is the second album by the American hip-hop group the Beastie Boys, released on July 25, 1989, by Capitol Records. Produced by the Beastie Boys and the Dust Brothers, it makes extensive use of samples drawn from genres including funk, soul, rock and jazz. It was recorded over two years in Los Angeles at Matt Dike's apartment and the Record Plant studio.\nThe album is named after a store the group made up called Paul's Boutique. On the cover of the album, the group hung a sign saying \"Paul's Boutique\" on an existing clothing store called Lee's Sportswear at the corner of Rivington and Ludlow streets, in Manhattan's Lower East Side.\n\"Egg Man\" contains a sample of the \"Main Title (Theme From Jaws)\" composed by John Williams.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-22123842",
+   "title": "You're Gonna Get Yours",
+   "url": "https://en.wikipedia.org/wiki/You%27re_Gonna_Get_Yours",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "You’re Gonna Get Yours Public Enemy song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"You're Gonna Get Yours\" (sometimes subtitled \"My 98 Oldsmobile\") is a 1987 single by hip hop group Public Enemy from their debut album Yo! Bum Rush the Show (1987). Chuck D references the Oldsmobile 98 automobile in the song's lyrics. It peaked at number 88 on the UK Singles Chart. According to Rolling Stone, the song helped Chuck D and production team Bomb Squad \"[introduce] an intense, booming new sound and an urgent social and political message to rap music\".\nMARRS sampled the song in their 1987 hit single \"Pump Up the Volume\". Public Enemy fans Red Hot Chili Peppers have been known to use the song as an intro jam during live performances of their own song, \"Give It Away\".\nThe song was also featured in the 1999 British-Irish independent film Human Traffic.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-146005",
+   "title": "Dust Brothers",
+   "url": "https://en.wikipedia.org/wiki/Dust_Brothers",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "Dust Brothers",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Dust Brothers were a pair of songwriters and producers consisting of E.Z. Mike (Michael Simpson) and King Gizmo (John King). They were famous for the sample-based music they produced in the 1980s and 1990s, and specifically for their work on the albums Paul's Boutique by Beastie Boys, Odelay, Midnite Vultures and Guero by Beck, the soundtrack to Fight Club, and \"MMMBop\" by Hanson. They were based in Los Angeles, California.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,347 @@
+{
+ "song_id": 122577,
+ "full_title": "Too Long by Daft Punk",
+ "queries": [
+  "Too Long Daft Punk song",
+  "One Cold Vibe (Couldn’t Stop Dis Ya Boogie) Third World song",
+  "Running Away Maze featuring Frankie Beverly song",
+  "First Come, First Serve Rose Royce song",
+  "One Cold Vibe Third World song",
+  "Running Away Maze song"
+ ],
+ "candidates": [
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Burnin' (instrumental)",
+   "url": "https://en.wikipedia.org/?curid=3277827",
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "50 Cent",
+   "url": "https://en.wikipedia.org/?curid=192481",
+   "query": "One Cold Vibe (Couldn’t Stop Dis Ya Boogie) Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Third World (band)",
+   "url": "https://en.wikipedia.org/?curid=601273",
+   "query": "One Cold Vibe (Couldn’t Stop Dis Ya Boogie) Third World song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Journey to Addis",
+   "url": "https://en.wikipedia.org/?curid=59218887",
+   "query": "One Cold Vibe (Couldn’t Stop Dis Ya Boogie) Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Maze (band)",
+   "url": "https://en.wikipedia.org/?curid=1681042",
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Before I Let Go",
+   "url": "https://en.wikipedia.org/?curid=46415054",
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Live in New Orleans (Maze album)",
+   "url": "https://en.wikipedia.org/?curid=32279083",
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Marvin Gaye",
+   "url": "https://en.wikipedia.org/?curid=147995",
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mason–Dixon line",
+   "url": "https://en.wikipedia.org/?curid=82334",
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rose Royce",
+   "url": "https://en.wikipedia.org/?curid=1121008",
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Rose Royce discography",
+   "url": "https://en.wikipedia.org/?curid=48525821",
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Strikes Again",
+   "url": "https://en.wikipedia.org/?curid=32606056",
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Love Don't Live Here Anymore",
+   "url": "https://en.wikipedia.org/?curid=2615866",
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Greatest Hits (Rose Royce album)",
+   "url": "https://en.wikipedia.org/?curid=35769878",
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cold Heart (Pnau remix)",
+   "url": "https://en.wikipedia.org/?curid=68455064",
+   "query": "One Cold Vibe Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cold World (Eric Reprid EP)",
+   "url": "https://en.wikipedia.org/?curid=81079364",
+   "query": "One Cold Vibe Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cole World: The Sideline Story",
+   "url": "https://en.wikipedia.org/?curid=27914702",
+   "query": "One Cold Vibe Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "React (Onyx song)",
+   "url": "https://en.wikipedia.org/?curid=21512733",
+   "query": "One Cold Vibe Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nicole Scherzinger",
+   "url": "https://en.wikipedia.org/?curid=6803715",
+   "query": "One Cold Vibe Third World song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Crystal Maze",
+   "url": "https://en.wikipedia.org/?curid=604532",
+   "query": "Running Away Maze song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Long Long Time",
+   "url": "https://en.wikipedia.org/?curid=50688863",
+   "query": "Running Away Maze song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-122577",
+   "title": "Too Long by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-too-long-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The name of the track is quite humorous and sarcastic, considering its 10-minute length. However, it also aptly represents the feeling that the person singing has been experiencing something for an excessively long time.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-1a915a2d-e2f4-4300-a230-96fc9c8a7b60",
+   "title": "Too Long by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/1a915a2d-e2f4-4300-a230-96fc9c8a7b60",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Too Long (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: One Cold Vibe (Couldn’t Stop Dis Ya Boogie) - Third World: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: reggae, roots reggae, classic pop and rock)\n- 샘플링: Running Away - Maze featuring Frankie Beverly: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: First Come, First Serve - Rose Royce: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, funk, disco)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546785",
+   "title": "Too Long by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546785",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "It’s not really defined what this good feeling is supposed to be. Is it love? Is it lust? Freedom? The urge to dance? A general sense of happiness? A weed high?  DP isn’t saying. Whatever it is, the feeling runs deep within their robotic souls",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546798",
+   "title": "Too Long by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546798",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The outro just reinforces the idea that this physical/emotional relief is something that has been a long time coming",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546788",
+   "title": "Too Long by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546788",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The second verse gives us a slightly better picture of what we’re dealing with – whatever the new feeling is that Daft Punk’s experiencing, said feeling is washing away a swath of negative emotions/thoughts that have till now been clouding their minds\n\n\n\nDancing to a funky beat (like this one), is a good way of doing that – physical activity releases chemicals called endorphins which improve your mood",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1546792",
+   "title": "Too Long by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1546792",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Someone close to them (maybe a romantic partner), has been undergoing the same transformation as Daft Punk. In general, things are easier to deal with when you’ve got someone beside you (like a mutual display of poor dancing skills)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Too Long Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nOne of the first tracks to come out of the Discovery sessions, \"One More Time\", was completed in 1998 and was left \"sitting on a shelf\" until its single release in 2000. After completing \"Too Long\" early in the production, Daft Punk decided that they \"didn't want to do 14 more house tracks\" in the way the genre is usually defined and thus set out to incorporate a variety of styles for the record. The album features musical contributions from Romanthony, Todd Edwards, and DJ Sneak. Homem-Christo noted that Romanthony and Edwards were among the producers who significantly influenced Daft Punk. The duo had wanted to work with them on Homework but found it difficult to convince them to do so since Daft Punk were still relatively unknown. DJ Sneak wrote the lyrics to \"Digital Love\" and assisted in its production.\n\"Voyager\" has guitar riffs, harp-like 80s synths, and a funky bassline. \"Veridis Quo\" is a \"faux-orchestral\" synthesiser baroque song; according to Angus Harrison, its title is a pun on the words \"very disco\". \"Short Circuit\" is an electro-R&B song with breakbeats and programmed drum patterns. \"Face to Face\" is a dance-pop song featuring vocals from Todd Edwards and is more pop-oriented than the other tracks on Discovery. Bangalter noted that the preceding track \"Short Circuit\" represented the act of shutting down and that \"Face to Face\" represents regaining consciousness and facing reality. \"Too Long\", the final track, is a ten-minute-long electro-R&B song.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-601273",
+   "title": "Third World (band)",
+   "url": "https://en.wikipedia.org/wiki/Third_World_(band)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "One Cold Vibe (Couldn’t Stop Dis Ya Boogie) Third World song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Third World is a Jamaican reggae fusion band formed in 1973. Their sound is influenced by soul, funk and disco. Although it has undergone several line-up changes, Richard Daley has been a constant member of the band since its inception in 1973.\n\n## 1970s\nThird World started when keyboard player Michael \"Ibo\" Cooper and guitarist (and cellist) Stephen \"Cat\" Coore (son of former Deputy Prime Minister David Coore), who had originally played in The Alley Cats and then Inner Circle, subsequently left to form their own band along with Inner Circle singer Milton \"Prilly\" Hamilton. They recruited bassist Richard Daley, formerly of Ken Boothe's band and Tomorrow's Children, and added drummer Carl Barovier and former Inner Circle percussionist Irvin \"Carrot\" Jarrett before making their live debut in early 1974.\nAfter recording some tracks with Geoffrey Chung which went unreleased, the band's first single was the self-produced \"Railroad Track\" (1974). In their early days they played primarily in Kingston's hotels and nightclubs and (along with The Wailers) supported The Jackson Five when they played at the Jamaican National Stadium.\nThey were soon signed by Island Records and toured Europe with The Wailers. The band's self-titled debut album was released in 1976. The album included a cover of \"Satta Massagana\", originally performed by The Abyssinians, which became a local hit. Hamilton and Cornell Marshall (who had replaced Barovier earlier) were replaced by two more former Inner Circle members, singer William \"Bunny Rugs\" Clarke and drummer Willie Stewart, before the recording of their second album, 96° in the Shade (1977), which included several local hits. Notable among its eight tracks were \"1865 (96° in the Shade)\", a reference to the 1865 Morant Bay rebellion, \"Rhythm of Life\" and the album's only cover, \"Dreamland\", written by Bunny Wailer. They played in front of 80,000 people at the Smile Jamaica festival in 1976.\nIn 1977, the band collaborated with psychiatrist Frederick Hickling on the Explanitations show that was performed at Kingston's Little Theatre early the following year.\n\n## 1980s\nThird World's greatest success came in the late 1970s and early 1980s, peaking with their cover version of The O'Jays' \"Now That We Found Love\" from their third album Journey to Addis. After its initial recording, the single was remixed at the behest of Island Records Special Projects division head, Alex Masucci, with new vocals and an uptempo beat. \"Now That We Found Love\" became a hit single on both sides of the Atlantic in 1978, reaching the top 10 in the UK. Journey to Addis became a top thirty hit album in the UK. \nThey had first met Stevie Wonder in Jamaica in 1976, and the single prompted him to perform with them at the Reggae Sunsplash festival in 1981 in the wake of Bob Marley's death, playing his tribute to Marley, \"Master Blaster\". Third World went on to perform several times at the festival, and they also took part in the \"Reggae Sunsplash USA\" tour in 1985. Wonder also wrote, along with Melody A McCully, their 1982 hit \"Try Jah Love\", which brought them further exposure in North America. They were also guests during the third season of SCTV.\nIn 1983, Third World had crossover success on the UK jazz-funk scene with their reggae single \"Lagos Jump\" largely thanks to Robbie Vincent and Jeff Young who played the 12-inch version on their Radio London shows. The track also became popular on the London club scene and in particular at Flicks in Dartford.\nTelstar Records released a double-album compilation in 1983 which collected up all the mainstream club extended versions and remixes by artists and groups that had enjoyed relatively good UK chart success between 1981 and 1983. Entitled In the Groove, the compilation's lead track on Part Two was Third World's extended version of \"Dancing on the Floor (Hooked on Love)\". The track had originally been released in 1981 in 7-inch edited and 12-inch extended versions, and included on Third World's Rock the World album. With the release of the Telstar compilation, this brought about an upsurge of interest in Third World's dancefloor output and certainly paved the way for the next two years recordings with Columbia Records (CBS).\nIn 1985, the group's focus steered by a shifting music scene, brought about a stylistic change in musical direction with the release of \"Sense of Purpose\". The single was released as a 7-inch edit and 12-inch extended version and later was reissued as a Shep Pettibone club remix. Whilst the single was popular, it only made the lower ends of the UK charts. The 12-inch extended version was released with an instrumental plus the full length version of their 1983 crossover hit \"Lagos Jump\" which almost certainly boosted the sales of \"Sense of Purpose\".\nIn the same year, \"Now That We've Found Love\" returned to the UK charts again as Paul Hardcastle decided to release a club remix, similar to his D-Train remix, putting the Hardcastle signature sound of electronic keyboards on the track and reverbing the opening vocal. Whilst the remix was a UK hit, the remix had seemingly lost its reggae roots and the Hardcastle remix has since largely been forgotten in the decades that have followed. The result being that most DJs and radio stations have returned to the original reggae version.\nAmid claims of artistic differences, \"Carrot\" split from the band in the mid-1980s. The resulting five-piece band then went on to record more commercial albums such as Sense of Purpose, Reggae Ambassador, Forbidden Love, and Committed.\nTheir version of \"Now That We've Found Love\" was used as the basis of Heavy D's 1991 hit rap version. In 1992, they returned to work with Stephen Stewart and Geoffrey Chung on the album Committed.\n\n## 2000s-present\nDespite several more line-up changes, including the departures of Cooper and Stewart, and a decline in mainstream success, the band is still recording and performing up to the present day, including in front of a television audience at the Cricket World Cup 2007 Opening Ceremony in Trelawny.\nIn 2008 the band received a lifetime achievement award from Charles Drew University.\nIn January 2013, the group was awarded a Lifetime Achievement Award at the Jamaica Jazz and Blues Festival in Montego Bay as they celebrated their 40th year in music. Throughout 2013, the group completed a 40th anniversary world tour. Illness forced Clarke to miss the European shows, with AJ Brown standing in as lead vocalist. Clarke later died on 2 February 2014 in a hospital in Orlando, Florida, while battling cancer. Brown was announced as Bunny Rugs' permanent replacement.\nTheir 21st album, Under the Magic Sun, was released in June 2014 on Cleopatra Records, featuring vocals from past members, including Bunny Rugs, Brown, Coore, and Maurice Gregory.\nIrvin \"Carrot\" Jarrett died on 31 July 2018, aged 69.\nThe group's 2019 album More Work to be Done received a nomination for a Grammy Award in the Best Reggae Album category, their eighth nomination in the category.\nMichael \"Ibo\" Cooper died on 12 October 2023, aged 71.\nMilton \"Prilly\" Hamilton died on 17 February 2025, aged 74.\nStephen \"Cat\" Coore died on 18 January 2026, aged 69.\n\n## Musical style\nWhile the band played roots reggae, they have also incorporated other styles into their music, and it was the initial influence of The Wailers that prompted the formation of the band to take on a new direction that combined reggae with other genres. The pop-oriented sound has given rise to criticism of the band over the years, with reggae purists uncomfortable with their incorporation of American soul and R&B into their sound. The band have played also folk-pop, hard rock, bossa nova, rap, light pop-jazz, doo-wop and calypso. Their style has been described as reggae fusion. Bunny Rugs described the band's sound: \"Strictly a reggae band, no. Definitely a reggae band, yes.\" Cat Coore said of their music: \"The hybrid of various types of music is a natural thing because, by growing up in Jamaica, we know the direct roots of reggae and ska. At the same time we live in a country where you get to hear Chuck Berry, Fats Domino and all the R&B artists.\" Bassist Richard Daley said \"we took roots reggae music and put branches on top of it\".\n\n## Members\nCurrent members\nRichard Daley – bass (1973–present)\nRichard Barr - bass (2021–present)\nTony \"Ruption\" Williams – drums (1997–present)\nNorris \"Noriega\" Webb – keyboards (2007–present)\nAJ Brown – vocals (2014–present)\nFormer members\nWilliam \"Bunny Rugs\" Clarke – vocals, guitar (1976–2014; died 2014)\nMichael \"Ibo\" Cooper – keyboards (1973–1997; died 2023)\nStephen \"Cat\" Coore - guitars, cello  (1973–2026;  died 2026)\nIrvin \"Carrot\" Jarrett – percussion (1973–1983; died 2018)\nCarl Barovier – drums (1973–1976)\nMilton \"Prilly\" Hamilton – vocals (1973–1976;  died 2025)\nWillie Stewart – drums (1976–1997)\nRupert \"Gypsy\" Bent III – guitars, keyboards, percussion, vocals (1989, 1994)\nLeroy \"Baarbe\" Romans – keyboards (1997–1999)\nMikel Wallace – keyboards (1999)\nHerbie Harris – keyboards (2002–2010)\nMaurice Gregory - keyboards  (2010–2020)\n\n## Grammy Awards\nThe Grammy Awards are awarded annually by the National Academy of Recording Arts and Sciences. Third World have received nine nominations.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1681042",
+   "title": "Maze (band)",
+   "url": "https://en.wikipedia.org/wiki/Maze_(band)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Running Away Maze featuring Frankie Beverly song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Maze, also known as Maze Featuring Frankie Beverly and Frankie Beverly & Maze, is an American soul  band founded by Frankie Beverly in Philadelphia in 1970. Under its original name Raw Soul, the band moved to San Francisco and was introduced to Marvin Gaye. Gaye took the group on the road with him as one of his opening acts, and in 1976, he suggested that they change their name from Raw Soul.\nMaze released nine Gold albums from 1977 to 1993. Their well-known songs include \"Happy Feelings,\" \"While I'm Alone,\" \"Golden Time of Day,\" “Southern Girl,” \"The Look in Your Eyes,\" \"Joy and Pain,\" \"Before I Let Go,\" \"We Are One,\" \"Back in Stride,\" \"Can't Get Over You\" and \"The Morning After.\"\n\n## Career\nFrankie Beverly started the band as Raw Soul in 1970. They recorded a couple of singles on the small Gregar label, but without any major hits. With a few personnel changes, a move from Philadelphia to the San Francisco Bay Area in 1971, and an introduction to Marvin Gaye, the band became an immediate success. Gaye took the band on the road with him as one of his curtain-raising acts, and in 1976, he suggested that they change their name from Raw Soul to something more appealing. And so, with a lot of back and forth throwing names around, founding member Roame came up with the name Maze.\nMaze signed a recording contract with Capitol Records in 1976, and released their debut album, Maze featuring Frankie Beverly, in 1977.  Hit singles from that album include \"Happy Feelin's\", \"While I'm Alone\", and \"Lady of Magic\", giving them their first gold record and earning Maze a devoted following. They had success with the albums Golden Time of Day (1978), Inspiration (1979), and Joy and Pain (1980). The group has said that their hit single “Southern Girl” was dedicated to all southern women from Virginia to Texas. Their next recording was Live in New Orleans, three quarters of which was recorded at the Saenger Theatre, on November 14–15, 1980. Three of those songs were on the US R&B chart, including \"Running Away\", \"Before I Let Go\", and \"We Need Love to Live\". By that time, the band had a reputation in America and enjoyed a following in the United Kingdom with promotional support from the British DJ Robbie Vincent. In May 1985, Maze sold out eight nights at the Hammersmith Odeon.\nThe band released their next album, Can't Stop the Love in March 1985, which featured the group's first number one R&B hit \"Back In Stride.\" The Top 5 follow-up, \"Too Many Games\" was also featured on the album. The latter single became the band's biggest hit in the UK, where it peaked at number 36 on the UK Singles Chart.\nIn 1989, they signed with Warner Bros. and released the hit album Silky Soul, plus Back to Basics in 1993, and released the live DVD recording at London's Hammersmith Odeon in 1994. The two albums also attained gold disc status. They had another number one R&B success with \"Can't Get Over You\". In 2009, a tribute to the hits of Maze was released. Called Silky Soul Music: An All Star Tribute to Maze Featuring Frankie Beverly, it included modern stars performing Maze's biggest hits with Maze acting as the backing band.\nIn recent years, it has become tradition for the audience to honor the group by dressing in all-white attire, as the group has often worn while performing. On September 2, 2011, their percussionist and background singer, McKinley \"Bug\" Williams, died suddenly of an apparent heart attack. On May 9, 2023, it was reported that due to a labor dispute with Beverly's management, long-time Maze band members, Jubu, Vance Taylor, Larry Kimpel, Calvin Napper and Daniel Weatherspoon along with original member Roame left and started their own group, TMF \"The Music Forever\" Formerly of Maze. However, Beverly remained and began performing with new band members hired via his management. Beverly hung up his microphone in July 2023 with his final two concerts being held fittingly in his hometown of Philadelphia at the Dell Music Center. Following Beverly’s retirement, the band formerly known as “Maze Featuring Frankie Beverly” plans to carry on as “Maze Honoring Frankie Beverly.” The new lead singer is Tony Lindsay, formerly of Santana.\nOn September 10, 2024, Frankie Beverly died from a heart attack while at home at the age of 77.\n\n## Videos\nLive in New Orleans (1981)\nLive in Los Angeles (1986)\nLive in London (1994)\nLive in Philly (1996)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1121008",
+   "title": "Rose Royce",
+   "url": "https://en.wikipedia.org/wiki/Rose_Royce",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "First Come, First Serve Rose Royce song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Rose Royce is an American soul and R&B group. They are best known for several hit singles during the 1970s including \"Car Wash\", \"I Wanna Get Next to You\", \"I'm Going Down\", \"Wishing on a Star\", and \"Love Don't Live Here Anymore\".\n\n## Career\nThe Los Angeles-based group was composed of Gwen Dickey (vocals), Henry Garner (drums), Terral \"Terry\" Santiel (congas), Lequeint \"Duke\" Jobe (bass), Michael Moore (saxophone), Kenny Copeland (trumpet, lead vocals), Kenji Brown (guitar, lead vocals), Freddie Dunn (trumpet), and Victor Nix (keyboards). The group began in the early 1970s when members of several backup bands from the Watts and Inglewood areas of Los Angeles united under the name Total Concept Unlimited. In 1973, this collective toured England and Japan behind Motown soul star Edwin Starr. Starr introduced them to Norman Whitfield.\nWhitfield, after a decade at Motown, wanted to start a company of his own. He took the T.C.U. octet under his wing and signed them to his label. The group, now called Magic Wand, began working with Yvonne Fair and became the studio and concert band for the Undisputed Truth. During a tour stop in Miami, Undisputed Truth leader Joe Harris noticed a singer named Gwen Dickey, then a member of a local group called the Jewels. Harris informed Whitfield of his discovery and Dickey was flown to Los Angeles to audition. Whitfield asked Gwen to join the band, and gave her the stage name of Rose Norwalt. This was the lineup for the band's debut album.\nDuring this time, Whitfield was contacted by film director Michael Schultz, fresh from the success of his first feature, Cooley High. Schultz offered Whitfield the opportunity to score his next picture, Car Wash. Whitfield would use the film to launch his new group and began composing music based on script outlines. He and the band visited the film set, soaking up the atmosphere. The band composed the music concurrently with the picture instead of after the fact, which was not very common at the time. In the spirit of the soundtrack, the band's name was changed one final time to 'Rose Royce'. The name not only referenced the movie's automotive theme (as the group's name closely resembled Rolls-Royce luxury cars), but just as Rolls-Royce cars are premier vehicles, the group was metaphorically stating they were a premier group. The name also helped place Gwen \"Rose\" Dickey somewhat front and center.\nThe movie Car Wash and the soundtrack were great successes, bringing the group national fame. Whitfield won the Best Music award at the Cannes Film Festival, and the album received the Grammy for Best Motion Picture Score Album of the Year. Released in late 1976, the soundtrack featured three Billboard R&B top ten singles: \"Car Wash\", \"I Wanna Get Next to You\", and \"I'm Going Down\". The first of these was also a number one single on the Billboard popular music chart, and \"I Wanna Get Next to You\" reached number 10. Rose Royce also played instruments behind the Pointer Sisters singing \"You Gotta Believe\" in the film. June Pointer remembers Whitfield pushing Dickey to sing better at the rehearsals, saying \"Why can't you sing like the Pointer Sisters?\"\nThe group's follow-up album, Rose Royce II: In Full Bloom, produced two top ten singles, \"Do Your Dance\" and \"Ooh Boy\". It also included \"Wishing on a Star\", which for Rose Royce was a top-10 hit only in the UK; it became notable elsewhere through its cover versions, including the Cover Girls' top ten single in 1992.\nIn 1978, they released their third album, entitled Rose Royce III: Strikes Again!, and it featured \"I'm in Love (And I Love the Feeling)\" and \"Love Don't Live Here Anymore\". Both singles entered the Billboard R&B top five. \"Love Don't Live Here Anymore\" was a number 2 hit in the UK Singles Chart, and would later gain greater exposure through its cover versions, most notably by Madonna in 1984 and 1995.\nThe single \"Is It Love You're After?\" was released in 1979, taken from the album Rainbow Connection IV, the last album with lead singer Gwen Dickey before she left to embark on a solo career. It was the band's fourth highest-charting single in the UK.\nThe group followed with a series of modest successes that reached the charts but never gained the status that their previous songs did. Dickey left the group in April 1980 and Rose Royce temporarily disbanded. However, the remaining members regrouped, adjusted the line-up, and kept the group somewhat popular in the UK, where they remained a marquee attraction.\nSinger Ricci Benson replaced Dickey, taking over lead female vocals between the 1980 album \"Golden Touch\" and the 1986 album \"Fresh Cut\". Lisa Taylor then replaced Benson for the 1989 album \"Perfect Lover\".\nRose Royce was featured in TV One's seasonal series, Unsung during the spring of 2010. The story featured the successes and internal bickering of the group. Dickey, Copeland, Jobe, Moore and Garner were the only members of the band who gave interviews throughout the program. Dickey now performs as a solo artist in the UK but mentioned during the interview that she would not mind performing with the group once again. From 2012 to 2013, R&B vocalist Debelah Morgan joined the band as their lead singer for a few shows. Additionally, Bag Raiders and Daft Punk sampled their single \"First Come, First Serve\" with the songs \"Shooting Stars\" and \"Too Long\" respectively.\nGwen Dickey formed her own version of Rose Royce - Gwen Dickey's Rose Royce and in 2021 and 2022 toured the UK nationally. In 2022 Gwen featured on the Giants of Soul Tour - taking in 15 UK venues performing with Deniece Williams, Alexander O'Neal, Tunde (Lighthouse Family) and Jaki Graham. In 2023, Gwen Dickey's Rose Royce headlined at The London Palladium\n\n## Discography\nCar Wash (1976)\nIn Full Bloom (1977)\nStrikes Again (1978)\nRainbow Connection IV (1979)\nGreatest Hits (1980)\nGolden Touch (1980)\nJump Street (1981)\nStronger Than Ever (1982)\nMusic Magic (1984)\nThe Show Must Go On (1985) (unreleased)\nFresh Cut (1986)\nPerfect Lover (1989)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

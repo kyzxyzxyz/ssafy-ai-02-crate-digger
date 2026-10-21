@@ -1,0 +1,540 @@
+{
+ "song_id": 3138625,
+ "full_title": "The Story of O.J. by JAŸ-Z",
+ "queries": [
+  "The Story of O.J. JAŸ-Z song",
+  "Four Women Nina Simone song",
+  "Four Women Reflection Eternal song",
+  "Kool Is Back Funk, Inc. song",
+  "4:44 Jay-Z album",
+  "No I.D. producer"
+ ],
+ "candidates": [
+  {
+   "title": "The Story of O.J.",
+   "url": "https://en.wikipedia.org/?curid=54426441",
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/?curid=33015930",
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Story of Adidon",
+   "url": "https://en.wikipedia.org/?curid=57544674",
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z singles discography",
+   "url": "https://en.wikipedia.org/?curid=51057997",
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Four Women (song)",
+   "url": "https://en.wikipedia.org/?curid=13080042",
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Live at Berkeley (Nina Simone album)",
+   "url": "https://en.wikipedia.org/?curid=58579538",
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nina Simone",
+   "url": "https://en.wikipedia.org/?curid=214233",
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mississippi Goddam",
+   "url": "https://en.wikipedia.org/?curid=11489484",
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nina Simone discography",
+   "url": "https://en.wikipedia.org/?curid=53236040",
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Train of Thought (Reflection Eternal album)",
+   "url": "https://en.wikipedia.org/?curid=6861693",
+   "query": "Four Women Reflection Eternal song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Eternal Memory",
+   "url": "https://en.wikipedia.org/?curid=73150924",
+   "query": "Four Women Reflection Eternal song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Talib Kweli discography",
+   "url": "https://en.wikipedia.org/?curid=11418515",
+   "query": "Four Women Reflection Eternal song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Whitlams",
+   "url": "https://en.wikipedia.org/?curid=872941",
+   "query": "Four Women Reflection Eternal song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Funk, Inc. (album)",
+   "url": "https://en.wikipedia.org/?curid=19589097",
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Con Funk Shun",
+   "url": "https://en.wikipedia.org/?curid=11812956",
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Kool Herc",
+   "url": "https://en.wikipedia.org/?curid=16833384",
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Funk",
+   "url": "https://en.wikipedia.org/?curid=10778",
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Regulate... G Funk Era",
+   "url": "https://en.wikipedia.org/?curid=5753017",
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4:44 (song)",
+   "url": "https://en.wikipedia.org/?curid=54426450",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z albums discography",
+   "url": "https://en.wikipedia.org/?curid=1409392",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kingdom Come (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=6996009",
+   "query": "4:44 Jay-Z album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D.",
+   "url": "https://en.wikipedia.org/?curid=2398026",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D. production discography",
+   "url": "https://en.wikipedia.org/?curid=24225610",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From the Private Collection of Saba and No I.D.",
+   "url": "https://en.wikipedia.org/?curid=79425431",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life Is Good (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=32995829",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Record producer",
+   "url": "https://en.wikipedia.org/?curid=53207",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3138625",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-the-story-of-oj-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song title refers to O.J. Simpson, the former NFL running back who was accused and acquitted of killing his ex-wife Nicole Brown Simpson and her friend Ron Goldman. The trial was named the “Trial of the Century” due to the massive amount of public attention and scandal related to the celebrity of the accused as well as the strained relationship between the black community of Los Angeles and the LAPD.  The title is also a play on The Story of O, a famous French novel written in 1954 about dominance and submission.\n\nThe song features a sample of the song “Four Women” by Nina Simone, which tells the story of four black women with different skin tones and the struggles they faced. The allusion to Simone’s four women in the chorus suggests that regardless of whether one is wealthy or poor, light skinned or dark, one’s blackness is a more relevant marker in a racist society. Producer No I.D. juxtaposes three separate elements of Nina Simone’s “Four Women” to create the haunting beat, lifting the repeating piano riff from the track’s opening, as well as taking vocals from the start of the first and second verses, respectively. The sample provides more than just a sonic base for the track: it helps establish the themes that run throughout, placing Jay’s racially-charged observations as another entry in the long history of damaging African-American stereotypes.\n\nJay also referred to O.J. in “Roc Boys:”\n\nThink O.J.\nI get away with murder when I sling yay",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-608772",
+   "title": "Four Women by Nina Simone — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Nina-simone-four-women-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Written by Nina Simone, “Four Women” was released in 1966 on her album Wild is the Wind. In the song, she creates a genealogy of black women through slavery to the present. Four characters, Aunt Sarah, Saffronia, Sweet Thing, and Peaches represent different types of black women and the lasting legacy of slavery.\n\nThough each woman speaks for herself, she describes her physical traits and the way she is seen and treated in society, and what “they” call her.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-40039",
+   "title": "Four Women by Reflection Eternal — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Reflection-eternal-four-women-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Four Women” is a song written by Nina Simone, released on the 1966 album Wild is the Wind. This song, that appears as a bonus track for Reflection Eternal’s first album (“Train of Thought”), is a re-imagining of the original song, and keeps the same names and basic description for the four women.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10605077",
+   "title": "Weed by Autumn Trauma — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Autumn-trauma-weed-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Weed” is Autumn Trauma first song, made when he still used the alias $ir Cartier. He recorded it the summer after freshman year by the age of 14\nAutumn friend, the Splur Gang member 4th dyansty is featured in the music video.\n\nThe song’s instrumental is taken from Travis Scott’s 2009 song “Ahoy”, which features Og Chess. Both songs sample “Lotus Blossom” by Michael Franks, a 1980 jazz song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3751648",
+   "title": "The Story of Adidon by Pusha T — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Pusha-t-the-story-of-adidon-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Story of Adidon” is Pusha-T’s response to Drake’s diss track “Duppy Freestyle.” Inspired by the title, and borrowing the instrumental from JAY-Z’s “The Story of O.J.,” Pusha sets aside topics of his beef with Drake so far, and instead focuses on Drake’s character and personal relationships.\n\nHe claims Drake had a baby with a pornstar, allegedly named Adonis, which also lends the track its name— a portmanteau of “Adonis” & “Adidas.” Pusha also attacks Drake’s close associates like his mother Sandi, father Dennis, label-boss Birdman and OVO producer Noah “40” Shebib.\n\nThe song’s artwork is a picture of Drake in blackface and was taken by photographer David Leyes, which previously appeared on Leyes’s website in his gallery. The portraits were removed as of May 30, 2018, but the portrait chosen for the album cover can still be found via an archived version of the gallery page, with an additional portrait from the same shoot also archived.\n\nDrake responded to the frenzy caused by the photo and explained the backstory in an Instagram post.\n\nIn October 2018, following an interview in which Drake suggested that the information about his hidden child came from Kanye West, Pusha went on The Joe Budden Podcast to reveal that it indirectly came from Drake’s producer, Noah “40” Shebib:\n\nThe information came from 40. It didn’t come from Kanye, at all. 40 is sleeping with a woman who begins to, he talks to her daily, five, six hours a day… with that also came the fact that Drake has a child.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10318763",
+   "title": "Últimamente by Dillom — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Dillom-ultimamente-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dillom estrena su álbum Por Cesárea, con la canción de nombre irónico al ser el track número 1, “Últimamente”. Cuenta con la producción de FERMIN y Luis Tomás La Madrid. Es un rap-rock con elementos de horrorcore que al final se termina consolidando en un trap oscuro.\n\nEn esta introducción, Dillom da un breve preámbulo sobre la historia del personaje de este álbum, sin una presentación directa, haciéndolo igualmente escalofriante.\nEl principio de la canción se abre sobre la vida de alguien que vivía en una estado de alerta constante, esperando lo peor, y la letra acompañada del beat nos hace expectantes de que algo va a ocurrir. Ese evento desafortunado termina revelándose en la segunda parte de la canción, donde el personaje habla sobre un intento de autoeliminación por parte de su madre y las secuelas que le dejó a éste.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-8e89413e-ec45-406e-85d6-93f9a7b83187",
+   "title": "The Story of O.J. by JAŸ-Z — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/8e89413e-ec45-406e-85d6-93f9a7b83187",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Story of O.J. (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Four Women - Nina Simone: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, soul, blues)\n- 샘플링: Four Women - Reflection Eternal: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop)\n- 샘플링: Kool Is Back - Funk, Inc.: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, jazz, jazz funk)\n- 샘플링: Kool’s Back Again - Kool & the Gang: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12252216",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12252216",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the Footnote special for this track, Jay touched on some of the reasons African Americans may use these labels:\n\nWe tend to, as black people—‘cause we never had anything, which is understandable—we get to a place and we just think we separate ourself from the culture. […] Like Tiger Woods will get to a space and think, “I’m above the culture,” you know, and that same person, when he’s playing golf and playing great, you’re protected, and when you’re not, they’re gonna picture you drunk driving and, like, embarrass you, and the world will eat you up and spit you out.\n\nMalcolm X elaborated on a few of these labels in his 1965 speech, “House Negro, Field Negro”:\n\nBack during slavery […] there were two kinds of Negroes. The house Negro always looked out for his master […] But then you had some field Negroes […] They hated their master.\n\nKanye West also touched on this topic in his 2004 hit song, “All Falls Down”:\n\nEven if you in a Benz, you still a nigga in a coupe\n\nhttps://steamuserimages-a.akamaihd.net/ugc/938311900656017743/A670C7D020490B158BD63A1737D7F9390B77D688/",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250461",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250461",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While on trial, O.J. Simpson supposedly uttered the quote “I’m not black, I’m O.J.” Though there’s no substantial evidence, friends and acquaintances back up the theory, and it has been used in media retelling the story since—the earliest being the 2002 documentary O.J.: A Study in Black and White. It also appeared in the 2016 documentary O.J.: Made in America as well as FX’s The People v. O.J. Simpson:\n\nhttps://www.youtube.com/watch?v=xvDMetl7mKU\n\nIt’s common for black celebrities to be apolitical about their race. This is similar to OJ, who was one of the few black celebrities to start majorly appearing in commercials and film. However, he never used his platform to talk about black causes, instead distancing himself to try and appeal to a wider market. Jay Z replies sarcastically to this, saying they will always be black, and America will still see them as such.\n\nJAY-Z spoke on this subject in the footnotes special for this song, noting the need for those with visibility to not cast aside their background as a scapegoat:\n\nWe tend to, as black people—‘cause we never had anything, which is understandable—we get to a place and we just think we separate ourselves from the culture. You know, like where O.J. will get to space where he’s like, “I’m not black, I’m O.J.” … It’s gonna take for the way-showers to do it and then not get to that point and then turn into like, “I ain’t black, I’m O.J.”\n\nOther sources indicate O.J. may have said the quote during a boycott of the 1968 Olympics when he was “reportedly pressured by his friend to ‘take a stand’ along with other black Olympic athletes.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12264135",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12264135",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The interlude summarizes the theme of the song of having success and being able to “to transform that into something bigger”. JAY-Z has been working hard to expand his empire and he had a reported net worth of $810 million in 2017.\n\nSpending money at the club has long been a common trope in hip-hop music. To Jay, it’s more about investing and expanding, making a good credit score necessary.\n\nSome have found JAY-Z’s line about Jewish property ownership to be antisemitic. Jews being wealthy or controlling financial institutions is a common antisemitic canard.  Jay responded to this criticism in a podcast with Rad Radar saying:\n\nIt’s hard for me to take that serious because I exaggerated every black image in the world. Even you as the Jewish community, if you don’t have a problem with the exaggeration of the guy eating watermelon and all the things that was happening, if you don’t have a problem with that, and that’s the only line you pick out then you are being a hypocrite. And I can’t address that in a real way and gotta leave that where that is because it was exaggeration. Of course, I know Jewish people don’t own all the property in America. I own things.\n\nIn his autobiography Decoded, Jay writes about earlier songs, “when I use lines like this, I count on people knowing who I am and my intentions, knowing that I’m not anti-Semitic or racist, even when I use stereotypes in my rhymes.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250492",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250492",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "DUMBO is a neighborhood of Brooklyn, New York—the name is an acronym for “Down Under the Manhattan Bridge Overpass.” Brooklyn’s gentrification makes cheap property more valuable.\n\nDumbo is also a naive Walt Disney cartoon elephant with big ears that enable him to fly. Jay Z feels dumb, because he didn’t capitalize on real estate opportunities in Brooklyn when he had the chance.\n\n\n\nThe movie Dumbo has been controversial in recent years because of the inclusion of the character “Jim Crow”, a literal crow often accused of being a racist stereotype of Black Americans. “The Story of OJ” uses imagery similar to the depictions of African Americans in cartoons of the early 20th century (pitch black skin, exaggeratedly large noses, etc) and Dumbo is also one such of these cartoons.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250273",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250273",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "An “advance” is money borrowed from a record label that artists must pay back. JAY-Z uses his own money to fund his entrepreneurial ventures. His net-worth as of May 2017 is an estimated $810 million. He also plays on the words “disconnect” and “call” since these artists hold their advance money to their ears on Instagram (“the ‘Gram”) like phones.\n\n\n\nA slew of rappers, including Future, Boosie Badazz, Takeoff, Blac Youngsta and 50 Cent, responded to these lines by posting more pictures with money to their ears. Some fans had hoped this trend would stop. Rapper Young MA took it as an opportunity to learn that real wealth can’t be held in one hand.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250399",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250399",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z’s business acumen has led him to become one of the most successful businessmen in the world, but not everyone understands how he moves. In a 2014 interview with Rolling Stone, Drake said:\n\nIt’s like Hov can’t drop bars these days without at least four art references.\n\nHov responded to this comment in a 2014 freestyle:\n\n Sorry Mrs. Drizzy for so much art talk\nSilly me rappin' ‘bout shit that I really bought\n\n“$9.99” is a reference to the price of a Tidal subscription. Jay feels like his discography (which was only available on Tidal from April 2017 to December 2019) is a million dollar blueprint to becoming successful.\n\nInterestingly enough, “million dollars worth of game” echoes the album of the same name by Gillie Da Kid, which he also released for $9.99 about a month before 4:44 dropped. Gillie posted an unenthusiastic update about his discovery of the line.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12251424",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12251424",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a sample of Nina Simone’s 1966 song “Four Women”—a conceptual song reflecting on the effects of slavery on black women.\n\nNina writes from the perspective of four characters: a dark-skinned woman named Aunt Sarah, a light-skinned woman named Saffronia, a tan woman named Sweet Thing, and a brown-skinned woman named Peaches. JAY-Z mirrors the same ideas in this song’s chorus.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250432",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250432",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Street gangs are territorial and gang members put their lives on the line for property that’s ultimately government owned. JAY-Z experienced how violent a drug dealing lifestyle can be and rapped about it on his 1996 track “Dead Presidents”:\n\nI had near brushes, not to mention three shots close range\nNever touched me: divine intervention\n\nJay retired from the street life and encourages other drug dealers to do the same. There were even rumors he would buy his childhood home—Marcy Projects. On DJ Khaled’s 2016 song “I Got The Keys,” Jay commented on the importance of ownership:\n\n‘Til you own your own you can’t be free\n\n“Rinse it” is a play on laundering drug money, cleaning up the neighborhood, and also leasing the apartments for profit (“rents it”).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12252446",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12252446",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "African slaves who worked in the house often grew fond of their master since they were treated better than field slaves. This dynamic caused some house slaves to perpetuate and protect the slave institute. House slaves believed their lives were optimum, while field slaves hated their masters and wanted to escape.\n\n“Quarters” is another word for “house.” Jay disassociates with any person who has a house slave mentality.\n\nhttps://www.youtube.com/watch?v=hGg0QagxAcw",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250259",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250259",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The flow and subject matter of this line is reminiscent of Jay’s iconic line on the 2012 G.O.O.D Music collab “Clique”:\n\nTurn that 62 to 125, 125 to a 250\n250 to a half a million, ain’t nothin' nobody can do with me\n\nIt’s also a nod to both this album and Beyoncé’s Lemonade album and how the Carters put their lives in their music and sold it exclusively on Tidal. It was reported that Lemonade pulled in more than 306 million streams and 1.2 million Tidal subscribers in its first week.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12256546",
+   "title": "The Story of O.J. by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12256546",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “V12” is a twelve cylinder engine found in vehicles like Ferraris, Lamborghinis, Aston Martins, and some Mercedes-Benzes. JAY-Z expressing his love for these cars and engines in his music dates back to his 2004 track “Allure”:\n\nI’ve got a thing for the big-body Benzes, it dulls my senses\nIn love with a V-Dub engine\n\nJay wants to go back and purchase land and real estate, which appreciates in value, rather than purchasing cars that depreciate in value.\n The gentrification in his home city, Brooklyn, raised the property value.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54426441",
+   "title": "The Story of O.J.",
+   "url": "https://en.wikipedia.org/wiki/The_Story_of_O.J.",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The Story of O.J.\" is a song by American rapper Jay-Z from his thirteenth studio album 4:44. It was produced by Jay-Z and No I.D. Following the release of the album, the song charted in multiple regions, entering and peaking at number 23 on the US Billboard Hot 100, as well as charting at number 88 on the UK Singles Chart. It received three nominations at the 60th Annual Grammy Awards: Record of the Year, Best Rap Song, and Best Music Video. The song features samples from Nina Simone's song \"Four Women\". The song's instrumental was used by American rapper Pusha T in his 2018 diss track against Canadian rapper and singer Drake. American rapper YoungBoy Never Broke Again also remixed the song in 2020.\n\n## Music video\nThe music video for \"The Story of O.J.\" premiered on July 5, 2017 on Jay-Z's Vevo account on YouTube. It was directed by Jay-Z and Mark Romanek.\nThe video uses a style similar to the Censored Eleven cartoons, depicting several well-known stereotypes associated with African Americans. Among other things, the video touches on African American culture, various roles within the black community, and how the black community is affected by money. O. J. Simpson (the song's namesake) is featured saying the line, \"I'm not black, I'm O.J.,\" a reference to the idea that wealth, notoriety, and fame can transcend race. Rolling Stone declared it the best music video of 2017 and placed it at #35 on their list of 150 Best Rap Music Videos of All Time.\n\n## Controversy\nOne of the song's lyrics \"You wanna know what's more important than throwin' away money at a strip club? Credit. You ever wonder why Jewish people own all the property in America? This how they did it\" caused backlash as many have called it antisemitic to suggest Jews own all the property in America and they did it by \"credit.\" Hadley Freeman penned an article in The Guardian stating that the song \"repeats a racist trope about Jewish people\" and that \"it can’t just be laughed off as a compliment.\"\nTalent manager Guy Oseary and producer Russell Simmons defended Jay-Z, with Oseary argued the lyric was a \"way to showcase a community of people that are thought to have made wise business decisions.\" An Anti-Defamation League representative told Rolling Stone that they do not believe Jay-Z’s intent was to promote antisemitism but that they were \"concerned that this lyric could feed into preconceived notions about Jews and alleged Jewish ‘control’ of the banks and finance.” Jay-Z said on the Rap Radar podcast referring to the imagery in the video in relation to the controversial lyric: \"It’s hard for me to take that serious, because I exaggerated every black image in the world. [...] Of course I know Jewish people don’t own all the property in the world. I mean, I own things! It was an exaggeration [...] In the context of the song, I’m trying to say, you guys did it right!\"\n\n## Personnel\nSteve Wyreman – guitar, bass, celeste, CS-80, electric piano\nGimel \"Young Guru\" Keaton – recording\nJimmy Douglass – mixing\nDave Kutch – mastering\n\n## Samples\nNina Simone - Four Women (Sample appears at 0:00, 0:11, and 1:10)\nFunk, Inc. - Kool Is Back (Sample appears at 1:46)\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33015930",
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/wiki/4:44",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Story of O.J. JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "4:44 is the thirteenth studio album by American rapper Jay-Z, released on June 30, 2017, through Roc Nation as an exclusive to Sprint and Tidal customers. The album was the first in a planned series of music exclusives from the Sprint–Tidal partnership, which never came to fruition due to Sprint's demise in 2020. On July 2, the album was made available for free digital download on Tidal's site for a limited time. A physical edition was released on July 7, including three additional tracks. On the same day, the album was made available to other streaming platforms, such as Apple Music, Google Play Music and Amazon Music.\nLike Jay-Z's previous album, Magna Carta Holy Grail (2013), 4:44 was not preceded by any singles. The album was recorded from December 2016 to June 2017, and produced by No I.D., with additional contributions by Jay-Z himself. James Blake and Dominic Maker also contributed production to the album's bonus tracks. It features guest appearances from Frank Ocean, Damian Marley, Jay-Z's wife Beyoncé, and his mother, Gloria Carter. It also has additional vocal contributions from his daughter Blue Ivy Carter, James Fauntleroy, Kim Burrell and The-Dream.\nThe album was widely acclaimed by critics, who praised its emotional and personal content. It debuted at number one on the US Billboard 200 with 262,000 album-equivalent units in its first week, making it Jay-Z's 14th album to top the chart. The album spawned two singles: \"4:44\" and \"Bam\", as well as several music videos, directed by a variety of high-profile collaborators. On July 5, the album was certified platinum by the Recording Industry Association of America (RIAA), in recognition of one million copies purchased by Sprint and offered to consumers as free downloads. At the 60th Annual Grammy Awards, the album received a Grammy Award nomination for Album of the Year, while the title track was nominated for Song of the Year and \"The Story of O.J.\" was nominated for Record of the Year.\nIn June 2017, 4:44 posters in New York City, Los Angeles, and Miami, as well as internet banner ads, teased the release of the album. A one-minute teaser ad was aired during the NBA Finals on June 7 featuring actors Mahershala Ali, Lupita Nyong'o, and Danny Glover, ending with \"4:44 – 6.30.17, Exclusively on Tidal\". On June 18, Father's Day, a clip titled \"Adnis\" was posted on Sprint's YouTube page. Adnis was Jay-Z's father's name. A second teaser trailer was released on June 27 titled \"Kill Jay Z\", which featured a young man with a \"Stay Black\" T-shirt. A third teaser followed on June 28 titled \"ManyFacedGod\", featuring Lupita Nyong'o crying \"hysterically\" on the floor.\nNo I.D. says Jay-Z approached him about working together, and initially declined. He cited feeling \"uninspired\" and \"didn't think [he] had anything at the time\". However, he researched Quincy Jones as inspiration to begin work with Jay-Z. No I.D. states he \"began to play the samples like I would play an instrument.\" To get inspiration for 4:44, No I.D. pointed to albums such as What's Going On by Marvin Gaye, Confessions by Usher, The Blueprint by Jay-Z, Illmatic by Nas, and My Beautiful Dark Twisted Fantasy by Kanye West, saying he \"analyzed the mistakes and tried not to make those mistakes.\" The album was largely recorded in No I.D.'s home studio in Hollywood. Its recording began in late December 2016, according to No I.D. It was finished shortly before the album's release. \"4:44\" was written when Jay-Z woke up one morning at 4:44 am, and recorded at his house using Beyoncé's microphone.\n4:44 is a hip-hop and conscious hip-hop album. It contains samples from many genres, like funk, progressive rock, reggae, hip-hop and soul. These include Stevie Wonder's \"Love's in Need of Love Today\", The Clark Sisters's \"Ha Ya (Eternal Life)\", Donny Hathaway's \"Someday We'll All Be Free\", Fugees's \"Fu-Gee-La\", and Nina Simone's \"Four Women\" and \"Baltimore\". While most of the samples span previous decades, the title track to 4:44 is sampled from the 2016 record 'Late Nights and Heartbreaks' from independent British group Hannah Williams and The Affirmations. Complex Networks premiered the official music video to the original record, directed by British Hip-Hop video director Nick Donnelly\nElia Leight of Rolling Stone notes 4:44 is \"sample-heavy at a time when so much of rap has moved away from that sound\". Jay-Z and No I.D. created a playlist based on Jay-Z's taste, and sampled some songs of it in the album. Later, Jay-Z posted the playlist, titled 4:44 Inspired By, on Tidal.\nOn the album, Jay-Z touches on a wide array of topics, such as the ongoing hip hop culture, his family life, his relationships, stereotypes and racism. Many critics have noted that 4:44 is a response to Lemonade, with Jay-Z referencing lines from the album. For example, the \"You better call Becky with the good hair\" line on Beyoncé's \"Sorry\", with Jay-Z retorting, \"Leave me alone, Becky\" in \"Family Feud\". However, No I.D. said that to make",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13080042",
+   "title": "Four Women (song)",
+   "url": "https://en.wikipedia.org/wiki/Four_Women_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Four Women Nina Simone song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Four Women\" is a song written by Nina Simone, released on the 1966 album Wild Is the Wind. It tells the story of four African American women and portrays four archetypal figures of Black women in the United States: Aunt Sarah, Saffronia, Sweet Thing and Peaches. It is through these Four Women that Nina Simone explores the intersecting burdens of race, gender, class, systemic oppression and generational trauma. Thulani Davis of The Village Voice called the song \"an instantly accessible analysis of the damning legacy of slavery, that made iconographic the real women we knew and would become.\"\n\n## African-American female archetypes\nThe first of the four women described in the song is Aunt Sarah. She is introduced with the lyric \"My skin is black,\" and her narrative emphasizes long-suffering resilience, with lines such as \"strong enough to take the pain / inflicted again and again,\" reflecting the historical legacy of slavery and forced labor endured by Black women.\nThe second woman who appears in the song is dubbed Saffronia, a woman of mixed race (\"my skin is yellow\") forced to live \"between two worlds\". This archetype embodies themes of colorism and sexual violence under miscegenation. Her verse: \"My father was rich and white / He forced my mother late one night,\" explicitly links her existence to the coercion of a Black woman by a white man, problematizing the idea of simply living \"between two worlds.\"\nThe third woman, Sweet Thing, is a prostitute whose narrative highlights the commodification of Black women's bodies. Her questions, \"Whose little girl am I? / Anyone who has money to buy,\" expose the transactional and dehumanizing sexual dynamics forced upon her.\nThe fourth and final woman is very tough, embittered by the generations of oppression and suffering endured by her people (\"I'm awfully bitter these days/’cause my parents were slaves\"). She embodies a militant and defiant rage born from generations of oppression and trauma. The song's musical arrangement intensifies to a crescendo during her verse, mirroring this escalating anger and positioning her as the culmination of the song's protest.  Simone finally unveils the woman's name after a dramatic finale during which she screams, \"My name is Peaches!\"\n\n## Style\nMusically speaking the song is based on a simple groove based melody with piano, flute, electric guitar, and bass guitar accompaniment. The song gradually builds in intensity as it progresses, and reaches a climax during the fourth and final section. Simone's vocal becomes more impassioned, cracking with emotion and her steady piano playing becomes frenzied and at times dissonant, possibly to reflect the angst of the character. The song ends with Simone wailing, with conviction, the name \"Peaches\".\n\n## Misinterpretation\nMuch to Simone's dismay, and despite her intention to highlight the injustice in society and the suffering of African American people, some listeners interpreted the song as racist. They believed it drew on Black stereotypes, and it was subsequently banned on several major radio stations.\n\n## Legacy\nThis song has evolved into an enduring anthem for Black women, articulating historical and ongoing struggles with systemic oppression, colorism and stereotyping. Its exploration of intersectional identity remains a vital reference point in modern social movements including the Black Lives Matter Movement. The song's archetypes provide a powerful framework for discussing misogynoir, making it a touchstone in contemporary feminist discourse.\nIn 2022, American Songwriter ranked the song number seven on their list of the 10 greatest Nina Simone songs, and in 2023, The Guardian ranked the song number six on their list of the 20 greatest Nina Simone songs.\nSimone's legacy and song's spirit, also serve as a foundational influence for later generations of Black female artists who use their music as a platform for social commentary and the celebration of Black womanhood. Prominent figures from Beyoncé to Janelle Monáe have been critically analyzed as inheritors of Simone's tradition of blending artistry with activism.\n\n## Cover versions and uses in popular culture\nThe English blues rock band Black Cat Bones covered the song on its only album, Barbed Wire Sandwich, released in 1970.\nThe song was adapted by filmmaker Julie Dash into a 1978 short experimental film of the same name.\nSandra Bernhard performs the song in her one woman show, filmed in 1990 by John Boskovich and released as the film Without You I'm Nothing.\nMerrill Nisker has performed under the name Peaches since the late 1990s, named after the character in \"Four Women\".\nThe group Reflection Eternal, which is made up of rapper Talib Kweli and producer Hi-Tek, has a song titled \"For Women\", inspired by Simone's song, on its 2000 debut album Train of Thought.\nBerlin soul singer Joy Denalane, featuring Sara Tavares, Chiwoniso & Deborah, interpreted the song on her 2002 debut album Mamani.\nA cover version of this song was featured in the ending credits of the 2010 movie For Colored Girls, featuring a sample of Nina Simone singing the first verse (as Aunt Sarah) with newly re-recorded vocals performed by Nina's daughter, Lisa Simone, singing Safronia's verse, Laura Izibor singing the role of Sweet Thing, and Ledisi singing Peaches's verse.\nThe song was on the 2010 show Black Girls Rock! It is covered by R&B vocalists Kelly Price as Aunt Sarah, Marsha Ambrosius as Safronia, Jill Scott as Sweet Thing, and Ledisi as Peaches.\nIn 2017, Jay-Z's track \"The Story of O.J.\" samples \"Four Women,\" weaving Simone's vocals into a critique of colorism, identity and modern wealth in America. This sample creates a direct, intergenerational conversation between two Black artists, paying homage to Simone's bravery while extending her critque into the 21st century.\nIn 2012, Meshell Ndegeocello, released an album of Simone cover songs titled \"Pour une Âme Souveraine: A Dedication to Nina Simone\".\nA cover version of this song by Ledisi, along with Lisa Fischer, Lizz Wright, and Alice Smith was released on Ledisi's tribute album to Nina Simone called Ledisi Sings Nina in July 2021. The song was recorded live with the Metropole Orkest at the Royal Albert Hall in London during her Nina and Me Tour in 2019.\nAmerican experimental band Xiu Xiu covered \"Four Women\" on its 2013 Nina Simone tribute album Nina.\nThe song inspired the 2016 play Nina Simone: Four Women by Christina Ham. In the play, Nina meets the first three women (she is the fourth) at the site of the 16th Street Baptist Church bombing, and they become the characters in her song.\nJamaican musician Queen Ifrica released a reggae version in 2021.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6861693",
+   "title": "Train of Thought (Reflection Eternal album)",
+   "url": "https://en.wikipedia.org/wiki/Train_of_Thought_(Reflection_Eternal_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Four Women Reflection Eternal song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Train of Thought is the debut album of American hip hop duo Reflection Eternal, released October 17, 2000, on Rawkus Records. Collaborating as a duo, rapper Talib Kweli and DJ and hip hop producer Hi-Tek recorded the album during 1999 to 2000, following their individual musical work that gained notice in New York's underground scene during the late 1990s. Kweli had previously worked with rapper Mos Def as the duo Black Star, and Hi-Tek had served as producer on the duo's debut album.\n\n## Critical reception\nTrain of Thought was well received by music critics. Chicago Sun-Times writer Kyla Kyles said, \"With a flurry of metaphors and below-the-basement underground beats, this train is on the right track. This disc proves that Kweli is a deep-thinking, gifted MC, and Hi Tek is an emerging wax master.\" AllMusic's Matt Conaway compared Reflection Eternal's music to the work of the Native Tongues collective, while writing that the album \"houses enough merit to establish Talib as one of this generation's most poetic MCs\". PopMatters writer Dave Heaton described Talib Kweli as \"a hyper-articulate MC with a revolutionary's mind and a sensitive poet's heart, but he's also a world-class battle MC, able to rip other MCs' rhymes apart in a quick second\". Kathryn Farr of Rolling Stone called Train of Thought \"the rare socially aware hip-hop record that can get fists pumping in a rowdy nightclub\".\nPitchfork critic Sam Eccleston wrote of Kweli's boastful lyrics, \"Kweli uses the rhythm as a foundation, building rambling, baroque rhyme structures on top of them, exhibiting his cock-eyed 'skills'. This kind of braggadocio doesn't weaken the effort in the same way his moralizing self-canonization does, if only because he can often back those claims up\". Noah Callahan-Bever of Vibe shared a similar sentiment, writing \"Reflection Eternal's great weakness is Kweli's excessive preaching about the state of hip hop, but at least he cares\". In The New Rolling Stone Album Guide (2004), Jon Caramanica called it \"thick with fierce street raps ('Down for the Count' and 'Ghetto Afterlife'), maudlin soul ('Love Language'), and the type of insightful versifying Kweli has made his stock-in-trade ('Memories Live' and 'This Means You')\".\n\n## Sample credits\nSample information for Train of Thought.\n\n## Chart history\nAlbum\n\nSingles",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19589097",
+   "title": "Funk, Inc. (album)",
+   "url": "https://en.wikipedia.org/wiki/Funk,_Inc._(album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Kool Is Back Funk, Inc. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Funk, Inc. is the first studio album by Funk, Inc., released in 1971.\n\n## Personnel\nGene Barr – Tenor saxophone\nCecil Hunt – Conga\nJimmy Munford – Drums, Vocals\nBobby Watley – Organ, Vocals\nSteve Weakley – Guitar\n\n## Use in sampling\nThe track Kool is Back has been sampled 650 times in songs by other artists, most notably in the song Owner of a Lonely Heart by Yes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,231 @@
+{
+ "song_id": 1184660,
+ "full_title": "Star 69 by Fatboy Slim",
+ "queries": [
+  "Star 69 Fatboy Slim song",
+  "I Get Deep Roland Clark song",
+  "Halfway Between the Gutter and the Stars album",
+  "Fatboy Slim",
+  "Sampling in Star 69 Fatboy Slim",
+  "Copyright disputes Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=11090484",
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Star 69 (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=9114705",
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roland Clark (DJ)",
+   "url": "https://en.wikipedia.org/?curid=2726584",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/?curid=12903134",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/?curid=571634",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Linda Perry",
+   "url": "https://en.wikipedia.org/?curid=6746576",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunset (Bird of Prey)",
+   "url": "https://en.wikipedia.org/?curid=10470143",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Remix",
+   "url": "https://en.wikipedia.org/?curid=156547",
+   "query": "Copyright disputes Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Criminal Justice and Public Order Act 1994",
+   "url": "https://en.wikipedia.org/?curid=3636457",
+   "query": "Copyright disputes Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Calvin Harris",
+   "url": "https://en.wikipedia.org/?curid=9424472",
+   "query": "Copyright disputes Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of alternative rock artists",
+   "url": "https://en.wikipedia.org/?curid=558500",
+   "query": "Copyright disputes Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Greta Thunberg",
+   "url": "https://en.wikipedia.org/?curid=59214935",
+   "query": "Copyright disputes Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1184660",
+   "title": "Star 69 by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-star-69-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The title of the song refers to the * 69 caller ID phone service in the US and Canada. Calling * 69 lets you know the phone number that last called your landline phone.\n\nOther than the sample mentioned below, this track also samples Flight Decimator by Chris McCormack and Florida 80 by Mocca.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3080768",
+   "title": "Swish Swish by Katy Perry (Ft. Nicki Minaj) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Katy-perry-swish-swish-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Swish Swish” is the third single from Katy Perry’s fifth studio album, Witness and marks the first song featuring vocals from both Katy Perry and Nicki Minaj. It is a self-empowerment anthem that calls out haters. Katy has mentioned that her album is about a “360° liberation” and this song is about escaping pointless negativity. The central hook uses the image of a basketball player consistently scoring points, imitating the ‘swish’ sound of the hoop’s net.\n\nFans speculated the song to be a response to Taylor Swift’s 2014 hit “Bad Blood,” citing many lyrical references.\n\nThis was later confirmed when she starred in James Corden’s Carpool Karaoke interview. Katy explained:\n\nShe started it and it’s time for her to finish it. Now, there is the law of cause and effect. You do something, there’s going to be a reaction, and trust me, daddy, there’s going to be a reaction.\n\nThe song was indirectly confirmed days prior by EDM artist and ex-Taylor flame Calvin Harris, who said he “wasn’t involved” in a now-deleted tweet.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-22460837-73a6-4393-ae55-13352e6fbb5f",
+   "title": "Star 69 by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/22460837-73a6-4393-ae55-13352e6fbb5f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Star 69 (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: I Get Deep - Roland Clark: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: house)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11090484",
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/wiki/Star_69_(Fatboy_Slim_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Star 69 Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Star 69\" (also known as \"Star 69 (What the F**k)\") is a song by English electronic music producer Fatboy Slim, released on 23 April 2001 as the second single from his third studio album Halfway Between the Gutter and the Stars (2000). It was released as a double A-side single with \"Weapon of Choice\", as well as its own standalone release.\nThe song peaked at number 10 on the UK Singles Chart and reached the top 40 in Australia, Finland, and Ireland. It was later sampled by Katy Perry and Nicki Minaj on their 2017 collaboration \"Swish Swish\". Despite being promoted as a single, \"Star 69\" was omitted from edited versions of Halfway Between the Gutter and the Stars due to its frequent looping of an expletive.\n\n## Background\nThe vocals on the song consist almost entirely of the repeating verse, \"They know what is what, but they don't know what is what, they just strut. What the fuck?\", sampled from \"I Get Deep\" by Roland Clark, which was also used on Fatboy Slim's song \"Song for Shelter\". The song's title is a reference to last-call return, a service offered on some telephone landlines to find the number of the most recent previous caller. In North America, this is typically done by typing \"*69\" on the phone's keypad.\nA radio edit of the track exists with the word \"fuck\" taken out. \"Star 69\" is popular with DJs and has often been remixed and used in mashups due to the vocal hook.\nThe song is included in the compilation CD Soundtrack 1: The Definitive Xbox Compilation, a compilation CD released in Canada to promote the first Xbox console.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2726584",
+   "title": "Roland Clark (DJ)",
+   "url": "https://en.wikipedia.org/wiki/Roland_Clark_(DJ)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Roland Clark is an American house music DJ, producer, songwriter and vocalist.\n\n## Biography\nIn the past, Roland Clark used the aliases Jesus Jackson, Digital Pimps, Dark Clark, South Street Player, and is also a founding member of the dance music project Urban Soul. He learned how to write songs from his childhood mentor Calvin Gaines.\nIn 1987, he released his first track, “Why!” (Atlantic 86653)\nOne of the many projects he has been involved in is \"Flowerz\" by Armand van Helden, from the album 2 Future 4 U from 1998, as well as delivering his writing and vocal talents to the likes of Todd Terry, Duke Dumont and Katy Perry.\nHe was featured on two Fatboy Slim songs, \"Star 69\" and \"Song for Shelter\", both of which sample part of Clark's song \"I Get Deep\" and feature on Fatboy Slim's 2000 album Halfway Between the Gutter and the Stars.\nIn 2017, \"I Get Deep\" was once again sampled in \"Swish Swish\" by Katy Perry.\nHis 2006 song \"Running on Sunshine\", which he performed using the Jesus Jackson alias and co-recorded with Fatboy Slim, has appeared in various ABC programming such as Grey's Anatomy and Men in Trees.\nClark is currently a resident of Atlanta, Georgia. Roland has since started a record label Delete Records, which is distributed by Label Worx Distribution.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571634",
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/wiki/Halfway_Between_the_Gutter_and_the_Stars",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Halfway Between the Gutter and the Stars is the third studio album by English electronic music producer Fatboy Slim. It was first released on 6 November 2000 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album features contributions from Macy Gray, Ashley Slater, Bootsy Collins, Roland Clark, and Roger Sanchez, and its title, referenced in the song \"Weapon of Choice\", is an allusion to the Oscar Wilde quote \"We are all in the gutter, but some of us are looking at the stars.\"\nAn edited version also exists, which removes \"Star 69\" (due to the song's recurring use of the word \"fuck\", which is the sole reason for obtaining a Parental Advisory label), and removes the song's reprise used in \"Song for Shelter\". The artwork is also cropped to cut off right before the leg gap, (presumably for the subject likely being nude) and has a mark saying \"Kiddies' Clean Version\", similar in design to the Parental Advisory label on normal copies.\nHalfway Between the Gutter and the Stars received generally positive reviews. Robert Christgau of The Village Voice wrote \"this is where Norman Cook achieves the nonstop stupidity breakbeats alone could never bring him\", calling it \"All shallow, all pure as a result—pure escape, pure delight, and, as the cavalcade of gospel postures at the end makes clear, pure spiritual yearning. Transcendence, we all want it.\" The A.V. Club called it \"a big load of disposable fun and funk that's fluffier than cotton candy and just as weighty\".\nPitchfork wrote, \"After enjoying a few years of relative popularity, it seems big-beat's appeal and relevance are waning. [...] After listening to Slim's latest, Halfway Between the Gutter and the Stars, it seems we've reached come-down time. And surprise! It's no fun at all ... The problem lies more with the everchanging landscape of electronic music and the dying big-beat genre than it does with his technical skill.\" Entertainment Weekly called it \"Melodically repetitive, the songs only intermittently approach the energizing highs of earlier Fatboy cuts.\" Spin called it a \"post-masterpiece puzzler where the kicks just keep getting harder to find, spread-eagle between pop limitations and artistic aspirations.\" In 2006, Tim O'Neil of PopMatters said the album was \"extremely underrated\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

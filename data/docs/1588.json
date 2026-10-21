@@ -1,0 +1,623 @@
+{
+ "song_id": 1588,
+ "full_title": "Get It Together by Beastie Boys (Ft. Q-Tip)",
+ "queries": [
+  "Get It Together Beastie Boys song",
+  "Four Play Fred Wesley & The Horny Horns song",
+  "Nothing Is the Same Grand Funk Railroad song",
+  "Headless Heroes Eugene McDaniels song",
+  "Hip Hop Sampler 1994 album",
+  "Mario Caldato Jr."
+ ],
+ "candidates": [
+  {
+   "title": "Get It Together (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=11548942",
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ad-Rock",
+   "url": "https://en.wikipedia.org/?curid=1262555",
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Blow for Me, a Toot to You",
+   "url": "https://en.wikipedia.org/?curid=16487183",
+   "query": "Four Play Fred Wesley & The Horny Horns song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Delinquent Habits (album)",
+   "url": "https://en.wikipedia.org/?curid=10103661",
+   "query": "Four Play Fred Wesley & The Horny Horns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Funk",
+   "url": "https://en.wikipedia.org/?curid=10778",
+   "query": "Four Play Fred Wesley & The Horny Horns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Up for the Down Stroke",
+   "url": "https://en.wikipedia.org/?curid=3288996",
+   "query": "Four Play Fred Wesley & The Horny Horns song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Grand Funk Railroad discography",
+   "url": "https://en.wikipedia.org/?curid=19165646",
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Grand Funk (album)",
+   "url": "https://en.wikipedia.org/?curid=2285312",
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I'm Your Captain (Closer to Home)",
+   "url": "https://en.wikipedia.org/?curid=21427220",
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Closer to Home",
+   "url": "https://en.wikipedia.org/?curid=2285330",
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Terry Knight and the Pack",
+   "url": "https://en.wikipedia.org/?curid=2790687",
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gene McDaniels",
+   "url": "https://en.wikipedia.org/?curid=6251784",
+   "query": "Headless Heroes Eugene McDaniels song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Headless Heroes of the Apocalypse",
+   "url": "https://en.wikipedia.org/?curid=6673817",
+   "query": "Headless Heroes Eugene McDaniels song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Hugh McCracken",
+   "url": "https://en.wikipedia.org/?curid=14150514",
+   "query": "Headless Heroes Eugene McDaniels song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alphonse Mouzon",
+   "url": "https://en.wikipedia.org/?curid=2949913",
+   "query": "Headless Heroes Eugene McDaniels song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "West Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171290",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Golden age hip-hop",
+   "url": "https://en.wikipedia.org/?curid=3586970",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampler (musical instrument)",
+   "url": "https://en.wikipedia.org/?curid=317597",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pinoy hip-hop",
+   "url": "https://en.wikipedia.org/?curid=559420",
+   "query": "Hip Hop Sampler 1994 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mario Caldato Jr.",
+   "url": "https://en.wikipedia.org/?curid=3342407",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/?curid=374136",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1588",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-get-it-together-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Every Jewish mother’s favorite rap trio teams up with Q-Tip of A Tribe Called Quest for a playful flow in the style of the Golden Age.  The track was recorded and mixed at G-Son Studios, Atwater Village, CA & Tin Pan Alley, New York, NY.  It was produced and engineered by Mario Caldato, Jr. and assistant engineer, Settly.  “Get it Together” was sequenced at Bundy’s Playhouse, mastered by Tom Baker at Futuredisc, and released as a single on 3.17.1994.\n\n\n\nsource: thecitrusreport\n\nSamples include:\n\n\n“Headless Heroes” by Eugene McDaniels from the album, Headless Heroes of the Apocalypse (1971)\n“Inside Looking Out“ by Grand Funk Railroad from the album, Grand Funk (1969)\n“Nothing Is the Same“ by Grand Funk Railroad from the album, Closer to Home (1970)\n\n\n\n\n\nsource: grooveonfire\n\nB-Boys released several “official” remixes, including:\n\n\n“Get It Together (A.B.A. Remix/Instumental)\"\n“Get It Together (Buck-Wild Remix)”\nhttps://www.youtube.com/watch?feature=player_embedded&v=Sx1A9aUnTX8\n\n\n\n\nBeastiemania reports that “Get it Together” has been performed in 16 known concerts.\n\n\n1st Known Performance: 5.17.1995 — Convocation Center, Cleveland, OH, US\nhttps://www.youtube.com/watch?v=taI90nv2_Jw&feature=player_detailpage\n\nLast Known Performance: 8.21.1998 — Madison Square Garden, New York, NY, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-5119",
+   "title": "Speed Law by Yasiin Bey — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Yasiin-bey-speed-law-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Speed Law” is a manifesto to what might be called the “slow rap” of Mos Def and other members of the rap underground.\n\nTrack 5 on his Black on Both Sides, plays with the analogy of velocity for emceeing. He refers to “gassed up” rival emcees who need to slow down and “observe the speed law.” Observe can have two meanings here, however: the more literal meaning of “observe” a law, and the secondary metaphorical meaning of “observe” your surroundings. Def favors a slower, more observant and insightful, style of hip hop.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10790",
+   "title": "Danger by Blahzay Blahzay — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Blahzay-blahzay-danger-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "‘Danger’ was Blahzay Blahzay’s most successful single off their debut album ‘Blah Blah Blah.’ The song peaked at #46 on the Billboard Hot 100.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-31132",
+   "title": "Lève-toi et rap by MC Solaar — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Mc-solaar-leve-toi-et-rap-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dans ce morceau MC Solaar conte son parcours de sa naissance à Dakar, à son arrivé en France, à Saint-Denis, puis la période où il habitat au Caire, en Egypte. Ses débuts dans le rap, ses premières ventes… etc.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-0eb8e20a-019a-4ac9-8bb5-dd430afacd83",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/0eb8e20a-019a-4ac9-8bb5-dd430afacd83",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Get It Together (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Four Play - Fred Wesley & The Horny Horns: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Nothing Is the Same - Grand Funk Railroad: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, pop rock)\n- 샘플링: Headless Heroes - Eugene McDaniels: Genius와 MusicBrainz 모두 기록\n- 샘플링: Escape-Ism - James Brown: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, film soundtrack)\n- 샘플링: A One Two - Biz Markie: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, east coast hip hop)\n- 샘플링: Inside Looking Out - Grand Funk Railroad: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, pop rock)\n- 샘플링: Aquarius / Let The Sunshine In - The Moog Machine: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-780742",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/780742",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ill communication” is a play on words:\n\nOn the one hand, “ill” is meant in the sense of “cool” – the Beasties claim to be ill communicators, that is, adept rappers.\n\nAnd on the other hand, “ill” is also meant in the sense of “poor” or “inferior”. “Ma Bell” was a colloquial nickname for Bell Systems, which had a monopoly on the American telecommunications industry for nearly a century:\n\nThis monopoly allowed Bell to prohibit their customers from connecting phones not made or sold by Bell to the system without paying fees. For example, if a customer desired a type of phone not leased by the local Bell monopoly, he or she had to purchase the phone at cost, give it to the phone company, then pay a ’re-wiring' charge and a monthly lease fee in order to use it.\n\nAs such, Ma Bell had the ill [tele]communication[s].",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-87427",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/87427",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "John Starks was a New York Knicks shooting guard for most of the 1990s and an NBA All Star in 1994, the year this track was released.  The Beastie Boys respect his game.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-74487",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/74487",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the only song in the entire Beastie Boys catalog in which the “n-word” appears, and Q-Tip says it.\n\n\n\nNow Kreayshawn is starting to use the “N” word",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2671881",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2671881",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sample of Eugene McDaniels – “Headless Heroes”\n\nPrince Paul on the sample flip:\n\nThe hook is totally ridiculous. I was listening to it and just kept listening and kept wondering who was singing. I just dropped it and kinda forgot about it until one day I’m going through my records randomly and heard it! You know how if you have tons of records you just overlook shit? It’s something I’d never ever use but they got that from that one Eugene McDaniels’ Headless Heroes of the Apocalypse. They used it for the hook and it’s so dope!\n\nhttp://www.egotripland.com/gallery/prince-pauls-10-favorite-sample-flips/7-beastie-boys-get-it-together-grand-royal-1994/",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-299286",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/299286",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mace (aka pepper spray) is a propelled solvent containing oleoresin capsicum (OC).  Its incapacitating qualities make for a powerful self-defense instrument. Here’s two examples of mace being misused to subvert consitutionally-protected, peaceful protests.  http://www.youtube.com/watch?v=VzOTj9axGVs\nAbove, disgraced UC-Davis Lt. John Pike in action.\nBelow, NYPD’s Anthony Bologna, using pepper-spray on two female Occupy Wall Street protestors.  Thanks, assholes!!  Bologna still makes an annual salary of $154,000…\nhttp://www.youtube.com/watch?v=TZ05rWx1pig",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-219346",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/219346",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mike D made this beat.  He chopped it up, etc.  It’s funky.\n\nThe music was something that I made just messing around with my sampler at home, just a real simple but ill moog loop and some simple beats.  I remember this being a really fun time, when we would all be working somewhat on stuff at home and then bring it into the studio, and we would all build on it.  We would just write, record, and play ball.  Q-Tip would usually stop by when he was in town, just to hang out, listen to music, and play some ball.  We’d been wanting Tip to get on a track for a while, so one night we played him the track and he was like, “This shit is funky, I could rhyme on this.”  So Mario, as usual, wasted no time in handing him the mic.  Tip freestyled a few takes, and then we fit our rhymes around his… – Mike Diamond, in the liner notes/(book) for Beastie Boys Anthology: The Sounds of Science.\n\n\n\n(Most funky beats come out orange if you freak them properly.)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-160736",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/160736",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "#oh my god!\nLike the song by A Tribe Called Quest. Also, the “Oh my God” sample used in chorus of Blahzay Blahzay’s song “Danger.”\n\n\n\n source: jessilinlugo",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-76068",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/76068",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Moog synthesizer:\n\n\n\nI was pretty fucked up when we did “Get It Together.” I can’t really remember making it, but I know Adrock took that beat from an old Moog record. The Beasties are the fucking Bugs Bunny of hip-hop. They just come up with the ill shit.\n–Q-Tip, in Alan Light’s September 4 1998 piece for Spin…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445460",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445460",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "MCA is indeed from Brooklyn. Over the years, there’s been a lot of speculation that AdRock really  comes from New Jersey…\nFrom this interview…\n\n\n“Ad Rock: My brother and sister were born in East Orange. I have never been there. I was born on Park Avenue in Manhattan.\n\nMCA: Well, on the Beastie Boys Message board it says you were born in New Jersey.\n\nAd Rock: It’s lies.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-378904",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/378904",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Adrock’s not just throwing out typical monikers of elderly Jewish ladies.  These are (reportedly) his actual grandmothers' names.  One of several subtle acknowledgements of B-Boys' semitic heritage…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-856446",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/856446",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Herb” is a reference to a 1980’s Burger King ad campaign. Herb was the one and only man that had not tasted a Burger King Whopper.  http://www.youtube.com/watch?v=e2ao66uijzI\nhttp://www.youtube.com/watch?v=brfZx0NA-oM\nSince then, “Herb” has become NYC kids' slang, one of those insults you use when you’re still too young to know more potent insulting words.  Calling someone a herb is like calling him a douchebag.  Because, let’s face it, when you’re like 10, you may not know the word, \"douchebag,” but you know one when you see one.  Herb as used by 7L & Esoteric is a term to describe an uncool person – by virtue of an overzealous effort to present as cool, i.e., one who closely following trends, being full of shit, or stealing out the tip-cup.  Also ties in with Mike’s next line…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-646482",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/646482",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Repeating a word to create the impression of a rhyme–in this case “Laters” with “later”–is generally considered a weak move in the rap community.  Some emcees, however, like Das Racist, have embraced the concept and regularly incorporate identical rhyming into their work.  Q-Tip is aware of the repetition, and has the bona fides not to give a shit…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-202145",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/202145",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to being intoxicated on stimulants, i.e., methamphetamine (crank) or even crack cocaine.  People who abuse meth may exhibit frantic & compuslive behaviors, unable to stop a particular activity, such as searching drawers, worrying, having sex, or taking things apart.  This is called tweaking…   http://www.youtube.com/watch?v=-Dlzv9inoqk However, Yauch was proudly drug-free by this point, and the word has other connotations: to touch something up, fiddle with finishing touches and make tiny little changes, or otherwise perfect in a compulsive manner.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-134292",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/134292",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One-two, one-two is what vocalists say to check a mic.  Also, to call Money-Making Manhattan, you’ve got to dial 1-212",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-73447",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/73447",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ad Rock used to be married to Ione Skye…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-65184",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/65184",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line can be confusing because of Tip’s delivery (which actually starts with “And my Moms” – not at the next line).   Tip is saying that his moms is NOT a “topic of lust.”  As in – talking about doing my mom is off limits…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-65169",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/65169",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Evan Bernard is a director of commercials (Red Stripe) and music videos. Evan befriended the Beastie Boys in 1994 and directed the video for Root Down in 1995. Here’s his short film, Pound.\nhttp://www.youtube.com/watch?v=MUnStqGJ5FI&feature=player_embedded",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445444",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445444",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ad Rock’s birthday is October 31st, 1966 making him a Scorpio.\nIn case you were wondering, MCA is a Leo, but apparently that doesn’t rhyme with much…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445439",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445439",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "D'aww.  Ad Rock’s “rhyme on the topic of lust” between him and his then wife, Ione Skye. They separated the year after Ill Communication was released.  But at the time, they were pretty much inseparable, much like macaroni & cheese…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-65162",
+   "title": "Get It Together by Beastie Boys (Ft. Q-Tip) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/65162",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On Happy Days, the Fonz’s (Henry Winkler) cousin, Chachi Arcola (Scott Baio) & Joanie Cunningham (Erin Moran) became such a popular couple that they had a spin-off series of their own called Joanie Loves Chachi.  However, not unlike Adrock’s relationship with Ione, Joanie Loves Chachi was short-lived; its original run on ABC lasted from 3.23.1982 to 9.13.1983.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11548942",
+   "title": "Get It Together (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/wiki/Get_It_Together_(Beastie_Boys_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Get It Together Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Get It Together\" is a song by American hip-hop group the Beastie Boys, released as a single from their fourth studio album, Ill Communication. The album version of the song features rapper Q-Tip of A Tribe Called Quest.\n\"Get It Together\" is a hip-hop song containing elements of funk, boom bap and soul-jazz. The song contains vocal samples from the song \"Headless Heroes\" by Eugene McDaniels, and heavily samples a loop from \"Aquarius/Let the Sunshine In\" by the Moog Machine, from the album Switched-On Rock. \"Get It Together\" also appears on the group's compilation albums The Sounds of Science and Beastie Boys Music.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-16487183",
+   "title": "A Blow for Me, a Toot to You",
+   "url": "https://en.wikipedia.org/wiki/A_Blow_for_Me,_a_Toot_to_You",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Four Play Fred Wesley & The Horny Horns song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "A Blow for Me, a Toot to You is a 1977 album by funk musician Fred Wesley and the Horny Horns featuring Maceo Parker.\n\n## Reception\nThe album contains heavy participation by the P-Funk musical collective, including Garry Shider, Michael Hampton, and Jerome Brailey. The album also contains the heavily sampled track \"Four Play,\" whose title prevented it from garnering airplay when it was released as a single.\nThe album was produced by George Clinton and Bootsy Collins, and was reissued in 1993, first by P-Vine records in Japan, then by Sequel Records in the UK, and lastly AEM in the U.S.. The reissue contains two new remixes of the tracks \"Four Play\" and \"A Blow for Me, a Toot to You\", as well as an interview with George Clinton discussing the recording's background. Years later, WEA released both Horny Horns albums on a two-CD set, in the UK.\n\n## Personnel\nFred Wesley (trombone), Maceo Parker (saxophone), Rick Gardner (trumpet), Richard \"Kush\" Griffith (trumpet) - horns\nBrecker Brothers - additional horns\nJerome Brailey, Frankie \"Kash\" Waddy, Bootsy Collins - drums\nGlenn Goins, Garry Shider, Michael Hampton, Bootsy Collins, Phelps Collins - guitar\nBootsy Collins - bass\nBernie Worrell - keyboards\nFred Wesley, Maceo Parker, Rick Gardner, Richard Griffith, George Clinton, Bootsy Collins, Gary \"Mudbone\" Cooper, Lynn Mabry, Dawn Silva, Taka Khan, Bernie Worrell, Phelps Collins, Randy Crawford, Robert \"P-Nut\" Johnson - vocals\nTechnical\nJim Callon, Jim Vitti - engineer\nRonald \"Stozo\" Edwards - cover illustration\n\n## Samples and covers\nGang Starr sampled \"Four Play\" for the title track of their album Step in the Arena (1991).\nRaw Fusion sampled \"Peace Fugue\"  on their song \"Freaky Note\", on their album Hoochiefied Funk (1994).\nNas sampled \"Peace Fugue\"  on his song \"Life We Chose\", on his album Nastradamus (1999).\nDigital Underground sampled \"Four Play\" on their song \"Packet Man\", on their album Sex Packets (1990).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19165646",
+   "title": "Grand Funk Railroad discography",
+   "url": "https://en.wikipedia.org/wiki/Grand_Funk_Railroad_discography",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Nothing Is the Same Grand Funk Railroad song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Grand Funk Railroad (shortened to Grand Funk) is an American hard rock band formed in 1969. The band is most notable for their peak in popularity during the 1970s. Grand Funk has released 13 studio albums, 4 live albums, 8 compilation albums and 25 singles.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6673817",
+   "title": "Headless Heroes of the Apocalypse",
+   "url": "https://en.wikipedia.org/wiki/Headless_Heroes_of_the_Apocalypse",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Headless Heroes Eugene McDaniels song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Headless Heroes of the Apocalypse is an album by the American musician Eugene McDaniels, released in 1971. Spiro Agnew allegedly asked Atlantic Records to withdraw it from stores. It was issued on compact disc in 2001.\n\n## Overview\nThe album is dedicated to Roberta Flack: \"Special thanks to Miss Roberta Flack for not being afraid to help a brother. She, in my opinion, is a lady of quality, grace, humanity and talent of the highest order. I love you, Bert-G.\"\nSeveral of the songs have been sampled by hip hop producers, including Pete Rock, Q-Tip, and Beastie Boys. The vinyl album became an expensive collector's item.\n\n## Critical reception\nThe Hawaii Tribune-Herald noted that \"the backups are crisp and informal, while the female vocal matches [McDaniels] beautifully.\"\nThe Boston Phoenix wrote that the album \"occupies a funky fringe backwater where soul, rock, R&B, and the protest song aligned with identity politics, theology, astrology, urban affairs, hallucinogenic drugs, and black revolution.\"\n\n## Personnel\nHarry Whitaker – piano, musical director\nGary King – electric bass\nMiroslav Vitouš – acoustic bass\nAlphonse Mouzon – drums\nRichard Resnicoff – guitar\nCarla Cargill – female vocals\nTechnical\nLew Hahn – recording and remixing engineer\nPatrick Roques – art direction and design\nBill Del Conte – photography\nHarvey Konigsberg – samurai painting\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3342407",
+   "title": "Mario Caldato Jr.",
+   "url": "https://en.wikipedia.org/wiki/Mario_Caldato_Jr.",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "Mario Caldato Jr.",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Mario Caldato Jr. (born February 24, 1961), also known as Mario C., is a Brazilian-born record producer and studio engineer best known for his work with Beastie Boys, Jack Johnson in the US, Marcelo D2 and Seu Jorge in Brazil.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

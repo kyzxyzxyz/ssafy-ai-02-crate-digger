@@ -1,0 +1,357 @@
+{
+ "song_id": 151381,
+ "full_title": "Contact by Daft Punk",
+ "queries": [
+  "Contact Daft Punk song",
+  "We Ride Tonight The Sherbs song",
+  "Random Access Memories album",
+  "DJ Falcon",
+  "Daft Punk",
+  "Daft Punk sample controversies"
+ ],
+ "candidates": [
+  {
+   "title": "Contact (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=39394085",
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Contact",
+   "url": "https://en.wikipedia.org/?curid=317955",
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Ride Tonight",
+   "url": "https://en.wikipedia.org/?curid=56147553",
+   "query": "We Ride Tonight The Sherbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Sherbet (band)",
+   "url": "https://en.wikipedia.org/?curid=452921",
+   "query": "We Ride Tonight The Sherbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories (10th Anniversary Edition)",
+   "url": "https://en.wikipedia.org/?curid=74927063",
+   "query": "We Ride Tonight The Sherbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Peter Franco",
+   "url": "https://en.wikipedia.org/?curid=41727619",
+   "query": "Random Access Memories album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Giorgio by Moroder",
+   "url": "https://en.wikipedia.org/?curid=39394103",
+   "query": "Random Access Memories album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Touch (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=53481813",
+   "query": "Random Access Memories album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Falcon",
+   "url": "https://en.wikipedia.org/?curid=24173546",
+   "query": "DJ Falcon",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Braxe + Falcon",
+   "url": "https://en.wikipedia.org/?curid=78224658",
+   "query": "DJ Falcon",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Together (duo)",
+   "url": "https://en.wikipedia.org/?curid=15173456",
+   "query": "DJ Falcon",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Together (Together song)",
+   "url": "https://en.wikipedia.org/?curid=17819962",
+   "query": "DJ Falcon",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Daft Punk sample controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Daft Punk sample controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Got It from My Mama",
+   "url": "https://en.wikipedia.org/?curid=12750685",
+   "query": "Daft Punk sample controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=84550949",
+   "query": "Daft Punk sample controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "On Sight",
+   "url": "https://en.wikipedia.org/?curid=39798507",
+   "query": "Daft Punk sample controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-151381",
+   "title": "Contact by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-contact-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The closing track on Random Access Memories, raises numerous questions about the existence of intelligent life outside of planet Earth. It makes use of a sampled radio message from Apollo 17. Coincidentally, Public Service Broadcasting’s song “Tomorrow” also sampled the same transmission.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-78194fbe-3bcd-4afe-b4a6-7a97711c325f",
+   "title": "Contact by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/78194fbe-3bcd-4afe-b4a6-7a97711c325f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Contact (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: We Ride Tonight - The Sherbs: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1768558",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1768558",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “something” is probably the S-IVB, the third stage of the Saturn V.\n\nThe prior transmission by Jack is:\n“SC: And when you don’t have anything else to do why don’t you have somebody predict where the S-IVB is I think I’ve got her spotted behind us and above us with respect to the Earth and our travel from it.”\n\nAnd the CAPCOM says: “Tim just went out and shot himself, but we’ll get working on it.”\n\nSPACE JOKES!\n\nFor Apollo 13, 14, 15, and 17, the S-IVB was jettisoned after it fired put the capsule on a lunar trajectory. It was also placed on a lunar trajectory and aimed to impact the moon. These impacts were recorded by seismometers left on the moon by previous missions.\n\n\n\nDespite this information, it could be inferred that Daft Punk is utilizing this audio to hint towards their mythical origin story as robots not of this Earth, with the “bright object” being the ship that they came here on in order to bring a new era of music.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1767884",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1767884",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Are Daft Punk believers in aliens? The use of this sample recording from the Apollo 17 mission certainly hints at it.\n\n\n\nThey even scored an anime about it.\n\nAnother way to look at it is that this plays on the image of “the robots” being from outer space. Daft Punk have always tread the line of being man vs. machine. They dissected this concept on their album Human After All, and this almost humorously alludes to them being robots who have come here to enlighten the world with their outer space music.\n\nThe quote being used here is from 1972, which was also the time when disco was at its peak and early house music was just beginning to form. Perhaps the bright object being witnessed here by the Apollo astronauts is Daft Punk themselves, traveling and descending onto Earth for the first time, and bringing their wave of groovy music with them. It’s a cool way to close out the album because it sort of gives a greater hint towards Daft Punk’s origins and the mythos behind their personas, with the ending swells of the track even sounding like the thrusters or engines of a spaceship preparing to land.\n\nThe term “contact” here likely refers to both this physical “contact” made by Daft Punk as these robotic characters emerged and integrated into the world of humans, as well as the emotional “contact” that they have been able to make with human beings through their music.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2811567",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2811567",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track contains two samples:\n\n\nThe speaking comes from NASA’s Apollo 17 mission.\nThe second sample is from “We Ride Tonight” by The Sherbs (below).\nBoth samples are introduced from the get go.\n\n\n\nhttps://www.youtube.com/watch?v=s1tRnlSydDk\n\nThe samples fade out and Daft Punk switches to their signature electronic style with hypnotizing synths. Notice a high paced set of drums alongside the effects. Later in the track, the sample returns and gives rise to a scratchy synth before the drums come back.\n\nAt around the 3:15 mark, what sounds like an engine hovers over the wavy and scratchy synth, getting higher pitched with every loop and leading up to a climax of sounds.\n\nAn explosion kills the climax and an alien type noise is made with radio sounds, bringing us back to the outer space theme established by the Apollo 17 audio. It cuts off like a radio call and heads to the album’s outro “Horizon”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1768429",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1768429",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is an edited radio message by Commander Eugene Cernan from the Apollo 17 mission to the Moon, regarding investigations of light flashes seen by astronauts through closed eyelids . NASA allowed Daft Punk to access their recorded transmissions.\n\nALFMED (not related to Gordon Shumway) was an experiment where astronauts wore a device on their heads holding photographic film that would record the flashes, and radioed when they saw flashes and changed the film.\n\nTranscript here: http://www.jsc.nasa.gov/history/mission_trans/AS17_PAO.PDF",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1768537",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1768537",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Particle is NASA-speak for “thingy.” Various particles exist and move around within outer space, though the vast distance of space can sometimes make it difficult to distinguish if something is truly minuscule, or simply very far away.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1768449",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1768449",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Harrison “Jack” Schmitt is a geologist and was the Lunar Module pilot for Apollo 17, the only scientist to visit the Moon.\n\nAfter returning from the Moon, Schmitt worked on the data they brought back. He later became a US Senator for New Mexico, and currently lives in Silver City.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1768428",
+   "title": "Contact by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1768428",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Robert A. Parker, EVA Capcom on Apollo 17. His fellow astronauts knew him by the nickname “Bob.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-39394085",
+   "title": "Contact (Daft Punk song)",
+   "url": "https://en.wikipedia.org/wiki/Contact_(Daft_Punk_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Contact\" is a song by French electronic music duo Daft Punk. It is the thirteenth and final track from the duo's fourth studio album Random Access Memories, released on 17 May 2013. The track was written and produced by the duo, with additional writing and co-production by DJ Falcon. Daryl Braithwaite, Tony Mitchell, and Garth Porter are also credited as writers due to the song containing a sample of \"We Ride Tonight\" by Australian rock band the Sherbs. The song includes audio from the Apollo 17 mission, courtesy of NASA and Captain Eugene Cernan. Due to digital downloads of Random Access Memories, the song charted at number 46 on the French Singles Chart and at number 24 on the Billboard Dance/Electronic Songs chart.\n\n## Production\n\"Contact\" was produced with DJ Falcon, who had previously worked with Thomas Bangalter as a duo called Together. Falcon is also a Roulé labelmate with Bangalter, the founder of Roulé. \"Contact\" begins with a sample of \"We Ride Tonight\" by The Sherbs. The sample was previously used by Bangalter and Falcon as part of a DJ set by Together in 2002. The set also featured Cassius. Daryl Braithwaite of The Sherbs had been informed of the sampling in \"Contact\" before the Daft Punk song was released. He also specified that he, Tony Mitchell and Garth Porter of The Sherbs would be credited as co-writers of \"Contact\" because of the sample, and thus would receive royalties.\n\nFalcon noted that when he worked on \"Contact\" with Daft Punk in Paris, they felt that it needed something akin to a countdown. NASA was eventually contacted, and they gladly gave the duo access to all of their mission recordings to sample. Daft Punk and Falcon settled on an excerpt where someone was called \"Bob\", as that was Falcon's skating nickname when he was first introduced to Bangalter and Guy-Manuel de Homem-Christo. The NASA sample features a recording of Eugene Cernan from the Apollo 17 mission, in which he observes a flashing object from a window of his capsule. It was later surmised that the particle was a discarded rocket stage. Bangalter emphasized the choice of Cernan, the last man to leave the surface of the Moon on the final Apollo mission, being used to end the album.\nThe modular synthesizer on \"Contact\" was performed by Daft Punk and Falcon, while bass and drums were performed by James Genus and Omar Hakim, respectively. The track is said by Q Magazine to be composed of orchestral and synthesizer riffs, progressive layers and concludes with what Louis Lepron of Konbini called a \"sharp guitar chord\". Falcon recalled that upon playback of the completed \"Contact\", the studio speakers had blown out as a result of the sounds from the end of the track. He likened the effect to the end of a rock concert where guitars are thrown to the floor. NME interpreted the sound as \"not unlike a huge pyramid blasting off into space\", a reference to the stage visuals of Daft Punk's Alive 2007 tour.\n\n## Music video\nIn the video game Fortnite, a game mode titled the Daft Punk Experience launched on 27 September 2025, featuring interactive arenas that incorporate music and visuals from the duo's history. The project was developed by Epic Games and Magnopus in collaboration with Cédric Hervet, creative director for Daft Punk. An altered version of the experience's opening sequence was released as the official music video of \"Contact\" on 7 November 2025.\n\n## Personnel\nPersonnel adapted from album's liner notes.\n\nDaft Punk – modular synthesizer\nDJ Falcon – modular synthesizer\nJames Genus – bass\nOmar Hakim – drums",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38898753",
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/wiki/Random_Access_Memories",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Contact Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Random Access Memories is the fourth and final studio album by the French electronic music duo Daft Punk. It was released on 17 May 2013 through Columbia Records. The album pays tribute to late 1970s and early 1980s American music, particularly from Los Angeles. This theme is reflected in the packaging and promotional campaign, which included billboards, television advertisements and a web series. Recording sessions took place from 2008 to 2012 at Henson, Conway and Capitol Studios in California, Electric Lady Studios in New York City, and Gang Recording Studio in Paris, France.\nRandom Access Memories is the only Daft Punk album to top the US Billboard 200, and was certified platinum by the Recording Industry Association of America. It also topped the charts in twenty other countries. Its lead single, \"Get Lucky\", topped the charts in more than 30 countries and became one of the best-selling digital singles of all time. The album appeared on several year-end lists, and won in several categories at the 2014 Grammy Awards, including Album of the Year, Best Dance/Electronica Album, and Best Engineered Album, Non-Classical. \"Get Lucky\" also won the awards for Record of the Year and Best Pop Duo/Group Performance. In 2020, Rolling Stone ranked Random Access Memories  number 295 on their list of the \"500 Greatest Albums of All Time\".\nIn 2008, after finishing their Alive 2006/2007 tour, Daft Punk began working on new material in Paris, recording demos for approximately six months. They were pleased with the compositions, but dissatisfied with their process of sampling and looping, as they had done for their previous albums. As Thomas Bangalter of Daft Punk stated, \"We could play some riffs and stuff but not keep it [up] for four minutes straight.\" Daft Punk put these demos aside and started work on the Tron: Legacy film soundtrack, which Bangalter described as \"very humbling\". For their next album, Daft Punk decided to work extensively with live musicians. They spoke with Chris Caswell, a well-connected musician in the industry who had previously composed arrangements for Legacy, and commissioned him to gather a group of experienced session artists to perform for the record. According to Bangalter, \"We wanted to do what we used to do with machines and samplers, but with people.\" They avoided the use of samples, with the exception of the closing track \"Contact\".\nIn May 2012, Daft Punk's collaboration with Giorgio Moroder was announced. Moroder had recorded a monologue about his life for use in a track on the album. Rodgers was also present during the Moroder recording session. Moroder clarified that he was not involved in the composition of the track or its use of a synthesizer: \"They did not let me get involved at all. Thomas asked me if I wanted to tell the story of my life. Then they would know what to do with it.\" Daft Punk had been in contact with Moroder in relation to a possible contribution for the Tron: Legacy score, but this never happened.\nPharrell Williams collaborated with Daft Punk and Rodgers by providing vocals for two tracks on Random Access Memories. As a member of the Neptunes, Pharrell had previously provided a remix of \"Harder, Better, Faster, Stronger\" that appeared on Daft Club. The Neptunes and Daft Punk also co-produced N.E.R.D.'s song \"Hypnotize U\".\nDaft Punk recorded Random Access Memories in secrecy. Recording took place at Henson Recording Studios, Conway Recording Studios and Capitol Studios in California, Electric Lady Studios in New York City, and Gang Recording Studio in Paris. Having worked with keyboardist and arranger Chris Caswell on Tron: Legacy, Daft Punk enlisted him and connected with engineers and other session players. They wanted to avoid the more compressed sounds of drum machines in favor of \"airy open\" drum sets of the 1970s and 80s, which they considered the most appealing era of music. They said the session players were enthusiastic about reuniting in the context of the new album and the prestige of the studio locations.\nAlthough Daft Punk felt that the presets and parameters of digital tools would inhibit creativity and innovation, they said Random Access Memories could not have been made without computer technology. The sessions were recorded simultaneously onto Ampex reels and as Pro Tools tracks; Daft Punk and Guzauski would then listen to each recording in both analogue and digital iterations, deciding which of the two they preferred. Subsequently, the elements were edited by Daft Punk with Pro Tools in a manner similar to how they would work with samples.\nRandom Access Memories was described by music critics as a disco album. Daft Punk sought a \"west coast vibe\", referencing such acts as Fleetwood Mac, the Doobie Brothers and the Eagles. The record pays homage to Michael Jackson, the Cars, and Steely Dan. The recording of live synthesizers was inspired by progressive rock, with the pop sensibilities of Wizzard and the Move. Daft Punk looked to Rumours by Fleetw",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-56147553",
+   "title": "We Ride Tonight",
+   "url": "https://en.wikipedia.org/wiki/We_Ride_Tonight",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "We Ride Tonight The Sherbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"We Ride Tonight\" is a song by Australian band The Sherbs, released in May 1982. It was released from the band's ninth studio album Defying Gravity. The song reached at number 26 on the US Mainstream Rock in June 1982. The song was written by the Sherbet band members Garth Porter, Tony Mitchell and Daryl Braithwaite. The B-side is \"Some People\".\nThe song was sampled by the French electronic duo Daft Punk for their song \"Contact\" in 2013.\n\n## Cover versions\nFrench duo Daft Punk sampled \"We Ride Tonight\" on the song \"Contact\" from the 2013 album Random Access Memories, which was a number one album in many countries.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

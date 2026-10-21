@@ -1,0 +1,192 @@
+{
+ "song_id": 547935,
+ "full_title": "신발장 (Shoebox) by EPIK HIGH (에픽하이) (Ft. MYK (KOR))",
+ "queries": [
+  "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+  "당신의 조각들 (Pieces Of You) EPIK HIGH (에픽하이) song",
+  "Shoebox Epik High song",
+  "Pieces Of You Epik High song",
+  "Shoebox Epik High album",
+  "MYK Korean producer"
+ ],
+ "candidates": [
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Shoebox (album)",
+   "url": "https://en.wikipedia.org/?curid=44155904",
+   "query": "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Born Hater",
+   "url": "https://en.wikipedia.org/?curid=45288947",
+   "query": "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "Shoebox Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High Is Here",
+   "url": "https://en.wikipedia.org/?curid=70351344",
+   "query": "Shoebox Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "Shoebox Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pieces of You (short story collection)",
+   "url": "https://en.wikipedia.org/?curid=22068165",
+   "query": "Pieces Of You Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "99 (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=37353783",
+   "query": "Shoebox Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hearts2Hearts",
+   "url": "https://en.wikipedia.org/?curid=78867536",
+   "query": "MYK Korean producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lemon Tang",
+   "url": "https://en.wikipedia.org/?curid=83532673",
+   "query": "MYK Korean producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Clazzi",
+   "url": "https://en.wikipedia.org/?curid=9349862",
+   "query": "MYK Korean producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=24567758",
+   "query": "MYK Korean producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이",
+   "url": "https://ko.wikipedia.org/?curid=68556",
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "신발장",
+   "url": "https://ko.wikipedia.org/?curid=1177170",
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "타블로",
+   "url": "https://ko.wikipedia.org/?curid=61396",
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "미쓰라 진",
+   "url": "https://ko.wikipedia.org/?curid=174932",
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ 투컷",
+   "url": "https://ko.wikipedia.org/?curid=271013",
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "wiki-en-44155904",
+   "title": "Shoebox (album)",
+   "url": "https://en.wikipedia.org/wiki/Shoebox_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Shoebox (Korean: 신발장; RR: Sinbaljang) is the eighth studio album by the South Korean hip hop group Epik High. It was released digitally on October 21, 2014, and physically on October 22, through YG Entertainment. \"Spoiler\" and \"Happen Ending\" served as the title tracks for the album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-1177170",
+   "title": "신발장",
+   "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%B0%9C%EC%9E%A5",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "에픽하이 신발장",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "《신발장》은 대한민국의 힙합 그룹 에픽하이의 정규 8집 음반으로, 2014년 10월 22일 디지털 음원이 발매되었고, 10월 23일에 음반이 발매되었다. 1 CD 구성이며, 12곡이 수록되어 있다. 음반에는 코멘터리 CD도 포함되어 있다.\n이 앨범에서 선정된 타이틀곡은 〈헤픈엔딩〉과 〈스포일러〉 두 곡이다.\n\n\n== 수록곡 ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-17201619",
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/wiki/Epik_High_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "신발장 (Shoebox) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "This is the discography of South Korean hip hop group Epik High.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

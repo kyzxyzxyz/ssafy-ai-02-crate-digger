@@ -1,0 +1,326 @@
+{
+ "song_id": 288943,
+ "full_title": "Waves by J Dilla",
+ "queries": [
+  "Waves J Dilla song",
+  "Intro B.R. Gunna song",
+  "Looking for You Kirk Franklin song",
+  "Johnny Don’t Do It 10cc song",
+  "Donuts J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1999 (mixtape)",
+   "url": "https://en.wikipedia.org/?curid=38694235",
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jump (Tyla, Gunna, and Skillibeng song)",
+   "url": "https://en.wikipedia.org/?curid=76913889",
+   "query": "Intro B.R. Gunna song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tyla (album)",
+   "url": "https://en.wikipedia.org/?curid=75462790",
+   "query": "Intro B.R. Gunna song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chloe Bailey",
+   "url": "https://en.wikipedia.org/?curid=51451969",
+   "query": "Intro B.R. Gunna song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 MTV Video Music Awards",
+   "url": "https://en.wikipedia.org/?curid=82993690",
+   "query": "Intro B.R. Gunna song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Solid (Young Thug and Gunna song)",
+   "url": "https://en.wikipedia.org/?curid=67411650",
+   "query": "Intro B.R. Gunna song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Looking for You",
+   "url": "https://en.wikipedia.org/?curid=8973545",
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Kirk Franklin",
+   "url": "https://en.wikipedia.org/?curid=610714",
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kirk Franklin discography",
+   "url": "https://en.wikipedia.org/?curid=17308439",
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Assassination of Charlie Kirk",
+   "url": "https://en.wikipedia.org/?curid=81040139",
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hero (Kirk Franklin album)",
+   "url": "https://en.wikipedia.org/?curid=9408661",
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "10cc",
+   "url": "https://en.wikipedia.org/?curid=601582",
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "10cc (album)",
+   "url": "https://en.wikipedia.org/?curid=3937394",
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "10cc discography",
+   "url": "https://en.wikipedia.org/?curid=18938168",
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I'm Not in Love",
+   "url": "https://en.wikipedia.org/?curid=4198853",
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donna (10cc song)",
+   "url": "https://en.wikipedia.org/?curid=17750499",
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts EP: J. Rocc's Picks",
+   "url": "https://en.wikipedia.org/?curid=11009963",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-288943",
+   "title": "Waves by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-waves-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J Dilla’s final message to his younger brother, John “Illa J” Yancey.\n\nThis is the second track on the album to feature extensive sampling from 10cc, following the previous song “Workinonit.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-288945",
+   "title": "Johnny Don't Do It by 10cc — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/10cc-johnny-dont-do-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Johnny Don’t Do It” is the first track on 10cc’s self-titled album. It tells the story of Johnny Angel and his tragic attempt to join a motorcycle gang.\n\nThe band was inspired by doo wop music and the clichés used in biker films for the song. The album’s seventh track, “Rubber Bullets”, was produced in a similar style, taking inspiration from James Cagney’s gangster films.\n\n“Johnny Don’t Do It” was released as the album’s second single, but was considered a poor follow-up to the first single, “Donna”, which reached No 2 in the UK charts in 1972.\n\nIn 2006, the song was sampled by J Dilla on his second and final album, Donuts. The sample can be heard on the track, “Waves”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-855ea199-5f9e-4ab1-9a22-7275fa140e37",
+   "title": "Waves by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/855ea199-5f9e-4ab1-9a22-7275fa140e37",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Waves (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Intro - B.R. Gunna: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Looking for You - Kirk Franklin: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: gospel)\n- 샘플링: Johnny Don’t Do It - 10cc: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, art rock, pop rock)\n- 샘플링: King of the Beats - Mantronix: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, electro-funk, house)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2520008",
+   "title": "Waves by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2520008",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The main sample in this song comes from 10cc’s “Johnny Don’t Do It.”\n\nhttp://youtu.be/ItQLvgJ-4No?t=1m56s\n\n44 seconds into the Dilla track, a horn sample from the beginning of Mantronix’s “King of the Beats” is sampled. This same sample has been used in a multitude of Dilla beats, including another track from Donuts, “WorkinOnIt.”\n\nhttp://www.youtube.com/watch?feature=player_embedded&v=WzgODI4osy4",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nIn 1992, Yancey met the Detroit musician Amp Fiddler, who let him use his Akai MPC, a music workstation, which he quickly mastered. Fiddler, while playing keyboards with Funkadelic on the 1994 Lollapalooza tour, met Q-Tip of A Tribe Called Quest, a group also in the lineup. Fiddler introduced Q-Tip to Yancey, who gave Q-Tip a Slum Village demo tape. In 1995, Yancey and MC Phat Kat formed 1st Down and became the first Detroit hip-hop group to sign with a major label (Payday Records). The deal ended after one single when the label ended the contract.\nYancey died on February 10, 2006, at his home in Los Angeles, three days after the release of his final album, Donuts. Maureen said that the cause was cardiac arrest. He is buried at Forest Lawn in Glendale, California.\nIn 2014, Yancey's long-lost MCA Records album entitled The Diary was scheduled for release, but was delayed to April 15, 2016, via Mass Appeal Records. Intended for release in 2002, the album is a collection of Yancey's vocal performances over production by Madlib, Pete Rock, Nottz, House Shoes, Karriem Riggins, and others. The first single is the album's intro cut, \"The Introduction.\"\nYancey's music has been used in various television programs. In 2006, Cartoon Network's late night programing block Adult Swim played the songs \"Waves\", \"Welcome to the Show\", and \"Mash\" during the commercial bumpers in between shows, as well as a number of tracks on their Chrome Children EP. In May 2010, UK mobile network O2 used Jaylib's \"The Red\" instrumental in their \"Pool Party\" ad. A recent BBC documentary inspired by the Olympic runner Usain Bolt contained two Yancey-produced songs—\"So Far To Go\" by Common and \"Runnin'\" by the Pharcyde.\nA Yancey-inspired donut shop opened in Detroit on May 3, 2016, to a great reception. Created by Yancey's uncle Herman Hayes to honor his nephew's legacy, it sold out of donuts three times on its first day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3915936",
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/wiki/Donuts_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Waves J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donuts is the second studio album by the American hip hop producer J Dilla, as well as the final album to be released in his lifetime. It was released on February 7, 2006, by Stones Throw Records, on his 32nd birthday, just three days before his death. Produced in 2005, it is an instrumental hip-hop album structured in an infinite loop, consisting of 31 tracks with 34 different samples from rock, jazz, and soul.\nDilla's health began to decline following a tour in early 2002. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and lupus; he spent the following years in and out of hospitals, including a stay at the Cedars-Sinai Medical Center in 2005. He continued producing music in his free time. Conflicting accounts exist regarding the recording of Donuts; one states Dilla produced the album at the Cedars-Sinai Medical Center, while another, presented by writer Dan Charnas, states it originated as a homemade demo tape that was later finalized by Stones Throw art director Jeff Jank.\nDonuts received widespread critical acclaim for its dense, eclectic sampling and its perceived confrontation of mortality. Pitchfork placed the album at number 38 on their list of the top 50 albums of 2006, and at number 66 on their list of the top 200 albums of the 2000s. In 2020, Rolling Stone ranked the album at 386 in their 500 Greatest Albums of All Time. It is regarded by fans and critics alike as J Dilla's magnum opus, a classic of instrumental hip-hop, and one of the most influential hip-hop albums of all time, with artists of many genres citing it as an inspiration.\nFollowing the release of two albums with Slum Village, J Dilla left the group to focus on his solo career. In 2001, he released Welcome 2 Detroit. Shortly after, he got signed by MCA. However, the label shelved his second solo album. During that period, he also started working with Madlib, with the duo releasing Champion Sound in 2003 through Stones Throw. In the process, he befriended people running the label and continued working with them, releasing Donuts through the label.\nHints of Donuts emerged as early as 2001, during J Dilla's interview with DJ and record label owner Gilles Peterson, while promoting his debut solo album, Welcome 2 Detroit (2001). When asked about the direction of the album, J Dilla emphasized that listeners should expect something completely new.\nTwo different accounts exist regarding the recording of Donuts; according to the popular version, J Dilla worked on the album at the Cedars-Sinai Medical Center. According to this narrative, most (or a small part) of Donuts was recorded at the hospital, using a portable turntable and Boss SP-303 sampler.  Throughout the years, J Dilla shared his latest work with friends and colleagues using short demo records, called \"beat tapes\". He played one of them, titled Donuts, to Madlib and Peanut Butter Wolf, the founder of Stones Throw, who then shared it with other members of the label. All of them loved it, but Eothen \"Egon\" Alapatt, Stones Throw's general manager, did not want to release it, since he thought J Dilla should instead work on a sequel to Champion Sound. Peanut Butter Wolf convinced him that they should release an instrumental album, as J Dilla was unable to record vocals due to his deteriorating condition. They brought vinyl records, portable turntables and samplers to the hospital, allowing J Dilla to work on the album. Concerns over compensation began to arise as Stones Throw was a small company at the time. The label agreed on a deal where it was going to own Donuts as an asset while allowing J Dilla to sell his beats from the album to other artists.\nDan Charnas, the author of Dilla Time, presented a different version of events. According to his 2022 book, written based on nearly 200 interviews he conducted, the album began as a beat tape made by J Dilla but was largely finished by Stones Throw's art director Jeff Jank. Citing people close to J Dilla, Charnas asserted that the original version of Donuts was not recorded in the hospital, but rather at home, using Pro Tools audio editing software. He pointed out that time stretching used throughout the album is impossible to achieve on an Akai MPC drum machine J Dilla used previously. The author concluded that while publications created the \"dramatic creation story\" of Donuts, based on the reports of J Dilla's condition and equipment being placed in his hospital room, Stones Throw, who at the time faced financial difficulties, chose not to refute it, as it increased popularity of the record and consequently its sales.\nWhen Peanut Butter Wolf refused to ask J Dilla, weakened, for any new material, Jeff Jank came up with an idea to release an extended version of the Donuts beat tape, which originally consisted of 27 tracks and was shorter than 30 minutes. However, when they asked J Dilla about making a longer version, he replied: \"Why don't y'all do that?\" Jank agreed to work on the album, while J Dilla focused on The Shi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-8973545",
+   "title": "Looking for You",
+   "url": "https://en.wikipedia.org/wiki/Looking_for_You",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Looking For You\" is a gospel song by Kirk Franklin and the lead single from his 2005 album Hero.\nThe song contains a sample from \"Haven't You Heard,\" which was written by Patrice Rushen, Charles Mims Jr, Sheree Brown, and Freddie Washington.\n\n## In film\n\"Looking for You\" was part of the soundtrack of the 2007 film Norbit, played during the closing credits.\n\n## Awards\nThe song won a Dove Award for Urban Recorded Song of the Year at the 37th GMA Dove Awards.\n\n## Commercial performance\n\"Looking for You\" became a crossover hit as it was popular with gospel, R&B, and pop audiences. The song reached number five on the R&B/Hip-Hop Songs chart, number 61 on the Billboard Hot 100, and number one on the Hot Gospel Songs chart in the United States, making it Kirk Franklin's most successful single to date.\n\n## Personnel\nPersonnel adapted from Hero liner notes.\n\nShaun Martin – drum programming, keyboards, Minimoog\nChris Godbey – drum programming, tracking engineer\nKirk Franklin – drum programming, keyboards\nJerome Harmon – keyboard\nD.J. Ernest \"Ernie G\" Green – Minimoog\nDave Pensado – mixing engineer",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-9408661",
+   "title": "Hero (Kirk Franklin album)",
+   "url": "https://en.wikipedia.org/wiki/Hero_(Kirk_Franklin_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Looking for You Kirk Franklin song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Hero is the eighth album by Kirk Franklin, released October 4, 2005 on GospoCentric Records. Hero was certified as Gold by the Recording Industry Association of America (RIAA) on December 2, 2005 (2005-12-02) and Platinum on December 14, 2006 (2006-12-14). it is one of the best-selling gospel albums of all time. In 2007, Hero won the Grammy Award for Best Contemporary Soul Gospel Album and \"Imagine Me\" won the Grammy Award for Best Gospel Song.\n\n## Synopsis\nProduced by Franklin and co-produced by Shaun Martin and Chris Godbey, the album features songs with several urban contemporary gospel and R&B artists including Dorinda Clark-Cole, Tye Tribbett,  Marvin Winans (member of the Winans), Stevie Wonder, Yolanda Adams, and J. Moss.\n\n## Personnel\n*Note: Personnel listing from Hero album liner.\n\n## Vocalists\nAshley Guilbert\nNikki Ross\nDaphanie Wright\nAnaysha Figueroa\nFaith Anderson\nErica Davis\nJana Bell\nCharmaine Swimpson\nIsaac Carree\nEric Moore\nJason Champion\nAnthony Evans\nMyron Butler\n\n## Instrumentalists\nKirk Franklin - Keyboards, Minimoog, Piano, Drum Programming\nTerry Baker - Drums\nShaun Martin - Keyboards, Drum Programming, Minimoog, Programming, Drums\nJerome Harmon - Keyboards, Hammond B3\nBraylon Lacy - Bass Guitar\nDoc Powell - Lead Guitar, Acoustic Guitar\nErnie G - DJ, Keyboards, Programming\nJason Bell - Lead Guitar\nSheila E. - Percussion, Percussion Color\nChris Godbey - Programming\nVidal Davis - Percussion, Additional Instruments\nAndre Harris - Percussion, Additional Instruments\nRyan Toby - Percussion\nJason Boyd - Percussion\nHumberto Ruiz - Trombone\nLee Thornburg - Trumpet\nPaul Cerra - Saxophone\nDave Monsch - Baritone Sax\nJamie Hovorka - Trumpet\n\n## Orchestra\nAssa Drori – Violin\nAgnes Gottschewsky – Violin\nArmen Garabedian – Violin\nElizabeth Wilson – Violin\nSally Berman – Violin\nBrian Benning – Violin\nIrma Neumann – Violin\nBerj Garabedian – Violin\nRobert Brosseau – Violin\nShari Zippert – Violin\nKazi Pitelka – Viola\nJorge Moraga – Viola\nRenita Koven – Viola\nKarie Prescott – Viola\nCecilia Tsan – Cello\nDan Smith – Cello\nMiguel Martinez – Cello\nEarl Madison – Cello\nFrances Liu – Contrabass\nNicholas Phillippon – Contrabass\nKatie Kirkpatrick – Harp\nGary Foster – Flute\nSheridan Stokes – Flute\nVince Trombetta, Jr. – Flute\nLarry Caplan – Flute\nDon Shelton – Clarinet\nJeff Driskill – Alto Clarinet\nPhil Feather  – Bass Clarinet/Oboe\nJohn Mitchell – E♭ Contrabass Clarinet/Bassoon\nDavid Duke – French horn\nJohn Reynolds – French horn\nLoren Marstellar – Baritone horn\nChuck Koontz – Tuba\nBrent Fischer – cymbals/Timpani\n\n## Notable singles\nHero featured the singles \"Looking for You\" and \"Imagine Me\". \n\"Looking for You\" was released as a single on September 20, 2005 in the U.S. and was a top-five hit on the Billboard's Hot R&B/Hip-Hop Songs chart.\n\n## Awards\nIn 2006, the album won a Dove Award for Urban Album of the Year at the 37th GMA Dove Awards. The song \"Looking for You\" also won a Dove Award for Urban Recorded Song of the Year.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-601582",
+   "title": "10cc",
+   "url": "https://en.wikipedia.org/wiki/10cc",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Johnny Don’t Do It 10cc song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "10cc are  an English rock band formed in 1972 by four musicians who had written and recorded together at their own studio, Strawberry Studios, in Stockport near Manchester since 1968. The group initially consisted of Graham Gouldman, Eric Stewart, Kevin Godley, and Lol Creme. The four members contributed to songwriting, working together in various permutations. Godley and Creme’s songwriting has been said to be inspired by art and cinema. The four members were multi-instrumentalists, singers, writers and producers. Most of the band's records were recorded at their own Strawberry Studios (North) in Stockport and Strawberry Studios (South) in Dorking, with the majority of those engineered by Stewart.\nFrom 1972 to 1978, 10cc had five consecutive UK top-ten albums: Sheet Music (1974), The Original Soundtrack (1975), How Dare You! (1976), Deceptive Bends (1977), and Bloody Tourists (1978). 10cc had twelve singles reach the UK Top 40, three of which were chart-toppers \"Rubber Bullets\" (1973), \"I'm Not in Love\" (1975), and \"Dreadlock Holiday\" (1978). \"I'm Not in Love\" was their breakthrough worldwide hit and is known for its innovative backing track. \nIn 1976, Godley and Creme left 10cc to concentrate on developing an electronic music device, \"The Gizmo\", and being in video production and music as a duo. Stewart left the band in 1995, after which they did not record or release any further studio albums. Since 1999, Gouldman has led a touring version of 10cc.\n\n## 1963–1968: Early days; The Mockingbirds; The Mindbenders\nLol Creme, Kevin Godley, and Graham Gouldman were childhood friends in the Manchester area. As boys, Godley and Creme knew each other, and remained in touch while studying at separate art colleges; Gouldman and Godley attended the same secondary school, and their musical enthusiasm led to their playing at the local Jewish Lads' Brigade. Eric Stewart was born in Droylsden, a housing overflow area for neighbouring Manchester, and now part of Greater Manchester. Godley and Creme studied at art college until 1968. Creme was at Birmingham School of Art where he gained a BA degree, while Godley was at Stoke-on-Trent Regional College of Art (now Stoke-on-Trent College of Art).\nWhile at art college, Godley played briefly in local band The Sabres (later to become The Magic Lanterns), while in 1963 Gouldman formed The Whirlwinds, which in 1964 released the first collaboration between any of the four future 10cc members when Gouldman and The Whirlwinds recorded the Lol Creme composition \"Baby Not Like You\", as the B-side of their only single, \"Look At Me\". The Whirlwinds then changed their name to The Mockingbirds, with Gouldman on bass, and Godley joining as drummer. The Mockingbirds recorded five singles in 1965 and 1966, including \"That's How (It's Gonna Stay)\" (1965), without any success, before dissolving. \nGuitarist Eric Stewart became a member of Wayne Fontana and the Mindbenders, a group that hit No. 1 with \"The Game of Love\", and scored a number of other mid-1960s hits. When Fontana left the band in October 1965, the group became known simply as the Mindbenders, with Stewart as their lead vocalist. The band scored a hit with \"A Groovy Kind of Love\" (released December 1965) and made an appearance in the 1967 film To Sir, with Love with \"It's Getting Harder All the Time\" and \"Off and Running\". In March 1968, Gouldman joined Stewart in the Mindbenders, replacing bassist Bob Lang and playing on some tour dates. Gouldman wrote two of the band's last three singles, \"Schoolgirl\" (released November 1967) and \"Uncle Joe the Ice Cream Man\" (August 1968). Those singles did not chart, and the Mindbenders broke up after a short tour of England in November.\nIn June 1967, Godley and Creme got together and recorded a solitary single (\"Seeing Things Green\" b/w \"Easy Life\" on UK CBS) under the name \"The Yellow Bellow Room Boom\". In 1969, Gouldman took them to a Marmalade Records recording session. The boss of Marmalade Records, Giorgio Gomelsky, was impressed with Godley's falsetto voice and offered them a recording contract. In September 1969, Godley & Creme recorded some basic tracks at Strawberry Studios, with Stewart on guitar and Gouldman on bass. The song, \"I'm Beside Myself\" b/w \"Animal Song\", was released as a single, credited to Frabjoy and Runcible Spoon.\nGomelsky (an ex-manager of The Yardbirds) planned to market Godley & Creme as a duo, in the vein of Simon & Garfunkel. Plans for an album by Frabjoy and Runcible Spoon faltered, however, when Marmalade ran out of funds. Solo tracks by Godley and Gouldman, however–both involved Stewart and Creme–were released on a 1969 Marmalade Records compilation album, 100 Proof. Gouldman's track was \"The Late Mr. Late\"; a year later, Godley's song \"To Fly Away\" reappeared as \"Fly Away\", in the debut Hotlegs album, Thinks: School Stinks.\nGouldman, meanwhile, had made a name for himself as a hit songwriter for The Yardbirds, The Hollies, Herman's Hermits, and Jeff Beck, writing hits such as \"Heart Full of Soul\", \"For Your Love\", \"Look Through Any Window,\" \"Bus Stop\", and \"No Milk Today\".\n\n## 1968–1970: Birth of Strawberry Studios; the bubblegum era\nIn the dying days of the Mindbenders, Stewart began recording demos of new material at Inner City Studios, a Stockport studio then owned by Peter Tattersall, a former road manager for Billy J. Kramer and the Dakotas. In July 1968, Stewart joined Tattersall as a partner in the studio, where he could further hone his skills as a recording engineer. In October 1968, the studio was moved to bigger premises and renamed Strawberry Studios, after the Beatles' \"Strawberry Fields Forever\".\nIn 1969, Gouldman began using Strawberry to record demos of songs he was writing for Marmalade. He had become much more in demand as a songwriter than as a performer. By the end of the year, he too was a financial partner in the studios.\nBy 1969, all four members of the original 10cc line-up were working together regularly at Strawberry Studios. Around the same time, American bubblegum pop writer-producers Jerry Kasenetz and Jeffry Katz of Super K Productions came to England and commissioned Gouldman to write and produce formulaic bubblegum songs, many of which were recorded at Strawberry Studios, and were either augmented or performed entirely by varying combinations of the future 10cc line-up. Among the recordings from this period was \"Sausalito\", a No. 86 US hit credited to Ohio Express and released in July 1969. The track had Gouldman on lead vocals, with vocal and instrumental backing by the other three future 10cc members.\nIn December 1969, Kasenetz and Katz agreed to a proposal by Gouldman that he work solely at Strawberry, rather than move constantly between Stockport, London and New York. Gouldman convinced the pair that these throwaway two-minute songs could all be written, performed and produced by him and his three colleagues, Stewart, Godley and Creme, at a fraction of the cost of hiring outside session musicians. Kasenetz and Katz booked the studio for three months.\n\nGodley recalled:We did a lot of tracks in a very short time – it was really like a machine. Twenty tracks in about two weeks – a lot of crap really – really shit. We used to do the voices, everything – it saved 'em money. We even did the female backing vocals.\nThe three-month project resulted in a number of tracks that appeared under various band names owned by Kasenetz-Katz, including \"There Ain't No Umbopo\" by Crazy Elephant, \"When He Comes\" by Fighter Squadron and \"Come on Plane\" by Silver Fleet (all three with lead vocals by Godley), and \"Susan's Tuba\" by Freddie and the Dreamers (which was a hit in France and featured lead vocals by Freddie Garrity, despite claims by some that it was Gouldman). Lol Creme remembered: \"Singles kept coming out under strange names that had really been recorded by us. I've no idea how many there were, or what happened to them all.\"\nBut Stewart described the Kasenetz-Katz deal as a breakthrough: \"That allowed us to get the extra equipment to turn it into a real studio. To begin with they were interested in Graham's songwriting and when they heard that he was involved in a studio I think they thought the most economical thing for them to do would be to book his studio and then put him to work there – but they ended up recording Graham's songs and then some of Kevin and Lol's songs, and we were all working together.\"\n\n## 1970–1971: Hotlegs; Doctor Father; The New Wave Band; Festival\nWhen the three-month production deal with Kasenetz-Katz ended, Gouldman returned to New York to work as a staff songwriter for Super K Productions and the remaining three continued to dabble in the studio.\nWith Gouldman absent, Godley, Creme and Stewart continued recording singles. The first, \"Neanderthal Man\", released under the name Hotlegs, began life as a test of drum layering at the new Strawberry Studios mixing desk, but when released as a single by Fontana Records in July 1970, climbed to No. 2 on the UK Singles Chart and became a worldwide hit, selling more than two million copies. Around the same time, the trio released \"Umbopo\" under the name of Doctor Father. The song, a slower, longer and more melancholic version of the track earlier released under the name of Crazy Elephant, failed to chart.\nUsing the successful band name Hotlegs, in early 1971 Godley, Creme and Stewart recorded the album Thinks: School Stinks, which included \"Neanderthal Man\". They then recalled Gouldman for a short tour supporting the Moody Blues, before releasing a follow-up single \"Lady Sadie\" b/w (Backed With) \"The Loser\". Philips Records reworked their sole album, removing \"Neanderthal Man\" and adding \"Today\", and issued it as Song. Stewart, Creme and Godley released another single in February 1971 under yet another name, The New Wave Band, this time with former Herman's Hermits member Derek \"Lek\" Leckenby on guitar. The song, a cover version of Paul Simon's \"Cecilia\", was one of the few tracks the band released that they had not written. It also failed to chart.\nThe band continued outside production work at Strawberry, working with Dave Berry, Wayne Fontana, Peter Cowap and Herman's Hermits, and doing original compositions for various UK football (soccer) teams. In 1971 they produced and played on Space Hymns, an album by New Age musician Ramases; in 1972–73 they co-produced and played on two Neil Sedaka albums, Solitaire and The Tra-La Days Are Over. The experience of working on Solitaire, which became a success for Sedaka, was enough to prompt the band to seek recognition on their own merits. Gouldman—who by 1972 was back at Strawberry Studios—said:\n\nIt was Neil Sedaka's success that did it, I think. We'd just been accepting any job we were offered and were getting really frustrated. We knew that we were worth more than that, but it needed something to prod us into facing that. We were a bit choked to think that we'd done the whole of Neil's first album with him just for flat session fees when we could have been recording our own material.\nStewart said the decision was made over a meal in a Chinese restaurant: \"We asked ourselves whether we shouldn't pool our creative talents and try to do something with the songs that each of us was working on at the time.\" Once again a four-piece, the group re-recorded the Hotlegs track \"Today\" (b/w a new Stewart/Gouldman song \"Warm Me\"), which was released under the name Festival. The single failed to chart, and the band moved on to record a Stewart/Gouldman song, \"Waterfall\", in early 1972. Stewart offered the acetate to Apple Records. He waited months before receiving a note from the label saying the song was not commercial enough to release as a single.\n\n## 1972–1976: Original line-up\nUndeterred by Apple's rejection, the group decided to plug another song which had been written as a possible B-side to \"Waterfall\", a Godley/Creme composition titled \"Donna\". The song was a Frank Zappa-influenced 1950s doo-wop parody, a sharp mix of commercial pop and irony with a chorus sung in falsetto. Stewart said: \"We knew it had something. We only knew of one person who was mad enough to release it, and that was Jonathan King.\" Stewart called King, who drove to Strawberry, listened to the track and \"fell about laughing\", declaring: \"It's fabulous, it's a hit.\"\n\nKing signed the band to his UK Records label in July 1972 and dubbed them 10cc. By his own account, King chose the name after having a dream in which he was standing in front of the Hammersmith Odeon in London where the boarding read \"10cc The Best Band in the World\". A widely repeated claim, disputed by King and Godley, but confirmed in a 1988 interview with Creme, is that the band name represented ten cubic centimetres, a volume of semen that was the average amount ejaculated (according to Creme), thus emphasizing their potency or prowess.\nHowever, in a 2025 interview, Gouldman stated: \"We got bored with giving the long-winded reason for how we got the name, then someone told us the average male ejaculation was 9cc. Since we were 1cc more, we started saying it was the average male ejaculation. Is it a real fact? I have no idea! But it is now.\" \"Donna\", released as the first 10cc single, was chosen by BBC Radio 1 disc jockey Tony Blackburn as his Record of the Week, helping to launch it into the Top 30. The song peaked at No. 2 in the UK in October 1972.\nAlthough their second single, a similarly 1950s-influenced song called \"Johnny Don't Do It\", was not a major chart success, \"Rubber Bullets\", a catchy satirical take on the \"Jailhouse Rock\" concept, became a hit internationally and gave 10cc their first British No. 1 single in June 1973. They consolidated their success a few months later with \"The Dean and I\", which peaked at No. 10 in September. They released two singles, \"Headline Hustler\" (in the US) and the self-mocking \"The Worst Band in the World\" (in the UK) and launched a UK tour on 26 August 1973, joined by second drummer Paul Burgess, before returning to Strawberry Studios in November to record the remainder of their second LP, Sheet Music (1974), which included \"The Worst Band in the World\" along with other hits \"The Wall Street Shuffle\" (No. 10, 1974) and \"Silly Love\" (No. 24, 1974). Sheet Music became the band's breakthrough album, remaining on the UK charts for six months and paving the way for a US tour in February 1974.\n\nIn February 1975, the band announced they were splitting with Jonathan King and that they had signed with Mercury Records for US$1 million. The catalyst for the deal was one song: \"I'm Not in Love\". Stewart recalled:At that point in time we were still on Jonathan King's label, but struggling. We were absolutely skint, the lot of us, we were really struggling seriously, and Philips Phonogram wanted to do a deal with us. They wanted to buy Jonathan's contract. Our manager Ric Dixon invited them to listen to what we've done. Head of A & R Nigel Grainge came up to our Stra",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

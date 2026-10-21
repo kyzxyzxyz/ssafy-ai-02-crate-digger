@@ -1,0 +1,511 @@
+{
+ "song_id": 2412669,
+ "full_title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi)",
+ "queries": [
+  "Father Stretch My Hands, Pt. 1 Kanye West song",
+  "Father I Stretch My Hands Pastor T.L. Barrett song",
+  "The Life of Pablo Kanye West album",
+  "Kanye West",
+  "Mike Dean",
+  "sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "Father Stretch My Hands",
+   "url": "https://en.wikipedia.org/?curid=49218330",
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Life of Pablo",
+   "url": "https://en.wikipedia.org/?curid=46598617",
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Kanye West singles discography",
+   "url": "https://en.wikipedia.org/?curid=56148901",
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Waves (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=49218333",
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "T. L. Barrett",
+   "url": "https://en.wikipedia.org/?curid=54509343",
+   "query": "Father I Stretch My Hands Pastor T.L. Barrett song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Father I Stretch My Hands Pastor T.L. Barrett song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "The Boys season 5",
+   "url": "https://en.wikipedia.org/?curid=77406922",
+   "query": "Father I Stretch My Hands Pastor T.L. Barrett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Saint Pablo",
+   "url": "https://en.wikipedia.org/?curid=50818411",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Love Kanye",
+   "url": "https://en.wikipedia.org/?curid=49432411",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wolves (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=45390115",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bully (album)",
+   "url": "https://en.wikipedia.org/?curid=78202554",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Dean (music producer)",
+   "url": "https://en.wikipedia.org/?curid=9141506",
+   "query": "Mike Dean",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Dean (referee)",
+   "url": "https://en.wikipedia.org/?curid=4335397",
+   "query": "Mike Dean",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Dean (bassist)",
+   "url": "https://en.wikipedia.org/?curid=3137084",
+   "query": "Mike Dean",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Dean",
+   "url": "https://en.wikipedia.org/?curid=3919632",
+   "query": "Mike Dean",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Love",
+   "url": "https://en.wikipedia.org/?curid=5075291",
+   "query": "Mike Dean",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2412669",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-father-stretch-my-hands-pt-1-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In “Father Stretch My Hands, Pt. 1,” Kanye reflects on an argument he had with a girl he loves. By the end of the verse, he realizes nothing else matters but waking up next to her every morning.\n\nStretching one’s hands out is a common image of prayer and supplication. As in the opening sample, Kanye is expressing a desire to submit to God’s will despite his own pride.\n\nThis song is one of the songs that popularized Metro’s tag.\n\nhttps://twitter.com/kanyewest/status/700033728945389568",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2434362",
+   "title": "Father I Stretch My Hands by Pastor T.L. Barrett & The Youth for Christ Choir — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Pastor-tl-barrett-and-the-youth-for-christ-choir-father-i-stretch-my-hands-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A 1970’s gospel by Pastor T.L. Barrett\n\nThis song is the main sample behind the now famous “Father Stretch My Hands Pt. 1” from the album “The Life of Pablo” by Kanye West et al.\n\nIt was released in 1976, 40 years ago, but powerful soul music lives on in its heirs, whoever they may be.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-5334823",
+   "title": "Father Stretch My Hands (Original V2) by Kanye West (Ft. Kelly Price & Kid Cudi) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-father-stretch-my-hands-original-v2-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is an early version of “Father Stretch My Hands, Pt. 1,” the second track from Kanye West’s 2016 effort, The Life of Pablo. It leaked online on March 8, 2020.\n\nThis early version of the track features some rough reference vocals from Kanye, as well as an alternate instrumental. Some of its lyrics were used on “Pt. 2,” while a majority of its content was scrapped for the final release. This version also uses a verse found in an earlier demo with Kendrick Lamar that was cut in the end.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3590035",
+   "title": "Liberated by Kanye West (Ft. Kendrick Lamar) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-liberated-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On March 18, 2018, an eight-second snippet of Kendrick Lamar and Kanye West rapping over the “Father Stretch My Hands, Pt. 1” instrumental was leaked by a group known as MusicLeaks. The full song later leaked on March 23.\n\nKendrick has more of a pivotal role in the song than Kanye, and it’s possible that his verse serves as a reference for Kanye in the same manner as his “All Day” verse.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-9777940",
+   "title": "Father Stretch My Hands [V1] by Kanye West — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-father-stretch-my-hands-v1-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Og or Orginal version of the song Father Stretch My Hands, The Original version had also Kendrick Lamar as a feature.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2450558",
+   "title": "The Life of Peder, Pt. 1 by Lido — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lido-the-life-of-peder-pt-1-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Producer Lido creates a hell of a mix out of spare parts from Kanye West’s The Life of Pablo. Listen here.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-b6e5285d-9a31-4a1e-927b-0f36107f3366",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/b6e5285d-9a31-4a1e-927b-0f36107f3366",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Father Stretch My Hands, Pt. 1 (Kanye West)의 샘플링 관계를 확인한 결과.\n- 샘플링: Father I Stretch My Hands - Pastor T.L. Barrett: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662683",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662683",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance the Rapper answered a question about this line in an interview with Complex in 2017 (watch below).\nhttps://www.youtube.com/v/uq9vsKLLdOE?start=877&end=976\n\nAnal bleaching is a cosmetic process designed to lighten skin color around the anus. It’s popular with porn stars to make the dark hue of the anus look the same as the rest of their skin.\n\nKanye plays on the duality of “asshole”: the girl literally bleached her “asshole,” and if Kanye gets bleach on his t-shirt, he’s going to feel like an “asshole.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662990",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662990",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Metro Boomin informs us of his involvement in this song with one of his many production tags; past ones include “Metro Boomin wants some more, nigga” & “Young Metro, Young Metro, Young Metro.”\n\nThe line itself comes from the bridge of Uncle Murda’s 2015 track “Right Now” and is delivered by Future, Metro Boomin’s longtime collaborator. The producer tag gained prominence after appearing on Drake & Future’s 2015 collaborative single “Jumpman,” and even found itself in the political sphere, making its way into a 2016 interview by Complex with presidential candidate Ben Carson and protests of 2016 presidential candidate Donald Trump.\n\nIn the weeks after this album’s release in February 2016, the line appeared in many viral videos on the social media platform Vine due to the infectious beat drop and the jarring juxtaposition between “I’m gon' shoot you” & “Beautiful morning.”\n\nMetro Boomin addressed the newfound popularity of his tag in a 2016 interview with Nardwuar at SXSW.\n\n\n\n\nhttps://www.youtube.com/watch?v=O9rhdJqtWjg&t=5m18s",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664363",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664363",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cudi compliments the person he wakes up for everyday, whether that’s a girlfriend or his daughter, Vada Wamwene Mescudi.\n\nDescribing her as the sun in his morning is similar to  “apple of his eye,” a biblical term used throughout the Bible and in Psalm 17:8, where David prays to God:\n\nKeep me as the apple of the eye, hide me under the shadow of thy wings\n\n\n\nThis echoes similar thoughts from Stevie Wonder’s “You Are the Sunshine of My Life”:\n\nYou are the sunshine of my life\nThat’s why I’ll always be around\nYou are the apple of my eye",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8673406",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8673406",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye wants to escape from the conventional norms and situations society brings upon him. In 2013, he released “New Slaves,” a song that reminded people to be free, unbound from the media, masses, and materials.\n\nWhile he has definitely had his share of controversy, Kanye knows he’s not the only one guilty of acting rash.\n\nAt the end of the Yeezy Season 3 premiere, he thanked his fans and friends for their continued support and for allowing him to express himself. Through fashion and music he “hopes to change the world.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8600585",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8600585",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample, as well as the song’s title, was borrowed from Pastor T.L. Barrett’s “Father Stretch My Hands.”\n\nhttps://youtu.be/lBYcOGkWEJY?t=234\n\nThe use of Gospel imagery is in juxtaposition with the explicit nature of Kanye’s verse, a common theme of duality throughout TLOP.\n\nIn an interview with Nardwuar, producer Metro Boomin discussed the use of the sample.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664516",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664516",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After fighting for half the verse, Kanye and his girl have now reconciled, realizing the most important thing is their love for each other.\n\n\n\nThe line also fits with the beginning of the pre-chorus, “I wanna wake up with you in my beautiful mornin'…”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663001",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663001",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Around the time Kanye and Kim started dating in 2012, Kanye owned an apartment in Tribeca. He has since moved to SoHo.\n\nWhile Kanye doesn’t smoke often, he made a splash at the 2009 Tribeca Film Festival. His behaviour was regarded as tame, although evidence since suggests when he’s high he can be incredibly passionate. Also, note the contrast between “high” and “down” (as in low).",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663549",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663549",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Fighting/disagreement is a normal part of a healthy relationship. Yeezy met his girl high and now they’re having a fight.\n\nThe Drake-like self interruption (“She get under your skin if you-uh”) is also known as aposiopesis.\n\nWith Kanye’s history of un-filtered comments, not talking might be advisable. The last time Kanye spoke negatively about a former flame in public, he caused a stir, claiming he needed to take “30 showers”  after dating Amber Rose.\n\nJonathan Glazier’s 2013 film Under the Skin featured Scarlett Johansson; Ye has mentioned her as his “favorite white girl.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663343",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663343",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While fighting with his girl, it seems that one of them said something they regretted. Kanye’s OK with it, though, since he believes giving your opinion (negative or positive) is better than saying nothing at all.\n\nKanye has expressed this sentiment before on “Bring Me Down”:\n\nEverybody feel a way about K but at least y'all feel something\n\nAnd Jay Z said something similar about Ye on The Breakfast Club:\n\nThat’s what great art is. It’s polarising… It force you to have an opinion, you know? At least you’re not like wishy washy about it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8937019",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8937019",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Metro Boomin, who co-produced the track, explained the use of the T. L. Barrett sample during an interview with Nardwuar Serviette (watch below):\n\nhttps://www.youtube.com/watch?v=O9rhdJqtWjg&t=1m22s\n\nReally, it was a sample a long time ago, Kanye had sent me the sample and wanted me to make a beat out of it. I had came up with some other ideas, but nothing final that I really gave to him. He had kind of got it going with the sample and then he gave me the session just to mess with it, you know, put other stuff on it, you know, arrange some stuff, you know, drums and shit like that.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664293",
+   "title": "Father Stretch My Hands, Pt. 1 by Kanye West (Ft. Kid Cudi) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664293",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye began the verse speaking on past relationships, allowing a moment of sensitivity to encroach on his party. After revisiting the impact he’s had on pop culture, he turns that sensitivity back in to dismissal. If Kanye knows you, you’re somebody. If he doesn’t? You’re not worth knowing.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49218330",
+   "title": "Father Stretch My Hands",
+   "url": "https://en.wikipedia.org/wiki/Father_Stretch_My_Hands",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Father Stretch My Hands\" is a pair of songs by American rapper Kanye West from his seventh studio album, The Life of Pablo (2016). They are split into two parts on the album: \"Father Stretch My Hands, Pt. 1\" and \"Pt. 2\". \"Pt. 1\" contains vocals by American rapper Kid Cudi and American R&B singer Kelly Price, alongside production from Mike Dean, Metro Boomin, and Rick Rubin, while \"Pt. 2\" includes vocals from American rapper Desiigner and American musician Caroline Shaw, alongside returning production from Rubin and new production from Menace. Prior to release, the latter was played by West for Desiigner when the two met.\nOn June 7, 2016, both parts of \"Father Stretch My Hands\" were sent to US rhythmic contemporary radio stations through GOOD Music and Def Jam as a two-part single, standing as the second single from The Life of Pablo. Both parts of the song sample gospel musician and preacher T. L. Barrett's track \"Father I Stretch My Hands\"; \"Pt. 2\" remixes Desiigner's song \"Panda\" and features a sample of a sound clip from the 1991 video game Street Fighter II. West raps about models in his \"Pt. 1\" verse and delivers confessions in his \"Pt. 2\" verse.\n\"Father Stretch My Hands\" received widespread acclaim from music critics; \"Pt. 1\" was listed among the best songs of 2016 by multiple publications, including Complex and HipHopDX, R&B/Hip-Hop and Rap Song Winner at the 2017 ASCAP Rhythm & Soul Music Awards, and was among the 35 Most Performed R&B/Hip-Hop Songs at the 2017 BMI R&B/Hip-Hop Awards. Both parts of the song charted in the United States, the United Kingdom, Sweden, the Netherlands, Ireland, and Canada in 2016. \"Pt. 1\" and \"Pt. 2\" have since been certified sextuple platinum and platinum, respectively, by the Recording Industry Association of America (RIAA) in the United States, while both respective parts have been certified silver by the British Phonographic Industry (BPI) in the United Kingdom.\nA reinterpretation of \"Pt. 1\", produced by West, was released under the title of \"Father Stretch\" by his gospel group Sunday Service Choir, specifically on their debut studio album, Jesus Is Born (2019). It lacks sexually explicit lyrics and includes more elements of the gospel than the original. The song received generally positive reviews from music critics. The majority of them commented on the song's development from the original, while some critics noted its appeal to certain audiences. The song peaked at number ten on the US Billboard Gospel Songs chart in 2020.\n\n## Background\nWest and Kid Cudi had collaborated on several tracks before \"Pt. 1\"; their first collaboration was the former's 2008 track \"Welcome to Heartbreak\". Desiigner met West in front of Los Angeles International Airport after West called him to arrange a meeting, and West played \"Pt. 2\" for Desiigner in his car. In an interview with The Fader, Desiigner said about his single \"Panda\" being sampled by West in the track: \"He just took my song and was like, 'I love it.'\" Caroline Shaw was approached backstage by West, who asked for her phone number, at a 2014 Roomful of Teeth performance of Partita for 8 Voices. Originally uninterested in a collaboration, Shaw changed her mind two weeks later after listening to West's 2008 album 808s & Heartbreak and released a remix of the album's song \"Say You Will\" in October 2015. In addition to \"Pt. 2\", Shaw recorded vocals for The Life of Pablo's \"Wolves\".\nA one-hour remix of \"Father Stretch My Hands\" was shared by West at the June 26, 2016 premiere of the music video for his single, \"Famous\". West tweeted a picture of the song's lyrics shortly before the album was released, and said that he cried when he wrote it. Two days after the album's release, West tweeted thanks to musician Drake for helping him write \"Pt. 1\" and the album track \"30 Hours\", and simultaneously promised more music with Drake and rapper Future.\n\n## Composition and recording\nOn The Life of Pablo, \"Father Stretch My Hands\" is split into two parts: \"Pt. 1\" with vocals by Kid Cudi and Kelly Price, and \"Pt. 2\" with vocals by Desiigner and Caroline Shaw. It is a hip hop and art pop song; \"Pt. 1\" also incorporates gospel music, and \"Pt. 2\" moves towards trap music. \"Pt. 1\" heavily samples \"Father I Stretch My Hands\" by T. L. Barrett, and its lyrics are centered around models. \"Pt. 1\" segues into \"Pt. 2\", a soul-baring confessional dance track which begins with a sampled sound clip of the announcer of the 1991 video game Street Fighter II yelling 'Perfect!'. \"Pt. 2\" has a verse by West before it transitions to two verses sampled from Desiigner's song, \"Panda\", which is about drug-dealing and cars. After resolving into a meditative piece spoken on a vocoder by Shaw, the song ends with a snippet of T. L. Barrett's track.\n\nWest raps in \"Pt. 1\", \"Now, if I fuck this model/ And she just bleached her asshole/ And I get bleach on my T-shirt/ I'ma feel like an asshole\"; although co-writer Chance the Rapper denied responsibility for the lyrics, he expressed respect for them and viewed West as a comedian in the studio. On an episode of BET's video series Rate The Bars, hip hop artist Rhymefest remembered leaving the studio after hearing West come up with the bleached-asshole lyrics. Rapper Kendrick Lamar was originally slated to appear on \"Pt. 1\", although his vocals were removed from the final version and a demo of the song surfaced on SoundCloud in March 2018 that included him rapping. At the time, West sent out a tweet instating \"Me and Kendrick got 40 songs, and me and Young Thug got 40 songs.\"\nAfter the release of The Life of Pablo, West announced plans to change the album during 2016 with new mixes, tweaks, and additions; Def Jam, his label, called it \"a living, evolving art project.\" Some songs experienced greater changes than others, and both parts of \"Father Stretch My Hands\" received minor updates. They included new background vocals near the end of West's verse in \"Pt. 1\"; the production (and West's vocals) on \"Pt. 2\" were smoothed out and emphasized more.\n\n## Release and reception\n\"Father Stretch My Hands\" was released on February 14, 2016, as the second and third track on West's seventh studio album, The Life of Pablo, as \"Father Stretch My Hands, Pt. 1\" and \"Pt. 2\" respectively. On June 7 of that year, both parts of the song were serviced to US rhythmic contemporary radio stations through GOOD Music and Def Jam as a two-part single.\n\n## Critical reception\n\"Father Stretch My Hands\" was met with general acclaim from music critics. Jordan Hoffman of Vanity Fair stated that the T. L. Barrett sample is \"the sort of perfect sample that makes dealing with West's enormous ego worth it: a unique, distant, strangely familiar sound re-contextualized in a modern groove.\" Spin's Sheldon Pearce wrote about the sample, \"Kanye West tweeted that The Life of Pablo was a gospel album during one of his longer stream-of-consciousness fits and that certainly can be taken literally – the samples of the Pastor T. L. Barrett's 'Father I Stretch My Hands', sermons from Kirk Franklin.\" Kyle McGovern, also from Spin, pointed towards West's verse on \"Pt. 2\" as one of the album's \"flashes of vintage 'Ye\" because of its \"references to his childhood and life-changing car wreck.\"\nAlicia Adejobi from the International Business Times also praised West's rapping in the verse for him being \"unapologetic about mistakes he may have made and the most notable moments in his personal life,\" noting the track's \"incredible production from Metro Boomin.\" A RESPECT. staff member wrote that Kid Cudi's hook on \"Pt. 1\" \"is one of the most amazing things I've heard in a while,\" and called West \"the most reckless rapper alive\" for the bleached-asshole lyric. The lyric was included in a January 2017 Complex list of the worst sex lyrics in rap history.\n\n## Rumored music video\nWhen West was on set to shoot the music video for Desiigner's single, \"Panda\" in May 2016, a May 11 vine posted by Luka Sabbat indicated that West was also filming a video for \"Pt. 2\"; a month earlier, he had shot one for The Life of Pablo track \"Waves\". The vine contained West, on a monitor, rapping portions of \"Pt. 2\" over the caption \"2 times\". The video had nearly 33,000 plays in 11 hours, and was deleted within 24 hours of its upload. No music video had been released or spoken of by February 2018, leading to the belief that it was a rumor.\n\n## Pt. 1\n\"Pt. 1\" charted in six countries. When The Life of Pablo was released, the song charted at number 37 on the US Billboard Hot 100 and number 14 on the US Hot R&B/Hip-Hop Songs chart before it was released as a single. \"Pt. 1\" debuted during the same week at number 54 on the UK Singles Chart, though was predicted by the Official Charts Company to enter at number 56 on the chart. Simultaneously with the debut, it reached number 17 on the UK Official Trending Chart. As of October 24, 2019, the song ranks as West's 27th most successful track of all time on the UK Singles Chart. The song performed similarly in Canada to the United Kingdom, charting at number 51 on the Canadian Hot 100 and spending four weeks on the chart. On the Irish Singles Chart, the track reached number 74 the week the album was released. It entered the Swedish national record chart (Sverigetopplistan) at number 79 when The Life of Pablo was released, and debuted that week at number 97 on the Dutch Top 40. \"Pt. 1\" was West's eighth number-one on the US Billboard R&B/Hip-Hop Airplay chart, on October 20, 2016. The song was certified platinum by the British Phonographic Industry (BPI) in 2023, for sales of 600,000 equivalent unites in the UK, and was certified six-times platinum by the Recording Industry Association of America (RIAA) for selling 6,000,000 certified units in the US on February 15, 2024.\n\n## Pt. 2\n\"Pt. 2\" performed similarly to \"Pt. 1\", also charting in six countries. It entered the US Billboard Hot 100 and the US Hot R&B/Hip-Hop Songs chart with The Life of Pablo's release, debuting at numbers 54 and 18 respectively. The song reached number 70 on the UK Singles Chart that week. As of October 26, 2019, the song stands as West's 40th most successful track of all time on the chart. The track debuted at number 60 on the Canadian Hot 100 when the album was released, spending three weeks on the chart. During the same week, it reached number 87 on the Irish Singles Chart. The track debuted at number 95 on the Sverigetopplistan chart when The Life of Pablo was released, and charted at number 100 on the Dutch Top 40 that week. \"Pt. 2\" was certified platinum by the RIAA for sales of 1,000,000 certified units in the US on February 1, 2018. This was nearly two years after the single's release and the song became the first track from The Life of Pablo to achieve the certification in the US. On November 8, 2019, the song was certified silver by the BPI for selling 200,000 equivalent units in the UK.\n\n## Live performances and impact\nWest first performed \"Pt. 2\" live at the Paradise International Music Festival in 2016. He sang a medley which included Kid Cudi's vocals from \"Pt. 1\" (a tribute for him, who was in rehab) over the instrumental of \"Waves\" on October 25, 2016, in Inglewood, California during the Saint Pablo Tour; HipHopDX shared a recording of the performance on Instagram. Chance the Rapper covered \"Pt. 1\" at the 2017 Governors Ball Music Festival, where he also covered the album tracks \"Waves\" and \"Ultralight Beam\". West and Kid Cudi unexpectedly performed \"Pt. 1\" in Los Angeles on August 17, 2018, in addition to \"Ghost Town\" from West's album Ye (2018). When West and Kid Cudi performed live at the 2018 Camp Flog Gnaw Carnival as Kids See Ghosts, they opened their set with \"Pt. 1\".\n\"Pt. 1\" spawned a number of internet memes, including Future's tagline for producer Metro Boomin's entrance on the song: \"If young Metro don't trust you I'm gon' shoot you.\" Due to the memes and the astounding acclaim for the production and his tagline, Metro Boomin went on to spawn several hit albums like Savage Mode, Heroes & Villains, and the double albums We Don't Trust You and We Still Don't Trust You with rapper Future while additionally curating and executively producing the soundtrack for Spider-Man: Across the Spider-Verse. \nWhen Drake rapped \"Duppy Freestyle\" in May 2018, he referred to The Life of Pablo tracks \"Pt. 1\" and \"30 Hours\", and his West and Jay-Z-featuring single \"Pop Style\" as a poke at the rapper.\n\n## Sunday Service Choir version\nAmerican gospel group Sunday Service Choir recorded a reinterpretation of \"Pt. 1\" under the title of \"Father Stretch\", with the reinterpretation being produced by West. \"Father Stretch\" was released on December 25, 2019, as the sixth track on Sunday Service Choir's debut studio album Jesus Is Born. The song brings back the beat of the original version, though it excludes the sexually explicit lyrics and includes more gospel elements. Particularly, the song has been noted for its exclusion of the original's \"bleached asshole\" lyrics. The refrain of the song demonstrates how far-reaching the love of God is, with the refrain comparing one's blessings to being \"As countless as the stars.\" The comparison references the Abrahamic covenant that saw God make a promise to Abraham for as many descendants as there are stars.\n\n## Reception\n\"Father Stretch\" was met with generally positive reviews from music critics, who mostly noted its development of \"Pt. 1\". The song was described by Bianca Gracie from Billboard as making the original version of it \"even more captivating.\" Rhian Daly of NME cited the song as being among what draws fans of West into the album and called the song \"perhaps obviously, radically different from what it once was,\" while noting the song as building on the T. L. Barrett sample. Similarly, Dean Van Nguyen from The Guardian listed the song as one of the most interesting parts of Jesus Is Born for West's fans and noted that it \"develops the rap song's gospel overtures.\" ClashMusic's Laviea Thomas branded the song as a \"distinctive\" rendition of \"Pt. 1\". Neil Z. Yeung from AllMusic noted it for being a fresh take on the latter. In a mixed review, Daniel Bromfield from Spectrum Culture wrote that \"the space on 'Father Stretch' where we expect to hear his famous bleached asshole line is gaping\" and claimed that the song will only be preferred to the original by parents.\nCommercially, \"Father Stretch\" experienced a minor reception. In the week of the album's release, the song debuted at number 20 on the US Billboard Gospel Songs chart. The song climbed ten places to number ten in its second week on the chart with 759,000 streams, becoming the highest charting track from Jesus Is Born. This gave Sunday Service Choir their first track to reach the top ten of the US Gospel Songs chart.\n\n## Credits and personnel\nCredits are adapted from Tidal and may be incomplete because official liner notes for Jesus Is Born have not been released yet.\n\nJason White – arranger\nPhil Cornish – arranger\n\n## Personnel\nCredits adapted from West's website:",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-46598617",
+   "title": "The Life of Pablo",
+   "url": "https://en.wikipedia.org/wiki/The_Life_of_Pablo",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Father Stretch My Hands, Pt. 1 Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Life of Pablo is the seventh studio album by the American rapper Kanye West. It was released on February 14, 2016, through GOOD Music and Def Jam Recordings. West recorded it between 2013 and 2016, and led its production with the executive producers Rick Rubin and Noah Goldstein. Guest appearances include The-Dream, Kelly Price, Chance the Rapper, Kirk Franklin, Kid Cudi, Desiigner, Rihanna, Young Thug, Chris Brown, the Weeknd, Ty Dolla Sign, Vic Mensa, Sia, Frank Ocean, Kendrick Lamar, Post Malone, and Sampha.\nWest summarized The Life of Pablo as his interpretation of the Gospel, and music journalists have described its sound as blending hip-hop with gospel music. Critics described its soundscape as intentionally messy and fragmented, combining the sampling, Auto-Tune, avant-pop, and industrial rap of West's previous works in an experimental fashion. It often shifts between subjects abruptly, as West exhibits braggadocio and paranoia. Themes include his Christian faith, family issues, and celebrity status. West changed the title frequently throughout the recording process, and the final one refers to three individuals: the drug dealer Pablo Escobar, the artist Pablo Picasso, and Paul the Apostle.\nWest played an early version of The Life of Pablo at Madison Square Garden on February 11, 2016, before the initial release on Tidal. West continued to work on it post-release; an updated version was released on other streaming services and for download on April 1. It was supported by six singles, including the Billboard Hot 100 hits \"Famous\", \"Father Stretch My Hands\", and \"Fade\", and West's Saint Pablo Tour throughout 2016. The Life of Pablo received positive reviews, with particular attention paid to the fragmented, unfinished nature of the composition and release. Multiple publications named it one of 2016's best albums, with Paste ranking among the \"300 Greatest Albums of All Time\".\nThe Life of Pablo received five nominations at the 2017 Grammy Awards, including Best Rap Album, though numerous publications deemed its lack of an Album of the Year nomination a snub. Following Tidal's initial disclosure of its streaming data and its release to competing streaming services, The Life of Pablo debuted at number one on the US Billboard 200, becoming the first album to do so primarily through streaming. It also debuted at number one in Norway, and in the top ten in Canada, Denmark, Finland, Ireland, the Netherlands, and Sweden. It was certified triple platinum by the Recording Industry Association of America in 2022.\nOn February 9, 2016, several days ahead of its release, West changed the title to The Life of Pablo. On February 11, West premiered an early version of the album at Madison Square Garden during the presentation of his Yeezy Season 3 clothing line. Following the preview, West announced he would modify the track list again before its public release. He delayed the release further to finalize the recording of the track \"Waves\" at the behest of co-writer Chance the Rapper.\nThe Life of Pablo was recorded between 2013 and 2016, though recording for the track \"No More Parties in LA\" started in 2010, during the sessions for My Beautiful Dark Twisted Fantasy. Ty Dolla Sign reported that writing and recording for the album took place in Mexico in September 2014; he recalled McCartney and Rihanna were present. American rappers Pusha T and Consequence confirmed that they had ended their feud to work with West on music to be released by him.\nIn April 2014, during an interview with Self-Titled, English electronic music producer Evian Christ explained that despite West not always being musically clear, he just seemed \"interested in pushing aesthetic boundaries as far into the Avant as possible\". He will say \"This is not experimental enough. This is too poppy. Make something else.\" This can confuse other musicians. Christ said that West is \"a dream to work with\", adding that when it comes to creative freedom, West is on his own level in terms of the freedom. He explained \"he wants you to work to a blueprint, the blueprint is: 'Don't make a rap beat. Anything but a rap beat'\". In February 2015, while West was continuing work on The Life of Pablo, he confirmed the album was around 80% complete.\nIn March 2015, during an interview with MTV, promoting his third studio album Dark Sky Paradise (2015), Big Sean spoke about the multiple recording locations involved in The Life of Pablo including Mexico and Hawaii. In an October 2015 interview with The Fader, Post Malone, who is featured on the track \"Fade\" with Ty Dolla Sign, discussed his experiences with West describing him as \"just a normal guy, like me, and super cool\".\nOn January 27, 2016, West revealed the update of the final track listing for The Life of Pablo on his official Twitter account. The updated track listing included a number of unannounced potential collaborators: Earl Sweatshirt, The-Dream, Tyler, the Creator, The World Famous Tony Williams, Diddy, Danny!,",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54509343",
+   "title": "T. L. Barrett",
+   "url": "https://en.wikipedia.org/wiki/T._L._Barrett",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Father I Stretch My Hands Pastor T.L. Barrett song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Thomas Lee Barrett, Jr. (born January 13, 1944), known professionally as Pastor T.L. Barrett and Rev. T.L. Barrett, is an American Pentecostal preacher and gospel musician. Barrett is a preacher on Chicago's South Side who released gospel albums in the 1970s; as a musician, he was largely unknown outside of Chicago until a resurgence in interest in his music occurred in the 2010s.\n\n## Biography\nBarrett was born on January 13, 1944, in Jamaica, New York, but his family moved to Chicago when he was young. Barrett's father was a gospel musician who was involved with the music at a church led by Barrett's aunt. He attended Wendell Phillips High School, where he was expelled. His father died when Barrett was 16, and he then moved to Queens, New York, where he lived with his uncle and took a job at Flushing Hospital extracting glands from cadavers. At 17 he was arrested for failing to pay child support to a 37-year-old who bore his child. In New York, he worked as a shoeshiner and played piano at parties and at venues such as the Waldorf Astoria and the Village Gate. Eventually, he decided to become a preacher, returning to Chicago and starting his own youth-focused ministry.\nAfter receiving his G.E.D. diploma from the New York State Board of Regents in 1961, Barrett attended Bethel Bible Institute in Jamaica, New York, where he graduated with honors.\nHis career as a pastor began in 1966. He became pastor of Mt. Zion Baptist Church, in the Washington Park neighborhood of Chicago in 1968. After a theological disagreement with the elders of the Mt. Zion church, he left in 1976 to form his own ministry, the Life Center COGIC church, in the same neighborhood.\nBarrett was charged in 1989 with orchestrating a pyramid scheme, by encouraging his congregants to donate to a series of economic development fundraisers which yielded over two million dollars in total. The financial viability of the plan was judged by a court to be infeasible, and Barrett was ordered to place his church's title in receivership as a result. He was ordered to repay 1.2 million dollars by 1998, which he did successfully.\nIn 1998, the Illinois House of Representatives honored Barrett for contributions to civic life in Chicago. The city of Chicago named a portion of Garfield Boulevard, close to his Mt. Zion church location, in Barrett's honor. In 2007 Barrett's youngest daughter Kleo, who worked as a Cook County sheriff's deputy, was murdered by a man whom she had previously dated three years earlier.\n\n## Musical career\nIn the 1970s, Barrett's congregation included many noteworthy Chicago-area musicians, such as Maurice White and Philip Bailey of Earth, Wind and Fire, Donny Hathaway, and Phil Cohran. Barrett, recording as Pastor T.L. Barrett and the Youth for Christ Choir, released the album Like a Ship (Without a Sail) in 1971. The Youth for Christ Choir, led by Barrett, was an approximately 40-member ensemble of children ages 12 to 19, which grew out of his Tuesday night weekly choir meetings. The album featured instrumental contributions from Phil Upchurch, Gene Barge, Charles Pittman, and Richard Evans (of Rotary Connection). It was reissued by Light in the Attic Records in 2010 to critical acclaim and praise from musicians such as Jim James and Colin Greenwood. Barrett also released several further albums of music over the course of the 1970s, as well as discs of sermons; he also recorded as Rev. T.L. Barrett.\nIn 2016, Kanye West sampled \"Father I Stretch My Hands\", from Barrett's 1976 album Do Not Pass Me By, in parts one and two of \"Father Stretch My Hands\" on his album The Life of Pablo. (Barrett's song \"Like a Ship\" plays over the closing credits of the 2022 documentary jeen-yuhs: A Kanye Trilogy.) Also in 2016, Barrett's music was used in an Under Armour commercial directed by Harmony Korine, on the soundtrack to the film Barry, in the documentary series Last Chance U, and in the 2017 Almeida Theatre (London) production of Martin Crimp's The Treatment. \nIn 2019, Barrett's song \"Nobody Knows,\" from his 1971 album Like a Ship (Without a Sail), was used in an AT&T commercial titled \"Roll Up Your Sleeves\" and in a trailer for the film Corpus Christi. Also in 2019, English musician Richard Ashcroft covered \"Like a Ship\" in concert and released it as a streaming single titled \"Just Like a Ship\"; additionally, he performed the song during a live session on Chris Evans's Virgin Radio UK breakfast show.\nIn 2020, \"Like a Ship\" was featured in the Netflix documentary Crip Camp and was sampled by electronic-music duo the Knocks in their song \"All About You,\" featuring Foster the People.\nIn 2021, \"Like a Ship\" was used in a fighting scene in season 4, episode 13, of the CW series Black Lightning and in the closing credits of season one, episode nine, of HBO Max's Hacks.\nIn 2022, \"Nobody Knows\" was used in the closing credits of an episode of HBO’s Winning Time: The Rise of the Lakers Dynasty and was featured in the title sequence and opening credits of the HBO documentary Katrina Babies, written and directed by Edward Buckles Jr. \nIt was sampled by Loyle Carner on the song \"Nobody Knows (Ladas Road)\", which was nominated for BBC Radio 1's Hottest Record of The Year the same year in 2022. \nAlso in 2022, \"Nobody Knows\" was used on the soundtrack for the film Alice.\nIn 2023, \"Nobody Knows\" was used in the closing credits of episode 2 of the BBC culinary drama Boiling Point. It was also shortly used in a scene of the biopic Priscilla.\nIn 2024, \"Like a Ship\" was used in a commercial for Athletic Greens. \n\"Nobody Knows\" has been sampled numerous times, including on rapper Copywrite's song \"Trouble,\" from his album Murderland, and on DJ Khaled's album Grateful.\n\"Like a Ship\" was included as the last song on Maribou State's on BBC Radio One's Essential Mix, released on February 1st, 2025.\nAlso in 2025, \"Nobody Knows\" appeared in the film Sentimental Value.\n\n## Personal life\nOn July 1, 1967, he married his sweetheart, Cleopatra, with whom he has seven children: Kim, Kisha, T. L., III, Torrey, Trevore, T'Shaun, and Kleo. Barrett has at least six additional children from other relationships.\n\n## Albums\nLike a Ship... (Without a Sail) (Mt. Zion Gospel Productions TL-8126, 1971)\nVol. II; Do Not Pass Me By (Universal Awareness, ca. 1973) (Note: the \"Vol. II\" refers to this LP's status as a sequel to the prior \"Like A Ship\" LP, and not to the Gospel Roots LP of the same name, which would be released approximately three years later)\nI Found the Answer (Gospel Truth GTS-2718, 1973)\nDo Not Pass Me By (Gospel Roots GR-5002, 1976)\n\n## Sermons released on LP\nPlease Don't Squeeze the Charmine\nJohn M. Smith (Or Do You Say Smythe?)\nIf I Should Wake Before I Die\nIt Tastes So Good\nHow Would You Like to Have a Nice Hawaiian Punch?\nDry Bones in the Valley\nRoots (Gospel Roots GR-5009, 1977)\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-78710051",
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Kanye_West_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Father I Stretch My Hands Pastor T.L. Barrett song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout the course of his career, American rapper Kanye West has been recognized for his frequent use of sampling, or the practice of taking of parts from other songs to incorporate into his own. Following the release of The Life of Pablo in 2016, Vice Media wrote: \"West's knack for picking samples, both obscure and unexpected, (and the right producers to turn them into chart-topping hits) remains unparalleled.\"",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

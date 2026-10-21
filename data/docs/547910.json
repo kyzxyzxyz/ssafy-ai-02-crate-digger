@@ -1,0 +1,267 @@
+{
+ "song_id": 547910,
+ "full_title": "막을 올리며 (Encore) by EPIK HIGH (에픽하이)",
+ "queries": [
+  "막을 올리며 (Encore) EPIK HIGH (에픽하이) song",
+  "I Didn’t Realize the Show Was Over The Miracles song",
+  "Encore Epik High song",
+  "Shoebox Epik High album",
+  "DJ Tukutz"
+ ],
+ "candidates": [
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "막을 올리며 (Encore) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Shoebox (album)",
+   "url": "https://en.wikipedia.org/?curid=44155904",
+   "query": "막을 올리며 (Encore) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Renaissance (The Miracles album)",
+   "url": "https://en.wikipedia.org/?curid=19836678",
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Marie Osmond",
+   "url": "https://en.wikipedia.org/?curid=728775",
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Ed Sullivan Show",
+   "url": "https://en.wikipedia.org/?curid=140616",
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madonna",
+   "url": "https://en.wikipedia.org/?curid=142056",
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Neil Diamond",
+   "url": "https://en.wikipedia.org/?curid=165113",
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "Encore Epik High song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Power World Tour",
+   "url": "https://en.wikipedia.org/?curid=54596929",
+   "query": "Encore Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "B.I (rapper)",
+   "url": "https://en.wikipedia.org/?curid=43710666",
+   "query": "Encore Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "99 (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=37353783",
+   "query": "Shoebox Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Born Hater",
+   "url": "https://en.wikipedia.org/?curid=45288947",
+   "query": "Shoebox Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Tukutz",
+   "url": "https://en.wikipedia.org/?curid=17653448",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mithra Jin",
+   "url": "https://en.wikipedia.org/?curid=17653780",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이",
+   "url": "https://ko.wikipedia.org/?curid=68556",
+   "query": "에픽하이 막을 올리며",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "미쓰라 진",
+   "url": "https://ko.wikipedia.org/?curid=174932",
+   "query": "에픽하이 막을 올리며",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "타블로",
+   "url": "https://ko.wikipedia.org/?curid=61396",
+   "query": "에픽하이 막을 올리며",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (에픽하이의 음반)",
+   "url": "https://ko.wikipedia.org/?curid=370443",
+   "query": "에픽하이 막을 올리며",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Remapping the Human Soul",
+   "url": "https://ko.wikipedia.org/?curid=118435",
+   "query": "에픽하이 막을 올리며",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-547910",
+   "title": "막을 올리며 (Encore) by EPIK HIGH (에픽하이) — Genius 곡 설명",
+   "url": "https://genius.com/Epik-high-encore-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "1집의 마지막 트랙이던 “막을 내리며\"와 대비하여 에픽하이의 재건을 표현한 제목이다.\n\n‘슈퍼맨이 돌아왔다’ 16회에 이 곡의 녹음현장이 방송되기도 했다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4218581",
+   "title": "막을 올리며 (Encore) by EPIK HIGH (에픽하이) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4218581",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "에픽하이는 3집의 “Fly\"를 통해 본격적으로 알려지기 시작했지만 오히려 미쓰라는 그때부터 이미 추락하고 있던 게 아닐까라는 생각을 한다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4218565",
+   "title": "막을 올리며 (Encore) by EPIK HIGH (에픽하이) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4218565",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "모두가 알고있듯, 열꽃은 타블로의 힘들었던 시기가 투영된 음반.\n\n미쓰라에게 에픽하이란 그의 삶이기에 타블로가 없어진다면 3분의 1이 사라지는 셈.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-17201619",
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/wiki/Epik_High_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "막을 올리며 (Encore) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "This is the discography of South Korean hip hop group Epik High.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-44155904",
+   "title": "Shoebox (album)",
+   "url": "https://en.wikipedia.org/wiki/Shoebox_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "막을 올리며 (Encore) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Shoebox (Korean: 신발장; RR: Sinbaljang) is the eighth studio album by the South Korean hip hop group Epik High. It was released digitally on October 21, 2014, and physically on October 22, through YG Entertainment. \"Spoiler\" and \"Happen Ending\" served as the title tracks for the album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19836678",
+   "title": "Renaissance (The Miracles album)",
+   "url": "https://en.wikipedia.org/wiki/Renaissance_(The_Miracles_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Didn’t Realize the Show Was Over The Miracles song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Renaissance is a 1973 album by R&B group The Miracles on Motown Records' Tamla label. It was the first album by the group not to feature original lead singer Smokey Robinson on lead vocals, instead featuring him as executive producer. Robinson was replaced by lead singer Billy Griffin.\n\n## History\nOnce Robinson decided to retire from the group to concentrate on his duties as Vice President of the Motown Record Corporation, Miracles member Claudette Robinson (Smokey's wife) decided to leave as well. Marv Tarplin, after staying for a year, decided to leave the Miracles and began touring and working with Smokey Robinson. Claudette Robinson retired to concentrate on raising the couple's two children, Berry and Tamla. The other Miracles, Bobby Rogers, Pete Moore, and Ronnie White, conducted a nationwide search for a singer to replace Smokey Robinson. After auditioning some 60 hopefuls, the group decided on Billy Griffin, a native of Baltimore, Maryland. In the 2006 Miracles DVD release The Definitive Performances (1963-1987), Miracles Pete Moore and Bobby Rogers commented that the group decided on Griffin because, in addition to being a great singer, he also demonstrated some songwriting ability. Smokey Robinson served as the album's executive producer, and wrote in the album's liner notes that Griffin was \"a determined young man with a fresh new sound, who is sure to become dynamic in the industry\".\nRenaissance included several songs from noted writer-producers, including Marvin Gaye, Willie Hutch, Leon Ware, Fonce Mizell, Freddie Perren, and Pam Sawyer. The album's first intended single was \"What Is a Heart Good For\", which was performed by the group on a July 13, 1973 telecast on NBC's The Midnight Special, which marked the group's first national television appearance with Griffin and was hosted by Smokey Robinson himself. The Miracles also performed the song on June 23, 1973, and a repeat performance on a September 28, 1974 telecast of Don Cornelius's \"Soul Train\". Radio began playing the uptempo single, when it was withdrawn, and replaced with a ballad \"Don't Let It End ('Til You Let It Begin)\".\n\n## Release\nSeveral songs from Renaissance appear on the 2003 Motown compilation CD The Miracles-Love Machine: The 70's Collection. Renaissance was released on CD in June 2012 as a bundle with the Miracles' 1974 album Do It Baby.\n\n## Reception\n\"Don't Let It End ('Til You Let It Begin)\" only reached #56 Pop, #26 R&B on the Billboard chart. Without a big hit single to promote it, Renaissance only reached #174 Pop, #33 R&B on the Billboard album chart. Critics at the time gave the album almost universally positive reviews. The group's next album, Do It Baby, based on their #13 million-selling hit single of the same name, would fare far better.\n\n## Personnel\nBilly Griffin - lead vocals\nRonnie White - baritone backing vocals\nPete Moore - bass backing vocals\nBobby Rogers - tenor backing vocals\nMarv Tarplin - guitar\nSmokey Robinson - executive producer\nAssorted Los Angeles studio musicians - instrumentation",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2510753",
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/wiki/Epik_High",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Encore Epik High song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Epik High (Korean: 에픽하이) is a South Korean hip-hop trio formed in 2002, composed of rapper, record producer, and songwriter Tablo, rapper and lyricist Mithra Jin, and DJ and beatmaker DJ Tukutz. Based in Korea, the trio first met in 2002 before signing with Woollim Entertainment and released their first two studio albums, Map of the Human Soul (2003) and High Society (2004). The trio rose to fame with the release of their follow-up studio albums, Swan Songs (2005), Remapping the Human Soul (2007), and Pieces, Part One (2008), spawning the hit singles \"Fly\", \"Paris\", \"Fan\", \"Love Love Love\", \"One\" and \"Umbrella\" (of which Tukutz played no part in). Although the majority of these albums were censored by the Ministry of Culture and Tourism due to strong language and themes of crimes, war, religion, and education, Epik High established themselves as one of the leading hip-hop artists in the country, gaining a cult following and critical acclaim.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

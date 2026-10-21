@@ -1,0 +1,373 @@
+{
+ "song_id": 276499,
+ "full_title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트))",
+ "queries": [
+  "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+  "When I B on tha Mic Rakim song",
+  "8 By 8, Part 2 Epik High song",
+  "Map the Soul Epik High album",
+  "DJ Tukutz",
+  "Epik High"
+ ],
+ "candidates": [
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jisoo",
+   "url": "https://en.wikipedia.org/?curid=60551819",
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sleepless in",
+   "url": "https://en.wikipedia.org/?curid=60214125",
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Suga",
+   "url": "https://en.wikipedia.org/?curid=53835493",
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Master (Rakim album)",
+   "url": "https://en.wikipedia.org/?curid=3456567",
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Rakim",
+   "url": "https://en.wikipedia.org/?curid=428906",
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Eric B. & Rakim",
+   "url": "https://en.wikipedia.org/?curid=171214",
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Snoop Dogg",
+   "url": "https://en.wikipedia.org/?curid=88923",
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paid in Full (album)",
+   "url": "https://en.wikipedia.org/?curid=2154317",
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High Is Here",
+   "url": "https://en.wikipedia.org/?curid=70351344",
+   "query": "8 By 8, Part 2 Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "YG Entertainment",
+   "url": "https://en.wikipedia.org/?curid=25321584",
+   "query": "8 By 8, Part 2 Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "8 By 8, Part 2 Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Map of the Human Soul",
+   "url": "https://en.wikipedia.org/?curid=10268222",
+   "query": "Map the Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Map the Soul",
+   "url": "https://en.wikipedia.org/?curid=22213007",
+   "query": "Map the Soul Epik High album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "High Society (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=10268284",
+   "query": "Map the Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=24567758",
+   "query": "Map the Soul Epik High album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Tukutz",
+   "url": "https://en.wikipedia.org/?curid=17653448",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mithra Jin",
+   "url": "https://en.wikipedia.org/?curid=17653780",
+   "query": "DJ Tukutz",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fly (Epik High song)",
+   "url": "https://en.wikipedia.org/?curid=79211141",
+   "query": "Epik High",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이",
+   "url": "https://ko.wikipedia.org/?curid=68556",
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "지드래곤",
+   "url": "https://ko.wikipedia.org/?curid=395507",
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "미연",
+   "url": "https://ko.wikipedia.org/?curid=2383695",
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "싸이",
+   "url": "https://ko.wikipedia.org/?curid=74054",
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "YG 엔터테인먼트의 음반",
+   "url": "https://ko.wikipedia.org/?curid=899681",
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-38629",
+   "title": "When I B on tha Mic by Rakim — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Rakim-when-i-b-on-tha-mic-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“When I B On Tha Mic” was the only single from Rakim’s 1999 sophomore solo album, “The Master”. The record was produced by DJ Premier.\n\nRakim raps about his skills as a rapper and that he is one of the illest rappers. Rakim wants respect for being internationally known as one of the best MC’s.\n\nThe music video features cameos from DJ Premier, M.O.P. , Fredro Starr of Onyx and Busta Rhymes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-a7ef9346-755d-48bb-b1a7-bc68c853a8a1",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/a7ef9346-755d-48bb-b1a7-bc68c853a8a1",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 8 By 8, Part 2 (EPIK HIGH (에픽하이))의 샘플링 관계를 확인한 결과.\n- 샘플링: When I B on tha Mic - Rakim: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9332311",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9332311",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“누군 땅파서 장사하나?!\"란 표현을 응용했다. 땅을 판다는 즉, 삽질은 전혀 생산적이지 않은 일을 의미한다. 앞의 ‘된장녀의 관심 밖'과 연결시키면, 자신의 랩은 생산적이지도 않으며 사람들에게 인정받지도 않는다는 자조를 볼 수 있다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3363476",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3363476",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "버벌진트의 첫 EP였던 Modern Rhymes EP. 당시 한국말 라임의 새로운 지평을 열었다. 이후 ‘10년간의 오독'이라는 앨범에서 언급하기도 한다",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3201430",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3201430",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "팽창: 빵이 통통해지는것 윗라인에서 언급했듯\n빵을 부풀게 만드는건 베이킹파우더\n\n그리고 힙합씬을 부유하게 만드는건 키비의 전공",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3201427",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3201427",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "베이킹 파우더는 제빵할 때 필요하다. 씬을 빵처럼 부풀리고 맛있게 만든 키비의 등장.\n\n83년생중 유독 뛰어난 MC들이 많이 배출되기도 했다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2602979",
+   "title": "8 By 8, Part 2 by EPIK HIGH (에픽하이) (Ft. E SENS, Kebee, MINOS (마이노스), MYK (KOR), Paloalto (팔로알토), The Quiett (더 콰이엇), Simon Dominic (사이먼 도미닉) & Verbal Jint (버벌진트)) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2602979",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "당시 Paloalto는 전역 후 Drunken Tiger의 레이블(이였던) Jungle Entertainment 소속이였다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2510753",
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/wiki/Epik_High",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "8 By 8, Part 2 EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Epik High (Korean: 에픽하이) is a South Korean hip-hop trio formed in 2002, composed of rapper, record producer, and songwriter Tablo, rapper and lyricist Mithra Jin, and DJ and beatmaker DJ Tukutz. Based in Korea, the trio first met in 2002 before signing with Woollim Entertainment and released their first two studio albums, Map of the Human Soul (2003) and High Society (2004). The trio rose to fame with the release of their follow-up studio albums, Swan Songs (2005), Remapping the Human Soul (2007), and Pieces, Part One (2008), spawning the hit singles \"Fly\", \"Paris\", \"Fan\", \"Love Love Love\", \"One\" and \"Umbrella\" (of which Tukutz played no part in). Although the majority of these albums were censored by the Ministry of Culture and Tourism due to strong language and themes of crimes, war, religion, and education, Epik High established themselves as one of the leading hip-hop artists in the country, gaining a cult following and critical acclaim.\nOver 50,000 copies of their fifth studio album entitled Pieces, Part One was pre-ordered before its release in April 2008. The album's release was followed by music videos for the singles \"One,\" \"Breakdown,\" and \"Umbrella.\" After the album's success, Epik High released the EP Lovescream to acclaim in October, with the EP's title track \"1 Minute 1 Second\" topping online music charts. In early 2009, Epik High parted ways with Woollim Entertainment and founded their own independent label, Map The Soul, which also managed MYK, Planet Shiver, and Dok2. They released their seventh work, a \"book album\" entitled 魂: Map the Soul, on March 27 and distributed it exclusively on Epik High's website. Tablo stated that 魂: Map the Soul is not the group's official sixth album but a particular project.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3456567",
+   "title": "The Master (Rakim album)",
+   "url": "https://en.wikipedia.org/wiki/The_Master_(Rakim_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Master is the second studio album by American rapper Rakim, It was released on November 30, 1999, through Universal Records. It serves as the follow-up to Rakim's debut solo studio album, The 18th Letter (1997), and would be Rakim's last studio album for nearly a decade, until 2009's The Seventh Seal.\n\n## Critical reception\nThe Master received generally positive to mixed reviews from music critics.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-428906",
+   "title": "Rakim",
+   "url": "https://en.wikipedia.org/wiki/Rakim",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "When I B on tha Mic Rakim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "William Michael Griffin Jr. (born January 28, 1968), better known by his stage name Rakim (), is an American rapper. He is one half of golden age hip-hop duo Eric B. & Rakim, with whom he released four albums: Paid in Full (1987), Follow the Leader (1988), Let the Rhythm Hit 'Em (1990), and Don't Sweat the Technique (1992). He also released five solo albums: The 18th Letter (1997), The Master (1999), The Seventh Seal (2009), G.O.D.'s Network: Reb7rth (2024) and The Re-Up (2025).\nRakim is considered a transformative figure in hip-hop. He helped to pioneer the use of internal rhymes and multisyllabic rhymes, and was among the first to demonstrate the possibilities of sitting down to write intricately crafted lyrics packed with clever word choices and metaphors rather than the more improvisational styles and simpler rhyme patterns that predominated before him.  Rakim is also credited with creating the overall shift from the more simplistic old school flows to more complex flows.  Rapper Kool Moe Dee explained: \"Rakim is basically the inventor of flow. We were not even using the word flow until Rakim came along. It was called rhyming, it was called cadence, but it wasn't called flow. Rakim created flow!\"\nPaid in Full was named the greatest hip-hop album of all time by MTV in 2006, while Rakim himself was ranked No. 4 on MTV's list of the Greatest MCs of All Time. Steve Huey of AllMusic stated that \"Rakim is near-universally acknowledged as one of the greatest MCs – perhaps the greatest – of all time within the hip-hop community\". The editors of About.com ranked him No. 2 on their list of the 'Top 50 MCs of Our Time (1987–2007)'. In 2012, The Source ranked him No. 1 on their list of the \"Top 50 Lyricists of All Time\".\n\n## Early life\nWilliam Michael Griffin Jr. was born on January 28, 1968, in Wyandanch, New York. He is the nephew of the late R&B singer and actress Ruth Brown. He grew up in Wyandanch on Long Island and wrote his first rhyme at seven years old, about the cartoon character Mickey Mouse. He initially aspired to play professional football, and was a quarterback on his high school football team.\nHowever, after being introduced to local DJ Eric B. by his friend Alvin Toney, he began writing lyrics to fit Eric's instrumentals and chose instead to focus on a career in music. Then known as Kid Wizard, he made his first recordings live at Wyandanch High School in the year 1985.\nRakim was initially introduced to the Nation of Islam in 1986; he later joined The Nation of Gods and Earths (also known as the 5 Percent Nation) and adopted the Arabic name Rakim Allah. He also chose to use “Rakim Allah” as his stage name, although it was most often shortened to simply “Rakim”. During his career he has been nicknamed the \"God MC\" because of his acclaimed status as an MC and a reference to the \"Allah\" in his stage name, which is the Arabic word for God.\n\n## Pairing with Eric B. (1985–1992)\nFirst meeting in 1985, Eric B. and Rakim went on to release four studio albums before their separation in 1992. The duo were described by journalist Tom Terrell of NPR as \"the most influential DJ/MC combo in contemporary pop music period\", while the editors of About.com ranked them as No. 4 on their list of the 10 Greatest Hip-Hop Duos of All-Time. They were nominated for induction into the Rock and Roll Hall of Fame in 2011, although they did not make the final selection.\n\n## 1986–87: Beginnings and classic debut\nAfter Rakim responded to Eric B.'s search for \"New York's top MC\", Eric B.'s friend and roommate Marley Marl allowed them to use his home studio. The first tracks they recorded—\"Eric B. Is President\" and \"My Melody\"—were released as a single/b-side on the independent Zakia Records in 1986. After Def Jam Recordings founder Russell Simmons heard the single, the duo were signed to Island Records and began recording the album in Manhattan's Power Play Studios in early 1987.\nOn July 7, 1987, the duo released their debut album, Paid in Full, on the Island-subsidiary label 4th & B'way Records. The album peaked at No. 58 on the Billboard 200 chart and produced five singles: \"Eric B. Is President\", \"I Ain't No Joke\", \"I Know You Got Soul\", \"Move the Crowd\", and \"Paid in Full\".\n\n## 1988–89: Sophomore peak\nWhile its singles attained moderate success, Follow the Leader performed better on music charts than Eric B. & Rakim's debut album and reached number 22 on the U.S. Billboard Pop Albums chart. It has been certified gold by the Recording Industry Association of America for shipments in excess of 500,000 copies in the United States. Released during hip hop's \"golden age\", the album was well received by critics and has since been recognized by music writers as one of the most groundbreaking and influential hip-hop albums of all time. American author William Jelani Cobb wrote of the album's significance, \"On the heels of Paid in Full, Eric B. & Rakim delivered a full clip of album titled Follow the Leader in 1988. Featuring a broader spectrum of sounds than the James Brown samples that had defined the initial release, Follow the Leader saw Rakim at his most lyrically fierce, issuing deft and death threats on such tracks as 'Microphone Fiend,' 'Lyrics of Fury,' and the nearly felonious 'No Competition.' The release marked the high point in the collaboration between the two and prefaced the long slide they faced in the 1990s.\"\n\n## 1990–92: Final albums and dissolution\nLet the Rhythm Hit 'Em, released in 1990, was Eric B. & Rakim's third album. This album saw the duo's sound develop further, with Rakim adopting a deeper, more aggressive tone of voice, as well as more mature and serious subject matter. Musically, the production ranges from smoother soulful tracks such as \"In the Ghetto\" to the hard-edged assault of the title track. Though it could not support singles as popular as the duo's previous albums, it is considered by many to be the duo's most coherent album. It is one of the few albums to have received a \"five-mic\" rating from The Source. In 1998, the album was selected as one of The Source's 100 Best Rap Albums. The back cover features a dedication to the memories of Rakim's father William and producer Paul C., who had worked on many of the album's tracks before his murder in July 1989. His protégé Large Professor completed his work. Neither receive credit in the album's notes.\nIn 1992, Eric B & Rakim released their fourth and final album, Don't Sweat the Technique. The title track was a minor radio hit. \"Casualties of War\" was also released as a single. \"Know the Ledge\" first appeared in the film Juice under the title \"Juice (Know the Ledge)\". However, Eric B. refused to sign MCA's release contract, fearful that Rakim would abandon him. This led to a long, complicated court battle involving the two musicians and MCA. The legal wrangling eventually led to the duo dissolving completely.\n\n## 1993–2003: Legal issues, solo debut, and Aftermath stint\nAfter breaking up his partnership with Eric B. in early-1993, Rakim kept a low profile, only making one notable appearance on the soundtrack to the 1993 film Gunmen. A reshuffling in MCA caused Rakim to be dropped from the label in 1994. As Rakim continued to struggle with legal problems, he secured a deal with Universal Records and began recording his solo debut album The 18th Letter in 1996. In November 1997, the album The 18th Letter was released. Expectations were high for Rakim, as the album debuted at No. 4 on the Billboard 200 and was certified Gold by the RIAA.\nIn June 1999, Rakim appeared on three tracks of \"The Seduction of Claude Debussy\" by Art of Noise. AllMusic's Keith Farley notes that \"the album charts the artistic use of sampled breakbeats – pioneered by the Art of Noise themselves – with nods to '80s hip-hop plus their '90s equivalent, drum'n'bass.\"\nIn November 1999, Rakim released The Master, which received good reviews but sold poorly.\nRakim was signed to Dr. Dre's Aftermath Entertainment record label in 2000, for work on an album tentatively titled Oh, My God. The album underwent numerous changes in artistic direction and personnel and was delayed several times. While working on the album, Rakim made guest appearances on four Aftermath projects, including the hit single \"Addictive\" by Truth Hurts and its remix (which featured a different Rakim verse from the main version), the Dr. Dre-produced \"The Watcher Part 2\" by Jay-Z, and Eminem's 8 Mile soundtrack album with the track \"R.A.K.I.M\".\nHowever, Rakim left the label in 2003 and Oh, My God was indefinitely shelved. After Rakim eventually left Aftermath Entertainment, he stated that the reason he departed the label was because of creative differences with Dr. Dre. Discussing the period later, Rakim discussed how he was seeking to write Conscious hip-hop material, while Dr. Dre was encouraging him to pursue gangsta rap narratives instead.\n\n## 2007–2009: The Seventh Seal\nRakim retreated to his Connecticut estate to work leisurely on music. Not having released an album since 1999, he eschewed touring in favor of infrequent gigs. Rakim was able to retain the tracks he had made with Dr. Dre and, in 2006, announced that he would release a new studio album, The Seventh Seal. The album was delayed into 2009; instead, he followed up with a live album, The Archive: Live, Lost & Found, in 2008. In an interview with Billboard in 2007, when asked about story behind The Seventh Seal's title, Rakim said,\n\nThe number 7 has a lot of significance. The seventh letter of the [Supreme] alphabet is G—that stands for God. There are seven continents, seven seas. The Seventh Seal deals with that and also some revelations in the Bible. Some call it the end of the world, but for me it's the end of the old and the beginning of the new. By me naming my album that, I'm using it metaphorically in hip hop. I'm hoping to kill the old state of hip hop and start with the new.\nIn another interview with Billboard in 2009, he stated,\n\nThe seals are from the Bible—Revelations and the coming of the Apocalypse. But Islam, Judaism, Christianity—all have a version of the same events. The Lion of Judah breaks the seven seals one by one, each imparting knowledge and inflicting catastrophe, ending with seven trumpets announcing the end of Times. After the Apocalypse, God rises from the ashes to recreate the Kingdom, taking only the greatest elements from the past with them. When you look at Hip-Hop, I want to do that: to spit fire and take our best from the ashes to build our kingdom; to recognize all the regional styles, conscious lyrics, the tracks, underground, mainstream, the way we treat each other. Lose the garbage and rebuild our scene. I've always tried to insert consciousness and spirituality in my records, interpreting the writings of all cultures and religions and how they apply to life in modern times.\nThe Seventh Seal was released on November 17, 2009, after several delays on Rakim's own Ra Records, TVM, and SMC Recordings and distributed through Fontana and Universal Music Group. Considered a comeback album after a ten-year gap between releases, the album features the two singles: \"Holy Are You\", which was released on July 14, 2009, and \"Walk These Streets\" which was released on October 7, 2009. It features production from several renowned hip-hop artists, including Nottz, J. Wells, Needlz, Jake One, and Nick Wiz. The album sold 12,000 copies in the United States by November 22, 2009, according to SoundScan. Upon its release, The Seventh Seal received generally mixed or average reviews from most music critics; it holds an aggregate score of 59/100 at Metacritic.\n\n## 2011–present: Reunion with Eric B. and G.O.D.'s Network: Reb7rth\nIn 2011, Rakim performed Paid in Full in its entirety at the Blue Note Jazz Club in New York City, in honor of the album's 25th anniversary. He was backed by The Roots.\nIn 2012, Rakim announced that he and Eric B. would release a 25th anniversary edition of their 1987 album Paid in Full, which would contain new tracks recorded by Eric B. & Rakim, by the end of 2012; Rakim announced he would release a new solo album by the end of 2012. He performed at the annual Roots' Picnic in Philadelphia in June. In an interview with The Detroit Free Press he announced he was in the studio with Pharrell Williams working on a new album set to be released in 2013, saying the first single will be released before the end of the year.\nOn September 24, 2013, he released a collaborative single with DMX entitled \"Don't Call Me\".\nIn 2014, Rakim is featured on the collaborative single with American rock band Linkin Park, titled \"Guilty All the Same\". The song was released on March 6, 2014, by Warner Bros. Records as the first single from their sixth studio album, titled The Hunting Party. He contributed his rhymes during the bridge for the main version of the song; however, he is not featured on the radio edit of the song. The song was officially released on March 7, 2014, for digital download.\nOn April 27, 2015, Rakim announced he was working on a new album and planned to release it in the middle or end of 2015. He said \"This is one of those albums where I can have fun. My last album, The Seventh Seal, was somewhat of a conscious album. I wanted to make a statement on that album.\"\nOn October 20, 2016, it was announced via Twitter that Rakim had reunited with Eric B. after 23 years. The duo teased a potential reunion tour the next morning, hosting a poll for the fans to give their opinion on what city Eric B. & Rakim should start the tour. Four locations were the potential candidates: New York City, Las Vegas, London, and Australia. Since the announcement of the reunion, fans have speculated if the two will drop a new studio album in the near future.\nIn late-June 2018, a new song, \"King's Paradise\", was released on Luke Cage: Season 2 (Original Soundtrack Album). Rakim performed the song for the first time on NPR's Tiny Desk Concerts series along with former A Tribe Called Quest member Ali Shaheed Muhammad and producer Adrian Younge.\nIn May 2024, Masta Killa teased an image of Rakim, Kurupt and himself with the upcoming release of a single on June 21, 2024, titled Be Ill. Two weeks later, it was announced that Rakim's fourth studio album would be titled G.O.D.'s Network: Reb7rth, and would be fully produced by Rakim himself. The limited special edition of the album has been announced to feature artists such as Nipsey Hussle, Snoop Dogg, Planet Asia and Kobe. On May 29, 2024, Rakim posted a video of a potential video shoot of the new single on his Instagram. G.O.D.'s Network: Reb7rth was released on July 26, 2024.\nRakim collaborated with Hus Kingpin on the Big Ghost-produced single \"Now Is The Time,\" the second release from his album The Re-Up, which was dropped on August 8, 2025, alongside the official music video, ahead of the album's full release.\nOn May 21, 2025, Rakim was awarded the George Peabody Medal for Outstanding Contributions to Music an",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-22213007",
+   "title": "Map the Soul",
+   "url": "https://en.wikipedia.org/wiki/Map_the_Soul",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Map the Soul Epik High album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Map the Soul (魂) is Epik High's book album which was released on March 27, 2009.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-68556",
+   "title": "에픽하이",
+   "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%94%BD%ED%95%98%EC%9D%B4",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "에픽하이 8 By 8, Part 2",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "에픽하이(Epik High)는 대한민국의 3인조 힙합 그룹이다. ‘Epik High’란 이름은 영어의 ‘epic’과 ‘high’를 변형 및 결합하여 ‘Epik High’가 만들어졌고 ‘시에 만취된 상태’, 또는 ‘서사적인 높음’이라는 뜻을 지니고 있다. “Two MCs and one DJ. No genre, just music (두 명의 래퍼와 한 명의 DJ. 장르 없는 음악)” (혹은2MC+1FAKE MC)이라고 소개하기도 한다. 멤버로는 타블로, DJ 투컷, 미쓰라 진이 있다. 무브먼트(Movement)와 맵더소울 크루 소속이다. 2001년 결성 후 CB 매스를 비롯한 여러 아티스트들의 피쳐링으로 활동을 시작하였으나 VIP 사건으로 인하여 데뷔 음반 발매 시기가 늦춰졌다. 이후 2003년, 정규 1집 《Map of the Human Soul》으로 데뷔하였으나 대중에게서 큰 주목을 받지 못했고 그 후 2004년에 정규 2집 《High Society》부터 활발한 방송 활동과 〈평화의 날〉을 통해 서서히 이름을 알렸다. 2005년에는 정규 3집 《Swan Songs》의 타이틀곡인 \"Fly\"와 2007년에 정규 4집 《Remapping the Human Soul》의 \"Fan\"으로 각각 16만 장, 13만 장의 판매고를 기록하였고 골든디스크, MKMF, KBS 연예대상에서 연속 수상하는 연이은 큰 성공을 거두면서 대중적인 가수로 자리잡았다. 이어 2008년, 정규 5집 《Pieces, Part One》을 발매한 뒤 서울가요대상, 한국대중음악상에서 수상하였으며 Lovescream발매 후, 2009년 자신들의 독립 레이블인 맵더소울을 설립하고 북 앨범 魂: Map the Soul을 발매한 뒤 데뷔 후 처음으로 한국, 일본, 미국에서 월드 투어를 열었다. 이후 2009년 7월에는 플래닛 쉬버와 함께 Remixing the Human Soul을 발매한 뒤 2009년 9월, 정규 6집 앨범 《[e]》를 발매하고 활동하였다. 에픽하이는 기본적으로 힙합과 얼터너티브 힙합을 추구하며 다른 장르를 결합하고 여러 아티스트들과의 작업으로 매 음반마다 다른 스타일을 선보인다. 또한 서사적이고 문학적인 가사로 대중과 매니아층을 넘나드는 게 큰 특징이다. 에픽하이는 2009년 10월, DJ 투컷의 군입대로 방송 활동을 중단하였고 이후 개인 활동을 전개하였다가 2010년 1월, 맵더소울이 전 소속사인 울림 엔터테인먼트와 합병하며 2010년 3월 9일, 타블로와 미쓰라 진 2인조로 활동 정리차 스페셜 음반 Epilogue를 발매하였다. 활동을 마침에 따라 2013년까지 공식 활동은 없을 계획이라고 밝혔다. 2010년 8월 3일 미쓰라 진이 군입대를 하였다. 그리고 이듬해 2011년 2월 9일, 울림엔터테인먼트와 다시 결별하였고. 그해 타블로는 아내 강혜정의 소속사인 YG 엔터테인먼트와 4년 계약을 맺었다. 그리고 2012년, DJ 투컷과 미쓰라 진도 YG 엔터테인먼트와 계약을 맺어 다시 에픽하이로써의 활동을 이어나갔다. 에픽하이는 10월 9일 이하이와 함께 한 <춥다>라는 선공개 곡으로 복귀하였으며, 10월 19일에는 정규 7집 앨범 《99》를 발매하였다. 2014년에는 정규 8집 《신발장》을 발매하였고, 2017년에는 정규 9집 《WE'VE DONE SOMETHING WONDERFUL》을 발매하였다. 그리고 2018년 10월, YG 엔터테인먼트와 계약이 종료되어 재계약 없이 결별하였고, 2019년에 새로운 소속사 아워즈를 설립하였고 같은 해 3월에 EP 《Sleepless in _________》을 발매하였다. 2021년, 정규 10집 《Epik High Is Here》가 공개되었는데, 上편이 먼저 발매되었고, 뒤이어 2022년, 下편이 발매되었다.\n## 2009년: 북 앨범 《魂: Map the Soul》, 리믹스 앨범 Remixing the Human Soul, 6집 [e]\n2008년 12월, 전 소속사인 울림엔터테인먼트와 계약을 끝낸 뒤, 자신들의 독립 소속사인 맵더소울을 설립하였다. 2009년 3월, CD와 음반을 결합한 북 앨범 《魂: Map the Soul》을 3월 27일에 발매하며, 자신들의 사이트 맵더소울닷컴에서만 판매한다고 알렸다. 북 앨범 발매 후, 사이트를 통해 온라인 쇼케이스를 하였으며 사이트 내 게시판과 블로그, 비디오로그 등을 통해 팬들과 접촉하기 시작하였다. 이어 MYK, 케로 원과 함께 4월 26일부터 5월 23일까지 일본, 한국, 미국을 포함한 월드 투어를 성황리에 마쳤다. 또한 타블로는 6월 25일부터 6월 27일까지 열린 GFC (Global Fresh Collective)에 한국 대표로 참여하였다.\n에픽하이는 Remixing the Human Soul을 발매하자마자 곧바로 다음 음반 작업에 작업 중이라고 밝혔다. 그리고 이어 맵더소울 뉴스 게시판을 통해 음반 막바지 작업 중이라고 알렸다. 사이트 개편 후인 8월 22일에는 9월에 발매한다는 걸 알리며 “이전에 발매한 《魂: Map the Soul》과 리믹스 음반인 Remixing the Human Soul은 이 음반을 위한 연습이었다”라고 밝혔다.\n에픽하이는 유난히 다른 그룹에 비해서 방송 심의에 많이 걸렸다. 대부분 직설적인 가사나 충격적인 소재를 다루는 뮤직비디오 때문으로 1집 Map of the Human Soul과 2집 High Society는 음반의 수록곡 대다수가 심의에 걸렸으며 3집 Swan Songs의 타이틀 곡 \"Fly\"의 뮤직비디오는 인질극 소재로 일부 방송 불가 판정을 받았고 4집 Remapping the Human Soul또한 MBC에서 3곡이 욕설로 인해 심의에 걸렸다. 5집 Pieces, Part One의 후속곡인 \"Breakdown\" 뮤직비디오는 장면 내 폭력성으로 인해, 북 앨범 《魂: Map the Soul》또한 수록된 10곡 중 3곡이 방송 불가 판정을 받은 데 이어, 에픽하이의 대부분의 음반이 청소년보호위원회에서 청소년 유해매체로 지정되었다.\n잦은 심의에 에픽하이는 《魂: Map the Soul》에 수록된 \"Believe\"를 통해서 청소년 유해매체 지정과 심의실에 대해 언급하기도 하였고, 북 앨범에 “Freedom of Speech?” 라는 섹션을 실어서 지나친 심의에 대한 불편함을 간접적으로 표현하기도 했다. 이어 4월 14일, 《이하나의 페퍼민트》 마지막 방송 자리에서도 \"Cipher\"가 금지곡으로 지정되어 부르지 못하자 (M.net, KM, MTV 등의 케이블 방송에선 심의에 통과하였다.) 청소년보호위원회와의 법정싸움에서 승소했던 동방신기의 〈주문-MIROTIC〉에 맞춰 \"Believe\"를 부르기도 하였다., 방송에서도 2009년 6월 10일, MBC 《라디오스타》에 출연해 타블로가 “방송 심의가 좀 더 여유 있었으면 좋겠다”라고 밝히기도 하였으며 2009년 9월 16일, MBC 《음악여행 라라라》에서도 금지곡에 대해 “이유없이 부정적이거나 저질스러운 가사인 게 아니라 표현선택으로 인한 것”이라고 밝혔다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

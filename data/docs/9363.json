@@ -1,0 +1,587 @@
+{
+ "song_id": 9363,
+ "full_title": "Shake Your Rump by Beastie Boys",
+ "queries": [
+  "Shake Your Rump Beastie Boys song",
+  "Super Mellow Paul Humphrey song",
+  "Rock The House The B Boys song",
+  "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+  "Paul's Boutique album",
+  "Dust Brothers"
+ ],
+ "candidates": [
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Solid Gold Hits",
+   "url": "https://en.wikipedia.org/?curid=3105631",
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul Humphrey (American musician)",
+   "url": "https://en.wikipedia.org/?curid=13315450",
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Super Black Blues",
+   "url": "https://en.wikipedia.org/?curid=62311207",
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scary Monsters (and Super Creeps)",
+   "url": "https://en.wikipedia.org/?curid=1261565",
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dandy in the Underworld",
+   "url": "https://en.wikipedia.org/?curid=7799359",
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of English signature songs",
+   "url": "https://en.wikipedia.org/?curid=2030090",
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Forever (The Beach Boys song)",
+   "url": "https://en.wikipedia.org/?curid=4428068",
+   "query": "Rock The House The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Beach Boys",
+   "url": "https://en.wikipedia.org/?curid=4477",
+   "query": "Rock The House The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Willy and the Poor Boys",
+   "url": "https://en.wikipedia.org/?curid=1122630",
+   "query": "Rock The House The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fat Boys",
+   "url": "https://en.wikipedia.org/?curid=1835337",
+   "query": "Rock The House The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Darlin' (The Beach Boys song)",
+   "url": "https://en.wikipedia.org/?curid=4815023",
+   "query": "Rock The House The B Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Johnny the Fox",
+   "url": "https://en.wikipedia.org/?curid=1066856",
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Thin Lizzy discography",
+   "url": "https://en.wikipedia.org/?curid=18213038",
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dedication: The Very Best of Thin Lizzy",
+   "url": "https://en.wikipedia.org/?curid=4481905",
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Breathe (The Prodigy song)",
+   "url": "https://en.wikipedia.org/?curid=4563121",
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Boys Are Back in Town",
+   "url": "https://en.wikipedia.org/?curid=2649153",
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=3735",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sex (boutique)",
+   "url": "https://en.wikipedia.org/?curid=1892582",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check Your Head",
+   "url": "https://en.wikipedia.org/?curid=374136",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ricky Powell",
+   "url": "https://en.wikipedia.org/?curid=24435425",
+   "query": "Paul's Boutique album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dust Brothers",
+   "url": "https://en.wikipedia.org/?curid=146005",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Chemical Brothers",
+   "url": "https://en.wikipedia.org/?curid=31628",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Exit Planet Dust",
+   "url": "https://en.wikipedia.org/?curid=556988",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Chemical Brothers discography",
+   "url": "https://en.wikipedia.org/?curid=12224434",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beck",
+   "url": "https://en.wikipedia.org/?curid=149681",
+   "query": "Dust Brothers",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-9363",
+   "title": "Shake Your Rump by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-shake-your-rump-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While “Hey Ladies” was the official first single from Paul’s Boutique, it was released as a double-single with “Shake Your Rump” as track 1 and “Ladies” as track 2, under the name Love American Style EP.\n\n“Shake Your Rump” was recorded at Mario G’s and mixed at Record Plant. Here is the demo: https://www.youtube.com/watch?feature=player_embedded&v=PkCM9TZPpms#t=86\n\nAccording to Mike D (in “Beastie Boys Book):\n\"All kinds of sampled funk bass lines and beats coming at ya in stereo at a super-fast pace and even a bong rip that we recorded at a fancy Hollywood studio.”\n\nSamples include:\n\n\n“Funky Snakefoot” by Alphonse Mouzon, from the album, Funky Snakefoot (1973)\n“Daddy Rich“ by Rose Royce, from the Car Wash soundtrack (1976)\n“Dancing Room Only“ by Harvey Scales, from the album Hotfoot, a Funque Dizco Opera (1979)\n“That’s the Joint“ by Funky Four Plus One from the single \"That’s the Joint” (1980)\n“6 O'clock DJ (Let’s Rock)“ by Rose Royce, from the Car Wash soundtrack (1976)\n“Born to Love You“ by Rose Royce, from the Car Wash soundtrack (1976)\n“Could You Be Loved“ by Bob Marley & the Wailers from the album Uprising (1980)\n“8th Wonder“ by The Sugarhill Gang from the album 8th Wonder (1982)\n“Jazzy Sensation“ by Afrika Bambaataa and the Jazzy Five, from the single \"Jazzy Sensation” (1981)\n“Tell Me Something Good“ by Ronnie Laws, from the album, Pressure Sensitive (1975)\n“Yo Yo” by Rose Royce, from the Car Wash soundtrack (1976)\n“Supermellow“ by Paul Humphrey, Willie Bobo, Shelly Manne, & Louis Bellson, from the album, Supermellow (1973)\n“Get Off“ by Foxy, from the album, Get Off (1978)\n“Holy Ghost“ by the Bar-Kays from the single \"Holy Ghost (1979)\n“Good Times Bad Times” by Led Zeppelin, from the album, Led Zeppelin\n\n“No Matter What Sign You Are“ by Diana Ross and The Supremes\n“Unity“ by James Brown and Afrika Bambaataa\nBong hit (“the big blue bong” according to Adam Yauch) and gun shot\nhttp://youtu.be/TlwWxpnrHE0\n\n\n\n\n\n\nSource: beastiemania\n\n“Shake Your Rump“ was performed in 232 known concerts.\n\n\n1st Known Performance: 5.17.1992 — Michigan State University, East Lansing, MI, US\nhttp://www.youtube.com/watch?v=vRbAnedK210\nhttps://www.youtube.com/watch?feature=player_embedded&v=J6oJIMI8rDs\nhttp://www.youtube.com/watch?v=tO8eovZeToQ&feature=player_embedded#t=21s\nhttp://www.youtube.com/watch?v=jTE2N9Ga0pc\n\nLast known Performance: 6.12.2009 — Great Stage Park, Manchester, TN, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3133",
+   "title": "8th Wonder by Sugarhill Gang — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Sugarhill-gang-8th-wonder-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“8th Wonder” was the fourth rap song to ever appear on the Hot 100, entering February 7, 1982 and peaking at #82 the next month.\n\nThis song samples (really recreates) the Seventh Wonder’s song “Daisy Lady”.\n\nThe track is most famous for this line, later heard in several famous rap songs, like Beastie Boys “Shake Your Rump” and of course “Woo Hah!! Got You All in Check” by Busta Rhymes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-55c5a317-1a43-45ed-8de6-900a33951223",
+   "title": "Shake Your Rump by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/55c5a317-1a43-45ed-8de6-900a33951223",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Shake Your Rump (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Super Mellow - Paul Humphrey: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Rock The House - The B Boys: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Johnny the Fox Meets Jimmy the Weed - Thin Lizzy: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hard rock, rock, heavy metal)\n- 샘플링: Unity (Part 2: Because It’s Coming) - Afrika Bambaataa: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, electro-funk, breakbeat)\n- 샘플링: No Matter What Sign You Are - The Supremes: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, aln-sh, disco)\n- 샘플링: Good Times Bad Times - Led Zeppelin: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hard rock, rock, blues rock)\n- 샘플링: Holy Ghost - Bar-Kays: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Tell Me Something Good - Ronnie Laws: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, jazz-funk)\n- 샘플링: Could You Be Loved - Bob Marley & The Wailers: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Daddy Rich - Rose Royce: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, disco)\n- 샘플링: Funky Snakefoot - Alphonse Mouzon: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, jazz fusion, funk)\n- 샘플링: Dancing Room Only - Harvey Scales: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, soul, rhythm and blues)\n- 샘플링: Born To Love You - Rose Royce: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, disco)\n- 샘플링: Yo Yo - Rose Royce: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, disco)\n- 샘플링: Get Off - Foxy: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: 70s, funk, disco)\n- 샘플링: 6 O’Clock DJ (Let’s Rock) - Rose Royce: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, disco)\n- 샘플링: Jazzy Sensation (Bronx Version) - Afrika Bambaataa: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, electro-funk, breakbeat)\n- 샘플링: That’s The Joint - Funky 4 + 1: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: 8th Wonder - Sugarhill Gang: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-230777",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/230777",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to a purported rumor in the late 80s that Beastie Boy Michael Diamond died of a drug overdose. In the days before the intrawebs, rumors like this had to be spread by word of mouth, but this one became an urban legend.\n\nHere, Mike D (s)quashes rumors of his demise…  Big time.\n\n\n\n source: Hanna and Horovitz",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-594538",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/594538",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sample from “8th Wonder” by Sugarhill Gang:\n\nhttps://youtu.be/_rwpBYQn3S8?t=113\n\nBusta Rhymes later used this same sample for “Woo Hah!! Got You All in Check.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2165692",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2165692",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“It’s the joint!” is a sample taken from “That’s The Joint”, a 1981 song by Funky Four Plus One. Many hip-hop artists have sampled the track including De La Soul & EMPD. The Village Voice’s Robert Christgau—the “Dean of American Rock Critics”—ranks “That’s the Joint” as the single-best song of the 1980s. In 2008, it was rated #41 on VH1’s 100 Greatest Songs of Hip-Hop.\n\nhttps://youtu.be/SVxk9PW62Vk?t=16",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13975691",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13975691",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Beastie Boys had set off authority figures about the influence their music had on teenagers. Mike D isn’t about to talk to some suit about this, so he lies when he’s asked to confirm his identity.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-194119",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/194119",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the 1970s sitcom The Brady Bunch, Alice Nelson was the family housekeeper. One of her duties was to order and prepare food. She would call Sam “The Butcher” Franklin to deliver meat to the house.\n\nAlice and Sam also dated on the show. In this double-entrendre, using ‘bring the meat’ as vulgar slang – similar to ‘pork’, Adrock is also making sexual innuendo.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17006642",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17006642",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This vocal sample was taken from Afrika Bambaataa and James Brown’s 1984 song “Unity (Pt. 2 – Because It’s Coming)”:\n\nhttps://youtu.be/_P9wX2H3jbs?t=23",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3261448",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3261448",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A clout is a heavy blow, similar to strong pimp slap.\n\n\n\nThis was the original title of the instrumental version of the song by the Dust Brothers.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1000911",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1000911",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Many different species of mango are grown in Jamaica.\n\nA few of the more popular Jamaican Mangoes are:\nEast Indian, Julie, Tommy Atkins, Haden, Turpentine,  Green gauge, Stringy, Graham, Number 11, Blacky and Bombay.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-311448",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/311448",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A biter is a rapper who sounds like someone else, copying their style or stealing their lyrics.\n\nNote that he actually says “alunimum”, an intentional mispronunciation of aluminum.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13113652",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13113652",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To be jonesing means to “have a strong desire or craving for something.”\n\nIn 1989, well before the days of on-demand streaming, people who wanted to hear a certain song would sometimes have to stay up all night waiting for a radio station to play it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17006722",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17006722",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This vocal sample was taken from The B Boys‘ 1983 song “Rock the House”:\n\nhttps://youtu.be/M6QTgJMuUVo?t=21",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13119972",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13119972",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To be jumped means for someone to make a sudden physical attack on you.\n\nTo ‘pack heat’ means “to carry a gun.”\n\nLike the previous line, ‘packinest’ is an invented word using intentionally incorrect grammar that turns the verb ‘to pack (heat)’ into a superlative adjective.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1573524",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1573524",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rope-a-Dope was a boxing style mastered by Muhammad Ali, by which he would allow his opponent to tire himself out, and then go on the offensive.\n\nThis is also a reference to dookie ropes — big, fat gold chains MCs used to rock back in the day.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13113691",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13113691",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A b-boy is “a male who engages in the pursuit of hip-hop culture or adopts its styles.”\n\nOne of many ways to exhibit hip-hop style is to walk with a swagger that involves what looks like a limp.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7247357",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7247357",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To do something at the ‘drop of a hat’ means “willing to do it immediately, without hesitating.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2253425",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2253425",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A ‘mack’ is “a confident, successful man who has many sexual partners.”\n\n‘Mackinest’ is an invented word using intentionally incorrect grammar that turns the noun ‘mack’ into a verb (‘to mack’ – to successfully pick up chicks), and then into a superlative adjective.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1789181",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1789181",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From mattoly on Metafilter\n\n“I believe you’re referring to the \"woot-woot! (chicka chicka) woot-woot!” you hear, high-pitched. I goes well in clubs. It does indeed have a name, it’s a “Disco Call”. It’s actually a type of call and response, a Marco Polo-type fun thing that you could have back in the day. One group would shout “woot-woot!” in time to the music (say, on the upbeat). Another group (usually across the dancefloor) would respond with “woot-woot!” on the downbeat. The DJs of the era would play to this, it was fun.\n\nThe sound made here is most likely an interpolation of the Intro from Foxy’s 1978 disco hit “Get Off”:\n\nhttps://youtu.be/Ylqm1loWguk?t=2",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-594531",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/594531",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mardi Gras is the day before Lent, celebrated in New Orleans as a carnival of hedonism.  One of the traditions includes a huge parade with large decorated floats – which revelers are prohibited from jumping on…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-574520",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/574520",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Before the release of this song, the Beasties were stuck in legal purgatory after they and their ex-label, Def Jam, were unable to reconcile their differences.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13113847",
+   "title": "Shake Your Rump by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13113847",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Wrench was a dance invented by 1960s frat-rock band The Bue-Cotts that never caught on like other more popular dances of that era, like The Twist or The Mashed Potato.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197569",
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/wiki/Paul%27s_Boutique",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Shake Your Rump Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Paul's Boutique is the second album by the American hip-hop group the Beastie Boys, released on July 25, 1989, by Capitol Records. Produced by the Beastie Boys and the Dust Brothers, it makes extensive use of samples drawn from genres including funk, soul, rock and jazz. It was recorded over two years in Los Angeles at Matt Dike's apartment and the Record Plant studio.\nThe Dust Brothers had a bunch of music together, before we arrived to work with them. As a result, a lot of the tracks come from songs they'd planned to release to clubs as instrumentals – \"Shake Your Rump,\" for example. They'd put together some beats, basslines and guitar lines, all these loops together, and they were quite surprised when we said we wanted to rhyme on it, because they thought it was too dense. They offered to strip it down to just beats, but we wanted all of that stuff on there. I think half of the tracks were written when we got there, and the other half we wrote together.\n\"Shake Your Rump\" contains samples from \"Johnny the Fox meets Jimmy the Weed\" by Thin Lizzy, \"That's the Joint\" by Funky 4 + 1, \"8th Wonder\" by Sugarhill Gang and \"Unity\" by James Brown and Afrika Bambaataa.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13315450",
+   "title": "Paul Humphrey (American musician)",
+   "url": "https://en.wikipedia.org/wiki/Paul_Humphrey_(American_musician)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Super Mellow Paul Humphrey song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Paul Nelson Humphrey (October 12, 1935 – January 31, 2014) was an American jazz and R&B drummer.\n\n## Biography\nHumphrey was born in Detroit and began playing drums at age eight, taking private lessons in Detroit. In high school he played baritone horn, trombone and drums in the school band. Upon graduation he entered the U.S. Navy and studied under Kenneth J. Abendschein, touring the world and playing with many jazz figures of 1950s.\nAfter discharge from the service, he worked as a session drummer in New York for Wes Montgomery, John Coltrane, Les McCann, Kai Winding, Jimmy Smith, Charles Mingus, Joe Williams, Lee Konitz, Blue Mitchell, Gene Ammons and the Harry James Band (replacing Buddy Rich). He moved to Los Angeles and joined the Harry \"Sweets\" Edison group with Tommy Flanagan and Frank Delarossa. He recorded with Larry Williams and Johnny \"Guitar\" Watson and toured and recorded with Marvin Gaye, The Four Tops, The Supremes, Tony Orlando, Jerry Garcia, Burt Bacharach, Diahann Carroll, Sammy Davis Jr. and Bill Medley.  In late 1974, he toured with Jerry Garcia, Merl Saunders, Martin Fierro and John Kahn, succeeding Bill Kreutzmann and preceding Ron Tutt as drummer for the configuration later named Legion of Mary.\nAs a bandleader, he recorded under the name Paul Humphrey and the Cool Aid Chemists with keyboardist Clarence MacDonald, guitarist David T. Walker, and bassist Phil Upchurch. The album was produced by Gabriel Mekler and engineered by Dave Hassinger. In 1971 this band had two hits, \"Cool Aid\" (US No. 29, US R&B Singles No. 14) and \"Funky L.A.\" (US No. 109, US R&B Singles No. 45). \nHumphrey was one of the drummers on Marvin Gaye's album Let's Get It On. He also recorded with Steely Dan, Frank Zappa, Jimmy Smith, Al Kooper, Jackie DeShannon, Natalie Cole, Albert King, Quincy Jones, Dusty Springfield, Jean-Luc Ponty, Michael Franks, Maria Muldaur, Marc Bolan and many others.\nHumphrey was the featured drummer for the Lawrence Welk orchestra and Welk television show from 1976 to 1982.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1066856",
+   "title": "Johnny the Fox",
+   "url": "https://en.wikipedia.org/wiki/Johnny_the_Fox",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Johnny the Fox Meets Jimmy the Weed Thin Lizzy song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Johnny the Fox is the seventh studio album by Irish hard rock band Thin Lizzy, released October 16th 1976. This album was written and recorded while bassist/vocalist Phil Lynott was recovering from a bout of hepatitis that put him off the road halfway through the previous Jailbreak tour. \"Don't Believe a Word\" was a British hit single. Johnny the Fox was the last Thin Lizzy studio album on which guitarist Brian Robertson featured as a full member of the band, as the personality clashes between him and Lynott resulted in Robertson being sacked, reinstated, and later sacked again.\n\n## Recording\nOnce Phil Lynott had returned to the UK from Thin Lizzy's aborted US tour in June 1976, when the band had been scheduled to support Rainbow, he spent time in hospital in Manchester recovering from hepatitis. He had an acoustic guitar with him and wrote the songs for Johnny the Fox during June and July, with one outing to play a gig at Hammersmith Odeon on 11 July. After his release from hospital, Lynott joined the other members of the band and travelled to Munich in August to record the album at Musicland Studios with producer John Alcock. Alcock has said that the decision to record outside the UK was for tax reasons.\nEarly in the recording process, it became clear that neither the band nor the production team were happy with the studios or the recording process, and they experienced particular trouble obtaining a satisfactory drum sound. Lynott was still finishing the songwriting and, according to Alcock, the band were arguing about musical direction. On 6 August, they abandoned the sessions and returned to Ramport Studios in Battersea, London, (where the previous Jailbreak album had been recorded), and Olympic Studios in Barnes. Brian Robertson has said that there was plenty of material from which to choose for the album, up to eight or nine tracks apart from the ten that appeared on the final release. However, Alcock claims that the album suffered because Lynott needed more time to finish the songs, and that some tracks, like \"Boogie Woogie Dance\", were not strong enough to make the album.\n\n## Songs\nLynott and Robertson clashed over musical differences, such as the composition of \"Don't Believe a Word\". When Lynott first played the song in a slow 12-bar blues format, Robertson claimed it was \"shite\" and Lynott reacted badly, disappearing for a few days. Robertson then felt that he may have been a little harsh, and he and drummer Brian Downey decided to rework the song. Downey devised a faster shuffle rhythm and Robertson wrote the riff, and Lynott was pleased with the outcome when he returned to the studio. Robertson was annoyed when the song was credited solely to Lynott, as he felt that all three members involved should have been credited. The original bluesy arrangement was subsequently recorded by Lynott and Gary Moore on Moore's Back on the Streets in 1978, and Thin Lizzy versions later appeared on Thin Lizzy's 1983 double live album Life and the deluxe edition of Thunder and Lightning.\nRobertson also co-wrote \"Borderline\" with Lynott, for which he did receive a writing credit. He later revealed that the song was about a girlfriend: \"I was really in love, [but] she hated me. I was extremely down when I wrote it.\" Alcock confirmed that Robertson had significant lyrical input on this track, and that the band's other guitarist Scott Gorham had similar influence on the lyrics for \"Sweet Marie\".\nAccording to Robertson, Lynott wrote \"Rocky\" with him in mind. John Alcock has stated that \"Massacre\" was written in the studio. Its lyrics came after Lynott was visited in hospital by a Protestant clergyman, and Catholic Lynott became defensive. Later he regretted his reaction, and wrote the lyric condemning religious prejudice.\n\"Fools Gold\" was inspired by the Great Famine of Ireland of 1845–52. The lyric imagines Irish people travelling to America to escape the famine and start a new life.\nThe album included two tracks with the name \"Johnny\" in their titles as well as the album title itself, a character by that name having appeared in earlier songs such as \"Showdown\" and \"The Boys Are Back in Town\". Gorham noted the name's proliferation: \"Phil should've been this guy's publicity agent, as he was cropping up everywhere!\"\n\"'Johnny the Fox meets Jimmy the Weed' was really the only song that Lizzy did in a funk style...\" noted Scott Gorham. \"Phil Lynott was a huge fan of the O'Jays and their song \"For the Love of Money\". At every soundcheck, he'd be playing that funky riff... Once we'd found that riff, we just went for it. The whole thing really took off when Brian Downey sat down and put his personal funk take on it with the drums... And these characters – Johnny the Fox and Jimmy the Weed – they were real people. They were from the Manchester area, where Phil's mom had her hotel... They were part of a gang of cultured thieves... They weren't drug dealers, like it says in the lyrics for the song... But they were pretty heavy guys, yet they were real funny, so you couldn't help but like them.\"\n\n## Backing musicians\nPhil Collins of Genesis was brought in to contribute some percussion to one or more tracks, seemingly because he was a friend of Lynott's. Robertson later said, \"Collins was just a mate of Phil's... I think Phil probably just wanted to get him on the album to name-drop.\" Neither Robertson nor Downey was able to remember which songs Collins played on.\nIrish musician Fiachra Trench provided string arrangements, for example on \"Sweet Marie\", on which he used one bank of violins and two viola sections. Trench also contributed a brass arrangement to \"Johnny\", while Kim Beacon of String Driven Thing sang backing vocals. Again, none of the band members could recall which song(s) Beacon appeared on. Robertson claimed that Beacon was only used because Frankie Miller was unavailable.\n\n## Album cover\nThin Lizzy used their usual cover artist, Jim Fitzpatrick, to design the sleeve for Johnny the Fox, but he was asked to provide the finished design before the album was given a title. When Lynott asked him for something Celtic, but not the usual kind of Celtic rock design, Fitzpatrick drew a complicated neo-gothic Celtic border with a disc in the centre, left blank for the title and central design. When the deadline was approaching and he grew desperate to finish it, he asked Lynott for any idea of a title to inspire him. Lynott replied, \"Ah, call it Johnny the Fox, that'll do.\" Fitzpatrick reminded him that there was no track with that title on the album, and Lynott replied, \"No-one will notice, Jim. The album will be massive.\" Fitzpatrick subsequently drew the fox design and added the title. An idea of a  cut-out with the fox's head showing through was rejected by the record company.\nAn earlier Fitzpatrick design had the same border with the figure of a warrior in the centre, but both Lynott and Fitzpatrick felt that the fox represented a sort of \"outsider\" character, much like the panther on the cover of Thin Lizzy's 1974 album, Nightlife.\n\n## Album release and tour\nJohnny the Fox was released on October 16th 1976, and reached No.11 on the UK Albums Chart. The single \"Don't Believe a Word\" reached No.12 on the UK Singles Chart and No.2 on the Irish Singles Chart. Thin Lizzy toured the UK during October and November, supported by American band Clover, led by Huey Lewis. The tour was successful enough that an extra date was added at the Hammersmith Odeon in November. There was also a successful appearance on Rod Stewart's BBC TV special A Night on the Town in the UK, where Thin Lizzy upstaged their host by playing live, whereas Stewart mimed.\nThe tour was scheduled to continue in the US in late November, but was cancelled after Robertson suffered a hand injury in a fight at the Speakeasy Club in London. Robertson's friend Frankie Miller was about to be attacked with a glass bottle by the Gonzalez guitarist Gordon Hunte and Robertson tried to intervene. The bottle cut his hand, badly damaging an artery and a nerve, preventing him from playing guitar effectively for several months. The tour was postponed until January 1977, when Thin Lizzy began a three-month US tour opening for Queen with Gary Moore standing in for Robertson.\n\n## Reception\nHarry Doherty of Melody Maker, comparing the album to Jailbreak, wrote that there was \"more subtlety, the melodies are stronger, and, most importantly, the scope of the material is much wider than the hard rock associated with Lizzy\", showing a band more versatile than on the previous recording. To the contrary, Stephen Thomas Erlewine of AllMusic stated that Johnny the Fox fell short in comparison to the previous album, Jailbreak, suggesting that the album veered toward \"an odd, half-baked concept album\", despite showing the same strengths as its predecessor, i.e. Lynott's lyrics and the group's musical power. Praising \"Don't Believe a Word\" and \"Borderline\" as great moments, he said that the album \"never falls flat\", but is \"never quite as gripping as Jailbreak\". Canadian journalist Martin Popoff considered Johnny the Fox Thin Lizzy's first real masterpiece and described it as \"a rich textural work of melodic, soft-edged metal, lyrically soulful, melancholy, in many places tragic\". Stuart Bailie, reviewing the 2011 reissue for Classic Rock, described the album as \"an exercise in tight, rousing tunes with the chiming Les Paul guitars and Phil's patented blarney\", but wrote that the bonus tracks were \"less revealing\" than on other Thin Lizzy expanded editions.\nIn 1991, Chuck Eddy ranked Johnny the Fox at number 448 in his list of the best heavy metal albums, believing that although it does not cohere well, it is laudable how the \"concise crunch\" of the guitarists \"weave through the beat like in a funk band\", and drew attention to the Led Zeppelin-esque funk of \"Boogie Woogie Dance\" and \"Massacre\" and how the paradoxical wordplay of \"Don't Believe a Word\" is reminiscent of early Smokey Robinson, while noting \"Johnny the Fox Meets Jimmy the Weed\" presages the rap rock of Run-DMC. Eddy also wonders whether the character-heavy album is \"supposed to be a rock opera – a working class-mythos fugitive-kid-shooting drugstore-attendant saga\".\nThe track \"Johnny the Fox Meets Jimmy the Weed\" features on the Ultimate Breaks and Beats series of compilation albums.\n\n## Remastered edition\nOn 24 January 2011, a new remastered and expanded edition of Johnny the Fox was released. This new edition is a 2-CD set, with the original album on disc one, and bonus material on disc two.\nHowever, the track listing on the back cover is incorrect, as it accidentally lists \"Johnny the Fox Meets...\" (BBC Session) twice. Also the track listing on the back of the CD booklet is wrong as well. That lists \"Don't Believe a Word\" three times when only two versions appear. The correct track listing is listed below.\nOnly the bonus material on disc two has been remastered in 2010 (despite what it says on the back of the CD booklet). Disc one uses the same remaster as the 1996 edition. New remasters were made, but scrapped at the last minute before the release, for reasons unknown.\n\n## Singles\n\"Johnny the Fox Meets Jimmy the Weed\" / \"Old Flame\" – 30 July 1976 (USA only)\n\"Don't Believe a Word\" / \"Old Flame\" – 26 November 1976\nIn the USA, the B-side was \"Boogie Woogie Dance\", and in Japan, \"Rocky\".\n\"Rocky\" / \"Half Caste\" (Australia, Canada and the USA only)\n\"Rocky\" / \"Fools Gold\" (Spain only)\n\"Don't Believe A Word\" / \"Dancing In The Moonlight\" – 7\" (Reissue, 1985)\n\n## Personnel\nThin Lizzy\n\nPhil Lynott – bass guitar, acoustic guitar, lead and backing vocals\nScott Gorham – lead and rhythm guitar\nBrian Robertson – lead and rhythm guitar\nBrian Downey – drums, percussion\nAdditional musicians\n\nFiachra Trench – brass and string arrangements\nPhil Collins – percussion\nKim Beacon – backing vocals\nProduction\n\nJohn Alcock – producer\nWill Reid Dick – engineer\nNeil Hornby – assistant engineer\nDenis Blackham – mastering at the Master Room, London",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

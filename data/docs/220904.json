@@ -1,0 +1,251 @@
+{
+ "song_id": 220904,
+ "full_title": "Aerodynamic by Daft Punk",
+ "queries": [
+  "Aerodynamic Daft Punk song",
+  "Il Máquillage Lady Sister Sledge song",
+  "Daft Punk",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Alive 1997 Daft Punk album"
+ ],
+ "candidates": [
+  {
+   "title": "Aerodynamic (instrumental)",
+   "url": "https://en.wikipedia.org/?curid=2596712",
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Digital Love (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=2596518",
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Get Lucky (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=39146799",
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Discovery Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/?curid=1145348",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Alive 2007",
+   "url": "https://en.wikipedia.org/?curid=12977010",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-220904",
+   "title": "Aerodynamic by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-aerodynamic-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 2nd track of Discovery. In Interstella 5555 (as shown by the official song video), it’s played as the title band is captured by evil machines.\nhttps://www.youtube.com/watch?v=L93-7vRfxNs",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-7088289",
+   "title": "Don't Be Shy by Tiësto & KAROL G — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Tiesto-and-karol-g-dont-be-shy-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Don’t Be Shy” is a song by Dutch DJ Tiësto and Colombian singer-songwriter Karol G. It was released on August 12, 2021 via Atlantic Records as a the second single from Tiësto’s forthcoming seventh studio album and later included on Karol G’s upcoming foufth and first English studio album. It also marks Karol G’s first song in English.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-53419",
+   "title": "Ten Fingers by Watsky — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Watsky-ten-fingers-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track is based on a variation of the popular ice-breaker game “Never Have I Ever” or “Ten Fingers”.\nIn the game, players sit in a circle holding all their fingers out. One person starts by saying something they haven’t experienced beginning with “Never have I ever…” Whoever has done it puts a finger down. Play continues and players are eliminated as they run out of fingers to put down. Last person standing is the winner.\n\nWatsky’s confessions meander between humorous and personal.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3491635",
+   "title": "Pop Culture by Madeon — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Madeon-pop-culture-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On July 11, 2011, a 17 year old Madeon posted on YouTube a mashup of 39 songs he made using a Novation Launchpad MIDI controller that he had bought the same day.  The video went viral, gaining over six million views in the first few days.  The success of “Pop Culture” effectively launched the French artist’s career.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2128607",
+   "title": "Human After All / Together / One More Time / Music Sounds Better With You by Daft Punk (Ft. Stardust & Together) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Daft-punk-human-after-all-together-one-more-time-music-sounds-better-with-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The ‘encore’ mix for Daft Punk’s Alive 2007 show. Was released with the Alive Collectors Edition Box Set as a single recored and runs at almost 10 minutes long, making it one of the longest Daft Punk productions.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-7c0e11a3-1c7a-4e6d-a14d-6e86d86dbaad",
+   "title": "Aerodynamic by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/7c0e11a3-1c7a-4e6d-a14d-6e86d86dbaad",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Aerodynamic (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Il Máquillage Lady - Sister Sledge: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: disco, funk, soul)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2596712",
+   "title": "Aerodynamic (instrumental)",
+   "url": "https://en.wikipedia.org/wiki/Aerodynamic_(instrumental)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Aerodynamic\" is an instrumental track by French duo Daft Punk, featuring a prominent guitar solo. The track was released on 28 March 2001 as the second single from the Discovery album. \"Aerodynamic\" hit the U.S. dance charts through club play as the B-side to \"Digital Love\".\n\n## Composition\nGuy-Manuel de Homem-Christo once described the Discovery album as \"A mix between the past and the future, maybe the present.\" Thomas Bangalter also elaborated in a 2001 interview that \"A lot of house music today just uses samples from disco records of the '70s and '80s... While we might have some disco influences, we decided to go further and bring in all the elements of music that we liked as children, whether it's disco, electro, heavy metal, rock, or classical.\"\nThis is reflected in the structure of \"Aerodynamic\", which is said to build up a funk groove, featuring a sample of \"Il Macquillage Lady\" by Sister Sledge from their 1982 album The Sisters. \"Aerodynamic\" halts for a solo consisting of \"metallic, two-hand tapping on electric guitar\", combines the two styles, and ends with a separate \"spacier\" electronic segment. The solo elements were described playfully as \"impossible, ridiculous Yngwie guitar arpeggios\", which reflect the fast arpeggiation common with violin parts in classical music. Bangalter acknowledged that \"Some people might think that the guitar solos on 'Aerodynamic' are in bad taste, but for us, it's all about being true to ourselves and not caring what other people would think. We really tried to include most of the things we liked as kids, and bring that sense of fun to it.\" He also commented that the end of the track \"is completely baroque music, a classical composition we put into synthetic form.\"\n\n## Release\nThe \"Aerodynamic\" single contained a B-side remix titled \"Aerodynamite\". Another remix of \"Aerodynamic\" features Detroit-based hip-hop group Slum Village. The creation of the Slum Village remix resulted after Slum Village used an uncredited sample of Bangalter's \"Extra Dry\" in their song \"Raise It Up\". Instead of asking for compensation for using the sample, Pedro Winter suggested to Daft Punk that they ask Slum Village to remix one of their tracks. Both \"Aerodynamite\" and the Slum Village remix were later included on the album Daft Club. The album also contains a longer remix of \"Aerodynamic\", featuring elements of \"One More Time\". A live version coupled with \"One More Time\" is featured on the album Alive 2007.\n\n## Music video\nThe video was released in 2001 and contained scenes that would later be featured in the 2003 anime film Interstella 5555. It shows an army of humanoid troopers sedating the audience with gas, and poisoning and kidnapping the alien band members from the \"One More Time\" video. The guitarist (later revealed to be named Arpegius) escapes and runs away from the troopers, but one of the troopers shoots him with a tranquilizer dart. The troopers gather the members in pods, and the pods get beamed up to a vessel. The audience wakes up confused and then the vessel flies away.\n\n## Legacy\nThe song was used in the French film L'Auberge espagnole. \"Aerodynamic\" was also performed by Myleene Klass on piano for a Pantene commercial. and was featured in several episodes of MTV programs Pimp my Ride, Date My Mom, Quiero mis quinces and Next.\n\"Aerodynamic\" was sampled for the Wiley song \"Summertime\" from his 2008 album See Clear Now. Nicky Romero released a remix of \"Aerodynamic\" in 2011. The song was also remixed for the 2012 video game Kinect Star Wars.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Aerodynamic Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.\nDaft Punk initially planned to release every song on Discovery as a single, according to Orla Lee-Fisher, who was head of marketing for Virgin Records UK at the time, although this plan was eventually shelved. \"One More Time\" was released in 2000, ahead of the album's release. The album was released on 12 March 2001, followed by singles for \"Aerodynamic\", \"Digital Love\", \"Harder, Better, Faster, Stronger\", \"Something About Us\", and \"Face to Face\".\nAt Metacritic, which assigns a normalised rating out of 100 to reviews from mainstream publications, Discovery has an average score of 74, based on 19 reviews. Some listeners were confused by the more polished sound, the heavy metal element of \"Aerodynamic\", and the use of Auto-Tune. AllMusic's John Bush said that, with their comprehensive productions and loops, Daft Punk had developed a sound that was \"worthy of bygone electro-pop technicians from Giorgio Moroder to Todd Rundgren to Steve Miller.\" Q wrote that Discovery was vigorous and innovative in its exploration of \"old questions and spent ideals\", hailing it as \"a towering, persuasive tour de force\" that \"transcends the dance label\" with no shortage of ideas, humour, or \"brilliance\". Q named Discovery one of the best 50 albums of 2001.\nSoft rock samples became commonplace in dance music, influenced by Discovery. Several artists have sampled Discovery. Kanye West's 2007 single \"Stronger\" features a sample of \"Harder, Better, Faster, Stronger\"; Daft Punk performed \"Stronger\" with West at the 2008 Grammy Awards. Wiley's 2008 single \"Summertime\" features a sample of \"Aerodynamic\". \"Veridis Quo\" was sampled in the 2009 Jazmine Sullivan single \"Dream Big\" and in the 2023 Maluma song \"Coco Loco\". \"One More Time\" was sampled in the 2022 single \"Circo Loco\" by Drake and 21 Savage.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Daft Punk",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1145348",
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/wiki/Alive_1997",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Alive 1997 is the first live album by French electronic music duo Daft Punk, released on 1 October 2001 by Virgin Records. It contains a 45-minute excerpt of a live performance recorded during Daftendirektour at Birmingham's Que Club on 8 November 1997. It was later followed by Alive 2007.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

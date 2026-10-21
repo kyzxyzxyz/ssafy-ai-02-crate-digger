@@ -1,0 +1,284 @@
+{
+ "song_id": 1289431,
+ "full_title": "Fucking in Heaven by Fatboy Slim",
+ "queries": [
+  "Fucking in Heaven Fatboy Slim song",
+  "Somebody Oughta’ Turn Your Head Around Crystal Mansion song",
+  "Copy Kat Bar-Kays song",
+  "The Rapper The Jaggerz song",
+  "You've Come a Long Way, Baby Fatboy Slim album",
+  "Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/?curid=571624",
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "List of songs banned by the BBC",
+   "url": "https://en.wikipedia.org/?curid=10968699",
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NME compilation albums",
+   "url": "https://en.wikipedia.org/?curid=1669391",
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Indie 2000",
+   "url": "https://en.wikipedia.org/?curid=14467541",
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Triple J's Hottest 100 of 2000",
+   "url": "https://en.wikipedia.org/?curid=1147676",
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Live Lounge cover versions",
+   "url": "https://en.wikipedia.org/?curid=5797378",
+   "query": "Somebody Oughta’ Turn Your Head Around Crystal Mansion song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Crystal Kay",
+   "url": "https://en.wikipedia.org/?curid=1707917",
+   "query": "Copy Kat Bar-Kays song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lili Marleen",
+   "url": "https://en.wikipedia.org/?curid=242042",
+   "query": "Copy Kat Bar-Kays song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Characters of The Last of Us (TV series)",
+   "url": "https://en.wikipedia.org/?curid=73367584",
+   "query": "Copy Kat Bar-Kays song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Elon Musk",
+   "url": "https://en.wikipedia.org/?curid=909036",
+   "query": "Copy Kat Bar-Kays song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sly Stone",
+   "url": "https://en.wikipedia.org/?curid=165887",
+   "query": "Copy Kat Bar-Kays song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Rapper",
+   "url": "https://en.wikipedia.org/?curid=11322377",
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Jaggerz",
+   "url": "https://en.wikipedia.org/?curid=6905466",
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Donnie Iris",
+   "url": "https://en.wikipedia.org/?curid=1682122",
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Jimmie Ross",
+   "url": "https://en.wikipedia.org/?curid=28701567",
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ah! Leah!",
+   "url": "https://en.wikipedia.org/?curid=11331073",
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Virginia Slims",
+   "url": "https://en.wikipedia.org/?curid=896238",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1289431",
+   "title": "Fucking in Heaven by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-fucking-in-heaven-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Other than the samples mentioned below, this track also samples Get Up! Go Insane! (Fatboy Really Lost It) by Stretch & Vern and Summertime by John Schroeder.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4411263",
+   "title": "Copy Kat by Bar-Kays — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Bar-kays-copy-kat-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The opening measures of this cut have been sampled by Fatboy Slim (Fucking in Heaven) and Cypress Hill (The Funky Cypress Hill Shit, and Real Estate) among others. Basically an instrumental, this song features horn riffs echoed back by the female background singers.   The horns put out three accents, the singers copy with three “na”’s.  Four accents from the horns are followed by four “na”’s from the singers.  For a chorus, the singers sing “copy cat” three times.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-f197c66b-de5f-4cb3-ab38-cf903802050b",
+   "title": "Fucking in Heaven by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/f197c66b-de5f-4cb3-ab38-cf903802050b",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Fucking in Heaven (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Somebody Oughta’ Turn Your Head Around - Crystal Mansion: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Copy Kat - Bar-Kays: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: The Rapper - The Jaggerz: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop rock, blue-eyed soul)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571624",
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way,_Baby",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Fucking in Heaven Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "You've Come a Long Way, Baby is the second studio album by English electronic music producer Fatboy Slim (Norman Cook). It was first released on 19 October 1998 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. You've Come a Long Way, Baby proved to be Cook's global breakthrough album, peaking at number one on the UK Albums Chart and number 34 on the US Billboard 200. Praised by critics for its sound and style, the album brought international attention to Cook, earning him a Brit Award in 1999, and was later certified four times platinum by the BPI and platinum by the RIAA. Four singles were released from the album: \"The Rockafeller Skank\", \"Gangster Tripping\", \"Praise You\", and \"Right Here, Right Now\", all of which peaked within the top ten on the UK Singles Chart. \"Build It Up – Tear It Down\" was also released as a promotional single.\nFreddy Fresh – provides the vocal sample for the song on \"Fucking in Heaven\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-11322377",
+   "title": "The Rapper",
+   "url": "https://en.wikipedia.org/wiki/The_Rapper",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The Rapper\" is a song by The Jaggerz, written by band member Donnie Iris. Released as a single, it reached No. 2 on the Billboard Pop Singles chart, behind Simon & Garfunkel's smash \"Bridge Over Troubled Water\" on 20 March 1970,  it reached No. 1 on the Record World Singles chart. It was certified Gold by the RIAA in 1970 (see 1970 in music) for selling over a million copies.\n\n## Background\nThe song is addressed to a girl, or girls in general; it describes the method of a man who seduces women with untruths (\"rapping\"). The singer says, \"You know what he's after\"; he concludes by saying there comes a point at which the man has his target where he wants her, and the girl has to \"face reality\".  The record ends with a small burst of applause heard in the studio.\nThe \"rapper\" of the title and \"rappin'\" in the lyrics have only some coincidental resemblance to the vocal style of rapping.\n\n## Covers\n\"The Rapper\" has been covered by two Jaggerz members. Since beginning his solo career, Donnie Iris has covered the song numerous times in concert. Additionally, live recordings of the song have appeared on his compilation albums.\nAlso, \"The Rapper\" was covered by Jimmie Ross during the time period when The Jaggerz weren't together. Additionally, the single was covered by Wolfman Jack. Canadian hard rock trio Santers recorded the song for their 1981 debut album Shot Down In Flames.\n\n## Album appearances\nWe Went to Different Schools Together, 1970 (The Jaggerz)\nLive! At Nick's Fat City, 1998 (Donnie Iris)\n20th Century Masters: The Millennium Collection: The Best of Donnie Iris, 2001 (Donnie Iris)\nRe-Rapped by Request, 2001 (The Jaggerz)\nAh! Live!, 2009 (Donnie Iris)\nFull Circle, 2010 (Jimmie Ross)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6905466",
+   "title": "The Jaggerz",
+   "url": "https://en.wikipedia.org/wiki/The_Jaggerz",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Jaggerz are an American rock band from Pittsburgh. They came to national attention with their single \"The Rapper\" which was released on the Kama Sutra label.  \"The Rapper\" was No. 1 in the Record World Charts and No. 2 in the Billboard Hot 100 in March 1970. Having sold over one million copies, the recording received a gold record awarded by the R.I.A.A.\nThe band's name derives from the Western Pennsylvania English term, \"jagger,\" meaning any small, sharp-pointed object, typically thorns, spines, and prickles. They were managed by The Skyliners manager, Joe Rock.\n\n## Early years and debut album (1964–1969)\nWhile attending Slippery Rock State College, now known as Slippery Rock University, Donnie Iris (birth name Dominic Ierace) started a band called the Tri-Vels. The band became known as Donnie and the Donnells when the line up increased from three members to four. Shortly after dropping out of college, Iris found out that a band called Gary and the Jewel Tones of which Jimmie Ross was a member, needed a new guitarist. This gave birth to a new band called the \"Jaggers\". Forming around 1964, they began playing night clubs and other venues for the next few years gathering a respectable following in the region. The lineup consisted of Iris, Allen George, Benny Faiella, and Kenny Koodrich.\nIn 1968, the Jaggers signed with Gamble Records. The Philadelphia soul music team of Kenny Gamble and Leon Huff produced their debut album which was recorded in Philadelphia. While in the early stages of recording the album, Jimmie Ross saw a magazine advertisement featuring another band called \"The Jaggers\". In order to avoid confusion, manager Joe Rock suggested that the \"s\" in \"Jaggers\" be changed to a \"z\". In 1969, their debut album, Introducing the Jaggerz, was released. It is a blue-eyed soul album featuring the Jaggerz original song \"(That's Why) Baby I Love You\", the Ken Gamble tune \"Together\" and \"Gotta Find My Way Back Home\", written by Melvin & Mervin Steals who later wrote \"Could It Be I'm Falling in Love\" for the Spinners. Achieving most of its airplay in the group's native western Pennsylvania, it was a moderate success.\n\n## Second album and success with \"The Rapper\" (1970–1973)\nIn its November 22, 1969 article, Record World said that Buddah Records had reactivated its Kama Sutra label and The Jaggerz along with The Sir Men had been signed to Kama Sutra. So by 1970, the Jaggerz had left Gamble and signed with Neil Bogart's Kama Sutra label. There they recorded their second album, We Went to Different Schools Together, which was released in 1970.\nOne of the singles from We Went to Different Schools Together became the group's first chart-topping hit. \"The Rapper\", written by Donnie Iris, was released to the Pittsburgh market in December 1969. It quickly rose on the KQV Top 40 singles chart reaching No. 1 on the week of January 5, 1970. It was No. 1 on KQV for four straight weeks during January 1970. Released nationally \"The Rapper\" reached No. 2 on the Billboard Hot 100 on March 21, 1970. It was on the Hot 100 chart for 13 weeks  and was certified gold by the RIAA. Another track from the album reached the Hot 100: \"I Call My Baby Candy\" peaked at No. 75 and \"What A Bummer\" (a non-album track) climbed to No. 88. The album went to No. 62 on the Billboard Top 200 chart. The album’s classic R&B tune \"Memoirs of a Traveler\" written by Benny Faiella and Donnie Iris was sampled by Wiz Khalifa, The Game, Slum Village and seven other hip hop artists.\nThe Jaggerz continued to release singles through Kama Sutra until 1973, when they moved to the RCA subsidiary Wooden Nickel Records. In 1973, the Jaggerz performed on the Wolfman Jack novelty album Through The Ages that was released on Wooden Nickel Records. They backed up DJ Wolfman Jack on ten songs including \"The Rapper\". The Jaggerz also produced and recorded with Bobby Rydell and James Darren.\n\n## Third album, new lineup and disbandment (1974–1977)\nSingers Bill Maybray and Jimmie Ross left the Jaggerz. Ross was recruited by the Jaggerz manager Joe Rock to join the Skyliners.  Keyboard player and singer Frank Czuri and songwriter/keyboard player Hermie Granati joined the band for the album Come Again that was released by Wooden Nickel Records in 1975. The single \"2 + 2 / Don't It Make You Wanna Dance\" was also released in 1975 but did not reach the charts. The Jaggerz were dropped from Wooden Nickel in 1976.\nSometime after being dropped from Wooden Nickel, the Jaggerz' original band members began leaving. By late 1977, Benny Faiella was the only original member left. He was joined by Gene and Robert Vallecorsa (lead guitar and keyboards, respectively), Sam Ippolito (lead vocals), and Mark Zeppuhar (saxophone). Even though they were now only playing at nightclubs, Faiella believed that the lineup was the strongest it had been in twelve years and that they would return to the charts. However this proved not to be and the Jaggerz finally broke up around 1977.\n\n## Separate projects (1978–1988)\nDominic Ierace, the band's guitarist and vocalist, joined Wild Cherry. By 1976, they had been together for six years and had just recently risen to prominence with \"Play That Funky Music.\" While in the group, Ierace met keyboardist Mark Avsec. Ierace (continuing to use his \"Donnie Iris\" nickname more and more) engineered Wild Cherry's third album I Love My Music and appeared playing guitar on their fourth album Only the Wild Survive. But Wild Cherry's fate seemed to be similar to the Jaggerz and they broke up in 1979. Iris then went solo with the help of Avsec, first with the non-album singles \"Bring on the Eighties\" and \"Because of You.\" These singles proved to be of little influence and Avsec and Iris decided to put a band together. The lineup consisted of Iris, Avsec, Marty Lee Hoenes, Albritton McClain, and Kevin Valentine. The new band, called Donnie Iris and the Cruisers, released their first album in 1980, Back on the Streets. The album's first single, \"Ah! Leah!\", began a series of successful albums and singles. Iris had 10 singles in Billboard top 100 lists. He released ten albums with the Cruisers, five of which made it to the Billboard top 200 list.  Donnie Iris and the Cruisers are still together to this day.\nRoss joined the Skyliners in 1975 after two of the original members left. Joe Rock, who managed both the Jaggerz and Skyliners, advised Ross to leave the Jaggerz.  He sang with the Skyliners original members Jimmy Beaumont and Janet Vogel. The Skyliners appeared in 1950s revival shows around the country. In 1977, Ross recorded with the Skyliners on their Tortoise International Records album release titled “The Skyliners”. Singer Cathy Cooper joined the Skyliners after the death of Vogel in 1980.  Ross sang with the Skyliners through 1982.  In 1982 Cooper and Ross left the Skyliners to form the singing duo Cooper and Ross. They signed with Sweet City Records / MCA and released the album \"Bottom Line\". Cooper and Ross became a fixture in the Atlantic City casinos with a 36-week appearance at the Trump Plaza and extended engagements at Harrah's.  They worked together for five years.\nFrank Czuri became the lead singer for the CBS recording act the Silencers who appeared on the first ever broadcast of MTV. In 1980 the Silencers single \"Shiver and Shake\" reached number 81 on the Billboard Hot 100 chart. Hermie Granati formed the Granati Brothers, recorded the 1979 album G-Force on A&M Records and opened 78 shows for Van Halen during the early 1980s. Drummer James Pugliano toured and recorded with Leon Russell, Roger Miller, J.J. Cale, Willie Nelson, and Mel Tillis.\n\n## Regrouping (1989)\nThe original members (sans Iris) reunited in 1989 to perform live. The reunited band included the original members Pugliano, Faiella, and Maybray along with organist Fred Dulu, sax player Robbie Klein and vocalist Donnie Marsico. Their first appearance was at a 25-year reunion concert on June 23, 1989, at the Beaver County College Golden Dome. The band with differing line-ups has played 20 to 25 shows a year since then.\n\n## And the Band Played On (1998)\nThe Jaggerz released their fifth album, And the Band Played On... in 1998. AllMusic said it was \"heartfelt soul music\". Performing on the release were Ross, Faiella, Pugliano, Dennis McAbee, and Jamie Peck. Granati rejoined the band writing the orchestrations, performing on keyboards and vocals, and co-producing the album with Ross.\n\n## Re-Rapped by Request (2001)\nThe Jaggerz released their sixth album Re-Rapped by Request in 2001. It features a mix of the most requested songs that they have performed over their career including \"Dancin' in the Streets\", \"Some Kind of Wonderful\", \"The Love I Never Had\" and a live version of the \"Rapper\" recorded at the A.J. Palumbo Center.\n\n## \"Memoirs of the Traveler\"\nThe melody of \"Memoirs of the Traveler\" from the Jaggerz' album We Went to Different Schools Together has been sampled by various hip hop artists.  In 2008, rap artist The Game released a track \"Letter to the King\", produced by Hi-Tek, from his album, LAX, that sampled the song. Other hip hop musicians who have sampled the song on their releases include Rollin' Up by Curren$y and Wiz Khalifa (2009), 1, 2 by Slum Village (2005) Dilated Peoples in the 1990s and, more recently, Pede B (Denmark).\n\n## Membership changes\nOriginal lead vocalist and bass player Maybray (born William R. Maybray on May 14, 1944) died on December 5, 2004, at age 60. He wrote and sang the group's debut single, \"That's Why Baby I Love You\". The original drummer Pugliano (born James Pugliano on December 4, 1946) died on June 15, 2010, at age 63.\nOriginal members Ross and Faiella continue to perform as members of the Jaggerz. The current roster of the Jaggerz also includes vocalist and keyboardist Granati, guitarist McAbee, saxophonist Chris Patarini, and drummer Paul Martello.\n\n## The Walk (2014)\nIn 2014, The Jaggerz returned to their blue-eyed soul roots releasing the album The Walk. Led by singer Ross, the Jaggerz brought their five part harmonies to the arrangements of eight R&B classics and two updated recordings from their 1969 Introducing the Jaggerz album: the Gamble & Huff tune Together and The Jaggerz original That's Why Baby I Love You. Ross' voice and the Jaggerz harmonies appear on the love ballads Love Won't Let Me Wait, The Whole Town's Laughing at Me and That's Why Baby I Love You.  Donna Groom, of the Skyliners, guest stars on a duet with Ross on the medley arrangement of It's Gonna Take a Miracle/ I'm On The Outside. Five time Grammy winning producer/engineer Jay Dudt of Audile Images engineered the album for co-producers Granati and Ross.\n\n## Current\nJimmie Ross - lead vocals, bass guitar (1965–1976; 1989–present)\nBenny Faiella - guitar (1965–1977; 1989–present)\nHermie Granati - keyboards, vocals, arrangements (1975–1976, 1998–2003, present)\nBuddy Schneider - guitar\nPaul Martello - drums, percussion, vocals\nChris Patarini - saxophone, trumpet, percussion, vocals\n\n## Former\nDominic Ierace - guitar, lead vocals (1965–1976)\nBill Maybray - bass, vocals (1965–1973; died 2004)\nThom Davies - piano (1965–1973)\nKenny Koodrich - drums (1965)\nJim Pugliano - drums (1965–1976; 1989–1998; died 2010)\nFrank Czuri - keyboards (1973–1976)\nSam Ippolito - lead vocals (1976–1977)\nGene Vallecorsa - guitar (1976–1977)\nRobert Vallecorsa - keyboards (1976–1977)\nMark Zeppuhar - saxophone (1976-1977)\nRon Levi - trumpet\nRich Mansfield - sax\nMike Caporizzo - sax\n\n## Albums\n1969 - Introducing the Jaggerz (Gamble GS-5006)\n1970 - We Went to Different Schools Together (Kama Sutra KSBS-2017) US No. 62\n1975 - Come Again (Wooden Nickel BWL1-0772)\n1998 - And the Band Played On...\n2001 - Re-Rapped by Request\n2014 - The Walk\n\n## Singles\n1966 - \"Feel So Good\" / \"Cry\" (Executive) (released as \"The Jaggers\")\n1968 - \"(That’s Why) Baby I Love You\" / \"Bring It Back\" (Gamble G-218)\n1969 - \"Gotta Find My Way Back Home\" / \"Forever Together, Together Forever\" (Gamble G226)\n1969 - \"Together\" / \"Let Me Be Your Man\" (Gamble G238)\n1970 - \"Higher And Higher\" / \"Ain't No Sun (Since You've Been Gone)\" (Gamble G 4008)\n1970 - \"The Rapper\" / \"Born Poor\" (Kama Sutra KA 502) US No. 2, CAN No. 3, AUS No. 32\n1970 - \"I Call My Baby Candy\" / \"Will She Believe Me?\" (Kama Sutra KA 509) US No. 75, CAN No. 47\n1970 - \"What a Bummer\" / \"Memories Of The Traveler\" (Kama Sutra KA 513) US No. 88\n1971 - \"Need Your Love\" / \"Here's a Heart\" (Gamble G 4012)\n1971 - \"Let's Talk About Love\" / \"I'll Never Forget You\" (Kama Sutra KA 517)\n1971 - \"Wise Up!-Why Dope?\" (The Pennsylvania Jaycees JZ 550)\n1973 - \"Ain't That Sad\" / \"Let's Talk About Love\" (Kama Sutra KA 583)\n1974 - \"The Streaker\" / \"The Streaker (Part 2)\" (Jaggerz JZ101)\n1974 - \"I Can't Make It Without You\" / \"A Certain Girl\" (Jaggerz JZ102)\n1975 - \"2 + 2\" / \"Don't It Make You Wanna Dance\" (Wooden Nickel WB-10194)\n2014 - \"The Walk\" (JRD Records)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1682122",
+   "title": "Donnie Iris",
+   "url": "https://en.wikipedia.org/wiki/Donnie_Iris",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Rapper The Jaggerz song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donnie Iris (born Dominic Ierace, February 28, 1943) is a retired American rock musician known for his work with the Jaggerz and Wild Cherry during the 1970s and for his solo career beginning in the 1980s with his band, the Cruisers. He wrote the No. 2 Billboard hit, \"The Rapper\", with the Jaggerz in 1970 and was a member of Wild Cherry. He also achieved fame as a solo artist in the early 1980s with the No. 29 hit \"Ah! Leah!\" and the No. 37 hit \"Love Is Like a Rock.\"\nIn addition to performing on the first three Jaggerz albums and the fourth and final Wild Cherry album, Iris with his solo band has released eleven studio albums, one EP, two live albums and two compilations. He continues to intermittently release new material and tour throughout the Youngstown, Ohio; Cleveland, Ohio and greater Pittsburgh areas.\n\n## Early life and early career (1943–63)\nDominic Ierace was born to Samuel and Carrie Ierace in New Castle, Pennsylvania which is northwest of Pittsburgh. He grew up in Ellwood City a short distance to the southeast from New Castle. Dominic learned to sing at an early age from his mother who had sung in Curly Venezie's orchestra. He practiced by singing along with his mother's favorite singers, Frank Sinatra and Tony Bennett. With his mother's encouragement, Donnie began singing at weddings when he was five. By the time he was eight he was performing on local television and entering talent contests.\nOver time, Donnie Ierace began to develop his own interests in music with the advent of rock music, drawing inspiration from Elvis Presley, Buddy Holly, later from the Beatles, the Rolling Stones, and even R&B and soul artists Marvin Gaye and Ray Charles in addition to other Motown acts. The popularity of rock and roll inspired Ierace to become a self-taught guitarist. When his voice changed around age 12, he gave up singing and took up the drums.\nAbout the time he was a senior in high school (circa 1961), Ierace's voice changed again and he returned to singing. He formed a vocal doo-wop group called the Fabutons with Johnny Roth, Anthony Matteo, Lou Delessandro, and Chuckie Hasson and performed gigs in Beaver and Lawrence counties in Pennsylvania. However, the group only performed a few times before disbanding and Ierace went to college. While attending Slippery Rock State College in Slippery Rock about 16 miles to the northeast of New Castle, Ierace formed a band called the Tri-Vels with guitarist Jim Evans and drummer Dave Amodie, two fellow students at Slippery Rock. With the addition of bassist Dave Reiser, they renamed themselves Donnie and the Donnells. The band in both incarnations played R&B and pop rock covers at fraternity parties and lasted from about 1961 to 1964.\n\n## The Jaggerz and Wild Cherry (1964–79)\nAround 1964, Ierace left Donnie and the Donnells to form the Jaggerz (originally the \"Jaggers\") with Benny Faiella of Gary and the Jewel Tones. After a few changes in the line-up early on (including acquiring Jimmie Ross and Jim Pugliano from the Bell Boys), the group became popular playing R&B covers throughout western Pennsylvania and northeast Ohio. Eventually, Ierace and the Jaggerz began to write their own material and secured a contract with Gamble Records. Their first album, Introducing the Jaggerz, was released in 1969. The album was only a minor success, mainly receiving airplay in Iris' native Beaver County and the rest of the greater Pittsburgh area. Perhaps most importantly, it was the first album Ierace recorded on.\nIerace and the Jaggerz first came to national prominence in 1970 for the No. 2 hit \"The Rapper,\" written by Ierace and included on their second album, We Went to Different Schools Together, released on the Kama Sutra label. The album reached No. 69 on the chart. The Jaggerz released one more album, Come Again in 1975 when they signed with Wooden Nickel Records. However it failed to produce any more hits for the group. Between 1975 and 1976, most of the Jaggerz' longtime members left the group, including Ierace in 1976. The Jaggerz eventually broke up around 1977 but reunited in 1989 without Ierace, who by that point was well into his solo career.\nAfter his departure from the Jaggerz, Ierace began to learn engineering at Jeree Recording in New Brighton, Pennsylvania to the northwest of Pittsburgh. Also, he played shows from 1976-1978 with B. E. Taylor. While working at Jeree, the band Wild Cherry (a hot commodity because of their 1976 hit \"Play That Funky Music,\" which had been recorded there) was booked for a recording session. Ierace helped engineer their third album, I Love My Music. The band was also looking for a new guitarist and after learning of Ierace and his association with \"The Rapper,\" he was recruited by frontman Rob Parissi. Ierace went on the road with the group for about a year and was featured on their 1979 album Only the Wild Survive.\nThroughout the 1970s, Ierace was credited by various names on Jaggerz and Wild Cherry albums: by his birth name, Dominic Ierace; Don Ierace; and a stage name he had adopted to make it easier for people to remember his name, Don Iris. By the end of the decade, as least in his music/public life he went by the name of Donnie Iris. During that period he became acquainted with Mark Avsec, then playing keyboards for Wild Cherry. Wild Cherry was unable to duplicate the success of \"Play That Funky Music\" and broke up by the end of the decade. Becoming good friends, Iris and Avsec decided to form a project together after Wild Cherry's breakup and the two began writing songs. Their first release had the disco-influenced single \"Bring on the Eighties\" backed by a cover of \"Because of You\" in 1979; however it failed to garner attention. They decided to go in a harder direction with their next release returning to the studio with guitarist Marty Lee Hoenes, bassist Albritton McClain, and drummer Kevin Valentine who at the time was in the band Breathless with Avsec, to record his first album. The line-up became known as Donnie Iris and the Cruisers.\n\n## Donnie Iris and the Cruisers' peak years (1980–85)\nIris' first album, Back on the Streets, was released in July 1980 on Midwest Records, a small Cleveland label. With the track \"Ah! Leah!\" receiving airplay in Boston, Cleveland and Pittsburgh, MCA Records took notice and quickly signed Iris to a five-album deal and re-released the album nationally in October. The first single \"Ah! Leah!\" peaked at No. 29 on the Billboard Hot 100 (and No. 34 in Australia) in February 1981 and became one of the most frequently played AOR tracks of the year, and the album reached No. 57 on the Billboard 200. In addition, the band launched a national tour to promote the album and its follow-up during the summer of 1981.\nThe follow-up album, King Cool, credited to Donnie Iris and the Cruisers, was released in August 1981 and garnered the band more success, with \"Love Is Like a Rock\" reaching No. 37 on the Hot 100 and No. 9 on Billboard's Top Tracks chart.  Two other songs from the album also received significant radio airplay; \"My Girl\" became his biggest hit on the Hot 100, peaking at No. 25, while \"Sweet Merilee\" charted on the Rock Tracks chart at No. 31. In addition, he gained the nickname King Cool from this album in the later part of his career. However, the album itself charted less successfully at No. 84. After the long tour promoting their two previous albums, the band continued songwriting and in the fall of 1982 released The High and the Mighty. The album contained the single \"Tough World,\" but only charted at No. 180, marking a decline in his success, but the band still was determined to release new material.\nTheir next album one year later, Fortune 410, contained the hit single \"Do You Compute?\" which was used by their label MCA and the computer company Atari to form a cross-marketing promotion. Because the promotional partnership was secured prior to release of the album, it was possible to use the Atari 1200 XL Home Computer in poster photography, as well as in the video clip for \"Do You Compute?\", which aired on MTV. The title of the album is a reference to the trademark glasses Iris wears, Fortune 410's. The combination of marketing and the promotion for its hit single allowed the album to chart higher than its predecessor. Despite Fortune 410 charting higher than The High and the Mighty, MCA was displeased that both albums did not chart as high as Back on the Streets and King Cool had. The label suggested that the band allow them to bring in a new producer, displacing Mark Avsec, as well bring in new songwriters. Iris and the Cruisers, wanting to keep as much of their creative freedom and sound as they could, said no. As a result, MCA dropped the band in 1984.\nShortly after being let go from MCA, the band signed with the small HME Records label. Their next album, No Muss...No Fuss, released in 1985, continued the trend set by Fortune 410 by charting at No. 91 with the single \"Injured in the Game of Love\". Both of the aforementioned albums ended up being more critically acclaimed than The High and the Mighty.\n\n## New Cruisers lineups and different projects (1986–93)\nJust prior to the release of No Muss...No Fuss, the band began to split into different directions. Valentine, the drummer and bassist McClain left to join a new group, the Innocent whose members included future Nine Inch Nails main man Trent Reznor. The two were replaced by Scott Alan Williamson on bass and Tommy Rich on drums. In the same year, keyboardist Mark Avsec released a solo project with the moniker Cellarful of Noise. Even after releasing the eponymous debut album that same year, Cellarful of Noise, Avsec and Iris maintained that Donnie Iris and the Cruisers was still their main focus, and that they wanted to continue to release new albums with the band and its new line-up. The band returned to the studio in 1986 and recorded a new album titled Cruise Control; however, a lawsuit with the band's former label MCA resulted in the shelving of that album pending the resolution of the lawsuit.  The album itself has still not been released as of 2020, although six tracks from it appeared on 1992's Out of the Blue and a cover of \"Reach Out\" recorded during the Cruise Control sessions appeared on the 1989 compilation WDVE Pittsburgh Rock & Roll '89.  Also around this time, the HME label that the band had signed with to record No Muss... No Fuss went out of business, leaving Donnie Iris and the Cruisers as an unsigned act.\nSince the band seemed to have hit a road block, Iris partnered with Avsec on the second Cellarful of Noise album, Magnificent Obsession, which was released in 1988. The album produced a moderately successful single, \"Samantha (What You Gonna Do).\" In the early 1990s Iris set up a mortgage company, SIMCorp, with partners Lynn Shelley and Priscilla Micinko, as a side business from the band. SIMCorp in Aliquippa, Pennsylvania southeast of New Castle, was owned by Iris for nearly twenty years.\nDonnie Iris and the Cruisers returned to the studio in 1992 to release their first album containing new material since 1985. Titled Out of the Blue, the album was a compilation album containing older hits and new material.  It failed to have any impact on the charts, however. Still, the band toured throughout the rest of the year around Pennsylvania and Ohio, and attracted newer and younger fans from the area. The band released another album in 1993, Footsoldier in the Moonlight. At this point, the band underwent yet another line-up change as drummer Tommy Rich departed the group. His replacement, Steve McConnell, auditioned & was hired-on in the summer of 1992, long enough to record on and tour behind Footsoldier in the Moonlight and can be heard on live recordings from 1992 & 1993. Later in 1994, Rich rejoined the group.\n\n## Later endeavors and new albums (1994–2009)\nIn the summer of 1994, original members Albritton McClain, and Valentine temporarily reunited with Iris, Avsec, and Hoenes to record the first album of all new material by the original line-up in nearly 10 years. During recording, the band performed one reunion show together at Conneaut Lake which is southwest of Erie, Pennsylvania. The album Poletown was released in 1997.\nIn 1998, the band released their first live album. A collection of tracks played at Nick's Fat City, a popular Pittsburgh nightclub, Live! At Nick's Fat City was the first release to feature bass guitarist Paul Goll, who had been touring with the band since 1993, along with drummer Tommy Rich. 1999 saw the release of an Iris collaborative project entitled Together Alone, featuring contributions from other regionally popular artists like Michael Stanley, Scott Blasey, B. E. Taylor, and Joe Grushecky. After Alone, which featured a softer side of Iris's vocals, the band took a break from releasing new material but continued to perform regularly through the decade.\nThe first true compilation album from the band was released in 2001 by their former label at MCA: 20th Century Masters: The Millennium Collection: The Best of Donnie Iris, featuring material from the band's four MCA-released albums from the early 1980s. In 2004, the band celebrated its 25th anniversary with a new compilation album featuring their rarer material, 25 Years, and performed live at the Chevrolet Amphitheatre in Pittsburgh for 4,000 people. The concert was known for featuring a four drummer lineup of current and previous drummers for the band; Valentine, Tommy Rich, Brice Foster, and Mark Avsec's daughter Danna Avsec who was the guest drummer. Since then, the band has used a three drummer line-up for several concerts. The band's 2006 album, Ellwood City, was a tribute to Iris's hometown, Ellwood City, Pennsylvania. June 17, 2006 was recognized throughout Lawrence County, Pennsylvania as Donnie Iris Day by Ellwood City Executive Council President Glenn Jones and Mayor Roy P. Meehan. Iris also received special commendations and awards from United States congresswoman Melissa Hart and Pennsylvania state representative Frank LaGrotta.\nIn 2008 and 2009, King Cool Light was developed after Mark Avsec realized that \"King Cool\" sounded like the name of a refreshing beer. He later approached Iris and Marty Lee Hoenes who both immediately liked the idea, giving birth to King Cool Limited. King Cool Light was unveiled on November 20, 2009, at Club Diesel in Pittsburgh during the band's 30th anniversary concert. Every case was sold out, but 25 more cases were brought in, which were also sold out. The band's first EP, You Can't Really Miss Me If I Never Go Away, was released in 2008. It was followed in 2009 with their second live album, Ah! Live!, recorded at shows in Erie and Kittanning, Pennsylvania northeast of Pittsburgh.\n\n## Recent years (2010–present)\nIn an interview with Cleveland Scene published on February 3, 2010, Mark Avsec announced that the band's next project would be a Christmas album. Ah! Leluiah! was released on November 1",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

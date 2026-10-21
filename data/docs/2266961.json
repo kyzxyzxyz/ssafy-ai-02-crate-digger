@@ -1,0 +1,673 @@
+{
+ "song_id": 2266961,
+ "full_title": "Back To Back by Drake",
+ "queries": [
+  "Back To Back Drake song",
+  "Shut ’Em Down Public Enemy song",
+  "Feed The Streets 12 album",
+  "Drake discography",
+  "No I.D. producer",
+  "Music copyright infringement cases"
+ ],
+ "candidates": [
+  {
+   "title": "Back to Back (song)",
+   "url": "https://en.wikipedia.org/?curid=47482544",
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Falling Back (song)",
+   "url": "https://en.wikipedia.org/?curid=71049218",
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "More Life",
+   "url": "https://en.wikipedia.org/?curid=52078621",
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "My Boomerang Won't Come Back",
+   "url": "https://en.wikipedia.org/?curid=27364631",
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Back That Azz Up",
+   "url": "https://en.wikipedia.org/?curid=2924733",
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shut 'Em Down (Public Enemy song)",
+   "url": "https://en.wikipedia.org/?curid=10955687",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Shut 'Em Down",
+   "url": "https://en.wikipedia.org/?curid=38464611",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Public Enemy discography",
+   "url": "https://en.wikipedia.org/?curid=9180524",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Apocalypse 91... The Enemy Strikes Black",
+   "url": "https://en.wikipedia.org/?curid=1090544",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Public Enemy",
+   "url": "https://en.wikipedia.org/?curid=22841",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Feed Tha Streets II",
+   "url": "https://en.wikipedia.org/?curid=60567891",
+   "query": "Feed The Streets 12 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Feed Tha Streets III",
+   "url": "https://en.wikipedia.org/?curid=66690902",
+   "query": "Feed The Streets 12 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roddy Ricch",
+   "url": "https://en.wikipedia.org/?curid=59126369",
+   "query": "Feed The Streets 12 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Streets (punk album)",
+   "url": "https://en.wikipedia.org/?curid=14482442",
+   "query": "Feed The Streets 12 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Don't Look Down (Rod Wave album)",
+   "url": "https://en.wikipedia.org/?curid=54168438",
+   "query": "Feed The Streets 12 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake singles discography",
+   "url": "https://en.wikipedia.org/?curid=24633870",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nick Drake discography",
+   "url": "https://en.wikipedia.org/?curid=7052233",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake Bell discography",
+   "url": "https://en.wikipedia.org/?curid=23715096",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D.",
+   "url": "https://en.wikipedia.org/?curid=2398026",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D. production discography",
+   "url": "https://en.wikipedia.org/?curid=24225610",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From the Private Collection of Saba and No I.D.",
+   "url": "https://en.wikipedia.org/?curid=79425431",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life Is Good (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=32995829",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Record producer",
+   "url": "https://en.wikipedia.org/?curid=53207",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Music copyright infringement cases",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pharrell Williams v. Bridgeport Music",
+   "url": "https://en.wikipedia.org/?curid=64331552",
+   "query": "Music copyright infringement cases",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Download",
+   "url": "https://en.wikipedia.org/?curid=349732",
+   "query": "Music copyright infringement cases",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Music copyright infringement cases",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cox Communications, Inc. v. Sony Music Entertainment",
+   "url": "https://en.wikipedia.org/?curid=80361366",
+   "query": "Music copyright infringement cases",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2266961",
+   "title": "Back To Back by Drake — Genius 곡 설명",
+   "url": "https://genius.com/Drake-back-to-back-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Back to Back” is the second of Drake’s responses to Meek Mill following his allegations of ghostwriting in July 2015, via a now-deleted tweet:\n\n\n\nThe title refers to the second diss track in a week (it came just four days after Drake dissed Meek Mill on “Charged Up”), as well as The Toronto Blue Jays winning back to back championships.\n\nTrue to his word, Drake performed the song live at OVO Fest accompanied by fan-made memes that dissed Meek Mill, a move taken straight from the Jay Z playbook. This is widely considered as the point where Drake won the beef.\n\nThe song cover shows Joe Carter, of Drake’s hometown team the Toronto Blue Jays, after he hit the winning home run from the 1993 World Series against Meek’s hometown team, the Philadelphia Phillies. The Blue Jays won the year before in 1992, earning “back to back” titles. Carter went to twitter to personally thank Drake for using his picture as cover art.\n\nThe release date of this track was no mistake, as the Phillies and Blue Jays faced off that same night (July 29th, 2015) on Sportsnet. Poetically, the Blue Jays came out on top, 8-2.\n\n\n\nAfter Meek’s response track “Wanna Know” was released, Drake prepared a third diss track entitled “3Peat”, and played it at his OVOFest headlining show. However, the diss was never released in full.\n\n“Back To Back” was nominated in the “Best Rap Performance” category at the 2016 Grammy Awards, the first diss track to do so.\n\nIn an interview on October 28, 2016, Meek Mill finally revealed what he thought about the track, stating:\n\nI ain’t think it was no shit that people was gonna be like, ‘you got killed.’ I thought it was hot. Like when we shoot at niggas, you gotta shoot a nigga through the heart. When you wake up in the mirror, you looking in the mirror, you hearing what the nigga told you, some shit about yourself that you can’t even deal with. That’s how we battle where we come from.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-36782",
+   "title": "Shut 'Em Down by Public Enemy — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Public-enemy-shut-em-down-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A big hit for Public Enemy thanks to the Pete Rock Remix",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2263716",
+   "title": "Charged Up by Drake — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-charged-up-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After Meek Mill fired off shots at Drake for supposedly rapping a ghostwritten verse for their collaboration on Meek’s new album Dreams Worth More Than Money, “R.I.C.O.”, Drake premiered this track on the Beats 1 OVO Radio as a response. Drake slyly disses Meek while maintaining that this beef has made him an even hungrier artist.\n\n\n\nMeek responded with two tweets shortly after the release:\n\nhttps://twitter.com/MeekMill/status/625101719836434433\n\nhttps://twitter.com/MeekMill/status/625107936185090048\n\n4 days after this track, on July 29th, Drake released yet another diss named “Back To Back.” Meek finally responded on July 30th with “Wanna Know.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-703755",
+   "title": "You & The 6 by Drake — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-you-and-the-6-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is dedicated to Drake’s mother, Sandi Graham. Drake discusses many of the issues he had growing up, and how both his city and his mother helped him cope with all of it.\n\n\n\nAlso the song samples another mixtape song, “The Calm” from So Far Gone between the 1st and the 2nd verse.\n\nI’m just so far gone\nOctober’s own\nPlease leave me alone\nDrunk off champagne\nScreamin' in the phone\nSee my house is not a home",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2024226",
+   "title": "R.I.C.O. by Meek Mill (Ft. Drake) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Meek-mill-rico-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Meek Mill and Drake show us what real friendship looks like: these rappers are tight with their crew, and if one of them goes down, they all go down together. Ironically, this song would later start a beef between the two.\n\nMeek and Drake connect on “R.I.C.O.”, their second collaboration on a solo track, following “Amen” from Meek Mill’s debut album Dreams & Nightmares.\n\nThe two rappers' braggadocio runs rampant throughout, alluding to the titular R.I.C.O. statute, while heavy Drake collaborator Vinylz sets a laid back Toronto vibe.\n\nMeek has mentioned the R.I.C.O. act on more than one occasion.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3194218",
+   "title": "KSI's Little Brother by Miniminter — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Miniminter-ksis-little-brother-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is Simon’s response to Deji’s (a.k.a. ComedyShortsGamer) diss track, which targeted not only him but the rest of the Sidemen.\n\nThe beef directly between Simon and Deji began on Twitter, which led Deji to give up on a disstrack he said he was working on for a long time (though it was not said whom it was directed to) and make a new one on the Sidemen. Reportedly, this is the last time Simon wants to get involved in the Sidemen beef.\n\nhttps://twitter.com/miniminter/status/896120956459958272",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2878287",
+   "title": "Rap - ראפ by Lukach - 'לוקץ (Ft. Cohen - כהן & Michael Swissa - מיכאל סוויסה) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lukach-rap-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "השיר הרביעי מתוך המיקסטייפ הראשון של לוקץ' – דונאלד טראפ מיקסטייפ.\nהשיר נגמר בדקה 11:11.\nהשיר מסמפל את השיר:\nBack To Back של Drake\nDaxz בהפקת\nhttps://soundcloud.com/octobersveryown/drake-back-to-back-freestyle",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3607315",
+   "title": "Yikes by Eric Bellinger — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Eric-bellinger-yikes-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Welcome to R&Beef, today’s main course is Tory Lanez, here to be devoured by Eric Bellinger. Bellinger is out with a dope diss track, full of sharp jabs, and devoid of sneak dissing. Unlike Tory, who failed to mention Eric’s name in his last diss track “Hate to Say”, Eric has gone in on this track calling Tory out in all kinds of ways.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2340926",
+   "title": "Back to Bars by C. Tangana — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/C-tangana-back-to-bars-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Back to Bars” es un regreso al C. Tangana que solía rapear durante su adolescencia, cuando aún se llamaba Crema.\n\nEn la canción C. Tangana aprovecha para hacer varios guiños y referencias a antiguos compañeros del rap underground que lo acompañaron cuando él también era parte de ese mundo. Entre las varias menciones a otros raperos destacan la mención al álbum de Selok, la referencia a “Haciendo Historia” y el guiño hacia Leyendas Legales.\n\nLa canción fue anunciada por medio de un tuit que C. Tangana publicó el mismo día que se anunció la cuarta canción del 10/15, el 28 de octubre del 2015.\n\nAquel tuit decía:\nhttps://twitter.com/c_tangana/status/659346427043258368?s=20",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-76fd1df8-23c3-4c64-8ec4-5991bd00a334",
+   "title": "Back To Back by Drake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/76fd1df8-23c3-4c64-8ec4-5991bd00a334",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Back To Back (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Shut ’Em Down - Public Enemy: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop, conscious hip hop)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466020",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466020",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is in response to a series of tweets Meek Mill sent Drake’s way accusing him of using a ghost writer for his verse on his song “R.I.C.O.” While Drake has since fired back on wax with “Charged Up,” Meek continues to Tweet about the situation. Not the response you would expect from a man who’s “trigger finger itchin'.”\n\nhttps://twitter.com/MeekMill/status/625101719836434433\n\nIn similar fashion to “Charged Up,” Drake channels Eminem’s 8 Mile vibe and flips a negative about him into a positive. What’s worse than getting dissed by a rapper? Getting dissed by a singer. Moreover, he uses the popular internet meme – “Drake the type of nigga that_____.” to flip a joke about himself on its head and use it against Meek.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466334",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466334",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In her song “Buy A Heart” from The Pinkprint, Nicki expressed both her desire for Meek and her fear of jumping into a relationship with him. She wasn’t sure if he was emotionally ready, and wanted him to “open up” to her.\n\nDrake pokes fun at this, once again implying Nicki wears the pants both in their relationship and their business deals – he is merely the “opening act” on her Pinkprint Tour. Even then, he’s only one of many—Rae Sremmurd, Tinashe and DeJ Loaf appear on the tour as well. He’s opening up more alright, because he’s only the opening act.\n\n\n\nMeek and Nicki confirmed their break up in January 2017. While Nicki was mature and respectful, Meek took a parting shot at her fashion sense.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466081",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466081",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake (unofficially) shouts out label-mate Nicki Minaj and recommends she protect her assets as the primary breadwinner in the relationship. Considering Meek’s worth $3 million and Nicki’s worth $60 million, he has a point.\n\nDrizzy offers the same advice to Nicki as Kanye did to the world in “Gold Digger”:\n\nIf you ain’t no punk, holla, “We want prenup!”\n“We want prenup!” (Yeah!)\n\nIt should also be noted, Drizzy is imitating Nicki’s trademark voice and lyrical style with “wifin' niggas.” Drake satirically raps from her perspective, suggesting Meek is a joke, and shining light on how much lower on the rap food chain Meek is than both Drake and Nicki.\n\nMeek and Nicki broke up in early January 2017.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466035",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466035",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The enemy of your enemy is your friend, so Drake decided to align with Power 105.1’s Charlamagne Tha God – a known Drake “hater” and a sworn enemy of rival radio station Hot 97’s Funkmaster Flex. Flex supported Meek Mill during the beef, dropping the reference tracks of alleged ghostwriter Quentin Miller, as well as premiering Meek Mill’s diss “Wanna Know.”\n\nIn response to the spreading beef, Charlemagne named Flex Donkey of the Day, delivering a eulogy to Flex’s credibility that trended worldwide. Shortly after, Charlemagne also gave Meek Mill donkey of the day honors.\n\nOh, and the 6 God actually bought Charlamagne 6 bottles.\n\nhttps://instagram.com/p/5uWHk5TNbS/",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466066",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466066",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake took time out of the studio to “do some charity” and deal with Meek, but with this track he thinks there will be no reason for him to go back to the beef, and he can get back to his album Views, which was released in April of the following year.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466012",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466012",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Meek stayed silent in the four days after Drake released “Charged Up,” so this freestyle is the second of back-to-back volleys from Drake’s side of the beef.\n\nMel Gibson and Danny Glover stand back to back in the poster for Lethal Weapon 3, and Michael Jordan delivered consecutive titles in 1996 and 1997.\n\n\n\nInterestingly, Jordan won a third consecutive title in 1998, and along with the championship ring Drake posted on instagram, it was enough to start rumors of a track called “Three Peat.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466009",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466009",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song marks Drake’s second track aimed at Meek Mill. When this song was released, Meek had only responded on Twitter. It wasn’t until the day after this song was released did he drop “Wanna Know.”\n\nThe song cover on Soundcloud shows Joe Carter playing for Drake’s hometown team, the Toronto Blue Jays, after he hit the home run that won the 1993 World Series against Meek’s hometown team, the Philadelphia Phillies. The Blue Jays had won the year before in 1992, thus winning “back to back” titles.\n\nDrizzy really thought this one out: the same day this song was released, the Blue Jays and Phillies were scheduled to play. Poetically, the Blue Jays defeated the Phillies 8-2.\n\nCarter has since responded, shouting out Drizzy on Twitter to personally thank him for using his picture as cover art.\n\n\n\nDrake, the king of memes, channels DJ Khaled’s classic “Another One” meme.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466117",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466117",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track dropped very early on the 29th of July 2015, making it the second song Drake dropped aimed at Meek Mill in just four days after this tweet, among others, sparked a feud.\n\nhttps://twitter.com/MeekMill/status/623700698509758464\n\nThe first song, “Charged Up,” premiered on OVOSOUND Radio on the 25th of July, along with the singles “Right Hand” and “Hotline Bling.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466231",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466231",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake calls himself out for the Jordan reference above, then goes against his usual stance of not replying to disses. He’s been involved in back and fourths over the years with the likes of Pusha T and Common, but never directly responded. On “Successful,” from his debut mixtape So Far Gone, he rapped:\n\nDiss me, you’ll never hear a reply for it\n\nIn time, a wiser, older Drake may look back at his beef with Meek and laugh at himself for even participating in it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466168",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466168",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After hitting Meek with a 1-2 punch, Drake feels like he’s landed a knock out blow and doesn’t want to hear about Meek or this ghostwriting business again. Drake even feels that when Nicki inevitably breaks up with Meek, he won’t speak on it even if Meek tries to go at him again for attention. Nicki broke up with Meek in January 2017:\n\nhttps://twitter.com/nickiminaj/status/817011839401922566\n\nDrake has not yet commented. Shortly before Nicki’s post, Drake announced he would stop performing the song and claimed a New Years Eve party in Las Vegas was the last time he’d do so.\nhttps://www.youtube.com/watch?v=f1wfqxx9CC4",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466123",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466123",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "According to the myth, Midas was the king of Phrygia, a Greek polis in Asia Minor. After he did a favor to one of the Gods, he was promised to have one wish granted, and he asked for a golden touch: everything he touches would turn to gold. While at first he was happy with his new gift, he came to suffer for it. Eventually he turned his own daughter into a golden statue.\n\n\n\nThis may be a reference to this line from “Charged Up” – “I see you niggas having trouble going gold.” While Meek can barely go gold, Drake produces certified “gold material” (500,000+ units sold) without even trying.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466014",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466014",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "William “Worldwide Wes” Wesley is considered one of the most influential businessmen in sports, especially basketball.  “Check me” is a basketball term that means to “challenge me.” By saying “you can never check me,” Drake continues the basketball analogy by belittling Meek.\n\nThis is the second time Drake has personally mentioned Wes in a song. In his verse on Mary J. Blige’s “The One,” he says:\n\nWes put me on the marquee flight life\nPlus I go hard for the woman that I might wife\n\nAnd of course, Jay Z shouted out Wes on Drake’s “Pound Cake/Paris Morton Music 2”:\n\nShout out to World Wide Wes\nEverywhere we go, we leave a worldwide mess",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466272",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466272",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Boasy” and “gwanin wassy” are slang terms originally from Jamaica, but picked up by Toronto. There’s a vast population of West Indians in Toronto, see a list for specialized Toronto/OVO slang here.\n\nThe term “boasy” originated from the Reggae scene and means confident or showing off. It stems from “boasty.”\n\n“Gwanin” and “wassy” mean “going on,” and “crazy” respectively, Drake’s “going crazy.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466049",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466049",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake’s first record aimed at Meek, “Charged Up,” was released on the 25th of July, while this song was released on four days later on the 29th. Meek didn’t issue a response on wax until July 30th.\n\nDrake does indeed own a Rolls Royce Wraith. While King Ab, also known as AR-AB, is a popular underground rapper from Meek’s hometown Philadelphia who has also been beefing with Meek in 2015.  It’s rumoured AR-AB just signed with OVO, as per King Ab’s tweet below.\n\nhttps://twitter.com/AssaultRifleAB/status/626349607166038016\n\nAR-AB also joined in on the beef by dissing Meek Mill in his own “Back to Back” freestyle.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466078",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466078",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Shortly after Drake dropped “Charged Up,” Toronto’s City Councillor Norm Kelly jumped into the situation and tweeted Meek saying he “wasn’t welcome in Toronto anymore.”\n\nTootsies could be a reference to the famous strip club in Miami, where according to SPIN Magazine, rappers and athletes are staples on the second floor, with a shoulder rub costing around $20.\n\nSimilarly, it could be a reference to Ms. Tootsies, the famous soul food spot in Meek’s home town, Philadelphia. The second floor is for guests of high status. Drake mocks Meek with the “shoulder rub” line because Drake feels like he’s treated better than Meek, even in his hometown.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466327",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466327",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Drake’s 6th annual OVO Fest, which is held in Toronto every year, and took place August 1st through August 3rd.\n\nUnlike Meek Mill, who got booed at a Toronto concert, Drake got a warm welcome from his fans at OVO Fest. The first song that Drake performed was indeed “Back To Back,” complete with memes making fun of Meek playing in the background.\n\nhttp://twitter.com/thefader/status/628371934363783168/photo/1",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466084",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466084",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Boy” is a nickname Drake gave himself, along with his Instagram handle name, Champagne Papi.\n\nAfter Meek Mill called him out on Twitter for using a ghostwriter and Funkmaster Flex dropped the “10 Bands” reference track, Drake felt like he had no option but to release a diss record. “Charged Up” was released on July 25th, while this record dropped 4 days later on the 29th.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466118",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466118",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Meek has been in jail twice, so he knows what it means to be desperate for freedom. Drake compares his desperation for freedom and fame. If Meek snitched on Drake to promote his own music, how far will he go to stay out of jail?\n\nhttps://twitter.com/MeekMill/status/625960152018087937\n\nDrake doesn’t respect people who diss him to become famous, and normally just ignores them. Occasionally he has to put people in their place, as he explained on “You & The 6”:\n\nI really hate wasting your time to check a clone or two, momma\nIt’s just they cloning me, momma\nThem niggas wannabes, momma\nIts like – I’m the one they wanna be, momma",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466019",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466019",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "And now Drake digs into the beef’s genesis. Meek Mill, frustrated that Drake didn’t promote Dreams Worth More Than Money, said Drake didn’t write his verse on “R.I.C.O,” and lashed out in a twitter rant. Here, Drake brushes off the ghostwriting accusations once more, and claims he doesn’t really see the reason Meek is going at him.\n\nThis is the second track Drake has dropped addressing the beef (hence “Back to Back”), but Meek still doesn’t have anything other than twitter to back his statements. He was supposed to release a response track on July 27th, but he once again took to social media instead, posting  a 15 second audio of – screams.\n\nhttps://twitter.com/Drake/status/626304322981105664",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7466110",
+   "title": "Back To Back by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7466110",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake doesn’t think Meek is real. While Drake now has two songs firing shots, Meek has none, and continues to use social media to diss Drake.\n\nhttps://twitter.com/DJA_Tron/status/626317089016410112\n\n“The great one” refers to Wayne Gretzky, arguably the best hockey player of all time. Since Drake is Canadian, you can imagine that he grew up watching the legend play.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47482544",
+   "title": "Back to Back (song)",
+   "url": "https://en.wikipedia.org/wiki/Back_to_Back_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Back To Back Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Back to Back\" is a diss track by Canadian rapper Drake directed at American rapper Meek Mill during their 2015 feud. Released on July 29, 2015, it was the second diss track released by Drake in the feud, following \"Charged Up\". The song was described as a \"bouncier freestyle\" than the latter track.\nThe song saw critical and commercial success, peaking at number 21 on the US Billboard Hot 100 and being nominated for Best Rap Performance at the 58th Grammy Awards. Drake performed both \"Charged Up\" and \"Back to Back\" live at OVO Fest 2015.\n\n## Cover art\nThe album's cover art is a still of game 6 of the 1993 World Series, when former professional baseball player Joe Carter of the Toronto Blue Jays famously hit a walk-off home run to win the series against the Philadelphia Phillies. The Blue Jays repeated as World Series champions, becoming the first MLB franchise founded after 1903, and 7th overall, to win back-to-back titles.\n\n## Meek Mill–Drake beef\nOn July 22, 2015, Meek Mill publicly criticized Drake on Twitter after being upset with the latter's lack of involvement with the promotion of his sophomore album Dreams Worth More Than Money, claiming that Drake had used ghostwriters to write his verse on \"R.I.C.O.\", and then releasing the reference track to the song.  Following this, Drake released two diss songs within a week, \"Charged Up\" and \"Back to Back\", both aimed at Meek Mill.\nThe song's title references the Toronto Blue Jays', Drake's hometown team, winning back-to-back World Series championships in 1992 and 1993. They won their second consecutive championship by defeating the Philadelphia Phillies, Meek Mill's hometown team, in the 1993 World Series. Joe Carter, who hit the walk-off home run that ended the series, is depicted on the single's cover.\n\n## Release\nThe song was released on July 29, 2015, the same day that the Blue Jays and Phillies played against each other. It also is a reference to the Back-to-Back release of diss tracks. Meek Mill later responded with another diss song about Drake, titled \"Wanna Know\". Meek Mill later removed his diss to Drake on SoundCloud.\n\n## Commercial performance\n\"Back to Back\" debuted and peaked at number 27 on the Billboard Canadian Hot 100. The song also debuted and peaked at number 21 on the Billboard Hot 100, with its chart entrance fueled by 122,000 first-week digital download sales and 4.5 million streams. As of September 2015, \"Back to Back\" has sold 253,000 copies in the United States. The song is 2× platinum per the Recording Industry Association of America (RIAA).\n\n## Cultural significance and aftermath\nA different version of the song with humorous lyrics was used in the Saturday Night Live skit \"Drake's Beef\", in the May 14, 2016 show (Season 41, Episode 20), which Drake performed on and hosted.\nAfter the two rappers repaired their relationship, they went on to release the collaboration \"Going Bad\" in 2018. Meek Mill shouted out \"Back to Back\" in the verse, with the line \"Me and Drizzy back-to-back, it's gettin' scary\" followed by an ad-lib of \"Back-to-Back!\".  Meek Mill also freestyled over the \"Back to Back\" beat during a December 2018 appearance on Funkmaster Flex’s Hot 97 radio show.\n\n## Legacy\nIn a 2024 list of the 50 best diss tracks in hip-hop history, Complex put \"Back to Back\" at #8, saying it \"builds to raucous moments that serve as death blows to Meek Mill and also creates club-ready bellow-along-with-your-boys moments—it’s genius\". The song was also referenced by American rapper Kendrick Lamar during the Drake-Kendrick Lamar feud on his single \"Euphoria\".\nFollowing the 2025 World Series where the Los Angeles Dodgers defeated the Toronto Blue Jays, ESPN posted a photo recreating the cover with the Dodgers on field celebrations, referencing both the feud between Drake and Lamar as well as the fact the Dodgers had won the previous year.\n\n## Personnel\nAll are credited as songwriters. Adapted from TIDAL and comments to Genius.\n\nDaxz – producer\nDrake – co-producer, vocals\n40 – co-producer\nNav – producer, chords\n\n## Certifications and sales\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10955687",
+   "title": "Shut 'Em Down (Public Enemy song)",
+   "url": "https://en.wikipedia.org/wiki/Shut_%27Em_Down_(Public_Enemy_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Shut 'Em Down\" is a song by American hip hop group Public Enemy. It was released in 1991 via Def Jam Recordings as the second single from the group's fourth studio album, Apocalypse 91... The Enemy Strikes Black (1991). Recording sessions took place at The Music Palace in Long Island. Production was handled by the Imperial Grand Ministers of Funk, with The Bomb Squad serving as executive producers. An accompanying music video was directed by Mark Pellington.\n\n## Background\nPublic Enemy's Chuck D explained to Melody Maker in 1991: \"'Shut 'Em Down' is about major corporations like Nike taking profits from the black community, but not giving anything back, never opening businesses in black areas. And it's saying that the best way to boycott a business is to start your own\".\nPart of group member Chuck D's voice was sampled on the track \"Ten Crack Commandments\" by The Notorious B.I.G. off his album Life After Death.\nThe opening of the song was used by Russell Simmons Television Productions (RSTV) during the closing credits of Def Comedy Jam.\nThis song was used in the 2008 thriller film Lakeview Terrace, the 2009 video game Madden NFL 10 and the 2014 video game NBA 2K15.\nA mashup of the song with The Prodigy's \"Stand Up\" was created by fan Pony Sixfinger, who posted it on his YouTube channel. After Liam Howlett of the Prodigy saw it, the band released an official version of the mashup, the song \"Shut 'Em Up\". (The new release's title was a combination of the words from the two original songs' individual titles, making the title, like the song itself, a mashup). The song was included as a bonus track on the expanded edition of The Day Is My Enemy. The mashup, despite its themes, was eventually used in a commercial for Nike, and as the opening song for the Showtime documentary series Shut Up And Dribble.  The song was also used in the movie Fist Fight.\n\n## Personnel\nCarlton \"Chuck D\" Ridenhour — vocals\nPeter \"Pete Rock\" Phillips — re-mixing (tracks: 1, 2)\nJamie Staub — remix engineering (tracks: 1, 2)\nStuart Robertz — producer & programming (tracks: 3, 5)\nGary \"G-Wiz\" Rinaldo — producer & programming (tracks: 3, 5)\nCerwin \"C-Dawg\" Depper — producer (tracks: 3, 5)\nKeith \"The JBL\" Boxley — producer (tracks: 3, 5)\nBob Fudjinski — engineering (tracks: 3, 5)\nKirk Yano — engineering (tracks: 3, 5)\nAngelo Valensisi — engineering assistant (tracks: 3, 5)\nCarlos Savetman — engineering assistant (tracks: 3, 5)\nThe Bomb Squad — producers (tracks: 4, 6), executive producers\nKamron — additional scratches\nTony Dawsey — mastering",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

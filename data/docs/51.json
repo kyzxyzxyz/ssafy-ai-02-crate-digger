@@ -1,0 +1,584 @@
+{
+ "song_id": 51,
+ "full_title": "Ten Crack Commandments by The Notorious B.I.G.",
+ "queries": [
+  "Ten Crack Commandments The Notorious B.I.G. song",
+  "Shut ’Em Down Public Enemy song",
+  "Vallarta Les McCann song",
+  "Countdown Keith Murray song",
+  "Life After Death The Notorious B.I.G. album",
+  "DJ Premier"
+ ],
+ "candidates": [
+  {
+   "title": "Ten Crack Commandments",
+   "url": "https://en.wikipedia.org/?curid=49987085",
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=142510",
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G. discography",
+   "url": "https://en.wikipedia.org/?curid=8246717",
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life After Death",
+   "url": "https://en.wikipedia.org/?curid=195803",
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Ten Duel Commandments",
+   "url": "https://en.wikipedia.org/?curid=53960180",
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shut 'Em Down (Public Enemy song)",
+   "url": "https://en.wikipedia.org/?curid=10955687",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Shut 'Em Down",
+   "url": "https://en.wikipedia.org/?curid=38464611",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Public Enemy discography",
+   "url": "https://en.wikipedia.org/?curid=9180524",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Apocalypse 91... The Enemy Strikes Black",
+   "url": "https://en.wikipedia.org/?curid=1090544",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Public Enemy",
+   "url": "https://en.wikipedia.org/?curid=22841",
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Strictly Breaks",
+   "url": "https://en.wikipedia.org/?curid=6235175",
+   "query": "Vallarta Les McCann song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of people who disappeared mysteriously (2000–present)",
+   "url": "https://en.wikipedia.org/?curid=58203383",
+   "query": "Vallarta Les McCann song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of The Love Boat episodes",
+   "url": "https://en.wikipedia.org/?curid=32356177",
+   "query": "Vallarta Les McCann song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of International Congresses of Mathematicians Plenary and Invited Speakers",
+   "url": "https://en.wikipedia.org/?curid=47738065",
+   "query": "Vallarta Les McCann song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "El Niño (Def Squad album)",
+   "url": "https://en.wikipedia.org/?curid=7279661",
+   "query": "Countdown Keith Murray song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pete Murray (DJ)",
+   "url": "https://en.wikipedia.org/?curid=562410",
+   "query": "Countdown Keith Murray song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Most Beautifullest Thing in This World",
+   "url": "https://en.wikipedia.org/?curid=4991601",
+   "query": "Countdown Keith Murray song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sugababes (album)",
+   "url": "https://en.wikipedia.org/?curid=84314520",
+   "query": "Countdown Keith Murray song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Author (song)",
+   "url": "https://en.wikipedia.org/?curid=55141230",
+   "query": "Countdown Keith Murray song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hypnotize (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/?curid=5666554",
+   "query": "Life After Death The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Murder of the Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=45004401",
+   "query": "Life After Death The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Born Again (The Notorious B.I.G. album)",
+   "url": "https://en.wikipedia.org/?curid=1712362",
+   "query": "Life After Death The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Premier",
+   "url": "https://en.wikipedia.org/?curid=396695",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Light-Years (Nas and DJ Premier album)",
+   "url": "https://en.wikipedia.org/?curid=76674854",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Premier production discography",
+   "url": "https://en.wikipedia.org/?curid=4167805",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nas",
+   "url": "https://en.wikipedia.org/?curid=146167",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Four Owls",
+   "url": "https://en.wikipedia.org/?curid=52566810",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-51",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 곡 설명",
+   "url": "https://genius.com/The-notorious-big-ten-crack-commandments-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In “Ten Crack Commandments,” Biggie presents himself as the Moses of the drug game, juxtaposing the force of God with the dark forces of capitalism, much like Jay Z’s “D'Evils” As in “D'Evils,” the ruthless street religion is stronger than Christianity.\n\nMany believe B.I.G drew inspiration for this song from the July 1994 issue of The Source magazine. It’s the same copy his mom was reading in the “Juicy” video. Their list read:\n\n\n\nNever let anyone know how much money you have.\nNever let anyone know what your next move will be.\nTrust no one.\nNever use what you sell.\nNever give credit.\nNever sell out of your home.\nKeep family and business separate.\nNever park your stash on your person.\nIf you’re not being arrested, never be seen communicating with the police.\nG.C.G.C. (Great Consignment, Grave Confinement)\n\n\n\nThis song was originally made as a demo for Angie Martinez’s radio show on Hot 97. Producer DJ Premier told The Combat Jack Show in 2013:\n\n\nThe track was actually a promo that me and Jeru did for Angie Martinez on Hot 97. Back then she did a show called the “Hot 5 at 9″ where she would play the top 5 records at 9 o’clock. If you listen to the scratches, before I added “ten” later on when Biggie got it, I just keep going to five right after the beat drops because it was for the top 5 at 9.\n\nPuffy was guest hosting the show and when he heard the promo he was like “what the hell, who did this?” and Angie told him I did it. So he goes live on the radio like “yo Premier, if you’re out there, call me.” One of my homeboys paged me and told me that Puffy was on the radio telling me to call him. I turn on Hot 97 and right before I was about to turn the dial off, I hear “Premier, Premier, please call me if you hear me on the radio.” He told me he wanted to buy the promo.\n\nI told Jeru and he was like “yo, it’s hip hop. No big deal.” So I sold it to him and Biggie already had a concept, he wanted to call it “Ten Crack Commandments.” I took the “Ten” from a spaceship count down when they go “ten, nine, eight, seven…” And Biggie just rapped over it right there.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-36782",
+   "title": "Shut 'Em Down by Public Enemy — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Public-enemy-shut-em-down-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A big hit for Public Enemy thanks to the Pete Rock Remix",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-35620",
+   "title": "Rap Phenomenon by The Notorious B.I.G. (Ft. Method Man & Redman) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-notorious-big-rap-phenomenon-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released on Biggie’s 3rd album “Born Again”.\nThe original verses come from the Tracey Lee song “Keep Your Hands High” in which he was featured in.\nProduced by one and only, DJ Premier.\n\nsample – Keni Burke – Risin' To The Top\n\nThe original track:\nhttp://www.youtube.com/watch?v=seTxekDIC1Q",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-111828",
+   "title": "Jealousy by The Purist (Ft. Danny Brown) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-purist-jealousy-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Danny Brown raps over a tasty grime beat from UK producer “The Purist”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-55201",
+   "title": "Crack BC by Young Roddy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Young-roddy-crack-bc-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Curren$y’s Jet Life artist Young Roddy over the classic Ten Crack Commandments beat by Biggie. Curren$y starts off the song like he’s about to rap, but because he admittedly isn’t about the street life, he lets Roddy handle it for him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-e9d5b204-b6ab-4460-b84c-6410e270202d",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/e9d5b204-b6ab-4460-b84c-6410e270202d",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ten Crack Commandments (The Notorious B.I.G.)의 샘플링 관계를 확인한 결과.\n- 샘플링: Shut ’Em Down - Public Enemy: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, east coast hip hop, conscious hip hop)\n- 샘플링: Vallarta - Les McCann: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, soul jazz, post-bop)\n- 샘플링: Countdown - Keith Murray: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop, hardcore hip hop)\n- 샘플링: Vallarta - Richard Petit: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-51490",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/51490",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie draws parallels between two men having sex and doing business with your family. Engage in either and you may find yourself in serious shit—literally and figuratively!\nAlso note the double entendre used here – 7 this rule is so underrated also sounds like under 8’d",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547478",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547478",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Counts 1 through 9 are lifted from “Shut Em Down” by Public Enemy. PE frontman Chuck D, who doesn’t drink or smoke, was not pleased about his voice being used in a song about selling crack. He sued Biggie’s estate and settled out of court.\n\nThe number “6” from this intro went onto be the same “6” tag Drake uses. It was also used by Lin-Manuel Miranda in the song “Ten Duel Commandments” from the musical Hamilton.\n\n\n\nThe reason why the original sample only counts to 9 is because this song was a demo originally made for Angie Martinez’s Hot 97 radio show. The 10 was added later after Puff Daddy heard the countdown on the show and asked Premier if he could buy the promo, as DJ Premier explained:\n\nThat was actually a promo that me and Jeru did for Angie Martinez on Hot 97. Back then she did a show called the “Hot 5 at 9″ where she would play the top 5 records at 9 o’clock. If you listen to the scratches, before I added “ten” later on when Biggie got it, I just keep going to five right after the beat drops because it was for the top 5 at 9. Puffy was guest hosting the show and when he heard the promo he was like “what the hell, who did this?” and Angie told him I did it. So he goes live on the radio like “yo Premier, if you’re out there, call me.” One of my homeboys paged me and told me that Puffy was on the radio telling me to call him. I turn on Hot 97 and right before I was about to turn the dial off, I hear “Premier, Premier, please call me if you hear me on the radio.” He told me he wanted to buy the promo. I told Jeru and he was like “yo, it’s hip hop. No big deal.” So I sold it to him and Biggie already had a concept, he wanted to call it “Ten Crack Commandments.” I took the “Ten” from a spaceship count down when they go “ten, nine, eight, seven…” And Biggie just rapped over it right there.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3511",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3511",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Although “nombre” means “name” not “number” in Spanish, this may refer to the term “name of the game,” meaning the most important part of a situation. To B.I.G, making money is the most important part of dealing drugs.\n\nIn a 1994 New York Times profile, he said:\n\nOne thing I learned about the game is when you get a lot of money, niggas don’t like you, I’m getting more money now.\n\n“Dough” and “cheddar” are slang for money.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2023",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2023",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sound business advice and the flipside of the “inventory” advice in Rule 8—if you don’t have a sufficient client base to sell to, don’t take crack on consignment!\n\nYour creditors will demand their money regardless of circumstances, and if you don’t pay up, you might end up in a ditch.\n\nThis is also an allusion to the U.S. Post Office unofficial motto:\n\nNeither snow nor rain nor heat nor gloom of night stays these couriers from the swift completion of their appointed rounds",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2021",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2021",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Don’t keep a large quantity (“weight”) of crack on you. Let others bear the burden of liability if you get caught. “Jums” are jumbo crack rocks (usually sold for $20).\n\nIronically, Biggie was arrested for breaking this rule in 1991. He was arrested for selling crack cocaine in North Carolina and spent nine months in jail before making bail.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2008",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2008",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of Tony Montana’s rules from the 1983 cult classic Scarface was “never trust nobody.”\n\nEven your mom—with the proper motivation (“gassed up”)—will don a ski mask and wait in the bushes to shoot you.\n\n\n\nB.I.G expands on this with rule number seven: “keep your family and business completely separated.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2022",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2022",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Bagged” is street slang for being arrested. If you’re not getting arrested, don’t be seen with police under any circumstances, otherwise someone might think you’re a snitch and want to kill you.\n\nThis rule reflects B.I.G.’s “Thug Code of Honor” mentality. The code of honor was made famous by Cam'ron’s discourse on snitching in his interview with Anderson Cooper on 60 Minutes.\n\nhttp://www.youtube.com/watch?v=wTwipn-Fp_U",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2005",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2005",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a likely allusion to “Stop the Violence” by Boogie Down Productions:\n\nReal bad boys move in silence\n\nCriminals (i.e. “bad boys”) don’t announce everything they do or plan to do. Everyone will find out after it’s happened. When it’s too late to stop it.  Biggie is likening his label’s reputation to “real bad boys.”\n\nBiggie was originally signed to Uptown records but after Puff Daddy (an assistant at the time) left Uptown to start his own label, Bad Boy Entertainment, Biggie moved with him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-49708",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/49708",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie began dealing crack at age 12 on Fulton Street between St. James Place and Washington Avenue.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3262",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3262",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Although B.I.G. has made it “big,“ he doesn’t plan on forgetting about his friends on the street still dealing drugs.\n\nA triple beam balance is used to accurately measure quantities of chemicals or street drugs.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-6659871",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/6659871",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie occasionally referred to himself as Frank White in honour of Christopher Walken, who portrayed a character of that name in the movie King Of New York. Big was also referred to as the King of New York during his heyday.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1376680",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1376680",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Many believe B.I.G drew inspiration for this song from the July 1994 issue of The Source magazine.\n\n\n\nThe list of “A Crack Dealer’s Ten Crack Commandments” read:\n\n\n\nNever let anyone know how much money you have.\nNever let anyone know what your next move will be.\nTrust no one.\nNever use what you sell.\nNever give credit.\nNever sell out of your home.\nKeep family and business separate.\nNever park your stash on your person.\nIf you’re not being arrested, never be seen communicating with the police.\nG.C.G.C. (Great Consignment, Grave Confinement)\n\n\n\n“Wig pushed back” refers to getting shot in the head.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2018",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2018",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "No IOU’s: you’ll never get the money! These lyrics are reminiscent of lyrics from Biggie’s song “Everyday Struggle”:\n\nWent to see Papi to cop me a brick\nAsked for some consignment and he wasn’t trying to hear it\n\nThere are two different business practices being discussed here. The first, referenced in rule #6, is the extension of credit to customers, which should be avoided at all costs. The other, alluded to in rule #10 and in “Everyday Struggle,” is the practice of selling on consignment. This practice is encouraged and celebrated by Big, but only for the “live men\"—those with the distribution to be able to move product and then pay back their suppliers.\n\nAlso note the play on words with “dead it” and “deb-it\"—you should stop giving credit to buyers, instead they should owe you a \"debit.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3880596",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3880596",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “cake” is a kilo of cocaine. Over three weeks this girl sniffed 500 grams of cocaine, equivalent to around $11,000. “Pie” is also slang for kilo of cocaine. Cocaine is called “cake” due to its similar appearance to the off-white baking flour used in cakes.\n\n“Your girl fucked my man Jake up” is a play on words with the name “Jake” and the adjective “jake,“ which can mean in good standing. So when BIG spits this line, he’s saying your girl messed with his good standing/state of satisfaction.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1902548",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1902548",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Following the Ten Crack Commandments will net you a lot of bread (money) to share amongst you and your family. Failure to do so and you might end up dead or in jail.\n\n“Wake” is another term for funeral and “wakeup” is prison slang for serving 25 years. Ironically, BIG died at 24.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10086605",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10086605",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a rule Biggie most certainly broke. In a 1994 New York Times profile, he said:\n\nI used to sell crack. My customers were ringing my bell, and they would come up on the steps and smoke right here. They knew where I lived; they knew my moms.\n\nBiggie cleverly flips the title line to Zapp’s “More Bounce to the Ounce” here. All the more clever if you’re listening to Life After Death in sequence. The previous track “Going Back To Cali” is built on a flipped version of “More Bounce To The Ounce” by producer Easy Mo Bee.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10086598",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10086598",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Any listener who had seen Scarface or listened to N.W.A would have heard this rule before.\n\nIn the 1983 cult classic Scarface, Frank Lopez and Elvira Hancock offer Tony Montana some advice (which he famously ignored):\n\nFrank Lopez: Lesson number one: Don’t underestimate the other guy’s greed!\nElvira Hancock: Lesson number two: Don’t get high on your own supply.\n\n\n\nOn N.W.A’s “Dopeman,” Ice Cube raps:\n\nTo be a dope man, boy, you must qualify\nDon’t get high off your own supply\n\nEminem would later reference Biggie’s same line while teaching people how to get a record deal.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9042520",
+   "title": "Ten Crack Commandments by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9042520",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While Biggie was never charged of any violent crimes, he did keep firearms on his person and was open about his anxiety as a drug dealer.\n\nA 1994 New York Times profile of Biggie reads:\n\nEvery time the front door of the apartment building opened, he leaped up to see who was climbing the stairs. On this day, there were a pair of black 9-millimeter Rugers under the mattress in his bedroom. “I’m not paranoid to the point where—” He paused. “Yes, I am. I’m scared to death. Scared of getting my brains blown out.”\n\n“Brick” is another term for a kilo of cocaine.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49987085",
+   "title": "Ten Crack Commandments",
+   "url": "https://en.wikipedia.org/wiki/Ten_Crack_Commandments",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ten Crack Commandments\" is a song by American rapper The Notorious B.I.G. on disc two of his final studio album, Life After Death. It was written by B.I.G. (credited under his legal name, Christopher Wallace) along with producer DJ Premier.\n\n## Background\nThe song is a step-by-step guide to achieving success as a drug-dealer. Biggie, purportedly, was inspired by an article penned by Khary Kimani Turner (under the pseudonym KT) in the hip hop magazine The Source. The July 1994 article, entitled \"On the Rocks: From 1984 to 1994, Ten Years of Crack\", included a sidebar, \"A Crack Dealer's Ten Crack Commandments\" that outlines ten critical rules to help dealers survive and thrive in the drug business.\nThe crack epidemic of the early 1980s and the early 1990s was the flood of crack cocaine usage in urban communities across the United States. Beginning around the same time as hip hop music became the sound of these same urban areas, the manifestations of the crack epidemic became a key theme in hip hop music.\n\n## Lawsuit\nChuck D., co-founder of Public Enemy sued the Notorious B.I.G. estate and DJ Premier for sampling his voice and song \"Shut 'Em Down\" as he didn't want to be part of a song supporting drug use. The lawsuit was settled in November of 1998.\n\n## Composition\n\"Ten Crack Commandments\" does not follow the typical constructs of a hip hop or pop song. It contains no chorus and abandons the typical 16-bar construction of a rap verse. Instead, the song presents the lyrics in a list and offers a short, witty explanation of each.\n\n## The Ten Crack Commandments\nNever let anyone know how much money you have.\nNever let anyone know your next move.\nNever trust anyone.\nNever use what you sell. (\"Know you've heard this before, never get high on your own supply\")\nNever sell where you live.\nNever give credit.\nKeep your family and business completely separated.\nNever keep any weight on you.\nIf you aren't being arrested, stay away from police.\nConsignment is not for novices.\n\n## Legacy\nBillboard ranked the song number nine on their list of the 25 greatest Notorious B.I.G. songs. Lin-Manuel Miranda paid homage with the song \"Ten Duel Commandments\" in the musical Hamilton.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-195803",
+   "title": "Life After Death",
+   "url": "https://en.wikipedia.org/wiki/Life_After_Death",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Ten Crack Commandments The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Life After Death is the second and final studio album by American rapper the Notorious B.I.G., released on March 25, 1997, by Bad Boy Records and distributed by Arista Records. A double album, it was released sixteen days after his murder. It features collaborations with guest artists such as 112, Jay-Z, Lil' Kim, Mase, R. Kelly, The Lox, Angela Winbush, Darryl McDaniels of Run-DMC, Bone Thugs-n-Harmony, Too Short, and Puff Daddy. Life After Death exhibits the Notorious B.I.G. further delving into the mafioso rap subgenre. The album is a sequel to his first album, Ready to Die, and picks up where the last song, \"Suicidal Thoughts\", ends.\nLife After Death sold 690,000 copies in its first week, peaking at No. 1 on the Billboard 200. It received widespread critical acclaim upon release and was nominated for Best Rap Album, Best Rap Solo Performance for its first single \"Hypnotize\", and Best Rap Performance by a Duo or Group for its second single \"Mo Money Mo Problems\" at the 40th Annual Grammy Awards. The album is widely considered to be one of the greatest hip hop albums of all time. In 2020, it was ranked at No. 179 on Rolling Stone magazine's list of the 500 Greatest Albums of All Time.\nAs he explained on BET's Rap City, Biggie aimed to reach a wider audience with Life After Death, collaborating with a wider variety of artists than on his debut. In addition to Bad Boy labelmates Mase, the LOX and 112, and label owner Puff Daddy, guests include Jay-Z, Angela Winbush, Too Short, Lil Kim, and Bone Thugs-n-Harmony. A record with Bay Area rapper E-40 was not included on the final track listing.\nIn 1995, during production on Life After Death, Notorious B.I.G. contacted in-house Bad Boy producer Rashad Smith to create two tracks built around the samples of Al B. Sure's \"Nite and Day\" and Grace Jones' 1983 song \"My Jamaican Guy\". Smith completed the productions and B.I.G. approved of the tracks; however, the album's budget had not yet been approved by Arista Records, and Smith did not receive payment as expected. Around this time, Chris Lighty, a Def Jam executive overseeing LL Cool J's sixth studio album, Mr. Smith, called Smith to his office to hear some of his beats. During the session, the tracks intended for B.I.G. were played, and Lighty immediately requested them for LL Cool J, offering double the original price. Smith agreed, and the beats became \"Loungin\" and \"Doin' It\" for Mr. Smith. This decision caused a falling out between B.I.G. and Smith, leaving him off of Life After Death. \nLife After Death received widespread acclaim from critics upon release. Jon Pareles of The New York Times described the album as \"flaunting affluence with a leisurely swagger, midtempo grooves and calmly arrogant raps\". Anthony DeCurtis of Rolling Stone magazine called it a \"conscious continuation of Ready to Die\", and stated \"Life After Death captures crime's undeniable glamour but doesn't stint on the fear, desperation and irretrievable loss that the streets inevitably exact\". Cheo Hodari Coker from the Los Angeles Times wrote that \"Life After Death reflects both the dark and the heartfelt sides of the rapper's Gemini personality. It's not only a complex testament to who he was in his private life, but also a demonstration of his amazing rhyming ability. In key moments, B.I.G. does a marvelous job of surfing between accessible music fare tailored for the radio, and more challenging material that will be savored by hard-core rap fans who have long admired B.I.G.'s microphone skills. Rarely has a rapper attempted to please so many different audiences and done it so brilliantly\". In a five-mic review for The Source, Michael A. Gonzales felt that it would \"undoubtedly become a classic to any true hip-hop fan\". Although David Browne of Entertainment Weekly was unfavorable of the album's long length, and some of its violent and materialistic content, he commended Notorious B.I.G.'s \"bicoastal respect\" by working with other hip-hop styles and artists from other regions of the United States.\nSince its release, Life After Death has received retrospective acclaim from critics. Rob Sheffield, writing in The Rolling Stone Album Guide (2004), called it \"a filler-free two-disc rush of musical bravado\" and commented that the Notorious B.I.G.'s voice and lyrics were \"deeper\" than before. AllMusic's Jason Birchmeier wrote, \"It may have taken the Notorious B.I.G. a few years to follow up his milestone debut, Ready to Die, with another album, but when he did return with Life After Death, he did so in a huge way. The ambitious album, intended as somewhat of a sequel to Ready to Die, picked up where its predecessor left off.\" Birchmeier further said, \"Over the course of only two albums, he achieved every success imaginable, perhaps none greater than this unabashedly over-reaching success.\" Evan McGarvey of Stylus magazine wrote in his review, \"Life After Death is a grand exercise in personal mythology, narrative sweep, and truly diverse, universal",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10955687",
+   "title": "Shut 'Em Down (Public Enemy song)",
+   "url": "https://en.wikipedia.org/wiki/Shut_%27Em_Down_(Public_Enemy_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Shut ’Em Down Public Enemy song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Shut 'Em Down\" is a song by American hip hop group Public Enemy. It was released in 1991 via Def Jam Recordings as the second single from the group's fourth studio album, Apocalypse 91... The Enemy Strikes Black (1991). Recording sessions took place at The Music Palace in Long Island. Production was handled by the Imperial Grand Ministers of Funk, with The Bomb Squad serving as executive producers. An accompanying music video was directed by Mark Pellington.\n\n## Background\nPublic Enemy's Chuck D explained to Melody Maker in 1991: \"'Shut 'Em Down' is about major corporations like Nike taking profits from the black community, but not giving anything back, never opening businesses in black areas. And it's saying that the best way to boycott a business is to start your own\".\nPart of group member Chuck D's voice was sampled on the track \"Ten Crack Commandments\" by The Notorious B.I.G. off his album Life After Death.\nThe opening of the song was used by Russell Simmons Television Productions (RSTV) during the closing credits of Def Comedy Jam.\nThis song was used in the 2008 thriller film Lakeview Terrace, the 2009 video game Madden NFL 10 and the 2014 video game NBA 2K15.\nA mashup of the song with The Prodigy's \"Stand Up\" was created by fan Pony Sixfinger, who posted it on his YouTube channel. After Liam Howlett of the Prodigy saw it, the band released an official version of the mashup, the song \"Shut 'Em Up\". (The new release's title was a combination of the words from the two original songs' individual titles, making the title, like the song itself, a mashup). The song was included as a bonus track on the expanded edition of The Day Is My Enemy. The mashup, despite its themes, was eventually used in a commercial for Nike, and as the opening song for the Showtime documentary series Shut Up And Dribble.  The song was also used in the movie Fist Fight.\n\n## Personnel\nCarlton \"Chuck D\" Ridenhour — vocals\nPeter \"Pete Rock\" Phillips — re-mixing (tracks: 1, 2)\nJamie Staub — remix engineering (tracks: 1, 2)\nStuart Robertz — producer & programming (tracks: 3, 5)\nGary \"G-Wiz\" Rinaldo — producer & programming (tracks: 3, 5)\nCerwin \"C-Dawg\" Depper — producer (tracks: 3, 5)\nKeith \"The JBL\" Boxley — producer (tracks: 3, 5)\nBob Fudjinski — engineering (tracks: 3, 5)\nKirk Yano — engineering (tracks: 3, 5)\nAngelo Valensisi — engineering assistant (tracks: 3, 5)\nCarlos Savetman — engineering assistant (tracks: 3, 5)\nThe Bomb Squad — producers (tracks: 4, 6), executive producers\nKamron — additional scratches\nTony Dawsey — mastering",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

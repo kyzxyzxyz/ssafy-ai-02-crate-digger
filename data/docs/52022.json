@@ -1,0 +1,589 @@
+{
+ "song_id": 52022,
+ "full_title": "Gotta Have It by JAŸ-Z & Kanye West",
+ "queries": [
+  "Gotta Have It JAŸ-Z song",
+  "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+  "Gotta Have It Jay-Z and Kanye West song",
+  "Watch the Throne album",
+  "Kanye West",
+  "The Neptunes"
+ ],
+ "candidates": [
+  {
+   "title": "Gotta Have It (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=33968612",
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Gotta Have It",
+   "url": "https://en.wikipedia.org/?curid=23179237",
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z singles discography",
+   "url": "https://en.wikipedia.org/?curid=51057997",
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Why I Love You (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=33019840",
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Joy (song)",
+   "url": "https://en.wikipedia.org/?curid=79940844",
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Live to Tell",
+   "url": "https://en.wikipedia.org/?curid=2550622",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chris Brown",
+   "url": "https://en.wikipedia.org/?curid=2627820",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Noel Gallagher",
+   "url": "https://en.wikipedia.org/?curid=194961",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "If I Did It: Confessions of the Killer",
+   "url": "https://en.wikipedia.org/?curid=7954797",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "David Allan Coe",
+   "url": "https://en.wikipedia.org/?curid=168267",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Gotta Have It Jay-Z and Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Power (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=27505263",
+   "query": "Gotta Have It Jay-Z and Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/?curid=30286002",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Watch the Throne Tour",
+   "url": "https://en.wikipedia.org/?curid=33569840",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mandy Ventrice",
+   "url": "https://en.wikipedia.org/?curid=18967727",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Living So Italian",
+   "url": "https://en.wikipedia.org/?curid=84297767",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bully (album)",
+   "url": "https://en.wikipedia.org/?curid=78202554",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Neptunes",
+   "url": "https://en.wikipedia.org/?curid=348364",
+   "query": "The Neptunes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Neptune",
+   "url": "https://en.wikipedia.org/?curid=19003265",
+   "query": "The Neptunes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Neptunes production discography",
+   "url": "https://en.wikipedia.org/?curid=5805115",
+   "query": "The Neptunes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sub-Neptune",
+   "url": "https://en.wikipedia.org/?curid=63063575",
+   "query": "The Neptunes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Clones (album)",
+   "url": "https://en.wikipedia.org/?curid=2808026",
+   "query": "The Neptunes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-52022",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-and-kanye-west-gotta-have-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A lecture on success, money, the desire to get them both; and how you deal with those who try to take them from you. The song is one of many on Watch The Throne that addresses black-on-black violence, and has strong overtones of black empowerment – as mirrored in the heavy use of James Brown samples – the track interpolates 1974’s “Don’t Tell A Lie About Me and I Won’t Tell The Truth About You,” “People Get Up and Drive Your Funky Soul” and “Your Thang.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-5212",
+   "title": "Racks by YC (Yung Chris) (Ft. Future) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Yc-yung-chris-racks-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The term “rack,” for the uninitiated, refers to a stack of money equaling $1,000. As to why the song is catching on so fast, YC says, “It started in the streets. Clubs started playing it, then radio picked it up [including Atlanta urban outlets WHTA and WVEE]. And it’s worked its way up from there.”\n\n-Kadeem Lundy (billboard)\n\nThe original “Racks” song, before the instrumental was swapped out was produced by @JTracks305\nhttps://www.youtube.com/watch?v=bLvUfGZgQmE",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-5917741",
+   "title": "Быстро (Fast) by SLAVA MARLOW & MORGENSHTERN — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Slava-marlow-and-morgenshtern-fast-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Данный трек впервые был представлен в рок-исполнении на концерте MORGENSHTERN'а в Gipsy 17 октября, где Слава присутствовал в качестве бэк-артиста.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3855766",
+   "title": "Jiggy by snoh amor — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Snoh-amor-jiggy-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Jiggy” is a short, braggadocious track from SVRITE, which was one of his first songs which surpassed one-hundred-thousand plays on SoundCloud; it holds over 350K plays as of November 2018, as well as over 500K streams on Spotify.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-7985279",
+   "title": "Dead Gzz by Kenzo Balla — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kenzo-balla-dead-gzz-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Dead Gzz” is a response to Yus Gz’s, “Dead Loccs”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-baa41267-29bf-4c88-a5f1-635e73b6f964",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/baa41267-29bf-4c88-a5f1-635e73b6f964",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Gotta Have It (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Don’t Tell a Lie About Me and I Won’t Tell the Truth on You - James Brown: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, film soundtrack)\n- 샘플링: Don’t Tell a Lie About Me and I Won’t Tell the Truth About You - James Brown: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: People Get Up and Drive Your Funky Soul - James Brown: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: My Thang - James Brown: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312652",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312652",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Yeezy’s had two incidents with white people that have lead to people calling him an asshole and attempting to assassinate his character:\n\n\nOne was with Mike Myers when Kanye proclaimed that George Bush “does not care about black people”\nThe other was when he went up on stage and took the mic from Taylor Swift\n\n\n\nThis also seems to be a rephrasing of this lyric in Eminem’s “White America.” Perhaps this a continuation of the irony mentioned above.\n\nKanye may have drawn inspiration from “Gossip Files”—one of his older songs that also has lyrics used on “School Spirit” and “New Slaves”—as the song shares similar lines:\n\nAnd they hate on your relationship, then break your marriage up\nCan’t kill your dreams so they assassinate your character\n\nOn a demo rendition of “POWER,” Kanye uses an earlier version of this line:\n\nNow I got out, I write a letter to America\nHello white America, assassinate my character",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312644",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312644",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2010, LeBron left his hometown Cleveland Cavaliers to join Dwyane Wade and Chris Bosh on the Miami Heat. Since then he has won 2 rings, but is still constantly hated on, as evidenced by the countless LeBron jokes on the Internet, and the trend of “LeBroning”.\n\nAfter referencing how LeBron and his teammate Dwyane Wade are an impressive duo that get hated on for being great at what they do, Jay pauses and realizes that he may as well be describing The Throne.\n\nThis is Jay’s second LeBron James – Dwyane Wade reference, the first being on “Empire State of Mind”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313121",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313121",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While Muller watches are very high quality and expensive, Richard Mille is next level, with innovative designs and a price tag that begins at $70K and can climb to $1M. Mueller and Mille both use the popular “Cintrée Curvex” shape, but since Jay has the money he sees no reason not to pay out for the higher quality Mille – the best and most exclusive precision timepiece money can buy. “Richer” also serves as a reference to the full name of the brand Richard Mille.\n\n\n\nThe words ‘richer’ and ‘prior’ are a reference to comedian Richard Pryor. He suffered severe burns in 1980 in a mysterious fire that some (including Pryor himself at the time) attributed to his freebasing of cocaine. As it turns out, the fire was actually an unsuccessful suicide attempt. It additionally serves as a references to Jay’s drug-dealing days.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313208",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313208",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rappers often ask the producer to adjust the volume of his headphones while they are in the vocal booth. See this hilarious Dave Chappelle skit.\n\nhttp://www.youtube.com/watch?v=nkOlD2DRMaA",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312837",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312837",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Yeezy has his own private jet (P.J.), so he will wear whatever he damn well pleases, including his own PJ’s! For the record, this isn’t the first Kanye’s used this line.\n\nThis also refers Perrier-Jouet champagne, which Kanye has been known to endorse before.\n\nPJ also refers to the projects – “the PJs”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312875",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312875",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye is from Chicago, also known as Chi-Town, and is making it known that he will forever represent “The Chi” until the day he dies\n\nWhen Kanye performs this song live, the lyric is switched to “made in Chi-town”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312846",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312846",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Maybach was a German car manufacturer that produces extremely expensive luxury vehicles. You would probably need a lot of money (“racks”) to buy just one, but Hov has so much money he can afford to buy multiple Maybachs.\n\nThe line is also an interpolation of Future’s hook on Yung Chris‘ 2011 hit single “Racks”:\n\nWhat you got?\nRacks on racks on racks\nHe got racks on racks on racks\n\nJay and Kanye indirectly say that they got more money than all the other rappers, because they not only got racks, on racks, but Bachs on Bachs.\n\n\n\nPictured above, during a WTT* recording session, are Hov, Kanye and The-Dream’s Maybachs sitting outside the Mercer Hotel in New York.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313216",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313216",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay echoes the opening of Kanye’s verse, “Hello, Hello, Hello” with “Wassup, Wassup, Wassup”, and threatens to tie up the family of anyone that owes him money and refuses to pay.\n\nTake note of the wordplay Jay uses here, linking the words “mummy”, “mommy” and “muh'fucka” (“muh” standing for “mother”). This adds on to his bold statement.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313287",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313287",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay lives in Tribeca (lower Manhattan), but he reminds us that he still keeps his Brooklyn roots",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313116",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313116",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z knows no one else is in the position he is in, but he’s generous and wishes he could share the feeling – Kanye has a similar line on the hook to Common’s “The Corner”.\n\nThis is also in line with a major motif of the album: Jay and Ye want people (the black community, specifically) to join them at the top. The two of them aren’t enough, they’re going to need a million more.\n\nInstead of planking like this normal guy, Hov planks on his millions of dollars:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313110",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313110",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye has often discussed his belief that the media is fake and tries to humiliate him. One would be his interview with Matt Lauer, which resulted in him no longer doing interviews.\n\nAlso take note of the wordplay here. “Phony” is defined as not genuine, but also is a take on the word phone, which is a common form of socialization.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312596",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312596",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "‘Ye needs a break from the constant criticism he faces in the media, much like Ferris from the film Feris Bueller’s Day Off, a famous movie character who skips school to escape his stressful life.\n\nThe fact that Chicago-native Kanye chose to mention this film is no coincidence, since Bueller director John Huges said “I really wanted to capture as much of Chicago as I could. Not just in the architecture and landscape, but the spirit.” It’s not the first time ‘Ye has referenced the movie, either\n\nFinally, this is a subliminal play on words, giving a shoutout to DJ Pharris, Kanye’s long-time friend and Chicago native.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313280",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313280",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hov returns the favor by driving down 79th Street of Kanye’s original stomping ground, South Shore, a middle-class neighborhood in Chicago’s South Side also home to Michelle Obama.\n\nYe later went to high school in the 93% white suburb of Oak Lawn, Illinois:\n\nSenior Year Photo from 1995:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313128",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313128",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Club Prive is located in Miami and is known to be a favorite nightclub for Miami Heat players. The Throne is ballin' so hard they’re able to have the place to themselves.\n\nTo shut down a party privé means (in French) to make it private and nobody is allowed to access it unless they’re invited. So Kanye did make a “soirée privée” at Prive,  and that shows how rich and important they are.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312668",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312668",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay picks up where Ye left off and finishes off the Ferris Bueller reference. (In the movie, Ferris Bueller was balling hard so he could probably afford an expensive Franck Muller watch..)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3360750",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3360750",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is taken from the “People Get Up And Drive Your Funky Soul” remix",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2947497",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2947497",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This tune samples three James Brown songs: “Don’t Tell a Lie About Me and I Won’t Tell the Truth About You”, “People Get Up and Drive Your Funky Soul” and “My Thang”.  This use of JB continues the album’s theme of tributes to the Golden Age of hip-hop, as Brown’s music served as the backbone to the style of that period.\n\nIn addition, the use of Brown’s actual voice reminds us of the similarities between his politics and that of the two rappers. Brown had songs such as “Say It Loud – I’m Black and I’m Proud” and “I Don’t Want Nobody To Give Me Nothing (Open Up The Door, I’ll Get It Myself)” that dealt with themes of black self-empowerment similar to those of this album, and Brown’s trip from extreme poverty and hustling to get by to hugely successful performer and businessman mirrors Hov’s.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313362",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313362",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This guy who owes Jay money assumes that Jay is making things personal when he ties up his family, and tries to rectify the situation before he pays. Jay finds this moronic, and lets him know the problem will go away as soon as Jay is paid.\n\nTake note of the figurative language used here:\n\n\n\nAlliteration: Dummy, Daddy\n\nAllusion: Channeling his message through the popular For Dummies Series, Jay is trying to teach his opponent a lesson, commanding them he his MONEY!\n\nExtended Metaphor: Continuing on from the previous lyric, “daddy” is used sparingly with the “mommy” homophones used.\n\n\n\n\n\nRack=$1,000\nRacks= Many thousands of dollars",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313278",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313278",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Nostrand Avenue cuts through several neighborhoods in Brooklyn (including many of the gentrified areas). Ye clarifies that he’s driving down there to get to Marcy Projects in Bed-Stuy, which is bordered by Flushing, Marcy, Nostrand and Myrtle Avenues.\n\nThe significance of this and the next line is that Ye is getting in touch with Hov’s roots in Brooklyn and Hov reciprocates in Chicago.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2690656",
+   "title": "Gotta Have It by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2690656",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The intro samples James Brown’s voice from his song My Thang.\n\nhttp://youtu.be/dPqMuL7PJqU?t=3m24s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33968612",
+   "title": "Gotta Have It (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/wiki/Gotta_Have_It_(Jay-Z_and_Kanye_West_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Gotta Have It JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Gotta Have It\" is a song by American rappers Kanye West and Jay-Z from their collaborative album, Watch the Throne (2011). The song was produced by West and the Neptunes, and samples three original compositions by James Brown: \"Don't Tell a Lie About Me and I Won't Tell the Truth About You\", \"People Get Up and Drive Your Funky Soul\" and \"My Thang\". The song explores themes of wealth, decadence and the economic stature in the US. The song received positive reviews from critics who complimented the production and the clever wordplay of the two rappers.\nThe song was released as the sixth single from Watch the Throne on December 6, 2011. The song peaked at number 69 on the US Billboard Hot 100 entered the top 15 both the US Billboard Hot Rap Songs and Hot R&B/Hip-Hop Songs charts. The song has since been certified Platinum in the United States. Jay-Z and West performed the song as part of the set list of their Watch the Throne Tour and at the 2012 Radio 1's Big Weekend musical festival.\n\n## Background\nAmerican rappers Jay-Z and Kanye West had previously collaborated on several tracks together on songs such as \"Swagga Like Us\", \"Run This Town\", and \"Monster\". In 2010, they began production and recording together for a collaborative record titled Watch the Throne. \"Gotta Have It\" was co-produced by West and the lead producers were the production duo the Neptunes. It incorporates chopped-up James Brown vocal samples and Eastern flute melodies.  The song samples three different songs; \"Don't Tell a Lie About Me and I Won't Tell the Truth About You\", \"People Get Up and Drive Your Funky Soul\" and \"My Thang\", and was reportedly very expensive to produce. The track was released as the album's sixth single in the US, and it impacted Urban radio on December 6, 2011, and Rhythmic radio on January 31, 2012. The track was performed by West and Jay on their Watch the Throne tour. During Jay-Z's setlist at the 2012 Radio 1's Big Weekend festival, West joined Jay-Z to perform \"Gotta Have It\" and other Watch the Throne hits, including the singles \"Niggas in Paris\" and \"No Church in the Wild\".\n\n## Composition\n\"Gotta Have It\" unites \"Kanye and the Neptunes to crazily chop up James Brown vocal samples and Eastern flute melodies.\" The song contains \"haunting backing vocals and an accompanying tambourine\" with the two rappers trading verses with the vocal riff playing over them. The song features \"diced-up vocal snippets and gut-punching bass back aggressive rhymes\" and includes a reference to the YC song \"Racks\" which is a \"nod to the contemporary rap trends the track both embraces and outpaces.\" While some tracks on Watch the Throne give the \"star rappers turns at the mic,\" \"Gotta Have It\" is \"pure tag-team hip-hop, with the two trading off verses and finishing each other's lines.\" The song contains moments of the two rappers \"finishing each others' Ferris Bueller and Miami Heat jokes over a chopped-up James Brown yelps\" provided by the Neptunes.\n\n## Reception\n\"Gotta Have It\" received mostly positive reviews from music critics. Sputnikmusic's Tyler Fisher stated that \"The Neptunes turn in their best beat in years on 'Gotta Have It', sampling James Brown in a realm completely removed from funk and soul.\" Slant Magazine's Matthew Cole stated that \"the duo volleys boasts at each other on 'Otis' and do call-and-response riffing on 'Gotta Have It', sounding like a pair of hustlers who can't believe how much they've gotten away with. The chemistry between the two friends and self-described sibling rivals is conveyed perfectly on those two tracks.\"\nDavid Amidon of PopMatters commented that several songs on the album are a \"whirlwind of excitement, particularly 'Gotta Have It', which finds Kanye and Jay spitting such decadent, pro-Black-laden material as 'Maybachs on bachs on bachs on bachs on bachs / Who in that? / Oh, shit, it's just blacks on blacks on blacks'.\" Popdust's Emily Exton reported that \"the two trade lines instead of verses in what results in a surefire example of what can happen when two pros team up.\" The song peaked at number 69 on the US Billboard Hot 100, and at numbers 14, 13 and 17 on the Billboard Hot R&B/Hip-Hop Songs, Hot Rap Songs and Rhythmic charts respectively.\n\n## Credits and personnel\nProduced by the Neptunes\nCo-produced by Kanye West\nMixed and recorded by Mike Dean and Noah Goldstein\nRecorded at Tribeca Grand Hotel, New York City\nMixed at The Mercer Hotel\nAdditional vocals: Kid Cudi",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30286002",
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/wiki/Watch_the_Throne",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Watch the Throne is a collaborative studio album by the American rappers Jay-Z and Kanye West. It was released on August 8, 2011, by Roc-A-Fella Records, Roc Nation, and Def Jam Recordings. Prior to its release, Jay-Z and West had collaborated on various singles, and with the latter as a producer on the former's work. They originally sought to record a five-song collaborative extended play, which evolved into a full-length album. The album features guest appearances from Frank Ocean, The-Dream, Beyoncé and Mr Hudson. It also features vocal contributions from Kid Cudi, Seal, Justin Vernon, Elly Jackson, Connie Mitchell, Charlie Wilson, and Pete Rock, among others. Samples of vocals by soul musicians Otis Redding and Curtis Mayfield are both credited as guest features on the album.\nRecording sessions took place at various locations and began in November 2010, with production led by West and a variety of high-profile producers, including Mike Dean, Swizz Beatz, Pete Rock, RZA, Jeff Bhasker, The Neptunes, and Q-Tip. Expanding on the dense production style of West's fifth studio album, My Beautiful Dark Twisted Fantasy (2010), Watch the Throne incorporates orchestral and progressive rock influences, unconventional samples, and dramatic melodies in its sound. The braggadocious lyrics exhibit themes of excellence, opulence, decadence, fame, materialism, power, and the burdens of success, as well as political and socioeconomic critique. The album also expresses other topics, such as Jay-Z's thoughts on fatherhood, West's reflection on being deemed a social villain, and their success as performers. Many writers interpreted the subject matter to concern the plight of African Americans struggling with financial success in America.\nSeven singles were released for Watch the Throne, including \"H.A.M.\", \"Otis\", \"Lift Off\", \"No Church in the Wild\", and the Billboard Hot 100 top five hit \"Niggas in Paris\", with 3 of the singles receiving music videos. Jay-Z and West embarked on the Watch the Throne Tour for promotion that spanned from October 2011 to June 2012 and became the highest-grossing hip-hop concert tour in history. The album received highly positive reviews from music critics, who mostly praised the rappers' performances and the production. However, some reviewers found the lyrical content uninspiring.\nMany critics and publications named Watch the Throne to their year-end best-of lists, including Rolling Stone and The Washington Post. The album debuted at number one on the US Billboard 200, selling 436,000 copies in the first week, and broke the iTunes Store first-week sales record at the time. It reached the top ten in 11 other countries, including Canada and the United Kingdom. It was also certified quintuple platinum in the United States by the Recording Industry Association of America (RIAA) in November 2020.\nDuring the promotional stages of West's My Beautiful Dark Twisted Fantasy, a remix of the song \"Power\" surfaced featuring Jay-Z. Following this, West announced on Twitter his intention to drop a five-track EP with Jay-Z, titled Watch the Throne. Also according to the rapper, the track \"Monster\" was intended for the EP, though that failed to surface. It was later revealed by West that the project had been expanded into a full-length album in an October 2010 interview for MTV. He said in the interview that they planned to record in the south of France.\n\"It's just protecting the music and the culture. It's people that's in the forefront of the music. Watch the Throne, like protect it. You just watch how popular music shift, and how hip-hop basically replaced rock & roll as the youth music. The same thing can happen to hip-hop. It can be replaced by other forms of music. So it's making sure that we put the effort into making the best product so we can contend with all this other music, with dance music that's dominating the charts right now and indie music that's dominating the festivals.\"\nParts of the album were recorded in New York City's Tribeca Grand Hotel. Recording artist and producer Ryan Leslie also confirmed his involvement in the recording of Watch the Throne. Producer 88-Keys reportedly played 20 of his beats to West and Jay, who only eventually used one on the finished album. The Wu-Tang Clan's RZA, who had worked on West's previous album, is credited as a producer on the track \"New Day\". Watch the Throne was mastered by producer and engineer Mike Dean at the Mercer Hotel.\n\"I rarely do collabs, so that's just one of the ones you absolutely do. It's like a no-brainer. I didn't really think about any of it. The last thing on my mind was working with artists who I've held in high esteem for years. [...] I worked with Jay on his solo album before I did the Watch the Throne sessions. The second time I went it was Barry Weiss, Jay, Beyoncé, Kanye, couple other people, it was a pretty heavy room.\" \nIn 2013, Jay-Z released his twelfth studio album, Magna Carta... Holy Grail. In an interview, he revealed th",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

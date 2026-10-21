@@ -1,0 +1,592 @@
+{
+ "song_id": 227,
+ "full_title": "One More Chance by The Notorious B.I.G.",
+ "queries": [
+  "One More Chance The Notorious B.I.G. song",
+  "Hydra Grover Washington Jr. song",
+  "Stay With Me DeBarge song",
+  "Ready to Die The Notorious B.I.G. album",
+  "Sean Combs",
+  "sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "One More Chance (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/?curid=2025382",
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Notorious B.I.G. (song)",
+   "url": "https://en.wikipedia.org/?curid=7433792",
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G. discography",
+   "url": "https://en.wikipedia.org/?curid=8246717",
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "One More Chance",
+   "url": "https://en.wikipedia.org/?curid=3513709",
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Notorious (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=47769539",
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How Many MC's...",
+   "url": "https://en.wikipedia.org/?curid=69288035",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Louis Johnson (bassist)",
+   "url": "https://en.wikipedia.org/?curid=2240885",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Basic Training: Boot Camp Clik's Greatest Hits",
+   "url": "https://en.wikipedia.org/?curid=4703028",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Can't Stop the Bum Rush",
+   "url": "https://en.wikipedia.org/?curid=4618578",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Coming",
+   "url": "https://en.wikipedia.org/?curid=2848400",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In a Special Way",
+   "url": "https://en.wikipedia.org/?curid=16836442",
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "DeBarge",
+   "url": "https://en.wikipedia.org/?curid=1443917",
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stay with Me",
+   "url": "https://en.wikipedia.org/?curid=6639019",
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "El DeBarge",
+   "url": "https://en.wikipedia.org/?curid=1689439",
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bunny DeBarge",
+   "url": "https://en.wikipedia.org/?curid=2187188",
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ready to Die",
+   "url": "https://en.wikipedia.org/?curid=47768999",
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Juicy (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/?curid=47768992",
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=142510",
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sean Combs",
+   "url": "https://en.wikipedia.org/?curid=152447",
+   "query": "Sean Combs",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sean Combs: The Reckoning",
+   "url": "https://en.wikipedia.org/?curid=77974846",
+   "query": "Sean Combs",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trial of Sean Combs",
+   "url": "https://en.wikipedia.org/?curid=79949530",
+   "query": "Sean Combs",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sean Combs sexual misconduct allegations",
+   "url": "https://en.wikipedia.org/?curid=76495655",
+   "query": "Sean Combs",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "King Combs",
+   "url": "https://en.wikipedia.org/?curid=80313182",
+   "query": "Sean Combs",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-227",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 곡 설명",
+   "url": "https://genius.com/The-notorious-big-one-more-chance-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Not to be confused with the remix (“One More Chance/Stay With Me (Remix)”) that became a major hit in 1995.\n\nThe original “One More Chance” appeared on Biggie’s 1994 debut Ready To Die. It features a different beat and almost entirely different lyrics than the famous remix.\n\nThe song samples DeBarge’s “All This Love,” while the lyrics offer insight into the grandeur of the Big’s sex life.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-76497",
+   "title": "Knockin' Da Boots by H-Town — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/H-town-knockin-da-boots-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Knockin' Da Boots” peaked at #3 on the Billboard Hot 100 and topped Billboard’s R&B chart for 4 weeks in June of 1993.\nhttp://www.youtube.com/watch?v=8TwSahH0jGg\nThe track also samples Zapp’s song “Be Alright.”\nhttp://www.youtube.com/watch?v=dsh-X-iNez0",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-191",
+   "title": "Big Poppa by The Notorious B.I.G. — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-notorious-big-big-poppa-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Big Poppa” was released as the second single from Ready To Die following the commercial success of the album’s lead single “Juicy.” Both of Biggie’s first two singles topped Billboard’s Hot R&B/Hip-Hop chart but “Big Poppa” became Biggie’s first Top 10 pop hit.\n\nThe song marked a major stylistic change from the hardcore, aggressive style of Biggie’s early work. The music utilized a smoother West Coast G-funk aesthetic, while Big embraced a new ladies' man persona. Producer Easy Mo Bee remarked: “all of a sudden his voice calmed down. That became his new vocal style.”\n\n“Big Poppa” peaked at #6 on Billboard’s Hot 100 chart in March 1995. It was nominated for “Best Rap Solo Performance” and “Best Rap Song of the Year” at the 1996 Grammy Awards, and also went on to win at the Billboard Awards.\n\nThe title is based on one of The Notorious B.I.G.’s many nicknames. The line “I love it when you call me Big Poppa” is sampled from his verse on the remix of Supercat’s song “Dolly My Baby,” released in 1993. The song also features a prominent sample from the The Isley Brothers‘ 1983 slow jam “Between The Sheets.”\n\nIn a Ready To Die retrospective published by XXL, producer Nashiem Myrick revealed that the “Big Poppa” beat was originally given to Mr. Cheeks of the Lost Boyz but Puff Daddy wanted the track and they had to trade it for an Easy Mo Bee beat that ended up being used for the group’s 1995 hit single “Jeeps, Lex Coups, Bimaz and Benz.” Chucky Thompson also said in the XXL piece that the “West Coast” moog sound was inspired by the music of Dr. Dre, Ice Cube and Snoop Doggy Dogg, while Matty C, the writer of Biggie’s “Unsigned Hype” column in The Source magazine, claimed rhyming over the “Between the Sheets” sample was Biggie’s idea after he heard the sample used on A Tribe Called Quest’s “Bonita Applebum (Hootie Mix)” released in 1990.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-538577",
+   "title": "Want That Old Thing Back by The Notorious B.I.G. (Ft. Ja Rule & Ralph Tresvant) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-notorious-big-want-that-old-thing-back-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Included as previously unreleased material in the 2007 posthumous compilation album Greatest Hits, this track mixes Biggie’s verses from One More Chance with a new verse by Ja Rule and a hook by Ralph Tresvant.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-5496026",
+   "title": "Bust A Nut by The Notorious B.I.G. (Ft. Too $hort & Webbie) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-notorious-big-bust-a-nut-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is an interpolation of Luke’s song of the same name featuring BIG made after his death. Supposedly this was made from Big’s second posthumous album Duets: The Final Chapter using both of his verses from Luke’s song Bust a Nut.\n\nThe song was seemingly scrapped and never officially released.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-db0a21e9-72fe-4988-a29c-f53444a2b852",
+   "title": "One More Chance by The Notorious B.I.G. — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/db0a21e9-72fe-4988-a29c-f53444a2b852",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 One More Chance (The Notorious B.I.G.)의 샘플링 관계를 확인한 결과.\n- 샘플링: Hydra - Grover Washington Jr.: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, soul jazz, smooth jazz)\n- 샘플링: Stay With Me - DeBarge: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: classic pop and rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2624631",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2624631",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The point of this prolonged introductory skit is to imply Biggie has a large harem of women he is fucking (at least three, and his kid implies there’s plenty of \"hos\" calling), and that he doesn’t care about them (thus he doesn’t call one, fucks Quita’s friend, and also stands up Stephanie).\n\nAccording to Cease, his sister and her friends did the voices for the women callers and his niece did the voice for the child at the beginning.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8800",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8800",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "By making reference to this famous boxing match between Muhammad Ali and Joe Frazier in the Philippines in 1975, Biggie is presumably vaunting the length and intensity of his lovemaking, not its martial qualities or controversial relationship to U.S. engagement in Vietnam\n\n\n\nJoe Frazier was often clowned by Ali as “black and ugly,” a description Biggie proudly associated himself with as heard in the remix of this song: “Heart throb, never, black and ugly as ever.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8824",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8824",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "An interesting take on the refrain of the Jackson 5’s “I Want You Back”. Another version of “One More Chance” features Biggie’s wife, Faith Evans, singing the hook. This is available on the single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8827",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8827",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Mind Playing Tricks on Me,” a 1991 single by the Geto Boys (comprising Scarface, Bushwick Bill, and Willie D) the melody of which is lightly reprised in these four bars, doesn’t actually include themes of vengeful ex-lovers among the potential sources of paranoia for a modern G. Biggie is probably referring to the sentiment of the song in general\n\nHowever, Bushwick did lose his right eye when his girlfriend shot him in the face during a domestic dispute.\n\n\n\nYou can hear the beat change up in the background mimicking the beat for “Mind Playing Tricks”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8802",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8802",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "James Todd Smith, better known as LL Cool J. Mentioned here because of his song “Back Seat” which is all about loving ladies in the back of his jeep (tying in with the previous line).\n\nLL appreciated the shout and chose “One More Chance” as his favorite Biggie cut:\n\nHe said my name. He had slicker lines, but c'mon man, he repped me. That’s my favorite. I gotta go with that one!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-198286",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/198286",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Line taken from the song “Big Poppa”, a classic song that’s on the same album as this song…\n\n\n\nBiggie also sets up a Chekhov’s gun for this song, considering that it’s 6 tracks after this song on the album.\n\nBiggie also said this line in the remix of Supercat’s “Dolly My Baby,” which was released in 1993.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8823",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8823",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie references the “Now I want that old thing back” line from the first verse of H-Town’s hit 1993 single “Knockin' Da Boots.” He’s telling a girl that even if her current man is telling her everything she wants to hear, she’ll still be thinking about him and their previous relations.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8801",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8801",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rough Riders, a brand of studded condom, is not to be confused with the New York rap syndicate Ruff Ryders, which features Jadakiss, DMX, and Swizz Beats, who would certainly not all fit in the back of a Nissan Pathfinder (that said, the latter interpretation amplifies a certain ambiguous attitude vis-à-vis group sex evinced by this song and others on Ready To Die)\n\n\n\n#vs\n\n\n\nThe ‘Pathfinder’ is a car made by Nissan. Biggie was a big fan of Asian cars, especially Lexus and Toyota, as he mentions those several times in his tracks. It also seems like himself had a red Toyota Land Cruiser, because there are some photos of him with such a car.\n\nYeah, NYC is hard terrain…\n\n\n\nNissan Pathfinder WD21",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8835",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8835",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring to Ricardo Montalbán’s character on the television series Fantasy Island, and his sidekick Tattoo, played by the late Hervé Villechaize",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8806",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8806",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Brooklyn clothing designer Karl Kani made a separate Big & Tall line for basketball players and their ilk",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8804",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8804",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to “Ghetto Jam”, a 1994 single by St. Louis rapper Domino – notable chiefly due to Snoop Dogg accusing him of stylistic plagiarism",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8836",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8836",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A play on the idiom “wrapped around one’s finger,” which refers to someone that clings to you as a means to gain your approval.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8820",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8820",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Women are willing to fellate Biggie and his entourage for extended intervals without any of the conversational niceties or interpersonal exigencies associated with more committed relationships\n\nFor more on Biggie’s complex anti-monogamist stance, see “Friend of Mine”, also from Ready To Die:\n\nYou know how it go, dukes\nI meet a bitch, fuck a bitch\nNext thing you know you fuckin’ a bitch…\nWe pass that shit around like a cold",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18041844",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18041844",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Boricua is a term Puerto Ricans often use to describe themselves, stemming from the island’s indigenous Taíno heritage (originally Boriken, meaning “land of the brave lords”).\n\nBiggie was presumably familiar with Puerto Rican slang because of the significant population living in New York City – in the early 1990s, Puerto Ricans comprised 80% of the city’s hispanic population, and 12% of its total population.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18041898",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18041898",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line refers to English-Australian singer Olivia Newton-John’s 1981 hit single, “Physical.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8831",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8831",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Let it not be said that Biggie was not cordial to his underlings",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18041909",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18041909",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie is fond of tricolons (three parallel ideas in quick succession). This is also exhibited on:\n\n“Going Back to Cali”\n\nGoing back to Cali, strictly for the weather\nWomen and the weed, sticky green\n\n“Ready to Die”\n\nMic ripper, girl stripper, the Henny sipper\n\nand “Dead Wrong”\n\nBecause you know I love it young, fresh and green\nWith no hair in between, know what I mean?",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18041879",
+   "title": "One More Chance by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18041879",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie expresses similar disdain for martial arts in favour of being armed on “Things Done Changed” (using Kung-Fu as his example instead)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2025382",
+   "title": "One More Chance (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/wiki/One_More_Chance_(The_Notorious_B.I.G._song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "One More Chance The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"One More Chance\" is a song written and recorded by American rapper The Notorious B.I.G. Three versions of the song exist: An original, lyrically explicit version prefaced by an answering machine performance featured on the album, and two versions released as singles, both of which contain identical lyrics by B.I.G. despite differing instrumentals and choruses. The first is an upbeat \"Hip Hop Mix\" that samples Marley Marl's \"Droppin Science\", and the second is a sultrier R&B remix parenthetically labeled the \"Stay with Me Remix\", which samples the namesake 1983 song by the band DeBarge. The lattermost remains the most popular, and features backing vocals and harmonies performed by his wife Faith Evans, as well as uncredited appearances by Mary J. Blige and Bad Boy Records label boss Puff Daddy—who also produced the version with Rashad Smith. It received platinum certification by the RIAA by July 31, 1995, and has sold 1.1 million copies.\nThe song topped the Hot R&B/Hip-Hop Songs chart and debuted at number five on the Billboard Hot 100, where it then peaked at number two (kept off the top by TLC's \"Waterfalls\"). At the time, it was tied as the highest-debuting single in the chart's history and matched Michael Jackson and Janet Jackson's 1995 single \"Scream\"; Jackson broke the record once more with his single released the following August, \"You Are Not Alone\", which debuted atop the chart. Notwithstanding, Puff Daddy's \"I'll Be Missing You\", a tribute to the then-recently deceased B.I.G., became the first hip hop song to debut in the top spot.\n\n## Synopsis\nThe song begins as a recording of an answering machine message in which one of B.I.G's daughters, having apparently been prompted by her mother, requests that women stop calling the household. This is followed by a number of messages left by jilted former lovers expressing a mixture of fondness, yearning, contempt and confusion towards Biggie.\nFollowing the introduction, the song largely centers on the rapper's sexual prowess. B.I.G makes a number of claims, such as comparing his sexual performance to the famous boxing match the Thrilla in Manila, and asserting that he has a very large and desirable penis.\nAside from the above claims, B.I.G also expresses, towards the end of the song, that he prefers relationships based around sex, and prefers the women leave him alone afterwards. This is implicitly suggested to be the result of women having become too attached to him in the past, and it is alleged that some have stalked him. The song closes with the titular chorus, which is a refrain of a female voice asking, 'Oh, Biggie, give me one more chance'.\n\"A hot record,\" remarked Jay-Z. \"Sonically, it was amazing.\"\n\n## Ready to Die version\nThe version that is on Ready to Die was produced by Sean Combs and features R&B trio Total and not Faith Evans. It samples \"Hydra\" by Grover Washington, Jr. and features an interpolation of \"I Want You Back\" by the Jackson 5 on the chorus. The lyrics on the album version are different and more profane from both remixes.\nLil' Cease's niece provides the voice of the child on Biggie's answering machine. His sister and her friends played the various women who leave messages.\nThe original beat of the original version has a sample of DeBarge's \"All This Love\" and it can be found on D.J. Semi's Ready to Die: The O.G. Version.\n\n## Other versions\n\"One More Chance / Stay with Me (Remix)\" (additional vocals by Faith Evans) is the official remix to the original version. The remix has a completely different sound than the original. It was produced by Rashad Smith and samples \"Stay with Me\" by DeBarge. Appears on the single and the popular version. A music video was made for this song. The video was directed by Hype Williams and features appearances by Faith Evans, Total, Luther Campbell, Heavy D, Mary J. Blige, Da Brat, Jermaine Dupri, D-Nice, Patra, Miss Jones, Queen Latifah, Craig Mack, Cypress Hill, Tyson Beckford, Aaliyah, Changing Faces, Kid Capri, Junior M.A.F.I.A., Zhane, and P. Diddy.\n\"One More Chance (Hip Hop Remix)\" (featuring Total) - Also appears on the single and uses the verses from the \"Stay with Me\" remix except the beat and chorus is different. Also appears on the clean version of Ready to Die (instead of the original). Samples Lou Donaldson's \"Who's Making Love?\".\n\"Want That Old Thing Back\" (featuring Ja Rule & Ralph Tresvant) - Appears on Greatest Hits and the bonus disc of Duets: The Final Chapter and features a different beat as well as a chorus by Tresvant and a verse by Ja Rule. Uses Biggie's verses from the original \"One More Chance\".\n\"Only One Thing\" (featuring Lil' Kim) - Appears on Mick Boogie's Unbelievable mixtape and has a chorus and verse by Kim and uses Biggie's first verse from the original \"One More Chance\".\n\"Foolish\"/\"Unfoolish\" - A single by Ashanti. The song samples \"Stay with Me\" by DeBarge so it uses the same beat as the \"One More Chance\" / \"Stay with Me\" remix. A remix, \"Unfoolish\", was made which features Biggie's first verse from \"Fucking You Tonight\" as the third verse. \"Unfoolish\" appears on We Invented the Remix Vol. 1 and Ashanti's debut album. The song would later feature R. Kelly on his album Life After Death, which was released after his shooting in 1997.\n\"One More Chance / The Legacy (Remix)\" (featuring Faith Evans & CJ Wallace (their son)) - The official remix to the \"Stay with Me\" remix. Appears on the soundtrack of Notorious B.I.G.'s biopic Notorious.\nThis song played as tribute to Biggie in the Up in Smoke Tour, which was in 2000. Snoop Dogg announced that Biggie was his friend and wished the two had a better relationship before he passed. Snoop Dogg and Dr. Dre played this song as homage to Biggie.\n\"M.V.P\" - A single by Big L. This song samples \"Stay with Me\" by DeBarge and has the same meter and cadence as \"One More Chance\". It was released 2 months earlier and was produced by Lord Finesse.\n\n## Music video\nThe music video features cameos by Faith Evans, Heavy D, Total, Luke, D-Nice, Kid Capri, Craig Mack, Aaliyah, Patra, Tyson Beckford, Da Brat, Jermaine Dupri, Changing Faces, Miss Jones, Zhané, Mary J. Blige and Queen Latifah.\n\n## Live performances\nBiggie performed the song live at the 1995 Source Awards on August 3, 1995. He performed the song live on Showtime at the Apollo on November 18, 1995. He also performed the song live at the 1996 Soul Train Music Awards on March 29, 1996.\n\n## A-side\n\"One More Chance / Stay with Me\" (radio edit 1) – 4:15\n\"One More Chance\" (hip hop mix) – 5:05\n\"One More Chance / Stay with Me\" (radio edit 2) – 4:35\n\"One More Chance\" (hip hop instrumental) – 5:08\n\n## B-side\n\"One More Chance\" (hip hop radio edit) – 4:24\n\"The What\" (radio edit) – 4:08\n\"One More Chance / Stay with Me\" (instrumental) – 4:35\n\n## CD single\n\"One More Chance / Stay with Me\" (radio edit 1) – 4:17\n\"One More Chance\" (hip hop mix) – 5:07\n\"One More Chance / Stay with Me\" (radio edit 2) – 4:37\n\"The What\" (radio edit) – 4:00\n\n## Side one\n\"One More Chance\" (radio edit 1)\n\"One More Chance\" (hip hop radio edit)\n\"The What\" (radio edit)\n\n## Side two\n\"One More Chance\" (hip hop mix)\n\"One More Chance\" (radio edit 2)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-16836442",
+   "title": "In a Special Way",
+   "url": "https://en.wikipedia.org/wiki/In_a_Special_Way",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Stay With Me DeBarge song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "In a Special Way is the third studio album by American R&B group DeBarge, released by Gordy Records on September 23, 1983. It was recorded at Kendun Records in Burbank and Westlake Audio in West Hollywood; written and produced by lead vocalist El DeBarge with additional writing by Mark, James and Bunny DeBarge.\nIn a Special Way was certified gold in the United States after the release of the singles \"Time Will Reveal\" and \"Love Me in a Special Way\", which hit number one on the Billboard R&B and adult contemporary singles chart. The album is most memorable for not only its singles but album tracks such as \"Stay with Me\" and \"A Dream\" - largely due to subsequent sampling in modern hip-hop and R&B tracks.  The album has been regarded by some critics as the \"classic\" in the family group's catalog.\n\n## Background and recording\nGroup member Bunny DeBarge revealed the group were given complete creative control because Motown Records founder Berry Gordy liked their sound. Gordy also liked the sound of their brothers' band Switch – who were also signed to Motown – which prompted him to sign DeBarge as well. Originally performing as a gospel group, the siblings changed to performing secular music after gospel music labels were unsure how to market them. After making the move to Los Angeles, DeBarge signed with a small label Source Records- much to Bunny's chagrin. She asked the record company CEO to let them out of their contract, to which he obliged. Their older brother Bobby DeBarge set up a meeting with Jermaine Jackson and Hazel Gordy to sign with Motown, as Jermaine and Hazel were also responsible for bringing Switch to the label. Due to them still being contractually obligated to another label at the time, they could not speak to the group, as it would have been seen as a breach of contract. After waiting out the label release, the group met with Jackson and were signed to Motown.\nThe group recorded their 1981 debut album, The DeBarges, which failed to chart due to lack of promotion. Things changed for them with the release of their second album, All This Love, due to the success of the singles \"I Like It\" and the album's title track. They went back in the studio in 1983 to record the follow-up In a Special Way. The siblings recorded the album with the promise that each member would get a song to sing by themselves. In the end, it was determined that each member would be given two songs to perform for the album. According to Bunny, In a Special Way took a few months to record. The reason for the lengthy recording process was to give the group time to work out the songs before recording and decide their intended execution of the material.\nMark DeBarge was initially scheduled to sing lead on \"Stay With Me\", although no one could locate his whereabouts. At the time, the song was unfinished and the group was hoping to get Mark's input. In the end, Bunny and El were forced to complete the song, with El having to perform lead vocals at the last minute. Bunny also liked the song \"Need Somebody\", but was critical of its mixing, which she felt watered down the song's sound. She also revealed that \"Love Me In a Special Way\" was originally conceived as a gospel song. The group also wanted to revisit the material from their debut album, for which they felt was mishandled. They decided to use two songs from the album: \"Queen of My Heart\", which was included on In a Special Way, while \"Share My World\" would be included on their next album, Rhythm of the Night. The song \"I Give Up On You\" was written by James DeBarge with their labelmate Billy Preston, and was recorded at Preston's house.\nRecording engineer Barney Perkins was particularly fond of the album's closing track, \"A Dream\", and played it every time the group came to the studio to record. As they were close to finishing the project, Berry Gordy imposed a deadline for them to complete the album.\n\n## Music and lyrics\nAccording to the Lexington Herald-Leader, the album's material veers between \"ballad and dance music, somewhere between soul and jazz.\" AllMusic's Jason Elias attributed its \"minimalist and artful sound\" to the rumor that the horn tracks were lost during its recording.\n\n## Critical reception\nThe album was acclaimed by contemporary critics. In a contemporary review, Connie Johnson of the Los Angeles Times wrote that DeBarge \"conveys an innocence that's rare in '80s pop music\" and, although some songs can be excessively \"cute\" and sung high-pitched, they are \"oddly appealing.\" The Philadelphia Inquirer wrote that In a Special Way \"makes gentle, perfect harmonies seem like a pleasurable dream.\" The Lexington Herald-Leader largely credited El DeBarge's soft vocals and upbeat arrangements for the group's success on the album and asserted that they appear to be \"the future\" of Motown. Robert Christgau, writing in The Village Voice, said that he \"fell in love with the austere lilt and falsetto fantasy they've pinned to plastic here\" because of their superior vocal skills. Christgau felt that its music guilelessly pursues genuine vocal \"beauty\" and is strengthened by subtle Latinized rhythms. He named In a Special Way the tenth best album of the year in his list for the Pazz & Jop annual critics' poll.\nIn a decade-end list for The Village Voice, Christgau ranked the album as the seventh best of the 1980s. In his \"A+\" review of the album in 2002, music critic Milo Miles said that In a Special Way is still the least known of Motown's best albums and called it \"a crucial work whose appeal cannot be articulated entirely.\" Miles praised DeBarge for avoiding \"cheap sentiment\" in favor of an emphasis on love and wrote that the album achieved \"the most elusive prize\" in popular music—\"romance that is both sensuous and gorgeous and then sustained track after track\".\n\n## DeBarge\nBunny DeBarge – lead vocals, backing vocals, rhythm arrangements\nJames DeBarge – backing vocals, lead vocals, rhythm arrangements\nEl DeBarge – lead vocals, backing vocals, keyboards, rhythm arrangements\nRandy DeBarge – backing vocals\nMark DeBarge – backing vocals\nBobby DeBarge – backing vocals\n\n## Additional personnel\nLarry Von Nash – keyboards (6)\nGreg Phillinganes – keyboards (8)\nMichael Boddicker – synthesizer programming\nCharles Fearing – guitars (5)\nPaul Jackson, Jr. – guitars (5)\nCarlos Rios – guitar solo (7)\nNathan East – bass (2, 3, 5)\nJames Jamerson, Jr. – bass\n\"Ready\" Freddie Washington – bass\nLeon \"Ndugu\" Chancler – drums (2)\nRicky Lawson – drums (3)\nHarvey Mason – drums (5)\nPaulinho da Costa – percussion (2, 3)\nStevie Wonder – harmonica solo (5)\nJim Gilstrap – additional backing vocals\nBunny Hull – additional backing vocals\n\n## Production\nEldra DeBarge – producer\nBobby DeBarge – associate producer\nBarney Perkins – recording, mixing\nSteve Bates – assistant engineer\nChris Bellman – assistant engineer\nWalter Borchers – assistant engineer\nDan Marnien – assistant engineer\nJohn Matousek – mastering at Motown Recording Studios (Los Angeles, California).\nSuzee Ikeda – product manager\nJohnny Lee – art direction\nJanet Levinson – design\nRon Slenzak – photography\nValadé / Design Pool – styling",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47768999",
+   "title": "Ready to Die",
+   "url": "https://en.wikipedia.org/wiki/Ready_to_Die",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Ready to Die is the debut studio album by the American rapper The Notorious B.I.G., released on September 13, 1994, by Bad Boy Records and distributed by Arista Records. The album features productions by Bad Boy founder Sean Combs, Easy Mo Bee, Chucky Thompson, DJ Premier and Lord Finesse, among others. It was recorded from 1993 to 1994 at The Hit Factory and D&D Studios in New York City. The partly autobiographical album tells the story of the rapper's experiences as a young criminal, and was the only album he released during his lifetime, as he was murdered sixteen days before the release of his second album Life After Death in 1997. The album features a guest appearance from Wu-Tang Clan member Method Man.\nReady to Die peaked at number 15 on the Billboard 200 and was subject to critical acclaim and soon a commercial success. Three singles were released: \"Juicy\", \"Big Poppa\", \"One More Chance\" and a promotional track of Biggie: \"Warning\". \"Juicy\", the lead single, peaked at number 27 on the Billboard Hot 100, number 14 on Hot R&B/Hip-Hop Singles & Tracks and reached number 3 on the Hot Rap Singles. \"Big Poppa\" was a hit on multiple charts, peaking at number six on the Billboard Hot 100 and also being nominated for a Grammy Award for Best Rap Solo Performance at the 1996 Grammy Awards. The Notorious B.I.G.'s lyrics were generally praised by critics, particularly for his story-telling ability.\nIn April 2018, Ready to Die was certified six-times platinum in the US. It was significant for revitalizing the East Coast hip-hop scene, amid West Coast hip-hop's commercial dominance. It has been ranked by many critics as one of the greatest hip-hop albums, as well as one of the greatest albums of all time. In 2020, it was ranked 22nd on Rolling Stone's updated list of the 500 Greatest Albums of All Time and was ranked 1st on their list of the greatest hip-hop albums. In 2024, it was added to the National Recording Registry by the Library of Congress as \"culturally, historically, and/or aesthetically significant\".\nThe album was recorded in New York City (mainly at the Hit Factory) in two stages during 1993 and 1994. In 1992, Biggie was signed to the Uptown Records label by A&R Sean \"Puffy\" Combs. Biggie started recording his debut album in 1993 in New York, after making numerous guest appearances among his label-mates' singles around that time. The first tracks recorded include the darker, less radio-friendly content (including \"Ready to Die\", \"Gimme the Loot\" and \"Things Done Changed\"). In these sessions, XXL describe an \"inexperienced, higher-pitched\" Biggie sounding \"hungry and paranoid\".\nRegarding the title, Wallace said: \"When I say I'm Ready to Die, people may be, like, 'Oh, he's on some killing himself shit.' That's not what I meant. I meant that I was willing to go all out a hundred percent as far as the music was concerned. When I was hustlin', I was doing that shit every day—waking up, putting drugs in my pocket, and not even thinking about the police, stickup men, or my competition. I was riskin' my life, so that meant I was ready to die.\"\nOn March 24, 2006, Bridgeport Music and Westbound Records won a federal lawsuit against Bad Boy Records for copyright infringement, with a jury deciding that Combs and Bad Boy had illegally used samples for the production of the songs \"Ready to Die\", \"Machine Gun Funk\", and \"Gimme the Loot\". The jury awarded $4.2 million in punitive and direct damages to the two plaintiffs, and federal judge Todd Campbell enacted an immediate sales ban on the album and tracks in question. On appeal, the Sixth Circuit found the damages unconstitutionally high and in violation of due process and remanded the case, at which point Campbell reduced them by $2.8 million; however, the verdict was upheld. All versions of the album released since the lawsuit are without the disputed samples.\nReady to Die was mainly produced by Easy Mo Bee and the Hitmen. Cheo H. Coker of Rolling Stone depicted the beats as \"heavy bottomed and slick, but B.I.G.'s rhymes are the showstoppers. The tracks only enhance them, whether it's the live bass driving a menacing undercurrent or [the] use of bluesy guitar and wah-wah feedback\" and that the production is used to \"push the rapper to new heights.\" The production is mainly sample-based with the samples varying from the percussion of funk tracks to the vocals of hip-hop songs. Steve Huey presented some criticism over the beats, stating that the \"deliberate beats do get a little samey, but it hardly matters: this is Biggie's show\".\nThe lyrics on Ready to Die tend to deal with violence, drug dealing, women, alcohol and marijuana use, and other elements of Notorious B.I.G.'s environment. He rapped about these topics in \"clear, sparse terms, allowing the lyrics to hit the first time you hear them\". The album contains a loose concept starting out with an intro that details his birth, his early childhood, his adolescence and his life at the point of the release. Songs ra",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

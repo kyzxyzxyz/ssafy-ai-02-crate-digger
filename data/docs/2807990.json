@@ -1,0 +1,349 @@
+{
+ "song_id": 2807990,
+ "full_title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown)",
+ "queries": [
+  "The Wozard of Iz The Avalanches song",
+  "I’ve Been Over the Rainbow Mort Garson song",
+  "Listen to My Song Darondo song",
+  "Lost in Your Eyes Tommy James and the Shondells song",
+  "Wildflower The Avalanches album",
+  "The Avalanches"
+ ],
+ "candidates": [
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gettin' Together (Tommy James and the Shondells album)",
+   "url": "https://en.wikipedia.org/?curid=84234735",
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Danny Brown discography",
+   "url": "https://en.wikipedia.org/?curid=39683518",
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Members Only, Vol. 4",
+   "url": "https://en.wikipedia.org/?curid=59682642",
+   "query": "I’ve Been Over the Rainbow Mort Garson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Great American Songbook",
+   "url": "https://en.wikipedia.org/?curid=1970118",
+   "query": "I’ve Been Over the Rainbow Mort Garson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Doris Day",
+   "url": "https://en.wikipedia.org/?curid=60759253",
+   "query": "I’ve Been Over the Rainbow Mort Garson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about New York City",
+   "url": "https://en.wikipedia.org/?curid=1248038",
+   "query": "I’ve Been Over the Rainbow Mort Garson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of musicals: A to L",
+   "url": "https://en.wikipedia.org/?curid=377805",
+   "query": "I’ve Been Over the Rainbow Mort Garson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Darondo",
+   "url": "https://en.wikipedia.org/?curid=5961356",
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Blonded Radio",
+   "url": "https://en.wikipedia.org/?curid=53740593",
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Limbo (Aminé album)",
+   "url": "https://en.wikipedia.org/?curid=64516299",
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Autobiography (Vic Mensa album)",
+   "url": "https://en.wikipedia.org/?curid=54587653",
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alec Palao",
+   "url": "https://en.wikipedia.org/?curid=73653977",
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Billy Idol",
+   "url": "https://en.wikipedia.org/?curid=18678530",
+   "query": "Lost in Your Eyes Tommy James and the Shondells song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Classic Rock (Time-Life Music)",
+   "url": "https://en.wikipedia.org/?curid=31689144",
+   "query": "Lost in Your Eyes Tommy James and the Shondells song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by \"Weird Al\" Yankovic",
+   "url": "https://en.wikipedia.org/?curid=2018105",
+   "query": "Lost in Your Eyes Tommy James and the Shondells song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Wildflower (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=2342740",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche",
+   "url": "https://en.wikipedia.org/?curid=73321",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche control",
+   "url": "https://en.wikipedia.org/?curid=13433338",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2807990",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-the-wozard-of-iz-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The title is obviously a play on the title The Wizard of Oz. The general tone of the song is otherworldly, like Oz.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-22f7abac-4f51-4256-b37d-bfe0e09ac17b",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/22f7abac-4f51-4256-b37d-bfe0e09ac17b",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Wozard of Iz (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: I’ve Been Over the Rainbow - Mort Garson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: electronic, psychedelic rock)\n- 샘플링: Listen to My Song - Darondo: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Lost in Your Eyes - Tommy James and the Shondells: Genius와 MusicBrainz 모두 기록\n- 샘플링: Cotton Candy Sandman (Sandman’s Coming) - Harpers Bizarre: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: sunshine pop, baroque pop, psychedelic pop)\n- 샘플링: Pinball Number Count - The Pointer Sisters: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, contemporary r&b, funk)\n- 샘플링: They’re Off to Find the Wozard - Mort Garson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: electronic, psychedelic rock)\n- 샘플링: A Leaf Has Veins - The Free Design: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: sunshine pop, pop, baroque pop)\n- 샘플링: Pinball Number Count (6) - Sesame Street: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Pinball Number Count (Remastered) - The Pointer Sisters: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, contemporary r&b, funk)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10077088",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10077088",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Over The Rainbow” is a song from The Wizard of Oz that Dorothy sings to express her desire to visit a mystical place like Oz.\n\nHere, Mort Garson’s version of the song reflects a disillusioned worldview by claiming that there is nothing special to be found “over the rainbow” – it is just as desolate as the world we live in.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10077239",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10077239",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Extra pills” is an ad-lib that Schoolboy Q came up with on “Druggies With Hoes Again”. Danny and Ab-Soul borrowed it on their collaboration “Terrorist Threats”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10077285",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10077285",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The hook is a loop of the vocals from the Tommy James & The Shondells song “Lost In Your Eyes”.\n\nThe sample starts at 1:27\n\nhttps://youtu.be/md0MexFnYZc?t=1m26s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10079250",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10079250",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Direct vocal sample of “I’ve Been Over the Rainbow” from Mort Garson’s album The Wozard of Iz:\n\nThe sample starts at 0:42.\n\nhttps://youtu.be/Y7KSZFxzOAo?t=43s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10032553",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10032553",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Danny bends his pronunciation of Pall Mall cigarettes (“pail mail”) to fit the rhyme scheme that runs through the first half of the verse here.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10032556",
+   "title": "The Wozard of Iz by The Avalanches (Ft. Danny Brown) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10032556",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Danny references his own track here – “Blunt After Blunt” from his debut mixtape XXX.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-50700730",
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/wiki/Wildflower_(The_Avalanches_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Wildflower is the second studio album by Australian electronic music group the Avalanches. It was first released on 1 July 2016 on Apple Music and widely on 8 July 2016 by Modular Recordings in Australia, by XL Recordings in the United Kingdom, and by Astralwerks in the United States. It was the first album released by the band in 16 years, following their 2000 debut Since I Left You. It features multiple guest collaborators providing vocals and live instrumentation across its twenty-one tracks, including Danny Brown, MF Doom, David Berman, Toro y Moi, Warren Ellis, Jonathan Donahue, Kevin Parker, Biz Markie, and Father John Misty, amongst others. Much like its predecessor, the album features extensive sampling, especially from 1960s psychedelic music, and relates to the era through themes of counterculture and anti-establishment. Member Robbie Chater described the album's structure as a road trip from a hyperrealistic urban environment to somewhere remote and far away while on LSD.\nWildflower was stuck in development hell for many years. Following the release of Since I Left You, the Avalanches toured and continued to produce music, and worked on a wide variety of projects for over a decade, producing new tracks while also collaborating with multiple artists. The album was described in 2005 as \"ambient world music\", and by early 2007, the group were considering over forty tracks for an album which had become mostly hip hop-oriented. Production was restarted in 2011, led by Robbie Chater with assistance from Tony Di Blasi, but soon stalled due to the former being ill for three years. The group members had also become more involved in separate projects, which pulled them away from the album. Some of their most time-consuming work included the score to King Kong, and an animated musical film described as a \"hip hop version of Yellow Submarine\" which lost funding and was never completed. Wildflower features several remnants from these projects, and was compiled in a fashion similar to producing a mixtape.\nTeasing of the album began in April 2016, and it was formally announced in June alongside the release of its first single, an extended mix of \"Frankie Sinatra\" (2016). Upon its release, Wildflower received widespread acclaim from critics, who praised its production, although some compared it less favourably to Since I Left You. The album was a commercial success, reaching number one in the band's native Australia and the top ten in the United Kingdom.\nBetween 2010 and 2012, Ariel Pink, Jennifer Herrema and Danny Brown revealed that they had worked with the Avalanches on new music, the latter mentioning a track named \"Frank Sinatra\". In December 2011, the band's Twitter page released lyrics to a new song, \"The Stepkids\".  In 2012, the group released a track entitled \"A Cowboy Overflow of the Heart\" featuring musician David Berman, reading a poem he composed over music by the group. A year later, the Avalanches also released a remix of Hunters & Collectors' first single \"Talking to a Stranger\" (1982). During this era, they also devoted a large amount of time working on the score to King Kong, a 2013 theater production which took two years to produce. In the end, only a 25-second track by the group was used in the final production. Later, they worked on a psychedelic animation project that was going to be a \"hip hop version of Yellow Submarine\". It was to be a feature-length animated movie released under the Avalanches' name along with an album. The animation was being produced in a classic cel animation style by an artist in South Korea, drawing influences from 1960s Japanese pop art. It was being funded privately but the money fell through two years into production and the project was never finished. The Wildflower track \"The Noisy Eater\" features some remains of the project. Through the projects and collaborations over the years, the group had collected enough music which could be combined into a new album, marking a similar process to how Since I Left You was built.\nWildflower was produced over the course of 16 years. The track \"Saturday Night Inside Out\" was originally from a mixtape in 2000 and was the first song Chater made after Since I Left You. Production for the album was not completed until March 2016. The Avalanches became more serious about building a second album around 2011–13 and booked studio time to commit themselves to the project. Until about 2014, Chater was using a Power Macintosh G3 beige with System 7 for Studio Vision, a sequencing program that ended support in 1997. The group had to max out credit cards to help finance production.\nThe band worked with multiple guest vocalists and musicians, many of which were not included on the album's final cut. In working with vocalists, the Avalanches wanted to create vocals that meshed seamlessly with the music as if they could be samples. Jonathan Donahue of Mercury Rev provided vocals and musical saw instrumentation on multiple tracks. In additi",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-84234735",
+   "title": "Gettin' Together (Tommy James and the Shondells album)",
+   "url": "https://en.wikipedia.org/wiki/Gettin%27_Together_(Tommy_James_and_the_Shondells_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Wozard of Iz The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Gettin' Together is the fourth studio album by the American rock band Tommy James and the Shondells. It was released on Roulette Records in September 1967, the second of two albums released by the Shondells that year. The album's title track, the only single released from the album, was a top 20 hit on the Billboard 100. The Gettin' Together album was positively reviewed by critics.\n\n## Recording and production\nGettin' Together was recorded in New York City in between the band touring the United States during the summer of 1967. The album was produced by Bo Gentry and Ritchie Cordell. It was Cordell's third and penultimate collaboration with the Shondells; he wrote and co-wrote half of the album's twelve tracks. While the album was being produced, keyboardist Ronnie Rosman got engaged, while lead singer Tommy James divorced his first wife of two years and got remarried.\nThe album was a relatively compact affair, with the longest track, \"I Want to Be Around You\", clocking in at three minutes and twenty seconds and the shortest track, \"Sometimes I'm Up (Sometimes I'm Down)\", clocking in at one minute and fifty-five seconds. The album's only single was the title track (backed with \"Real Girl\" another album cut), released in August 1967. While James was unhappy with the single's production, it was a commercial success, reaching the top 20 of the Billboard 100 charts, peaking at number 18.\n\n## Reception and legacy\nGettin' Together received positive reviews. Jane Scott of The Plain Dealer deemed it the best album of the week, writing that \"James can't seem to miss\". Her favorite track from the album was \"I Want to Be Around You\", which she compared to the band's earlier single \"Mirage\" and wrote that \"it could have been longer\". Other tracks that she highlighted include \"So Deep with You\" (\"a beautiful melody\"), \"Lost in Your Eyes\" (\"a slow, almost crooning ballad done with real feeling\"), and \"Some Happy Day\" (\"a peppier change of pace\"). Billboard magazine called the album more experimental than the band's other fare, singling out \"Some Happy Day\", \"Sometimes I'm Up\", and \"You Better Watch Out\" as possessing \"some unusual experimental sounds\". David F. Wagner of The Post-Crescent, on the other hand, wrote that the album highlighted the band's \"ability to be conventional, even trivial, without becoming a drag\". Semana gave the album three stars out of four.\nWriting retrospectively for AllMusic, Joe Viglione called the album a transitional release, building upon the bubblegum sound of their earlier work while incorporating stylistic elements reminiscent of contemporary psychedelic and sunshine pop acts like the Spencer Davis Group, the Yardbirds, and Every Mother's Son. Viglione compared the guitar riffs on \"You Better Watch Out\" to the Yardbirds' \"Over Under Sideways Down\", further reflecting the band's evolving influences, while noting \"Some Happy Day\" as continuing the subtle production experimentation previously explored in \"Mirage\". A writer for Dusty Groove called the album \"often as deeply catchy as their bigger hits, but also a bit more obscure as well—which makes this album a lot more fresh than some of their other records! There's still a nice raw jangly quality to the backdrops, which really offsets the sweet vocals nicely\".\nThe closing track \"Lost in Your Eyes\" was later sampled in the Avalanches song \"The Wozard of Iz\" from Wildflower (2016).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5961356",
+   "title": "Darondo",
+   "url": "https://en.wikipedia.org/wiki/Darondo",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Listen to My Song Darondo song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "William Daron Pulliam (October 5, 1946 – June 9, 2013), who performed in the 1970s under the name Darondo, was an American soul singer from the San Francisco Bay Area.\n\n## Life and career\nDarondo was born in 1946 in Berkeley, California. As a child, Darondo began enjoying rhythm and blues after his mother purchased him a guitar.\nAt the beginning of his career, Darondo met jazz pianist Al Tanner, who suggested the singer record something in the studio. That suggestion resulted in the single \"I Want Your Love So Bad\", which got Darondo noticed by Ray Dobard, the owner of record label Music City. Darondo collaborated with Tanner on songs at Dobard's studio, releasing three records from 1972 to 1974. One particular single, \"Didn't I\", ended up selling 35,000 copies and was played extensively on local radio. \nDuring this period, Darondo got the opportunity to be the opening act for James Brown at Bimbo's 365 Club in the early 1970s. The singer also developed a unique sense of style, dressing in a white fur coat with snakeskin shoes and driving a white Rolls-Royce Silver Cloud with a \"DARONDO\" vanity plate. It was speculated that Darondo was a pimp, though he denied this claim. According to Darondo, his stage name originated as a compliment from a waitress who was fond of his generous tipping habits. \nTowards the late 1970s, Darondo stepped away from music, partially due to being engaged in a financial dispute with Dobard and Music City. During this time, and lasting into the 1980s, Darondo hosted several shows on local cable television. These programs ranged from Darondo's Penthouse After Dark, to children's show Tapper the Rabbit. However, realizing that he needed time away from other people to stop his self-admitted cocaine dependence, Darondo made the decision to leave for Europe. After spending time in London and Paris, he accepted a job playing guitar on a cruise ship, which enabled him to visit other locales like Trinidad. Darondo eventually made his way back to the San Francisco Bay Area, becoming a physical therapist and a speech pathologist. \nDespite being out of the music industry for decades, Darondo received renewed attention in recent years thanks to London disc jockey Gilles Peterson. Peterson played his 1973 single, \"Didn't I\" on his BBC Radio 1 program, and included the song on a 2005 compilation album called Gilles Peterson Digs America.\nRecordings of Darondo are available from Luv N Haight, an imprint label of Ubiquity Records.\n\n## Music and compilations\nCovered by Jack Peñate on his Spit at Stars EP (2007).\nIncluded on a Late Night Tales compilation mixed by Bonobo (2013).\nCovered by HONNE on their EP Coastal Love (2015).\nSampled by producer Harry Fraud for his single “The Count,” featuring Wiz Khalifa and Currensy (2018).\n\n## Television\nFeatured in an episode of Breaking Bad (2008).\nUsed as the ending theme in an episode of Lovesick (2013).\nFeatured in the premiere episode of The Blacklist and in season one of HBO's The Deuce (2017).\nFeatured in the Hulu series High Fidelity (2020).\nClosed the fourth episode of the Scottish television drama Guilt, produced by the BBC and aired on Masterpiece Mystery, and the tenth episode of the second season of the FXX comedy series Dave (2021).\nUsed in Episode 5 of Fight Night: The Million Dollar Heist (2024).\nUsed in Episode 6 of Ironheart (2025).\n\n## Film and video\nFeatured in the films Saint John of Las Vegas, Night Catches Us, and Jack Goes Boating (2010).\nFeatured in the film Chinese Puzzle, the third installment of the Spanish Apartment trilogy, starring Romain Duris (2013).\nAppeared in the New Element video Future Nature (2010).\n\n## Other songs\n\"Legs\" was featured in an episode of the American version of Life on Mars (2009).\n\n## Personal life\nIn the 1980s, Darondo met his wife, Prem, in Fiji. He has two daughters, Isis and Angel. They all live in Sacramento, California.\nDarondo died of heart failure in 2013 at the age of 66.\n\n## Discography\nLet My People Go, Ubiquity Records, 2006\nListen to My Song, the Music City Sessions, Omnivore Recordings, 2011",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-556552",
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/wiki/The_Avalanches",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Avalanches are an Australian electronic music group formed in Melbourne in 1997. They have released four studio albums, Since I Left You (2000), Wildflower (2016), We Will Always Love You (2020), and No Bad Memories (2026). They perform a hybrid live show that also incorporates elements of DJing. The group currently consists of co-founding members Robbie Chater and Tony Di Blasi, as well as multi-instrumentalist Andy Szekeres. \n## 2005–2019: Wildflower\nIn April 2016, the Avalanches added new images of a gold butterfly on black cloth to their social media accounts and official website. On 24 May, the group posted a video poking fun at their long hiatus since their last album and the continued speculation of a follow-up release. On 2 June 2016, Australian radio station Triple J premiered \"Frankie Sinatra\", the lead single from their second album. The album title was revealed the same day to be Wildflower, with a 1 July release date and Chater and Di Blasi as co-producers. On 3 June, the Avalanches performed at the Primavera Sound festival in Barcelona; it was supposed to be their first live-band show since 2007, but last-minute visa issues forced them into playing a DJ set instead, where they premiered a new song, \"Subways\". The studio version was released on 22 June.\nAt the ARIA Music Awards of 2016 the group received six more nominations, Album of the Year, Best Dance Release and Best Group for Wildflower; Producer of the Year for Chater and Di Blasi; Engineer of the Year for Chater and Espie; and Best Cover Art for Lost Art (Chater). At Metacritic, which assigns a normalised rating out of 100 to reviews from mainstream critics, it received an average score of 83, based on 33 reviews, indicating critical acclaim. It peaked at No. 1 on the ARIA Albums Chart.\n## Wildflower touring band (2016–2018)\nWildflower (2016)\nWildflower Tour (2016-2017)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

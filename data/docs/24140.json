@@ -1,0 +1,333 @@
+{
+ "song_id": 24140,
+ "full_title": "Fuck the Police by J Dilla",
+ "queries": [
+  "Fuck the Police J Dilla song",
+  "Scrabble René Costy & His Orchestra song",
+  "Run Joe Chuck Brown song",
+  "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+  "The Diary J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "Fuck the Police (J Dilla song)",
+   "url": "https://en.wikipedia.org/?curid=6073770",
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fuck the Police",
+   "url": "https://en.wikipedia.org/?curid=35255902",
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Chuck Brown",
+   "url": "https://en.wikipedia.org/?curid=326515",
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Joe Walsh",
+   "url": "https://en.wikipedia.org/?curid=304518",
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chuck Brown discography",
+   "url": "https://en.wikipedia.org/?curid=52767431",
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Run Joe",
+   "url": "https://en.wikipedia.org/?curid=52856523",
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Chuck Burgi",
+   "url": "https://en.wikipedia.org/?curid=2567763",
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/?curid=1224845",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Fred Thomas (bassist)",
+   "url": "https://en.wikipedia.org/?curid=61715534",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Can't Be Stopped",
+   "url": "https://en.wikipedia.org/?curid=4107386",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beat Dis",
+   "url": "https://en.wikipedia.org/?curid=23253032",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jabo Starks",
+   "url": "https://en.wikipedia.org/?curid=3614145",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "The Diary J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dillagence II",
+   "url": "https://en.wikipedia.org/?curid=83953189",
+   "query": "The Diary J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-24140",
+   "title": "Fuck the Police by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-fuck-the-police-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Fuck The Police” is a single by the rapper/producer, Jay Dee. In the song, Jay Dee chastises corrupt policemen who conduct illegal searches and plant evidence on blacks. This song was a reaction to J Dilla being repeatedly harassed by the police.\n\nThe 12\" sleeve cover includes pictures of Mumia Abu-Jamal, Rodney King, and Amadou Diallo.\n\n“Fuck The Police” subsequently became one of Jay Dee’s most well-known songs as a solo MC. It was a favorite at his live shows and DJ sets.\n\nThe B-side to “Fuck The Police” was “Move”, featuring Frank-N-Dank.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2427",
+   "title": "Oh My God by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/A-tribe-called-quest-oh-my-god-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Oh My God” was the third single from A Tribe Called Quest’s third album Midnight Marauders. It contains a sample of “Who’s Gonna Take the Weight?” by Kool & the Gang and “Absolutions” by Max Roach",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-11312",
+   "title": "Who Protects Us From You? by Boogie Down Productions — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Boogie-down-productions-who-protects-us-from-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A song about the police abuse of power and racism, a subject that KRS-One later addressed on his 1993 solo single “Sound of da Police”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2313",
+   "title": "This Way by Dilated Peoples (Ft. Kanye West) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Dilated-peoples-this-way-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From the album Neighborhood Watch, this song is Dilated Peoples' greatest commercial success",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-ccbea929-70d9-4e83-b456-b3cdf4036977",
+   "title": "Fuck the Police by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/ccbea929-70d9-4e83-b456-b3cdf4036977",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Fuck the Police (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Scrabble - René Costy & His Orchestra: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Run Joe - Chuck Brown: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Damn Right, I Am Somebody - Fred Wesley & The J.B.’s: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1545644",
+   "title": "Fuck the Police by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1545644",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This disclaimer was likely added to prevent any backlash against Up Above Records for some of the song’s extreme but honest and profound lyrics.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1316567",
+   "title": "Fuck the Police by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1316567",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to numerous cases where police misidentify a person as having a gun and open fire on him before realizing their mistake.\n\nA famous example of such an incident is the Amadou Diallo shooting, where a 23 year old man was killed outside of his apartment in NYC when he pulled out his wallet.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6073770",
+   "title": "Fuck the Police (J Dilla song)",
+   "url": "https://en.wikipedia.org/wiki/Fuck_the_Police_(J_Dilla_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Fuck the Police\" is a song by rapper and record producer Jay Dee, who would later be known as J Dilla. The song was released as a single on September 18, 2001, under Up Above Records. In the song, Jay Dee chastises corrupt policemen who conduct illegal searches and plant evidence on blacks. \"Fuck the Police\" subsequently became one of J Dilla's most well-known songs as a solo emcee.\nThe track is built upon a sample of René Costy & His Orchestra's 1972 track \"Scrabble\", from which the drum break and violin sample are taken from. The 12\" front cover includes pictures of Mumia Abu-Jamal, Amadou Diallo and Rodney King.\n\n## Background\nAs a teenager in the late 1980s, James Dewitt \"J Dilla\" Yancey worked as a junior police cadet for the Detroit Police Department. Several years later however, after suffering through one too many incidents of police harassment and racial profiling as a young adult, his opinion of the police would change as he would record \"Fuck the Police\" in 2001.\nIn 2003, Dilla revealed his motivations behind writing the song: \"That's a song I been wanting to do for a long-ass time. I need to do a Part 2 actually. It's getting so crazy in Detroit now with the police, man. I just felt like I wanted to speak on it. People knew it from N.W.A, but I just wanted to touch it on a more underground level so the people that I fuck with can relate too and people know that it's still going on,\" said the late producer. \"It's real, yeah! It's like you can go through life and act like it's not, but I deal with it everyday, for real, just riding in a nice car they'll fuck with you. [You are harassed for] just being a Black person in Detroit, it's so stupid.\"\nIn an interview years later, his mother, Maureen \"Ma Dukes\" Yancey, gave further detail on Dilla's reason and motivation for the song: \"That song was totally true. He caught so much flack from the police for being a clean young man. The police department was down the street from where we lived, and every time he pulled off they'd stop him and harass him. They even tossed the car once looking for something; because he was young and clean-cut, they thought he was selling drugs. [D12 rapper] Proof was at the house one evening when James had another run-in with them. He had only gone to the gas station which was three doors away. I told him not to get upset because he was hurt to tears. He was so angry and just tired of being harassed, so I told him, 'Look, this is what you do: you go downstairs and make a song about it, and you laugh in their face.' And that's when he came up with the 'F the Police' thing. And people are still singing it today! Every time I go somewhere, that's one of the songs they play.\"\n\"Fuck the Police\" was originally recorded for his major label debut, The Diary, which was intended to be released on MCA Records around 2001. However, the song was turned down by MCA Records, as the label seemingly did not want to receive any ominous, unsolicited letters from the FBI. J Dilla still wanted the message of his experience, in urban Detroit, to permeate the conversation. Thus, he altered the song's introduction, and brought the song to California-based indie imprint Up Above Records, who would release it in 2001 on a 12-inch vinyl.\nThe record begins with a public service announcement denouncing violence against police officers: \"The views expressed on this recording are solely those of the artist and by no means do we encourage or condone violence against law officials,\" before adding \"We can lose a few of 'em, we got enough of 'em.\"\n\n## Artwork\nUp Above Records' Key-Kool, who designed the single's artwork, disclosed that J Dilla did not want to be pictured on it. Dilla then advised Kool to \"Grab images that you think represent the record.\" The front cover design includes images of the Rodney King beating, martyr Amadou Diallo and political prisoner Mumia Abu-Jamal. The back cover features the disclaimer Dilla stated at the track's introduction. Yet, it is set against the backdrop of a pig's head on an African spear.\n\n## Reissue\nJ Dilla's imprint, Pay Jay Productions, reissued a remastered version of \"Fuck the Police\". The song, using original mixes, was exclusively released as a police badge-shaped 9-inch picture disc single for Record Store Day 2015 (April 18). Both the vocal and instrumental  are sourced directly from mix-downs that Dilla himself created. This limited edition disc single was designed by Stones Throw Records' Jeff Jank.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38506026",
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/wiki/The_Diary_(J_Dilla_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Fuck the Police J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Diary is the sixth and final solo studio album by American hip-hop recording artist J Dilla. It was originally intended for release in 2002 via MCA Records under the title Pay Jay.  This long-lost album is the final batch of unissued material that J Dilla had assembled for release during his lifetime. It also represents his first rap album released since Ruff Draft (2003) and Champion Sound (2003). Unlike previous full-length releases – from Jay Stay Paid (2009) to Dillatronic (2015) – all edited with unreleased instrumentals, The Diary is a collection of Dilla's vocal performances over his production and that of other producers, such as Madlib, Pete Rock, Nottz, Hi-Tek and Karriem Riggins among others. It also features vocal performances by Snoop Dogg, Bilal, Kokane, Frank n Dank, Nottz, Kenny Wray and Boogie (not to be confused with identically named rapper Boogie). Recording sessions for the album took place from September 16, 2001, to April 2, 2002, at The Spaceship in Clinton Township and Studio A in Detroit, and it was mastered by Dave Cooley at Elysian Masters in Los Angeles.\nThe Diary was released posthumously on April 15, 2016, through his label Pay Jay Productions, Inc. in conjunction with Nas' record label, Mass Appeal Records. It was supported by the singles \"The Anthem\", \"Diamonds\", \"Give Them What They Want\", \"The Introduction\", \"Gangsta Boogie\", and \"The Sickness\", and also includes the 2001 underground classic \"Fuck the Police\".\nOn February 11, 2013, it was reported that the album, retitled as The Diary, would be released via Yancey's own Pay Jay Productions imprint, a company he founded in 2001 to house his production company and his publishing company, which The Estate of James Yancey has revived as a functioning imprint. The album's completion was overseen by the estate's Creative Director Eothen \"Egon\" Alapatt—former general manager of Stones Throw Records and A&R for Champion Sound and Donuts—who previously oversaw the remastering of Ruff Draft in 2007. In February 2016, Alapatt disclosed to Rolling Stone that The Diary was \"the last record that [Yancey] actually wanted out.\"\nOn March 17, 2016, Nas previewed a previously unheard collaboration with J Dilla during his headlining set at Mass Appeal's Live at the BBQ showcase at SXSW in Austin, Texas. Titled \"The Sickness\", the Madlib-produced track is a recording that originated in 2001 and was completed in 2015 with a verse from Nas. Though the track is not included on The Diary, it came as an iTunes exclusive bonus track with pre-orders of the album for its April 15 release. Two days prior to the release, \"The Sickness\" was made available to stream on SoundCloud by Mass Appeal.\n## Fuck the Police\n\"Fuck the Police\" was released on 12-inch vinyl on September 18, 2001. The track is built upon a sample of René Costy & His Orchestra's 1972 track \"Scrabble\", from which the drum break and violin sample are taken from. \"Fuck the Police\" was originally recorded for The Diary.  However, it was turned down by MCA Records, who was perhaps concerned as the song was released just a week after the September 11 attacks. The label seemingly did not want to receive any ominous, unsolicited letters from the FBI. Thus, Dilla instead brought the song to California-based indie imprint Up Above Records, who would release it.  Out of print for over a decade, \"Fuck the Police\" was remastered and reissued by Pay Jay Productions exclusively for Record Store Day 2015 (April 18). The song, using original mixes, was released on a badge-shaped 9-inch picture disc single designed by Stones Throw Records' Jeff Jank.  Both the vocal and instrumental are sourced directly from mix-downs that J Dilla himself created.\nOn August 2, 2013, another track from The Diary entitled \"Diamonds\", was published on SoundCloud by Rappcats. It serves as the second single and was released on August 27, 2013, with B-side \"Ice\" in the form of a 7-track 12-inch EP called Diamonds & Ice. Recorded and mixed by Dilla between February and April 2002, the EP includes two tracks that are perhaps two of the best known pieces from the album – the first one was leaked years ago in a low quality unmastered format, and the other was released as a Jaylib-era short-lived promotional single. Long before the release of his posthumous album, The Shining (2006), J Dilla titled these two tracks \"The Shining Pt. 1\", and \"The Shining Pt. 2\". \"Diamonds (The Shining Pt. 1)\" was produced by Nottz, while \"Ice (The Shining Pt. 2)\" was produced by Madlib, who Dilla would later collaborate with under the group name Jaylib.  The Diamonds & Ice EP features both final and alternate mixes of each tracks along with the instrumental and two markedly different versions of \"Ice\", with one showing the musical direction Dilla would embark on after The Diary was shelved in 2002. Completing this EP is a Madlib instrumental that J Dilla secured for the album but never turned into the final song, entitled \"The D\".\nBefore The Diar",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-326515",
+   "title": "Chuck Brown",
+   "url": "https://en.wikipedia.org/wiki/Chuck_Brown",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Charles Louis Brown (August 22, 1936 – May 16, 2012) was an American guitarist, bandleader, and singer known as \"The Godfather of Go-Go\". Go-go is a subgenre of funk music developed around the Washington, D.C., area in the mid-1970s. While its musical classification, influences, and origins are debated, Brown is regarded as the fundamental force behind the creation of go-go music.\nAt the time of his death, he was still performing music and was well known in the Washington, D.C., area. The song \"Ashley's Roachclip\" from the 1974 album Salt of the Earth by Brown's band The Soul Searchers contains a drum break, sampled countless times in various other tracks. Brown's R&B hits include \"Bustin' Loose\"(1979) and \"We Need Some Money\"(1984).\n\n## Early life: 1936–1963\nBrown was born on August 22, 1936, in Gaston, North Carolina. Brown's mother, Lyla Brown, was a housekeeper. His father, Albert Louis Moody, was a United States Marine. Brown's father, however, was not present in his life, and Brown lived in poverty. When Brown was six years old, he moved to Washington, D.C., and at 15 he started living on the streets. He did not graduate high school; after quitting school he decided to perform odd jobs to make money, including shining shoes.\nIn the 1950s, Brown was convicted of murder and served eight years in Lorton Correctional Complex. At first, the case was tried as aggravated assault; however, it was moved up to murder once the victim died. Brown stated that his actions were in self-defense. In prison, he traded cigarettes for a guitar, which was how his love for the instrument began. When Brown completed his sentence, he moved back to Washington, D.C., and worked as a truck driver, a bricklayer, and a sparring partner at multiple boxing gyms. He also started to perform at parties throughout the area; however, he could not play at venues that served liquor because his probation officer would not allow it.\n\n## Music career\nBrown's musical career began in the 1960s, playing guitar with many jazz musicians and soul singer Jerry Butler, joining Los Latinos in 1965. \nBrown also recorded go-go covers of early jazz and blues songs, such as \"Go-Go Swing\", \"Harlem Nocturne\", Duke Ellington's \"It Don't Mean a Thing If It Ain't Got That Swing\", \"Moody's Mood For Love\", Johnny Mercer's \"Midnight Sun\", Louis Jordan's \"Run Joe\", and T-Bone Walker's \"Stormy Monday\".\nIn the mid-1990s, he performed the theme music of Fox's sitcom The Sinbad Show which later aired on The Family Channel and Disney Channel. \"Bustin' Loose\" has been adopted by the Washington Nationals baseball team as its home run celebration song and was interpolated by Nelly for his 2002 number one hit \"Hot in Herre.\" \nHe received his first Grammy Award nomination in 2011 for Best R&B Performance By A Duo Or Group With Vocals for \"Love\" (with Jill Scott and Marcus Miller), from the album We Got This.\n\n## Death and tributes\nBrown died on May 16, 2012, at Baltimore's Johns Hopkins Hospital of multiple organ failure, including heart failure, at the age of 75. Several weeks before his death, he had postponed and canceled shows due to hospitalization for pneumonia. His interment was at Trinity Memorial Gardens in Waldorf, Maryland.\n\nThe Soul Rebels Brass Band, Rare Essence and Slick Rick performed a tribute concert and collaborated on June 21, 2012, in Washington, D.C., at the historic Howard Theatre which re-opened in April 2012.\n\n## Artistry and legacy\nBrown played a blonde Gibson ES-335.\nBrown is called the \"Godfather of Go-Go\" and was considered a local legend in Washington, D.C. Darryl Brooks, a local promoter who worked with Chuck Brown during his career, stated, \"He was a symbol of D.C. manhood, back in the day, because of the authority that he spoke with. He just spoke from a perspective that black men could understand.\" Andre Johnson, the leader of the go-go band Rare Essence, said that Chuck Brown \"influenced generations of people—not just one—a few generations of musicians around here.\" Vincent C. Gray, the mayor of Washington, D.C., said Brown was \"go-go's creator and, arguably, its most legendary artist\".\nHe influenced other go-go bands such as Trouble Funk, Experience Unlimited (EU), Rare Essence, Hot Cold Sweat, Junk Yard Band, AM/FM, Slug-Go, Redds & the Boys, Anwan Glover, the Backyard Band, and Little Benny and the Masters.\n\n## Awards and honors\nBrown was a recipient of a 2005 National Heritage Fellowship awarded by the National Endowment for the Arts, which is the United States' highest honor in the folk and traditional arts.\nIn 2009, the 1900 block of 7th Street NW, in Northwest Washington, D.C., between Florida Avenue and T Street, was renamed Chuck Brown Way in his honor.\nOn September 4, 2011, Brown was honored by the National Symphony Orchestra, as the NSO paid tribute to Legends of Washington Music Labor Day concert - honoring Brown's music, as well as Duke Ellington and John Philip Sousa - with a free concert on the West Lawn of the Capitol. Brown and his band capped off the evening with a performance.\nIn 2014, the Chuck Brown Memorial Park in Langdon neighborhood, Washington, D.C., was built to honor Brown. It features a memorial wall honoring his life and achievements, as well as a sculpture called \"Wind Me Up, Chuck\", signifying the \"call and response\" associated with go-go music.\nIn 2025, Republican members of the House of Representatives rejected a bill introduced by Representative Eleanor Holmes Norton to name a post office in D.C. after Brown. They cited his murder conviction as why his name should not be used.\n\n## Studio albums\nWe the People (1972)\nSalt of the Earth (1974)\nBustin' Loose (1979)\nFunk Express (1980)\nWe Need Some Money (1984)\nThe Other Side (featuring Eva Cassidy) (1992)\nHah Man (1994)\nGo-Go & Gumbo, Satchmo N Soul (1997)\nTimeless (1998)\nThe Spirit of Christmas (1999)\nWe're About the Business (2007)\nWe Got This (2010)\nBeautiful Life (2014)\n\n## Live albums\nGo Go Swing Live (1986)\nAny Other Way to Go? (1987)\nLive '87 – D.C. Bumpin' Y'all (1987)\n90's Goin' Hard (1991)\nThis Is a Journey...Into Time (1993)\nYour Game...Live at the 9:30 Club (2001)\nPut Your Hands Up! (2002)\n\n## Compilation albums\nGo-Go Crankin' (1985)\nGood to Go (1986)\nGo Go Live at the Capital Centre (1987)\nThe Go Go Posse (1988)\nLet's Go Go Christmas (1995)\nGreatest Hits (1998)\nBest of Chuck Brown (2005)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52856523",
+   "title": "Run Joe",
+   "url": "https://en.wikipedia.org/wiki/Run_Joe",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Run Joe Chuck Brown song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Run Joe\" is a calypso song written by Joe Willoughby, Louis Jordan, and Walt Merrick. It was performed by Louis Jordan and his Tympany Five with vocal chorus by The Calypso Boys. It was recorded in April 1947 and released on the Decca label (catalog no. 24448-A). The \"B\" side of the record was \"All for the Love of Lil\".\nThe song peaked at No. 1 on Billboard's race record chart and No. 23 on the pop chart.  It was ranked No. 9 on the magazine's list of the top-selling race records of 1948.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1224845",
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/wiki/The_J.B.%27s",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The J.B.'s (sometimes punctuated The JB's or The J.B.s) was James Brown's band from 1970 through the early 1980s. On records, the band was sometimes billed under alternate names such as Fred Wesley and the JBs, The James Brown Soul Train, Maceo and the Macks, A.A.B.B., Fred Wesley and the New JBs, The First Family, and The Last Word. In addition to backing Brown, the J.B.'s played behind Bobby Byrd, Lyn Collins, and other singers associated with the James Brown Revue, and performed and recorded as a self-contained group. In 2015, they were nominated for induction into the Rock and Roll Hall of Fame but failed to be inducted and can be considered for Musical Excellence in the future. They have been eligible since 1995.\n\n## The \"original\" J.B.'s\nThe J.B.'s were formed in March 1970 after most of the members of Brown's previous band walked out on him over a pay dispute. (Brown's previous bands of the 1950s and 1960s had been known as The James Brown Band and The James Brown Orchestra.) The J.B.'s initial lineup included bassist William \"Bootsy\" Collins and his brother, guitarist Phelps \"Catfish\" Collins, formerly of the obscure funk band The Pacemakers; Bobby Byrd (founder of the original Famous Flames singing group) (organ), and John \"Jabo\" Starks (drums), both holdovers from Brown's 1960s band; three inexperienced horn players, Clayton \"Chicken\" Gunnells, Darryl \"Hasaan\" Jamison, and Robert McCollough; and conga player Johnny Griggs. This version of the J.B.'s played on some of Brown's most intense funk recordings, including \"Get Up (I Feel Like Being a) Sex Machine\", \"Super Bad\", \"Soul Power\", and \"Talkin' Loud and Sayin' Nothing\". They also accompanied Brown on a European tour (during which they recorded the long-delayed live album Love Power Peace), performed on the Sex Machine double LP, and released two instrumental singles, the much-sampled \"The Grunt\" and \"These Are the J.B.'s\".\n\n## Later configurations\nIn December 1970, trombonist Fred Wesley rejoined James Brown's organization to lead the J.B.'s. Other former Brown sidemen, including Maceo Parker and St. Clair Pinckney, eventually followed his lead, while the Collins brothers and most of the rest of the \"original\" J.B.'s left Brown to join George Clinton's Parliament-Funkadelic collective. Wesley and Parker left in 1975. Brown continued to bill his backing band as the J.B.'s into the mid-1980s, when he changed their name to the Soul Generals, or Soul G's.\n\n## Recordings\nIn addition to backing Brown on stage and on record during this era, the J.B.'s also recorded albums and singles on their own, sometimes with Brown performing on organ or synthesizer. Their albums were generally a mixture of heavy funk tracks and some more jazz-oriented pieces. Nearly all of the J.B.'s recordings were produced by Brown, and most were released on his own label, People Records. The band scored a number of chart hits in the early 1970s, including \"Pass the Peas\", \"Gimme Some More\", and the #1 R&B hit, \"Doing It to Death\". Credited to \"Fred Wesley & the J.B.'s\", \"Doing It to Death\" sold over one million copies and was awarded a gold disc by the RIAA in July 1973.\nSome of the J.B.'s releases have unusual characteristics. The 1974 album Breakin' Bread is unique in that most of the songs have a Fred Wesley spoken reminiscence dubbed onto the beginning of the song, each time over a canned backing track. It is in sharp contrast to James Brown's real-time dominance of the proceedings on the classic Doing It to Death LP.  A similar oddity is encountered on the other 1974 album, Damn Right I Am Somebody, where that album have been spliced onto the beginnings of most of the other songs. Under the name A.A.B.B., the group released a single, \"Pick up the Pieces One by One\", which reached #108 on the U.S. chart in 1975. Both the song and the name—which stood for \"Above Average Black Band\"—were a tribute to and tongue-in-cheek reply to the then-popular Scottish funk group the Average White Band (also known as AWB) and its #1 hit single \"Pick Up the Pieces\". The J.B.'s final single for Brown's People label, 1976's \"Everybody Wanna Get Funky One More Time\", features a rare hornless arrangement.\nAs funk music gave way in popularity to disco in the 1970s, the group's material and arrangements changed accordingly, but their chart success declined along with Brown's own.\nLike most of James Brown's music, the recorded output of the J.B.'s has been heavily mined for samples by hip hop DJs and record producers.\n\n## The JB Horns\nDuring the 1980s and 1990s, Maceo Parker and Fred Wesley intermittently toured under the name The JB Horns, sometimes with other former Brown sidemen such as Alfred \"Pee Wee\" Ellis. The JB Horns recorded several albums for the Gramavision label, which were later reissued by Rhino Records. They also recorded an album under this name with producer Richard Mazda called I Like It Like That.\nThe JB Horns are also associated with The Horny Horns, staple members of P-Funk and Bootsy's Rubber Band, which was led by Fred Wesley and included Maceo, as well as Rick Gardner and Richard \"Kush\" Griffith on trumpets.\n\n## Reunion\nA version of the J.B.'s including Fred Wesley, Bootsy Collins, Pee Wee Ellis, Bobby Byrd, and Clyde Stubblefield assembled to record the 1999 \"reunion\" album Bring the Funk on Down, dedicated to the memory of St. Clair Pinckney. The album was released in Japan by P-Vine Records, and in 2002 it was reissued in the U.S. by Instinct Records.\nA reunion of the original J.B.'s rhythm section, with Bootsy and Phelps Collins, Clyde Stubblefield, and Jabo Starks, and supplemented by Bernie Worrell, recorded the Superbad movie soundtrack. They went on to perform the first tribute concert remembering James Brown.\n\n## Albums\nFood for Thought (1972)\nDoing It to Death (1973)\nDamn Right I Am Somebody (1974) – as \"Fred Wesley & the J.B.'s\"\nBreakin' Bread (1974) – as \"Fred & the New J.B.'s\"\nHustle with Speed (1975)\nJam II Disco Fever (1978)\nGroove Machine (1979)\nBring the Funk On Down (1999)\n\n## Singles\n1970\n\"The Grunt, Pt 1\" / \"Pt 2\"\n\"These Are the J.B.'s, Pt 1\" / \"Pt 2\"\n1971\n\"My Brother, Pt 1\" / \"Pt 2\"\n\"Gimme Some More\" / \"The Rabbit Got The Gun\"\n1972\n\"Pass the Peas\" / \"Hot Pants Road\"\n\"Givin' Up Food For Funk, Pt 1\" / \"Pt 2\"\n\"Back Stabbers\" / \"J.B. Shout\"\n1973\n\"Watermelon Man\" / \"Alone Again (Naturally)\"\n\"Sportin' Life\" / \"Dirty Harri\"\n\"Doing It to Death\" / \"Everybody Got Soul\"\n\"You Can Have Watergate\" / \"If You Don't Get It The First Time...\"\n\"Same Beat, Pt 1\" / \"Pt 2\"\n1974\n\"Damn Right I Am Somebody, Pt 1\" / \"Pt 2\"\n\"Rockin' Funky Watergate, Pt 1\" / \"Pt 2\"\n\"Little Boy Black\" / \"Rockin' Funky Watergate\"\n\"Breakin' Bread\" / \"Funky Music is My Style\"\n1975\n\"Makin' Love\" / \"Rice 'n' Ribs\"\n\"(It's Not the Express) It's the J.B.'s Monaurail, Pt 1\" / \"Pt 2\"\n\"Thank You for Lettin' Me Be Myself and You Be Yours Pt 1\" / \"Pt 2\"\n\"Pick up the Pieces One by One\" / \"C.O.L.D.\" (A.A.B.B.)\n1976\n\"All Aboard The Soul Funky Train\" / \"Thank You for Lettin'... Pt 1\"\n\"Everybody Wanna Get Funky One More Time, Pt 1\" / \"Pt 2\"\n1977\n\"Music For The People\" / \"Crossover\" – as the J.B.'s International\n\"Nature, Pt 1\" / \"Pt 2\" – as the J.B.'s International\n1978\n\"Disco Fever, Pt 1\" / \"Pt 2\" – as the J.B.'s International\n\n## CD compilations\nFunky Good Time: The Anthology (2 CD) (1995)\nFood for Funk (1997)\nPass the Peas: The Best of the J.B.'s (2000)\n\n## Members through the years as (THE JB's, THE JB's international and The Soul Generals)\nFred Wesley (1968–1975, 1983)\nMaceo Parker (1964–1969, 1973–1975, 1984–1988)\nJimmy Nolen (1965–1969, 1972–1983)\nFred Thomas (1971–1975, 1980–1983, 1993–2006)\nJohn \"Jabo\" Starks (1966–1975)\nClyde Stubblefield (1966–1970)\nBootsy Collins (1970–1971)\nPhelps Collins (1970–1971)\nSt. Clair Pinckney (1962–1999)\nJohnny Griggs (1971–1979, 1984–1988)\nSweet Charles Sherrell (1969–1979, 1983–1997)\nPee Wee Ellis (1965–1969)\nBernard Odum (1959–1968, 1994-1997)\nHearlon \"Cheese\" Martin (1970–1975)\nDarryl \"Hassan\" Jamison (1970–1971, 1972–1975)\nJerone \"Jassan\" Sanford (1971–1975, 1978–1983)\nClayton \"Chicken\" Gunnells (1970–1971)\nRobert \"Chopper\" McCollough (1970)\nJimmy Parker (1971–1975)\nIke Oakley (1972–1974)\nRussel Crimes (1971–1978)\nRobert Lee Coleman (1971, 1976)\nBobby Roach (1970–1972)\nJohn Morgan (1971–1975)\nHollie Farris (1976–1994, 2001–2006)\nJoe Poff (1976–1981, 1986, 1991)\nMelvin Parker (1964–1969, 1976–1977)\nTyrone Jefferson (1976–1980, 1984, 1991–2006)\nTony Cook (1976–1993, 2005–2006)\nDavid Weston (1976–1982)\nKeith Jenkins (1994–2006)\nJeff Watkins (1994–2006)\nArthur Dickson (1978–1998)\nRon Laster (1978–2006)\nRobert \"Mousey\" Thompson (1993–2006)\nAaron Purdie (197?–198?)\nErik Hargrove (1998–2005)\nJerry Pondixter (1978–1983, 1992–2005)\nGeorge \"Spike\" Nealy (1991–2006)\nRay Brundidge (1998–2006)\nDamon Wood (1999–2006)\nRobert \"The Plaster\" (2006)\nJimmy Lee Moore (1984–2001)\nJoe Collier (1981–2000)\nLarry Moore (1984–1992)\nTodd Owens (1992–2001)\nLeroy Harper Jr. (1991–1993, 1997–2006)\nSir Waldow Weathers (1993–2006)\nGeorge \"Haji Ahkba\" Dickerson (1984–1988)\nTony Jones (1984–1988, 1994, 1997–2001)\nJ? Jackson (1991–1994)\nDarryl Brown (1999–2006)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

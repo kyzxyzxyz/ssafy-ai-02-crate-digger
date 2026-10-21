@@ -1,0 +1,555 @@
+{
+ "song_id": 2904585,
+ "full_title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes)",
+ "queries": [
+  "Dis Generation A Tribe Called Quest song",
+  "Ruido de magia Invisible song",
+  "Pass the Dutchie Musical Youth song",
+  "We got it from Here... Thank You 4 Your service album",
+  "Q-Tip producer",
+  "Blair Wells producer"
+ ],
+ "candidates": [
+  {
+   "title": "We the People.... (song)",
+   "url": "https://en.wikipedia.org/?curid=52575607",
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "El jardín de los presentes",
+   "url": "https://en.wikipedia.org/?curid=46784234",
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/?curid=52185576",
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Q-Tip production discography",
+   "url": "https://en.wikipedia.org/?curid=52563340",
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hiro Murai",
+   "url": "https://en.wikipedia.org/?curid=51425728",
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Luis Alberto Spinetta",
+   "url": "https://en.wikipedia.org/?curid=879037",
+   "query": "Ruido de magia Invisible song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tango-rock",
+   "url": "https://en.wikipedia.org/?curid=82550336",
+   "query": "Ruido de magia Invisible song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Artaud (album)",
+   "url": "https://en.wikipedia.org/?curid=22635686",
+   "query": "Ruido de magia Invisible song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pass the Dutchie",
+   "url": "https://en.wikipedia.org/?curid=6331462",
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Musical Youth",
+   "url": "https://en.wikipedia.org/?curid=585878",
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Youth of Today",
+   "url": "https://en.wikipedia.org/?curid=9866759",
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pass the Kouchie",
+   "url": "https://en.wikipedia.org/?curid=66921480",
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dutchy",
+   "url": "https://en.wikipedia.org/?curid=35263999",
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thank You for Your Service",
+   "url": "https://en.wikipedia.org/?curid=70593523",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Dresses",
+   "url": "https://en.wikipedia.org/?curid=63795364",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Melatonin (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=79885749",
+   "query": "We got it from Here... Thank You 4 Your service album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip discography",
+   "url": "https://en.wikipedia.org/?curid=21368978",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip (musician)",
+   "url": "https://en.wikipedia.org/?curid=538550",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Amplified (Q-Tip album)",
+   "url": "https://en.wikipedia.org/?curid=2767872",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cotton swab",
+   "url": "https://en.wikipedia.org/?curid=609096",
+   "query": "Q-Tip producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Macon Blair",
+   "url": "https://en.wikipedia.org/?curid=50605271",
+   "query": "Blair Wells producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blair Witch",
+   "url": "https://en.wikipedia.org/?curid=46903563",
+   "query": "Blair Wells producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Blair Witch Project",
+   "url": "https://en.wikipedia.org/?curid=18841979",
+   "query": "Blair Wells producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Terre Blair",
+   "url": "https://en.wikipedia.org/?curid=52108629",
+   "query": "Blair Wells producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Selma Blair",
+   "url": "https://en.wikipedia.org/?curid=261017",
+   "query": "Blair Wells producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2904585",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-dis-generation-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Dis Generation” is an ode to the new generation of hip-hop. Since ATCQ was a huge influence due to their 90’s classic records like Midnight Marauders and The Low End Theory, they spend this track praising the MC’s who have perpetuated the realness that they once conveyed.\n\nThe group shouts out such new generation rappers as Joey Bada$$, Earl Sweatshirt, Kendrick Lamar and J. Cole.\n\nThe track samples “Ruido de Magia” by Argentinian band Invisible. Its music video debuted on March 30, 2017.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-135503",
+   "title": "Pass the Dutchie by Musical Youth — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Musical-youth-pass-the-dutchie-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Pass The Dutchie” is a Grammy-nominated international hit single based on The Mighty Diamonds song “Pass The Koutchie” combined with elements of “Gimme The Music” by reggae artist U Brown and “Rule The Nation” by Jamaican vocalist U-Roy.\n\nThe original song “Pass The Koutchie” was written about marijuana, but because Musical Youth were all children at the time, its drug slang was replaced with food references. For example, “Koutchie” (a slang term for a pot in which marijuana is kept) became “Dutchie” (slang for a Dutch stewing pot) and “herb” (another slang term for marijuana) became “food”.\n\nVarious lines from U Brown’s “Gimme The Music”, like “Sounds to really make you rub and scrub” and “Give me music, make me jump and prance”, were interposed between altered “Pass The Koutchie” lyrics.\n\n“Pass The Dutchie” was Musical Youth’s first single for MCA Records. It found immediate success, debuting on the UK pop chart at #26 in September 1982 then hitting #1 the following week. It would go on to reach #1 in four more countries and peak at #10 in the US in February 1983 – becoming the biggest-selling reggae single in over a decade there.\n\nWhen its music video was aired on MTV, it made Musical Youth the first black group to appear on the channel.\n\nThe group went on to score five more top 40’s in both Ireland and their homeland of the UK over the next two years, but aside from reaching #65 a year later with “She’s Trouble”, Musical Youth had no further hits in the US – earning them the label of one-hit wonder there.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-32a968e7-ec63-4300-ae6e-09d5d98b2c99",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/32a968e7-ec63-4300-ae6e-09d5d98b2c99",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Dis Generation (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Ruido de magia - Invisible: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: progressive rock, symphonic prog, rock)\n- 샘플링: Pass the Dutchie - Musical Youth: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: reggae, classic pop and rock)\n- 샘플링: Halleluwah - Can: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10818518",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10818518",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A Tribe Called Quest has been around for decades — their first album dropped in 1990.  Rap has changed a lot since they last released an album.\n\nAs the emergence of sub-genres, such as trap music, have become popularized in mainstream culture, hip-hop has become the subject of criticism for ‘selling out'— by pandering to the proclivities of the general public. Many critics of contemporary rap music lament the deterioration of lyrical and substantive complexity present during the ‘Golden Age of Hip-Hop’.\n\nYet Q-Tip refutes these claims, referencing prominent, modern rappers such as Joey Bada$$, Earl Sweatshirt, Kendrick Lamar, and J. Cole, who continue to foster the original spirit of hip-hop by maintaining the legacy of creative, and intricately crafted lyrics that initially allowed hip-hop to appeal to so many.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10815209",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10815209",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a vocal sample from the intro of Musical Youth’s chart-topping 1982 reggae song “Pass the Dutchie.”\n\nhttps://www.youtube.com/watch?v=dFtLONl4cNc",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10816429",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10816429",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip shouts out the crtically acclaimed and Grammy-nominated album good kid, m.A.A.d city by Kendrick Lamar.  This is the second time Q-Tip references Kendrick in this song.\n\nAs Kendrick also conveys in his album, Tip makes it clear with this double entendre that deep down in the heart of the city, things can get real, so you best keep your mouth shut.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10831992",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10831992",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife states that the generation of rappers which they alluded to earlier in the song (Kendrick Lamar, Earl Sweatshirt, Jay Cole, and Joey Bada$$) aren’t adhering to phases and trends but are in fact studying hip hop’s glory days to bring about music of incredible quality that is available for people to listen today.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10848267",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10848267",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Princess Leia is a fictional character in the Star Wars universe, sister to the protagonist Luke Skywalker.  The villain, Darth Vader, is Princess Leia’s father.\n\nPhife uses “Vader” as a euphemism for his penis, in part based upon the round, dome-like appearance of Darth Vader’s helmet.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10819465",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10819465",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip and Phife compare their proficiency in the rap game to Chris Paul and John Wall’s proficiency in basketball, as they are two of the highest rated point guards in the NBA.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10952607",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10952607",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Where there has been a noted drop in the lyrical richness of newer trend-surfing rappers, Q-Tip is paying a deep compliment to Joey Badass, Earl Sweatshirt, Kendrick Lamar, and J. Cole. He hails them as the most exemplary artists (“the highest in commodity grade”) among today’s rappers in dis generation.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10882183",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10882183",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Soul music has provided itself as a momentous catalyst in both the development and popularization of hip-hop music.\n\nSoul Musicians such as James Brown, Curtis Mayfield, and the Isley Brothers played instrumental roles (literally!) in dissemination of hip-hop music. Even today, many prominent artists continue to draw inspiration from Soul music.\n\n\n\nThe line could also be an allusion to one of the pioneering duos of hip-hop, Eric B. and Rakim, and their widely acclaimed and influential single, “I Know You Got Soul”, one of the earliest commercial breakthroughs in hip-hop during the 1980's— now recognized by many in the musical industry as one of the greatest songs of all-time.\n\n\n\nQ-Tip claims that artists such as Joey Bada$$ and Kendrick Lamar not only embody the original ideals of hip-hop, as a medium for social activism, but also continue to perpetuate the cultural heritage of African-Americans— preserving and promoting the chronicle of their rich, musical past by continuing to sample Soul music throughout their songs.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10816404",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10816404",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Chemtrails” is the nickname conspiracy theorists have given to the condensation trials that billow out of jet engines. They theorize that governments release chemicals in these contrails to shorten the lifespan of their citizens.\n\nIn Spike Lee’s 1991 film Jungle Fever, Samuel L. Jackson portrays a crack addict named Gator. After being cast out of his parents' house, Gator returns to desperately beg for money. He taunts his father with a shoulder-shaking dance, and his father shoots and kills him in response:\n\nhttps://youtu.be/xhn7kToBRAM?t=1m18s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11349454",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11349454",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In basketball, PG and SG are short for point guard and shooting guard, typically a team’s best ball-handlers and play-makers. To handle the rock like those capital Gs is to play with expertise.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10823667",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10823667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In math, particularly algebra letters are used as variables and are parts of an equation or formula that you can solve for. What’s being said here is that there’s no formula that Tribe adheres to, unlike most rappers of today’s generation who copy each other’s flows, material, subject matter, and generally all sound the same. At the same time later they will distinguish some rappers of this current generation who follow in Tribe’s footsteps and advance the genre.\n\nBased on the following line, Q-Tip is claiming that regardless of generational identification based on ages one cannot simply define you (us).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10920811",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10920811",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jarobi says he’s smoking high quality marijuana with a hopeful eye toward its full legalization in New York City.\n\nAt the time the song was made, marijuana was still considered a Schedule 1 Drug meaning it’s considered to have severe safety concerns, no medical use, and high potential for abuse.\n\nIt’s been fully legalized and made available at retail in places such as Colorado. Unfortunately for ‘Robi here, nothing in New York has changed as of this year. And some of those penalties are pretty stiff.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11191566",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11191566",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There are a lot of hair references here. The theme of this line is that Tribe is spitting quality, elevated, realness, and only a few other rappers are that high caliber.\n\nIf you were comparing other rap to Tribe in hair terms, other rap is all “edges and peas,” (parts of hair that are not fondly looked upon by some whether your hair is kept natural or in a weave).\n\nATCQ, however, has a permanent “set and press” [hair]style; they are not a fad. “Steeze” is also another slang term for style.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10881417",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10881417",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tattletales was an American game show that ran from 1974 to 1978. The show would cross-interrogate couples about their personal lives. This is what police would do to spot inconsistencies in accounts given, and coerce two parties to give out details about each other.\n\nSince the goal is toe coerce a confession (basically, involuntary snitching), ATCQ is saying they abide by the no snitching code and if interrogated, will only say “I don’t know.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10874113",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10874113",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A lead-in to Jarobi coming in on the next line, but also an in-joke to the fact that Jarobi was absent for the majority of A Tribe Called Quest’s discography, leaving fans often wondering what his function exactly was and asking “where Jarobi at?”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11383133",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11383133",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line pays homage to Edgar Allan Poe, renowned for his poetry and regarded as one America’s earliest practitioners of the short story.\n\nQ-Tip has always affiliated himself and his art with poetry, referring to himself as “The Abstract Poet” throughout his career. He likes to compare himself to poets rather than other rappers. A snippet of this can be seen in The Low End Theory classic “Excursions”:\n\nThe Abstract Poet\nProminent like Shakespeare\nOr Edgar Allan Poe\nOr Langston Hughes",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11142119",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11142119",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When Uber is extremely busy in an area, they charge “surge” prices, where the price of the ride can double, triple, or even more.  Rates can climb to crazy high rates.  Phife doesn’t fuck with paying that extra fee so he gets a cab instead when surges are going on.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10840297",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10840297",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kappo Masa is a high end Japanese restaurant in Manhattan. A “G” is $1,000—Q-Tip has come a long way from being a kid in Queens to a successful rapper spending big at a fancy restaurant on Madison Avenue in the Upper East Side.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10823129",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10823129",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Waiting for the legalization of marijuana in New York since the last time the New York Jets won a title. Which was in 1968, when de Jet’s won Super Bowl III.\n\nAs encouragement, referencing to Richard Todd (Former Jets quarterback), Todd Bowles (current Jet’s head coach), and Gang Green (Jet’s nickname).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10859726",
+   "title": "Dis Generation by A Tribe Called Quest (Ft. Busta Rhymes) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10859726",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Donald Goines was a writer of urban Black fiction who was influenced by pimp-turned-author Iceberg Slim. Goines' first novel, Dopefiend, explores the power dynamics between drug-dealers and drug-users. Goines is prevalent in hip hop culture, as he is regularly referenced by artists like AZ, 2Pac, Nas, Ludacris, and Jadakiss.\n\nOn “Rather Unique,” AZ raps\n\nToo hard to follow, you took a bite but couldn’t swallow\nYour mind’s boggled but I’m as deep as Donald Goines novels\n\n2Pac’s “Tradin War Stories” also references Goines:\n\nMachiavelli was my tutor, Donald Goines my father figure",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52185576",
+   "title": "We Got It from Here... Thank You 4 Your Service",
+   "url": "https://en.wikipedia.org/wiki/We_Got_It_from_Here..._Thank_You_4_Your_Service",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We Got It from Here... Thank You 4 Your Service (stylized as We got it from Here... Thank You 4 Your service) is the sixth and final studio album by American hip-hop group A Tribe Called Quest. It was released on November 11, 2016, by Epic Records.\nWe Got It from Here... Thank You 4 Your Service is an East Coast hip-hop and jazz rap album influenced by conscious rap. Lyrically, the album features political commentary.\nWe Got It from Here... Thank You 4 Your Service was met with widespread critical acclaim. At Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream publications, the album received an average score of 91, based on 26 reviews; it was the year's best-reviewed hip-hop album and fourth best-reviewed album overall, according to the website.\n\"Dis Generation\" contains samples of \"Pass the Dutchie\" by Musical Youth and \"Ruido de magia\" by Invisible.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-46784234",
+   "title": "El jardín de los presentes",
+   "url": "https://en.wikipedia.org/wiki/El_jard%C3%ADn_de_los_presentes",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Dis Generation A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "El jardín de los presentes (pronounced [el xaɾˈðin de los pɾeˈsentes]); Spanish for \"the garden of the present ones\" or \"the garden of presents\") is the third and final album by the Argentine rock band Invisible, released on 29 September 1976 on CBS Records. The recording sessions and release of the album took place during a grim moment in Argentine history: a coup d'état in March 1976 installed a military dictatorship known as the National Reorganization Process in the country, inaugurating an era of state terrorism.\nInvisible, which would disband in 1977, was one of the bands headed by musician Luis Alberto Spinetta. El jardín de los presentes marked a stylistic change in the band's sound, incorporating elements of jazz and tango. This shift is associated with the musical trends in Buenos Aires at that time, with musicians such as Astor Piazzolla, Dino Saluzzi, Jorge Pinchevsky and Daniel Binelli expanding the notions of the genre in their compositions, and rock musicians like Sui Generis and Litto Nebbia experimenting with tango-rock. The inclusion of the 18-year-old guitarist Tomás Gubitsch, trained in jazz music, was also vital in this artistic progression; however, it created tensions in the group, causing their eventual separation. The album also features bandoneonists Rodolfo Mederos and Juan José Mosalini, and composer Gustavo Moretto.\nThe album was presented with two multitudinous concerts at the Estadio Luna Park in August and September 1976, with an amount of attendants unusual at that time, indicating a peak in commercial success for the band El jardín de los presentes is considered one of the highest creative apexes in Spinetta's career. In 2007, the Argentine edition of Rolling Stone ranked it 28 on its list of \"The 100 Greatest Albums of National Rock\".\nThe song \"Ruido de magia\" is prominently sampled in \"Dis Generation\" by A Tribe Called Quest, off their final album We Got It from Here... Thank You 4 Your Service from 2016.\n\n## Personnel\nCredits adapted from the liner notes of El jardín de los presentes and AllMusic.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6331462",
+   "title": "Pass the Dutchie",
+   "url": "https://en.wikipedia.org/wiki/Pass_the_Dutchie",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Pass the Dutchie Musical Youth song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Pass the Dutchie\" is a song performed by the British reggae band Musical Youth, taken from their debut studio album, The Youth of Today (1982). It was produced by Toney Owens from Kingston, Jamaica. The single peaked at the top of the UK Singles Chart. Outside the United Kingdom, \"Pass the Dutchie\" topped the charts in at least eight other countries, including Australia, Canada, New Zealand and Ireland, as well as peaking within the top ten of the charts in Iceland and the United States. The single sold over five million copies worldwide.\n\n## Background\nThe song was the band's first release on a major label. Following a shouted intro taken from U Roy's \"Rule the Nation\" with words slightly altered, the track combined two songs: \"Gimme the Music\" by U Brown, and \"Pass the Kouchie\" by Mighty Diamonds, which deals with the recreational use of cannabis (kouchie being slang for a cannabis pipe). For the cover version, the song's title was bowdlerised to \"Pass the Dutchie\", the new word being a patois term for a Dutch oven, a type of cooking pot. All obvious drug references were removed from the lyrics; e.g., instead of the original \"How does it feel when you got no herb?\", the cover version refers to \"food\" instead. The song was commissioned by the record company to turn \"Pass the Kouchie\" into a radio friendly hit for a wider audience. Toney Owens came up with the modified lyrics after coming home one night on an empty stomach. Despite the lyrics being changed to specifically remove drug references, the word \"dutchie\" later became a slang term for cannabis as a result of the song.\nThe song was first championed by radio DJ Zach Diezel and became an instant hit when it was picked up by MCA Records in September 1982. It debuted at number 26 on the UK chart and rose to number one the following week. In February 1983, it reached number 10 on the Billboard Hot 100 singles chart in the US. Though they would have subsequent top 40 hits in other countries, \"Pass the Dutchie\" remains their only hit in the US. The song also scored the number one position in at least five other countries, eventually selling more than five million copies worldwide. After the song was featured in the Netflix series Stranger Things in 2022, it experienced a resurgence of popularity, re-entering a number of international charts.\n\n## Music video\nThe video, directed by Don Letts, was shot partly on the south bank of the River Thames in London, by Lambeth Bridge. It depicts the band performing the song and playing instruments. At the same time, a school official appears to arrest them, wherein he ends up falling down and breaking his arm. This footage is interspersed with courtroom scenes (featuring Julian Firth), where the band is put on trial. The trial ends with the jury finding the band not guilty, leading them to celebrate in the courtroom.\n\"Pass the Dutchie\" was the first music video by black artists to appear on the American television channel MTV; it preceded Michael Jackson's \"Billie Jean\" to air by several months.\n\n## Cover versions\nThe song was parodied by a band from the Seychelles Islands Dezil' under the title \"Laisse tomber les filles (qui se maquillent)\", and peaked at number 13 in France and number 47 in Switzerland in 2006.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

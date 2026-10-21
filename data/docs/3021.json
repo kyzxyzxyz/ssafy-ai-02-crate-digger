@@ -1,0 +1,552 @@
+{
+ "song_id": 3021,
+ "full_title": "Can I Kick It? by A Tribe Called Quest",
+ "queries": [
+  "Can I Kick It? A Tribe Called Quest song",
+  "Walk on the Wild Side Lou Reed song",
+  "Sunshower Dr. Buzzard’s Original Savannah Band song",
+  "Spinning Wheel Dr. Lonnie Smith song",
+  "People's Instinctive Travels and the Paths of Rhythm",
+  "A Tribe Called Quest"
+ ],
+ "candidates": [
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Can I Kick It?",
+   "url": "https://en.wikipedia.org/?curid=4937450",
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "A Tribe Called Quest discography",
+   "url": "https://en.wikipedia.org/?curid=16801756",
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beats, Rhymes & Life: The Travels of A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=35627275",
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Anthology (A Tribe Called Quest album)",
+   "url": "https://en.wikipedia.org/?curid=6098968",
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Walk on the Wild Side (Lou Reed song)",
+   "url": "https://en.wikipedia.org/?curid=1809016",
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Transformer (Lou Reed album)",
+   "url": "https://en.wikipedia.org/?curid=853163",
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lou Reed",
+   "url": "https://en.wikipedia.org/?curid=59533",
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Perfect Day (Lou Reed song)",
+   "url": "https://en.wikipedia.org/?curid=848195",
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Walk on the Wild Side",
+   "url": "https://en.wikipedia.org/?curid=2266770",
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunshower (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=67476148",
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Sunshowers",
+   "url": "https://en.wikipedia.org/?curid=1923052",
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cherchez La Femme",
+   "url": "https://en.wikipedia.org/?curid=13638195",
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Ghost Showers",
+   "url": "https://en.wikipedia.org/?curid=19223363",
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Spinning Wheel (song)",
+   "url": "https://en.wikipedia.org/?curid=18169940",
+   "query": "Spinning Wheel Dr. Lonnie Smith song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of Chicago Med characters",
+   "url": "https://en.wikipedia.org/?curid=51770003",
+   "query": "Spinning Wheel Dr. Lonnie Smith song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Soul on Ice (album)",
+   "url": "https://en.wikipedia.org/?curid=3776276",
+   "query": "Spinning Wheel Dr. Lonnie Smith song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of train songs",
+   "url": "https://en.wikipedia.org/?curid=16076555",
+   "query": "Spinning Wheel Dr. Lonnie Smith song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "People's Instinctive Travels and the Paths of Rhythm",
+   "url": "https://en.wikipedia.org/?curid=311897",
+   "query": "People's Instinctive Travels and the Paths of Rhythm",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Bonita Applebum",
+   "url": "https://en.wikipedia.org/?curid=4937750",
+   "query": "People's Instinctive Travels and the Paths of Rhythm",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=195618",
+   "query": "People's Instinctive Travels and the Paths of Rhythm",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Find a Way (A Tribe Called Quest song)",
+   "url": "https://en.wikipedia.org/?curid=4818312",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hot Sex",
+   "url": "https://en.wikipedia.org/?curid=4811951",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3021",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-can-i-kick-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Can I Kick It?” was the third single from A Tribe Called Quest’s debut album People’s Instinctive Travels and the Paths of Rhythm.\n\n“Can I Kick It?” samples “Spinning Wheel” by Dr. Lonnie Smith, “Sunshower” by ‘70s pop group Dr. Buzzard’s Original Savannah Band, and the main sample comes from Lou Reed’s 1972 classic “Walk on the Wild Side,” which wasn’t initially cleared. In a 2015 interview with Rolling Stone, Phife Dawg revealed that they were able to use the sample on one condition — Lou Reed receiving 100 percent of the song’s publishing and royalties:\n\n\nI remember with [record label] Jive, there was a problem with the sample being cleared. I don’t think they cleared the sample, and instead of Lou Reed saying, ‘You can’t use it,’ he said, ‘Y’all can use it, but I get all the money from that.‘ To this day, we haven’t seen a dime from that song.\n\nYou take the good with the bad. And the good is, we didn’t get sued. We just didn’t get nothing from it.\n\n\nThe “Can I Kick It? (Spirit Mix)” was used for the music video, which adds a break from Baby Huey’s “Hard Times.”\n\n\n\nOn November 13, 2015, Tribe reunited for their first television appearance together in over 15 years as they performed “Can I Kick It?” on The Tonight Show with Jimmy Fallon to celebrate the release of the 25th anniversary edition of their debut album, which includes a remix by rapper/producer J. Cole.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-86120",
+   "title": "Walk on the Wild Side by Lou Reed — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Lou-reed-walk-on-the-wild-side-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lou Reed’s “Walk on the Wild Side” is a tribute to Andy Warhol’s “factory” of friends and superstars from the New York underground. Here’s Holly, Jackie and Joe in 1971:\n\n\n\nThe song weaves a soft, soothing melody with lyrics about about drugs, transsexuality, cross-dressing, prostitution, and oral sex.\n\nThe title is a reference to Nelson Algren’s 1956 novel “A Walk on the Wild Side”. Reed was hired to create a musical based on the novel, which had previously been turned into a film with a screenplay written by noted author John Fante. The project never came to fruition, and Reed used the title of the novel for the now famous glamour track.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-831579",
+   "title": "Sunshower by Dr. Buzzard's Original Savannah Band — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Dr-buzzards-original-savannah-band-sunshower-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “sunshower” is a meotrological phenomenon when there is rain when the sun is seen shining. This also can result in rainbows.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3032",
+   "title": "Lost at Birth by Public Enemy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Public-enemy-lost-at-birth-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Featuring several samples and references to Public Enemy’s past records, “Lost At Birth” serves as an introduction to *Apocalypse 91…The Enemy Strikes Black\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-735c7120-b098-47c1-99af-2f132a876b9c",
+   "title": "Can I Kick It? by A Tribe Called Quest — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/735c7120-b098-47c1-99af-2f132a876b9c",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Can I Kick It? (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Walk on the Wild Side - Lou Reed: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, art rock, glam rock)\n- 샘플링: Sunshower - Dr. Buzzard’s Original Savannah Band: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Spinning Wheel - Dr. Lonnie Smith: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, jazz and blues, soul jazz)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-308905",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/308905",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This serves as a call and response, very similar to a church vibe, and also the original roots of hip-hop.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-97041",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/97041",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As it so happens, David Dinkins defeated longtime NYC mayor Ed Koch, going on to be New York’s first Black mayor from 1990 to 1993.\n\nUnfortunately, Dinkins didn’t prove to be great for the city and later in live performances, Phife sometimes substituted the line with “Mr. Dinkins was a fucked up mayor!”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-115882",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/115882",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Live” is old school slang for cool or hip or awesome. Therefore, they are just calling themselves cooler than anyone else.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-308906",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/308906",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip references a dance popular in the 1930s, “the jitterbug.”\n\nhttps://www.youtube.com/watch?v=p1fwq3tP7cg\n\nQ-Tip’s invitation to hug him reflects the old fashioned positivity that was spread though ATCQ’s music.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-85390",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/85390",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Nipper is the dog used in this classic photo that became associated with the audio and recording companies RCA, Victor, RCA Victor, HMV, and JVC.\n\n\n\nTribe was signed to Jive/RCA Records and Tip was pondering if a major label like RCA would know how to properly promote their abstract music in a way that would help make them household names.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-832835",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/832835",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife implies that the freshness of Tribe’s sound is akin to a “breath of fresh air.” They are crisp and refreshing to the listener.\n\nAdditionally, after keeping up an “-ay-yer” pronunciation on the end-rhymes of his verse (“layers”/“sayer”/“conveyor”/“mayor,” etc.), Phife changes the predictability of the rhyme-scheme of “ay-yer” to the usual pronunciation of “air.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-399789",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/399789",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Can I kick it? – name of the song but also can he flow?\n\nAnd “flow” or rap his lyrics in layers.\n“Layers” referring to several different ways of flowing, or rapping to a certain rhythm, on the beat",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-475975",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/475975",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When Tribe first came out they dressed in a nouveau bohemian style that was popular throughout the Native Tongues collective. An afrocentric style with brightly coloured prints, beads, and Africa medallions.\n\n\n\nBut fashions change and the afrocentric look was on its way out. By the time The Low End Theory came out in 1991, Tribe had switched to traditional streetwear.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-399786",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/399786",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Flying high” refers to being successful. “Like a dove” refers to how Tribe spreads positive messages of peace as the dove is a symbol of peace.\n\nNote that Dove is also the stage name of their peer “Plug 2” of De La Soul. De La Soul struck De La Gold with their release of 3 Feet High and Rising the year before, thus flying high.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-308907",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/308907",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tribe consistently talked about having safe sex.  One of Phife’s most famous lines is:\n“Just in case I own more condoms than TLC”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1206046",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1206046",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In other words… The rhythm is “tight” …like a glove that doesn’t quite fit.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2155256",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2155256",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A measure/ bar is a certain amount of beats, depending on the type of song.\n\n\n\nthere are 4 beats in the measure above for example.^\n\nBy vibers he probably means music/musicians (depending on which makes more sense), since hip-hop (or music in general) transmits some sort of vibe.\n\ndouble meaning concerning tip:\n\n1. he could be mentioning himself – Q-tip.\nand measures can be heard mentions, it would make more sense, and would mean that top musicians are mentioning his name.\n\n2. tip could also mean the start, as in, he feels the the vibe from the beginning of the track, but it would make less sense.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-187316",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/187316",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Everyone can appreciate the Tribe’s sounds, rich and poor alike.\n\nAlso refers to major/minor harmony in music.\n\n\n\nStereotypically, major keys are “happy” and minor keys are “sad,” but both of them go well with Tribe’s rhythm. Thus, whether you’re happy or sad, you’ll enjoy their music.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1947930",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1947930",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Play on words for rhythm and note, both referring to music and make a note on the rhythms we’re hearing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-28359813",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/28359813",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “fun”/horn sample comes from Sly and the Family Stone’s 1968 song “Fun”:\n\nhttps://youtu.be/wKpVxOMNofg?t=17\n\nQ-Tip is extending the peace, love and fun party Sly Stone and his family continued.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-29309412",
+   "title": "Can I Kick It? by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/29309412",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip and the Tribe want to take the high road regarding slights against them. One example is the lack of response to MC Hammer dissing Q-Tip in 1994 on his track “Break ‘Em Off Somethin’ Proper” following Tip’s “pop” slight to Hammer on “Check the Rhime” in 1991.\n\nHowever, Tip did think of disses towards him from West Coast artists during the East Coast/West Coast beef, causing him to address the issue on Tribe’s 1996 track “Keeping It Moving” following a perceived jab at the West Coast in a 1995 freestyle he did over Mobb Deep’s “Shook Ones Pt. 1” beat.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4937450",
+   "title": "Can I Kick It?",
+   "url": "https://en.wikipedia.org/wiki/Can_I_Kick_It%3F",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Can I Kick It? A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Can I Kick It?\" is a song by American hip-hop group A Tribe Called Quest, released in October 1990 by Jive Records as the third single from their debut album, People's Instinctive Travels and the Paths of Rhythm (1990). The song, which has a call and response chorus, was recorded in 1989, when the group members were aged 18–19. \"Can I Kick It?\" contains samples of \"Walk on the Wild Side\" by Lou Reed, \"What a Waste\" by Ian Dury and the Blockheads, \"Spinning Wheel\" by Dr. Lonnie Smith, \"Dance of the Knights\" by Sergei Prokofiev and \"Sunshower\" by Dr. Buzzard's Original Savannah Band. Phife Dawg has stated that, because of the use of the \"Walk on the Wild Side\" sample, the group did not receive any money from the single, with Lou Reed instead claiming the profits. The accompanying music video for the song was directed by Jim Swaffield and filmed in New York City, featuring among others De La Soul.\n\"Can I Kick It?\", considered one of the group's signature songs, also appears on the band's 1999 compilation album The Anthology, with the outro of \"Bonita Applebum\" added to the beginning of the song. In 2012, NME ranked the song number 90 in their list of the \"100 Best Songs of the 1990s\".\n\n## Critical reception\nLarry Flick from Billboard magazine felt that \"inspired use of samples from Lou Reed's 'Walk on the Wild Side' nicely complements Tribe's relaxed and confident rhyming.\" Everett True from Melody Maker wrote, \"A natural, laidback and funking. There's a little Ian Dury in here, some Dvorak, maybe, and a whole bunch of scratching. And there's that sumptuous four-note bass line from Lou Reed's 'Walk on the Wild Side', which could have been written for this. 'Mmm, how do you say?' a girl asks. 'A Tribe Called Quest', the dudes cut back in. 'Can I Kick It?' the man asks hesitatingly, while the chorus joyously answers him in the affirmative. Neat kickback echo on the drum beat. Smooth. A natural. Lovin' it.\" A reviewer from Music & Media found that the New York rap crew \"proves their music can be 'double -streetwise'\", describing the song as \"two-dimensional rap\". \nSimon Williams from NME commented, \"If half the task of chaps like these is to unearth a few wholesome samples from the historical vaults then A Tribe Called Quest score a Full House on the Bingometer. Vanilla Ice got halfway there and then blew it all by bein' a whiteboy wanker, but the Tribe heartily credit L Reed for stretching his 'Walk on the Wild Side' across a loping backbeat and then adding snatches of the Blockheads' 'What a Waste' with some snoozy, cerebral rapping.\" Gary Crossing from Record Mirror stated, \"You can't go far wrong with this groovy little shanty.\" He also declared it a \"masterpiece of contemporary popular music.\" Caroline Sullivan from Smash Hits said, \"They've had the sense to nick the bass line from the elderly rock hit 'Walk on the Wild Side', and it gives their effort a bit of slinky class.\"\n\n## Music video\nThe music video for \"Can I Kick It?\" was directed by American music video director and video editor Jim Swaffield. It features A Tribe Called Quest and various others, including members of De La Soul, literally kicking the word \"it\" while rapping on a film set, a park (located under the Williamsburg Bridge in New York’s Lower East Side), and a construction site. On the film set, they are seen playing with the tittle of the \"i\" in \"it\". In the park, they are walking around and are flipping on top of the \"it\". The video also features the participants throwing drumsticks around and landing them on drums. A \"flying record player\" is featured, to play the Lou Reed sample. Additionally, the \"Can I Kick It? (Spirit Mix)\", which uses a different beat, plays throughout the video.\n\n## Impact and legacy\nIn 2012, NME ranked \"Can I Kick It?\" number 90 in their list of the \"100 Best Songs of the 1990s\", naming it a \"laidback chant-a-long\". In 2017 and 2021, Rolling Stone included it in their lists of \"100 Greatest Hip-Hop Songs of All Time\" and \"The 500 Greatest Songs of All Time\" at No. 77 and No. 292. In 2022, Pitchfork ranked it number 25 in their list of \"The 250 Best Songs of the 1990s\". In 2023, Billboard ranked \"Can I Kick It?\" number 50 in their list of \"The 100 Best Pop Songs Never to Hit the Hot 100\", stating that \"the Lou Reed-sampling single helped establish the playful, inventive style of one of the greatest rap groups of the ’90s — and also gave the genre one of its all-time call-and-response hooks.\" Same year, PureWow ranked it number 20 in their list of \"The 53 Best 90s Songs of All Time\". In 2024, Esquire ranked it number 25 in their \"The 50 Best Songs of the ’90s\".\nThe song was featured on the soundtrack to Tony Hawk's Pro Skater 1 + 2, a remake of the first 2 Tony Hawk games Tony Hawk’s Pro Skater and Tony Hawk’s Pro Skater 2. It was used at the start of the 2021 film Tom & Jerry being performed by a flock of pigeons, for the end credits for Teenage Mutant Ninja Turtles: Mutant Mayhem in 2023, and for the Paramount+ series Knuckles. \nIn the second verse, Phife Dawg refers to former New York City mayor David Dinkins, the city's first African-American mayor: \"Mr. Dinkins, would you please be my mayor?\" The song was recorded before Dinkins was elected to office.\nDJ Premier and Samara Cyn released a cover of the song in July 2026 for a Major League Soccer promotion.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1809016",
+   "title": "Walk on the Wild Side (Lou Reed song)",
+   "url": "https://en.wikipedia.org/wiki/Walk_on_the_Wild_Side_(Lou_Reed_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Walk on the Wild Side Lou Reed song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Walk on the Wild Side\" is a song by American rock musician Lou Reed from his second solo album, Transformer (1972). It was produced by David Bowie and Mick Ronson and released as a double A-side single with \"Perfect Day\". Known as a counterculture anthem, the song received heavy radio play and became Reed's biggest hit and signature song. The single peaked at No. 16 on the Billboard Hot 100 singles chart in early 1973.\nThe song's lyrics describe various individuals and their journeys to New York City. Specifically, the song refers to several of the \"superstars\" at Andy Warhol's New York studio, the Factory: Holly Woodlawn, Candy Darling, Joe Dallesandro, Jackie Curtis, and Joe Campbell (referred to in the song by the nickname \"Sugar Plum Fairy\"). \"Walk on the Wild Side\" touched on topics considered taboo at the time it was released, including transgender people, drugs, male prostitution, and oral sex.\n\n## Inspiration and lyrics\nReed has said that the song was inspired by Nelson Algren's 1956 novel A Walk on the Wild Side (which was itself named after the 1952 song \"The Wild Side of Life\").\nEach verse of \"Walk on the Wild Side\" refers to one of the Warhol superstars:\n\n\"Holly\" is Holly Woodlawn, a transgender actress who lived in Miami Beach, Florida, as a child. In 1962, after being bullied by homophobes, the fifteen-year-old ran away from home; as the lyrics state, Holly learned how to pluck her eyebrows while hitchhiking to New York.\n\"Candy\" is Candy Darling, a transgender actress, who had previously been the subject of \"Candy Says\" by Reed's former band the Velvet Underground. She grew up on Long Island (\"the island\") and was a regular at \"the back room\" of Max's Kansas City.\n\"Little Joe\" was the nickname of Joe Dallesandro, an actor who starred in Flesh, a 1968 film about a teenage hustler. The lyrics are based on Dallesandro's character in the film, not on Dallesandro personally.\n\"Sugar Plum Fairy\" is Joe Campbell, who played a character by that name in Warhol's 1965 film My Hustler. The term was a euphemism for \"drug dealer\". Prior to joining the Warhol entourage, Campbell was Harvey Milk's partner for several years.\n\"Jackie\" is Jackie Curtis, another Warhol actress.\nThe lyrics of \"Walk on the Wild Side\" were groundbreaking and risqué for their time, telling stories not usually told in rock songs up to then and containing references to prostitution, transgender people, and oral sex. \"I always thought it would be kinda fun to introduce people to characters they maybe hadn't met before, or hadn't wanted to meet\", Reed said.\n\n## Production, musicians, and musical elements\n\"Walk on the Wild Side\" was produced by David Bowie and Mick Ronson.\n\"Walk on the Wild Side\" is based on a simple plagal progression alternating between C major and F major, or I and IV in the key of C major. The pre-chorus introduces the ii chord (D minor).\nThe song is noted for its twinned ascending and descending portamento basslines played by Herbie Flowers. For performing on both double bass and bass guitar, Flowers was paid two session fees of £17 (equivalent to £201 in 2025), one for each part.\nThe baritone saxophone solo played over the fadeout of the song is performed by Ronnie Ross, who had taught David Bowie to play the saxophone during Bowie's childhood. The acoustic guitar was performed by co-producer Mick Ronson, then Bowie's guitarist. The backing vocals are sung by Thunderthighs, a vocal group that included Dari Lalou, Karen Friedman, and Casey Synge. Drums were played by Ritchie Dharma using brushes rather than drumsticks.\n\n## Release and reception\n\"Walk on the Wild Side\" was included on Reed's second solo album, Transformer (1972). It was released as a double A-side single with \"Perfect Day\". The song received heavy radio play and became Reed's biggest hit and signature song. \"Walk on the Wild Side\" was a worldwide hit. The single peaked at No. 16 on the Billboard Hot 100 singles chart in early 1973.\nIn 1972, RCA provided radio stations with a version of the song in which the reference to oral sex was omitted and the line \"colored girls\" was changed to \"and the girls\". However, most radio stations continued to play the original, uncensored version. In 1973, Record World called \"Walk on the Wild Side\" a \"real leftfielder from the former Velvet Undergrounder\" and said that \"programmers will be cautious at first but then will have to go with it\". In the UK, the oral sex reference slipped past the censors.\nAfter the announcement of Reed's death in October 2013, both the song and the Transformer album re-charted via iTunes.\n\n## Legacy\n\"Walk on the Wild Side\" became known as a counterculture anthem. In 2013, The New York Times described the song as a \"ballad of misfits and oddballs\" and \"a siren song luring generations of people ... to a New York so long forgotten as to seem imaginary\".\nIn 2010, Rolling Stone magazine ranked \"Walk on the Wild Side\" as the 223rd greatest song of all time.\nIn 2015, the song was inducted into the Grammy Hall of Fame.\n\n## Cover versions\nIn 1973, Italian singer Patty Pravo covered the song in Italian for her album Pazza idea, under the title \"I giardini di Kensington\"; the lyrics for the cover were inspired by the 1906 novel Peter Pan in Kensington Gardens.\nIn 1990, English musician Jamie J. Morgan released his version of \"Walk on the Wild Side\". It peaked at number 27 on the UK Singles Chart, at number 25 in Australia, and at number one in New Zealand.\nAlso in 1990, British dance act Beat System's cover of the song reached number 63 on the UK Singles Chart and number 96 on the UK Club Chart.\nIn 1991, American hip-hop group Marky Mark and the Funky Bunch, fronted by actor and musician Mark Wahlberg, released the single \"Wildside\". \"Wildside\" heavily sampled \"Walk on the Wild Side\" and is stylistically similar to it. The song reached No. 10 on the Billboard Hot 100, and No. 8 on the Billboard Hot Rap Singles chart.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-67476148",
+   "title": "Sunshower (disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/Sunshower_(disambiguation)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "A sunshower is a weather phenomenon.\nSunshower may also refer to:\n\nSunshower (Larry Willis album), 2001\nSunshower (Taeko Ohnuki album), 1977\nSunshower (Thelma Houston album), 1969\n\"Sunshowers\", a 2004 single by M.I.A.\n\"Sunshower\", a 1976 song by Dr. Buzzard's Original Savannah Band from the album Dr. Buzzard's Original Savannah Band\n\"Sunshower\", a song by Chris Cornell as part of the soundtrack for Great Expectations (1998 film)\nSun Shower, a character from My Little Pony",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13638195",
+   "title": "Cherchez La Femme",
+   "url": "https://en.wikipedia.org/wiki/Cherchez_La_Femme",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Sunshower Dr. Buzzard’s Original Savannah Band song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Cherchez La Femme\" (French for Seek the woman) is a song that was written and performed by Dr. Buzzard's Original Savannah Band with lead vocals by Cory Daye in 1976. The music was written by band-leader and pianist Stony Browder Jr. and John Schonberger, Richard Coburn (né Frank Reginald DeLong; 1886–1952), and Vincent Rose; with lyrics by Browder Jr.'s brother and bassist August Darnell. The song's full title is \"Whispering\"/\"Cherchez La Femme\"/\"Se Si Bon\" [sic]. \"Cherchez La Femme\" became the group's biggest hit.\nThe song's opening lyric refers to record executive Tommy Mottola, who was instrumental in giving the act their major label deal. Along with the tracks \"Sour and Sweet\" and \"I'll Play the Fool\", \"Cherchez La Femme\" went to #1 on the disco chart. \"Cherchez La Femme\" also charted on the pop, R&B, and Adult Contemporary charts.\n\n## Gloria Estefan version\n\"Cherchez La Femme\" was covered by Cuban American singer-songwriter Gloria Estefan on her fourth studio album, Hold Me, Thrill Me, Kiss Me. It was released as the fifth single from the album in the US, Australia and Benelux.\n\n## Critical reception\nPan-European magazine Music & Media commented, \"In 1977, romantic couples took the floor every time Dr. Buzzard's Original Savannah Band was played. Now another \"femme\" is singing the nostalgic swing band song with equal joy.\" Phil Shanklin of ReviewsRevues wrote in his review of the Hold Me, Thrill Me, Kiss Me album, that it is \"a brave move\" to cover the song. He added, \"Gloria’ s vocal lacks the playful coquettishness of Cory Daye’s but it is great to hear it again amongst her selections of songs.\"\n\n## Official versions\nOriginal Versions\n\nAlbum Version — (4:58)\nPablo Flores & Jose \"Pepe\" Ojeda Remixes\n\nRadio Club Mix — (4:55)\nAlternative Radio Club Mix — (3:54)\n\"Femme Fatale\" Club Mix — (8:24)\nRonnie Ventura Remixes\n\nPiano Mix — (6:39)\nDoom Dub — (8:16)\nBallroom Vocal Mix — (7:29)\nRemixes\n\nThe GStyle & DJ WT Mix — (8:16)\nThe Gary Q Mix — (7:00)\nThe Danny C. & Giuseppe G. Mix — (6:30)\nThe Marc \"DJ Stew\" Pirrone Dub — (5:10)\nThe Charley Casanova Mix — (5:38)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18169940",
+   "title": "Spinning Wheel (song)",
+   "url": "https://en.wikipedia.org/wiki/Spinning_Wheel_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Spinning Wheel Dr. Lonnie Smith song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Spinning Wheel\" is a song recorded in 1968 by jazz fusion/rock band Blood, Sweat & Tears; it was written by Canadian lead vocalist David Clayton-Thomas and included on its eponymous album, which was released in 1968.\nThe song, released as a single in 1969, peaked at number 2 on the Billboard Hot 100 chart in July that year, remaining in the runner-up position for three weeks.  \"Spinning Wheel\" was kept out of the number-1 position by both \"The Love Theme from Romeo and Juliet\" by Henry Mancini and \"In the Year 2525\" by Zager and Evans. In August that year, the song topped the Billboard Easy Listening chart for two weeks. It was also a crossover hit, reaching No. 45 on the US R&B chart.\n\"Spinning Wheel\" was nominated for three Grammy Awards at the 1970 ceremony, winning in the category Best Instrumental Arrangement. The arranger for the song was the band's saxophonist, Fred Lipsius. It was nominated for Record of the Year and Song of the Year; the album won the Grammy for Album of the Year.\n\n## Composition\nClayton-Thomas was quoted as describing the song as being \"written in an age when psychedelic imagery was all over lyrics ...it was my way of saying, 'Don't get too caught up, because everything comes full circle.'\"\nIn Clayton-Thomas's 2010 autobiography Blood, Sweat and Tears, he wrote that the Joni Mitchell song \"The Circle Game\" inspired some of the lyrics. They lived across the hall from one another in Yorkville, the bohemian rock music epicenter of Toronto similar to Greenwich Village in Manhattan at the same time. He claimed a long-unrequited crush on her. \"In later years, our common love for jazz brought us closer together.… I was so completely smitten by her that I borrowed a phrase from her song 'The Circle Game', the line about 'painted ponies', and used it in my song 'Spinning Wheel'. In 2007 both songs were inducted into the Canadian Songwriters Hall of Fame and I confessed my plagiarism to her. She said she had never even noticed\".\nThe album version ends with the 1815 Austrian tune \"O Du Lieber Augustin\" (\"The More We Get Together\" or \"Did You Ever See a Lassie?\") and drummer Bobby Colomby's comment: \"That wasn't too good\", followed by laughter from the rest of the group. According to producer James William Guercio, this section was inserted at the last minute after the end of the master tape was recorded over accidentally by an engineer at the studio. Most of this section and Lew Soloff's trumpet solo were edited out for the single version; the instrumental break also features an eight-bar piano solo that precedes the trumpet solo on the album version, and that section was overdubbed with guitar on the single version before the last verse. The quadraphonic mix is presented as the song was originally intended, retaining the guitar solo in the instrumental break from the single version, while the finale (which fades out in this version) is presented uncut as originally recorded before the Austrian tune was added and recorded over for the album version. Alan Rubin sat in on trumpet for Chuck Winfield, who was not able to attend the recording session.\n\n## Cover versions\nPeggy Lee's 1969 single release climbed the Easy Listening chart, with a peak of number 24, even before the BST version. She performed the song on The Ed Sullivan Show on April 6, 1969.\nSammy Davis Jr. included it on his 1970 album Something for Everyone.\nShirley Bassey included the song on her 1970 album Something.\nNancy Wilson covered the song in the Hawaii Five-O episode \"Trouble in Mind\", which originally aired September 23, 1970.\nAustrian singer Marianne Mendt released a version of the tune in 1970 as \"A g'scheckert's Hutschpferd\".\nBarbara Eden performed a live version on U.S. television in 1970.\nJazz organist Dr. Lonnie Smith recorded an extended instrumental version for his 1970 album Drives, released through Blue Note Records; this recording was later sampled by hip-hop group A Tribe Called Quest in its song \"Can I Kick It?\".\nAmerican organist Lenny Dee covered \"Spinning Wheel\" on his album of the same name in 1970.\nIn 1970, P. P. Arnold recorded a version produced by Barry Gibb; it remained unreleased for almost five decades until the long-delayed 2017 issuing of her album The Turning Tide.\nJames Brown scored a minor hit in 1971 with an instrumental version of the song, reaching number 90 on the Billboard Hot 100. He also performed it at his shows as early as 1969.\nCanadian a cappella music group Cadence covered this song.\nMaynard Ferguson released a big-band arrangement by Adrian Drover on his 1972 album M.F. Horn Two.\nBenny Goodman's instrumental version was released on a Reader's Digest album in 1973.\nThe Milli Vanilli song \"All or Nothing\", released as a single in 1990, has a similar melody to \"Spinning Wheel\", and was later the subject of a copyright infringement lawsuit filed by David Clayton-Thomas.\nMexican rap pop group Caló made an adaptation of this song on their album 1991 \"Ponte Atento\"\nJason Forrest released an instrumental remix of the song in 2005, with an accompanying video by Joel Trussell.\n\n## In popular culture\nAn instrumental rendition of this song was used as a cue on the first Wheel of Fortune pilot titled Shopper's Bazaar.\nIn Germany, a part of the song was used as opening tune for the political cabaret TV show Neues aus der Anstalt, aired 2007–13.\nThe song is performed by Jeffrey Tambor's character Hank Kingsley in an episode of The Larry Sanders Show (\"Larry's Agent\"), where he  creates a more Latin sound to it, hoping to perform tap-dancing along with the song.\n\"Spinning Wheel\" appears in the films Indian Summer, Where the Truth Lies, Tinker Tailor Soldier Spy, and Elvis & Nixon.\nIn the mid-1980s, a version of the song was used in a British advertisement for Graham & Brown's Superfresco wallpaper.\nIn Stage 5 (S6E14) of the HBO series The Sopranos, Paulie Gualtieri mistakenly quotes the song, saying \"ride the painted pony, let the spinnin' wheel glide\".\nA commercial for Pets.com that aired during Super Bowl XXXIV has the dot-com's sock puppet mascot briefly sing the chorus while riding with a delivery driver.\nThe song was performed on a sketch during the 1969-70 premiere season of the children's show Sesame Street by a trio of Anything Muppets, which included the now-retired Muppet Professor Hastings.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-311897",
+   "title": "People's Instinctive Travels and the Paths of Rhythm",
+   "url": "https://en.wikipedia.org/wiki/People%27s_Instinctive_Travels_and_the_Paths_of_Rhythm",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "People's Instinctive Travels and the Paths of Rhythm",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "People's Instinctive Travels and the Paths of Rhythm is the debut studio album by American hip-hop group A Tribe Called Quest, released on April 17, 1990, by Jive Records. After forming the Native Tongues collective and collaborating on several projects, A Tribe Called Quest began recording sessions for People's Instinctive Travels in late 1989 at Calliope Studios with completion reached in early 1990. The album's laid back production encompassed a diverse range of samples that functioned as a template for the group's unorthodox lyrics.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

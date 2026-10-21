@@ -1,0 +1,299 @@
+{
+ "song_id": 162447,
+ "full_title": "Da Funk by Daft Punk",
+ "queries": [
+  "Da Funk Daft Punk song",
+  "I’m Gonna Love You Just a Little More, Baby (7\" Version) Barry White song",
+  "Bounce, Rock, Skate, Roll Parts 1 & 2 Vaughan Mason & Crew song",
+  "I'm Gonna Love You Just a Little More Baby Barry White song",
+  "Bounce Rock Skate Roll Vaughan Mason & Crew song",
+  "Homework Daft Punk album"
+ ],
+ "candidates": [
+  {
+   "title": "Da Funk",
+   "url": "https://en.wikipedia.org/?curid=3268978",
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Get Lucky (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=39146799",
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bounce, Rock, Skate, Roll",
+   "url": "https://en.wikipedia.org/?curid=55201581",
+   "query": "Bounce, Rock, Skate, Roll Parts 1 & 2 Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Roller disco",
+   "url": "https://en.wikipedia.org/?curid=3378754",
+   "query": "Bounce, Rock, Skate, Roll Parts 1 & 2 Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about New York City",
+   "url": "https://en.wikipedia.org/?curid=1248038",
+   "query": "Bounce, Rock, Skate, Roll Parts 1 & 2 Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I'm Gonna Love You Just a Little More Baby",
+   "url": "https://en.wikipedia.org/?curid=18052611",
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Barry White",
+   "url": "https://en.wikipedia.org/?curid=56386",
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Barry White's Greatest Hits",
+   "url": "https://en.wikipedia.org/?curid=36421501",
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Darlene Love",
+   "url": "https://en.wikipedia.org/?curid=345648",
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Barry White discography",
+   "url": "https://en.wikipedia.org/?curid=21072174",
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roll Bounce",
+   "url": "https://en.wikipedia.org/?curid=2583472",
+   "query": "Bounce Rock Skate Roll Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vaughan Mason & Crew",
+   "url": "https://en.wikipedia.org/?curid=22260868",
+   "query": "Bounce Rock Skate Roll Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Throw Your Hands Up (L.V. song)",
+   "url": "https://en.wikipedia.org/?curid=71576670",
+   "query": "Bounce Rock Skate Roll Vaughan Mason & Crew song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-162447",
+   "title": "Da Funk by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-da-funk-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Da Funk” is the second official single released by Daft Punk in 1996 from their debut album Homework. The track is an all-instrumental piece and gained popularity over 25 years after its release, with the track featured on Just Dance 3",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-286",
+   "title": "Bomb First (My Second Reply) by 2Pac (Ft. Outlawz) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/2pac-bomb-first-my-second-reply-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "With “Hit ‘Em Up” being the “first reply,” 2Pac sets off the Makaveli album with his “second reply” to all those who had something to say about “Hit ‘Em Up.” He once again calls out rappers by name, while those same targets continued responding subliminally on record or not responding at all publicly.\n\n2Pac apparently played a major role in the production of this song, personally selecting the James Brown-sampled bassline from Naughty By Nature’s “Uptown Anthem” and helping arrange the song structure. Engineer Lance Pierre said the following:\n\nTupac actually did that bass line. He actually sat up on the Moog and punched out each button on that, but Darryl [Harper] did the beat. ‘Pac did that song; a lot of people don’t know that it seemed like 'Pac was getting off into production. That was one of the songs that Tupac actually had a lot to do with as far as the production of it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-162501",
+   "title": "Daftendirekt by Daft Punk — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Daft-punk-daftendirekt-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Daftendirekt” is the opening to Daft Punk’s debut album Homework. The track is built around a repeated vocal loop over the beat from the band’s own “Da Funk” with additional rhythmic samples from Mason Vaughn & Crew’s roller-boogie classic “Bounce, Rock, Skate, Roll”; it’s a fitting opener as it was a piece created by Daft Punk to open their live shows.\n\nIn fact, the album version of “Daftendirekt” uses elements from a live recording from their November 11, 1995 performance in Ghent, Belgium. It also explains the name: “Daft en direct” is French for “Daft live.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-4cde50af-2c78-4202-b8d0-30c1d916db97",
+   "title": "Da Funk by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/4cde50af-2c78-4202-b8d0-30c1d916db97",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Da Funk (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: I’m Gonna Love You Just a Little More, Baby (7\" Version) - Barry White: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, disco, funk)\n- 샘플링: Bounce, Rock, Skate, Roll Parts 1 & 2 - Vaughan Mason & Crew: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Bounce, Rock, Skate, Roll I - Vaughan Mason & Crew: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1841616",
+   "title": "Da Funk by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1841616",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Da Funk” is the second official single released by Daft Punk in 1996 from their debut album Homework. The song was first released in 1995 on Soma Records, and later released in Virgin Records. The whole song is created from a raw, hip-hop rhythm and a repeated, characteristic guitar riff. The single was selling even better than Homework. The song is considered a classic of the 1990s house music.\n\n\n\nThis song is built around two samples:\n\nVaughan Mason and Crew-Bounce, Rock, Skate, Roll\n\n\n\nBarry White-I’m Gonna Love You Just a Little More Baby",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3268978",
+   "title": "Da Funk",
+   "url": "https://en.wikipedia.org/wiki/Da_Funk",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Da Funk\" is an instrumental track by French electronic music duo Daft Punk, initially released as a 12-inch single in May 1995 by Soma and Virgin Records and later included on their debut album, Homework (1997). Prior to its inclusion on the album, \"Da Funk\" received little attention and was limited to 2,000 copies. The song and its accompanying music video directed by Spike Jonze are considered classics of 1990s house music. It went on to sell 30,000 copies in 1997. A reversed clip of the song was also released on Homework as \"Funk Ad\", which is the final track on the album.\nDaft Punk produced \"Da Funk\" after listening to American G-funk records: the bass was composed using a Roland TB-303 synthesizer. A siren was originally going to be the riff before later being replaced to reflect the style the duo were going for. They wanted to make a song in the style similar to that of gangsta rap and electro. Bangalter also stated that the song's melody is meant to be reminiscent of Italian producer and composer Giorgio Moroder. The song received acclaim from music critics and has been listed as one of the greatest dance songs of all time by Rolling Stone.\n\n## Background\n\"Da Funk\" was initially released as a 12-inch single on 8 May 1995 under the Soma Quality Recordings label, with the B-side \"Rollin' & Scratchin'\". The pressing was limited to 2,000 copies and was \"virtually ignored\" according to a Muzik magazine feature at the time. The single received a boost in popularity when the Chemical Brothers incorporated it into their live shows. Subsequently, the British duo's song \"Life Is Sweet\" was remixed by Daft Punk for a single release in August 1995. The track also received early support from veteran BBC Radio 1 DJ Annie Nightingale.\nDaft Punk eventually signed with Virgin Records after a bidding war amongst several labels. \"Da Funk\" was re-released on 3 February 1997 by Virgin with the B-side \"Musique\", a track that later appeared on the anthology Musique Vol. 1 1993–2005. The duo's debut album Homework features \"Da Funk\" as well as a reversed excerpt titled \"Funk Ad\". Daft Punk expressed that they wanted to make the album balanced by distributing tracks evenly across each of the four vinyl sides. The Homework release of \"Da Funk\" sold 30,000 copies.\n\n## Composition\nIn an interview with Fredrik Strage for Swedish magazine Pop #23, Bangalter said that \"Da Funk\" was made after listening to American G-funk for weeks. He stated that the duo wanted to make a song in the style of gangsta rap. They tried to \"murk [...] sounds\" as much as possible. However, Bangalter said that \"no one has ever compared it to hip hop.\" According to him, the melody and the synthesizers used in the song are reminiscent of music producer Giorgio Moroder and genres such as electro.\nThe riff was originally a siren sound, but was changed to reflect the \"gangsta rap\" aesthetic they were trying to achieve. The bassline was created with a Roland TB-303 synthesizer Bangalter purchased in 1993. He had created several patterns with the 303 beforehand: \"When we were looking for a bassline, we listened to some of [the] ones I'd already programmed and took the one that fit best.\" Da Funk is written in the key of G minor, and composed with a tempo of 111 beats per minute.\n\n## Critical reception\nLarry Flick from Billboard magazine described the track as a \"wriggling instrumental combination of cutting-edge electronic dance and Cameo-styled funk\". Andy Beevers from Music Week's RM Dance Update gave it a full score of five out of five, adding that \"this single is a bit of a refresher for those who have been wondering why there is so much hype surrounding the French duo.\" He explained further, \"'Da Funk' still sounds incredibly fresh with its huge distorted synth riffs, thumping rhythm and scratchy guitar mashed up to create a mutant disco gem.\" \nEverett True highlighted it as a single of the week in Melody Maker.  Andy Crysell from NME wrote, \"Two young Parisians abduct the insane lovechild of a one-night stand shared by Hardfloor's fittest 303s and a '70s superfly jam to devise a title track rich in troubled funk and wiggly acid and a flip of murderous hammering house.\" Dave Fawbert from ShortList declared it as \"sensational\", stating that it \"manages to combine about six different outrageously funky parts over the top of an unyielding, solitary, bass note. When the 303 finally kicks in, it's electro ecstasy.\" David Sinclair from The Times commented, \"Another rave standard goes overground.\"\n\n## Music video\nThe track's music video was directed by Spike Jonze in February 1997 and titled Big City Nights. It focuses on the character Charles (Tony Maxwell, drummer of the band That Dog), an anthropomorphic dog in a leg cast with a crutch. Charles, who has lived in New York City for only one month, is shown walking around with a boombox blasting \"Da Funk\" at a high volume. His hobbled walk is mocked by a pair of children. He is turned down when he attempts to participate in a public survey. His boombox annoys a bookseller on the sidewalk from whom Charles buys a paperback novel titled Big City Nights. \nCharles meets a woman named Beatrice (Catherine Kellner), who was once his childhood neighbor. They agree to have dinner together at her home, traveling by way of a city bus. Beatrice boards the bus, but Charles is startled by a sign stating \"NO RADIOS\". As he is unable to turn off his boombox (which is earlier indicated to have a broken/missing volume button) he reluctantly remains at the bus stop, as the bus drives off with Beatrice. Although the video has drawn several interpretations, Bangalter has stated that the music video has no story or meaning.\n\n## Impact and legacy\nThe prominent French club magazine Coda named \"Da Funk\" the number one single with 33 percent of the vote. In 2003, Q ranked it number 670 in their list of the \"1001 Best Songs Ever\". Same year, English music journalist Paul Morley included it in his list of \"Greatest Pop Single of All Time\". In September 2010, Pitchfork Media included the song at number 18 on their \"Top 200 Tracks of the 90s\". In 2011, it was featured in the video games Top Spin 4 and Ubisoft's Just Dance 3. And Slant Magazine listed it at number 93 in their ranking of \"The 100 Best Singles of the 1990s\" that year. \nIn 2012, NME listed it in their \"100 Best Songs of the 1990s\", at number eight. In 2021, Mixdown featured \"Da Funk\" in their list of \"The 13 most iconic TB-303 basslines of all time\". In 2022, Classic Pop ranked it number 17 in their list of the top 40 dance tracks from the 90's. Same year, Rolling Stone ranked \"Da Funk\" number 23 in their list of \"200 Greatest Dance Songs of All Time\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Da Funk Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.\nDaft Punk received attention from major labels after releasing several popular singles on Soma Quality Recordings, and signed to Virgin in 1996. They initially planned to release the music as separate singles, but decided they had enough material for an album. The title Homework references the album having been recorded in a home studio.\nHomework charted in 14 countries, reaching number 3 on the French Albums Chart, number 150 on the US Billboard 200 and number 8 on the UK Albums Chart. \"Da Funk\" and \"Around the World\" became U.S. Billboard Hot Dance/Club Play number-one singles, and \"Around the World\" reached number 61 on the Billboard Hot 100. By February 2001, Homework had sold more than two million copies worldwide and received several gold and platinum certifications. It was influential on dance music and brought worldwide attention to French house.\nIn 1993, Daft Punk, comprising Thomas Bangalter and Guy-Manuel de Homem-Christo, presented a demo of their music to the DJ Stuart Macmillan at a rave at Disneyland Paris. The contents of the cassette, including the track \"Alive\", were released on the single \"The New Wave\" on 11 April 1994, by Soma Quality Recordings, a Scottish techno and house label co-founded in 1991 by MacMillan's band Slam. In 1995, Daft Punk released \"Da Funk\" and \"Rollin' & Scratchin'\" on Soma.\nThe popularity of the singles led to a bidding war among record labels. Daft Punk signed to Virgin Records in 1996. Richard Brown of Soma said: \"We were obviously sad to lose them to Virgin but they had the chance to go big, which they wanted, and it's not very often that a band has that chance after two singles. We're happy for them.\" Virgin re-released \"Da Funk\" with the B-side \"Musique\" in 1996, a year before releasing Homework. Bangalter later said that the B-side \"was never intended to be on the album, and in fact, 'Da Funk' as a single has sold more units than Homework, so more people own it anyways  [sic] than they would if it had been on the album. It is basically used to make the single a double-feature.\" \nThe album was mixed and recorded in Daft Punk's studio, Daft House in Paris. The name Homework came from \"the fact that we made the record at home, very cheaply, very quickly, and spontaneously, trying to do cool stuff\". It was mastered by Nilesh Patel at the London studio the Exchange.\nBangalter said that \"to be free, we had to be in control. To be in control, we had to finance what we were doing ourselves. The main idea was to be free.\" Daft Punk discussed their method with Spike Jonze, the director of the \"Da Funk\" music video, who said: \"They were doing everything based on how they wanted to do it. As opposed to, 'oh we got signed to this record company, we gotta use their plan.' They wanted to make sure they never had to do anything that would make them feel bummed on making music.\" Although Virgin Records holds exclusive distribution rights over their material, Daft Punk owns their master recordings through their Daft Trax label.\nDaft Punk produced the tracks included in Homework without a plan to release an album. According to Bangalter, \"We did so many tracks over a period of five months that we realized that we had a good album.\" They set the order of the tracks to cover the four sides of a two-disc vinyl LP. Homem-Christo said, \"There was no intended theme because all the tracks were recorded before we arranged the sequence of the album. The idea was to make the songs better by arranging them the way we did; to make it more even as an album.\" \n\"Daftendirekt\" is an excerpt of a live performance recorded in Ghent, Belgium. It served as the introduction to Daft Punk's live shows and was used to begin the album. The performance took place at the first I Love Techno, an event co-produced by Fuse and On the Rox on 10 November 1995. Homework's following track, \"WDPK 83.7 FM\", is a tribute to FM radio in the United States. The next track, \"Revolution 909\" is a reflection on the French government's stance on dance music. \n\"Da Funk\" carries elements of funk and acid music. According to Andrew Asch of the Boca Raton News, the song's composition \"relies on a bouncy funk guitar to communicate its message of dumb fun\". It contains a sample of \"Bounce, Rock, Skate, Roll\", written by Gregory Bufford, Jerome Bell, and Vaughan Mason, and performed by Vaughan Mason & Crew. Bangalter expressed that \"Da Funk\"'s theme involved the introduction of a simple, unusual element that becomes acceptable and moving over time. Sal Cinquemani of Slant Magazine complimented the song as \"unrelenting\", and Bob Gajarsky of Consumable Online called it \"a beautiful meeting of Chic (circa 'Good Times', sans vocals) and the 90s form of electronica\". \n\"Phoenix\" combines elements of gospel music and house music. It cont",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-55201581",
+   "title": "Bounce, Rock, Skate, Roll",
+   "url": "https://en.wikipedia.org/wiki/Bounce,_Rock,_Skate,_Roll",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Bounce, Rock, Skate, Roll Parts 1 & 2 Vaughan Mason & Crew song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Bounce, Rock, Skate, Roll\" is a song by the American funk group Vaughan Mason & Crew that capitalized on the roller disco fad of the late 1970s. Released in the summer of 1979, the single reached number 5 on the US Billboard Hot Soul Singles and number 38 on Billboard's Disco Top 100 chart in 1980. It was inspired by the bassline in the song \"Good Times\" by Chic, also released in summer 1979.\nIt has since been used as the inspiration for the title of the film Roll Bounce, and appears on its soundtrack.\nIn 1991 Zero-G used parts of the drumloop on one of their sample CDs and was then used on the Daft Punk songs, \"Daftendirekt\", \"WDPK.83.7.FM\" and their 1995 single \"Da Funk\".\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18052611",
+   "title": "I'm Gonna Love You Just a Little More Baby",
+   "url": "https://en.wikipedia.org/wiki/I%27m_Gonna_Love_You_Just_a_Little_More_Baby",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I'm Gonna Love You Just a Little More Baby Barry White song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"I'm Gonna Love You Just a Little More Baby\" is a song written, produced and recorded by Barry White. It was also released as his debut single.\nReleased in the spring of 1973 as the first single from his 1973 debut album I've Got So Much to Give, the song was a No.1 hit on the US R&B chart for two weeks, peaked at No.3 on the Billboard Pop Singles chart and reached No.23 on the UK Singles Chart.  The single was also certified gold by the RIAA for sales of one million copies.\n\n## Background\nWhite recorded three song demos of himself singing and playing the piano, and he told his business partner Larry Nunes about the song, who convinced White to re-record and release it. Appearing with White on the recording session for the song were guitarists Ray Parker Jr., Wah Wah Watson, Dean Parks, and David T. Walker; drummer Ed Greene; bassists Wilton Felder and Nathan East; and vibes player Gary Coleman.\n\n## Personnel\nBarry White - lead vocals\n\n## Reception\nThe single earned the gold certification (1,000,000 units sold) from the Recording Industry Association of America on June 6, 1973. Food writer Adrian Miller in his 2013 book Soul Food declared the song as his \"personal choice\" of songs by Barry White whenever a hot sauce, which Miller said \"is about seduction\", would come to mind.\n\n## Usage in the media\nThe song was used in the 2000 Film Adaptation of High Fidelity.\nIn 2020, Summer Walker recorded a cover of the song for Birds of Prey. Additionally, the Barry White version appears in the film. The song also appears in an episode of Friends and has appeared in many films and comedy sketches involving seductive or sexual scenes.\n\n## Other versions\nIn 1974, reggae artist Lloyd Charmers released a cover in the UK on Trojan Records' subsidiary label Harry J (catalogue number HJ6662).\n\nIn 2009, saxophonist Boney James included it on his album Send One Your Love.\nIn 2020, American R&B singer Summer Walker recorded the song for the album Birds Of Prey\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-22260868",
+   "title": "Vaughan Mason & Crew",
+   "url": "https://en.wikipedia.org/wiki/Vaughan_Mason_%26_Crew",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Bounce Rock Skate Roll Vaughan Mason & Crew song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Vaughan Mason & Crew was an American funk and post-disco based group led by Vaughan Mason (October 24, 1950 – April 2, 2020). They are best known for their single \"Bounce, Rock, Skate, Roll\", which reached number 5 on the US Billboard Hot Soul Singles and number 38 on the Disco Top 100 charts in 1980, riding the crest of the roller disco wave that was popular at the time. In 1981, Vaughan Mason released the single \"Jammin' Big Guitar\", which charted at number 65. \"Bounce, Rock, Skate, Roll\" has since been used in various samples by De La Soul, Mr. Magic, Jimmy Spicer, and Daft Punk.\nMason later recorded with Butch Dayo and Raze. Mason died of natural causes in 2020, at the age of 69.\n\n## Studio albums\nBounce, Rock, Skate, Roll (Brunswick Records, 1980)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

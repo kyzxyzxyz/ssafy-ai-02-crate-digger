@@ -1,0 +1,226 @@
+{
+ "song_id": 313268,
+ "full_title": "Crescendolls by Daft Punk",
+ "queries": [
+  "Crescendolls Daft Punk song",
+  "Can You Imagine Little Anthony & The Imperials song",
+  "Can You Imagine The Imperials song",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Daft Punk"
+ ],
+ "candidates": [
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Something About Us (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19514107",
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=55933977",
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Little Anthony and the Imperials",
+   "url": "https://en.wikipedia.org/?curid=1432483",
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Diary (song)",
+   "url": "https://en.wikipedia.org/?curid=28141658",
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Yoko Ono",
+   "url": "https://en.wikipedia.org/?curid=34350",
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vanish into You",
+   "url": "https://en.wikipedia.org/?curid=79419106",
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "One Two Three Four: The Beatles in Time",
+   "url": "https://en.wikipedia.org/?curid=67401414",
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ralph Breaks the Internet (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=58963104",
+   "query": "Can You Imagine The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Imperial Bedroom",
+   "url": "https://en.wikipedia.org/?curid=601002",
+   "query": "Can You Imagine The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Charli XCX",
+   "url": "https://en.wikipedia.org/?curid=34953684",
+   "query": "Can You Imagine The Imperials song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-313268",
+   "title": "Crescendolls by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-crescendolls-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The name is a pun on “Crescendo”, and was used to name the alien band that protagonizes Interstella 5555.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d63ad586-1124-4df1-9a2b-c014d7b7cb02",
+   "title": "Crescendolls by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d63ad586-1124-4df1-9a2b-c014d7b7cb02",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Crescendolls (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Can You Imagine - Little Anthony & The Imperials: Genius와 MusicBrainz 모두 기록\n- 샘플링: Can You Imagine - The Imperials: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: gospel)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Crescendolls Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nThe opening track, \"One More Time\", features heavily Auto-Tuned and compressed vocals from Romanthony. \"Aerodynamic\" has a funk groove, an electric guitar solo, and ends with a separate \"spacier\" electronic segment. The arpeggiated solo was compared to Yngwie Malmsteen by Pulse!. \"Digital Love\" contains a solo performed on Wurlitzer piano, vintage synthesisers and sequencers; it incorporates elements of pop, new wave, jazz, funk and disco. \"Harder, Better, Faster, Stronger\" is an electro song. It is followed by \"Crescendolls\", an instrumental. \"Nightvision\" is an ambient track. \"Superheroes\" leans toward the \"acid minimalism\" of Homework. It begins with a drum roll and includes arpeggios that are said to resemble those in the soundtrack to the 1980 film Flash Gordon. \"High Life\" is built over a \"gibberish\" vocal sample and contains an organ-like section. \"Something About Us\" is a downtempo song, with digitally processed vocals and lounge rhythms.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1432483",
+   "title": "Little Anthony and the Imperials",
+   "url": "https://en.wikipedia.org/wiki/Little_Anthony_and_the_Imperials",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Can You Imagine Little Anthony & The Imperials song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Little Anthony and the Imperials is an American rhythm and blues, doo-wop, and soul vocal group from New York City founded by Clarence Collins in the 1950s and named in part for its lead singer, Jerome Anthony \"Little Anthony\" Gourdine, who was noted for his high-pitched voice. In addition to Collins and Gourdine, the original Imperials included Ernest Wright, Glouster \"Nate\" Rogers, and Tracy Lord, the last two of whom were subsequently replaced by Sammy Strain. \nThe group was one of the very few doo-wop groups to enjoy sustained success on the R&B and pop charts throughout the 1960s. They were inducted into the Rock and Roll Hall of Fame on April 4, 2009, 23 years after the group's first year of eligibility for induction.\n\n## Early years, \"Tears on My Pillow\", and \"Shimmy, Shimmy, Ko-Ko-Bop\" (1957–1961)\nIn 1957, a doo-wop group known as \"The Chesters\" was composed of Collins, Tracey Lord, Nathaniel Rodgers, and Ronald Ross. Anthony Gourdine, a former member of The DuPonts, whose falsetto had been inspired by Jimmy Scott, joined as lead vocalist. Ernest Wright took over from Ross, and the group recorded briefly for Apollo Records.\nThe Chesters were later signed by End Records, owned by George Goldner.  According to a biography of the group published by the Rock and Roll Hall of Fame, End Records renamed the group \"The Imperials\", as the group \"want[ed] a name more regal than the Chesters.\" Legendary rock and roll DJ Alan Freed gave Gourdine the nickname and stage name \"Little Anthony\" because of \"the youthful quality in [Gourdine's] voice\". Freed and another DJ/promoter, Murray Kaufman (more well-known as Murray the K) helped the group's career by playing their records and booking them for concerts.\nTheir first single with their new name was 1958's \"Tears on My Pillow\", one of the biggest hits of the year. It sold over one million copies, and the group was awarded a gold disc by the RIAA. Its B-side was \"Two People in the World\".\nTheir next several singles flopped, despite the Rock and Roll Hall of Fame and Museum's view that they were \"strong\" choices for singles.  Their 1960 single, the uptempo \"Shimmy, Shimmy, Ko-Ko-Bop\", was their next hit.\n\n## Gourdine briefly departs and classic lineup forms (1961–1969)\nWhen their success dwindled in 1961, Gourdine left to attempt a solo career and pursue acting. Original Imperials member Nate Rogers was drafted into the service, and fellow original member Tracey Lord left the group to get married. The lineup then became Collins, Wright, Sammy Strain (a childhood friend who had grown up together with the Imperials in Brooklyn), and George Kerr. Kerr was replaced by Kenny W. Seymour after a short time. This line-up had little success and primarily performed for two years at resorts in the \"Borscht Belt\"  in the Catskills region of New York State.\nGourdine returned in 1963, replacing Seymour. The group's classic line-up – Gourdine, Wright, Collins, and Strain – was now complete. With the help of record producer/songwriter Teddy Randazzo (a childhood friend of the group), the Imperials found success on the new DCP (Don Costa Productions) label and were able to compete with the British Invasion and Motown with several dramatic pop-soul records \"I'm on the Outside (Looking In)\" (1964), \"Goin' Out of My Head\" (1964), \"Hurt So Bad\" (1965), \"I Miss You So\" (1965), \"Take Me Back\" (1965), \"Hurt\" (1966), \"Better Use Your Head\" (1966), and \"Out of Sight, Out of Mind\" (1969). \"Goin' Out of My Head\" and \"Hurt So Bad\" were consecutive top 10 pop hits on the Billboard Hot 100, reaching #6 and #10, respectively.  Around this time, they were the first contemporary \"pop\" and R&B group to perform at the Copacabana nightclub in New York City.\nIn 1965, the Imperials appeared on the CBS-TV special Murray The K – It's What's Happening, Baby, where they performed \"I'm Alright\" before a live audience in New York at the Brooklyn Fox Theatre. At the height of their career, the group made two appearances on The Ed Sullivan Show, at the time television's top talent entertainment showcase, on March 28, 1965, and again on January 25, 1970. They also performed on Shindig!, Hullabaloo, Kraft Music Hall, Soul Train, American Bandstand, The Midnight Special, and The Tonight Show.\n\nThe Imperials then joined United Artists Records and were assigned to its Veep Records subsidiary, and then to the parent label itself, where they recorded \"World of Darkness\", \"It's Not the Same\", \"If I Remember to Forget\", \"Yesterday Has Gone\", and the Thom Bell-produced \"Help Me Find a Way (To Say I Love You)\".\nAlbums from this era include: Reflections, Payin' Our Dues, Out of Sight, Out of Mind (named after their hit cover of The Five Keys' song), and Movie Grabbers, which included a rendition of \"You Only Live Twice\", the James Bond motion picture theme. This song was originally recorded by The Imperials – expressly for the film and its soundtrack – but was later given instead to Nancy Sinatra for the film, due to her father Frank's greater influence.\n\n## Numerous lineup changes, final hits, and frequent live performances (1969–1992)\nIn 1969, Wright left the group; he joined former The Platters lead singer Tony Williams' spinoff group. Wright was replaced briefly by a returning Kenny Seymour and then later by Bobby Wade.  Wade had previously been based in Cleveland and had been a solo artist on local labels there.\nIn the early 1970s, they recorded three singles for Janus Records including \"Father Father\", which they later performed on the Merv Griffin Show. \nStrain left in 1972; he was replaced the group's choreographer Harold Jenkins, who had previously worked with former member Kenny Seymour in a group called the Impacts.  (Strain later joined the O'Jays as the replacement for original O'Jays member William Powell, who left the group due to illness.)  Jenkins was also appointed the group's musical director.\nThe group later moved to Avco Records in the early-to-mid-1970s and recorded the album On A New Street, and charted with the songs \"La La La (At the End)\" and \"I'm Falling in Love with You\". This album was produced by both Bell and Randazzo. The latter was their last moderate hit on the Billboard R&B Singles chart, peaking at #25. A second LP for Avco Records, entitled Hold On, was withdrawn from sale in the US, after the sales failure of the title track and Avco's subsequent financial difficulties. \n\nIn 1975, Gourdine left for a second (and more successful) attempt at a solo career. The trio of Collins, Wade, and Jenkins continued as \"the Imperials\". They spent the mid-to-late 1970s \"getting steady work in the [sic] Las Vegas lounges and on cruise ships\". Collins left in 1988, and was replaced by Sherman James. They then toured as \"Bobby Wade's Imperials\". James left in 1992, and was replaced by Ron Stevenson.\n\n## Reunion, new albums, and various Hall of Fame inductions (1992–2023)\nOn January 10, 1992, Gourdine, Collins, Wright, and Strain reunited for a concert (called \"Royalty of Rock: The Ultimate Reunion\") at Madison Square Garden, alongside Dion & the Belmonts and Ronnie Spector, plus a one-off reunion of several former members of the Drifters (which included Ben E. King, Charlie Thomas, Johnny Moore, and Barry Hobbs). This reunion proved to be a success. When the decision was made for the foursome to tour together again, Wade relinquished the Imperials name, with his group becoming \"Bobby Wade's Emperors\" when they became the house band at Caesars Palace in Las Vegas. At this point, Strain left the O'Jays, and permanently returned to the Imperials. 1992, the year of the group's reformation, was also the 40th anniversary of Dick Clark's American Bandstand, and he invited the Imperials to appear as part of the televised special celebration.\nIn 1996, they recorded their first live album, Little Anthony & the Imperials – Live: Up Close & Personal.  On August 30, 1997, the group was featured on NBC's Today show as part of that show's \"Summer Concert Series\".\nIn the early 2000s, they appeared on three popular PBS television specials: Rock, Rhythm, and Doo-Wop and Red, White and Rock in 2002; and Soul Spectacular: 40 Years of R&B in 2003. Also, during this period, they recorded Pure Acapella, an all a cappella CD showcasing the group's vocal talents on several classic 1950s doo-wop songs, including their own hit, \"Two People in the World\", which was written by Imperials member Ernest Wright. These two recordings marked the first time that the classic line-up had recorded together in over 30 years.\nGourdine, Collins, Wright, and Strain continued touring together until Strain retired in 2004, and Jenkins, for the second time, returned to take his place. \nIn 2008, Little Anthony and the Imperials released their first new album in several years, entitled You'll Never Know, and they performed on the Late Show with David Letterman on August 26, 2008.\nThe French electronic music duo Daft Punk sampled the group's 1977 recording of \"Can You Imagine\" for the track \"Crescendolls\".\nOn January 14, 2009, it was announced that Little Anthony and the Imperials had been inducted into the Rock and Roll Hall of Fame. Gourdine, Wright, Collins, Strain, and Rogers were present to be honored. Deceased original Imperials member Tracy Lord was inducted posthumously; his sons accepted his Rock and Roll Hall of Fame induction on his behalf. The group was inducted by Smokey Robinson.\nSammy Strain is one of the few artists in popular music history to be a double Rock and Roll Hall of Fame inductee, having been inducted with the O'Jays in 2005 and the Imperials in 2009.\nIn October 2009, the group performed \"Two People in the World\" at the 25th Anniversary Rock & Roll Hall of Fame Concert. \nIn 2010, Jenkins also retired, and was replaced by Robert DeBlanc. In 2012, the Imperials were (along with the Dells), one of the few 1950s-era R&B groups still touring with a majority of their original members (Gourdine, Collins, and Wright). Imperials founder Collins retired from the group in late 2012 due to age and health reasons. He still owns the trademark on The Imperials' name. He and Anthony were once married to twin sisters, Brenda Collins and Linda Gourdine, but Brenda and Clarence have since divorced. The Contemporary Christian Gospel Group The Imperials uses the name with Collins' permission. Gourdine's first wife was Judy Fouseca, with whom he had four children, and four more by his second wife, Linda. Original member Wright is married and has a daughter, Nicole. He is also a songwriter and producer. Original Imperials bass singer Glouster \"Nate\" Rogers is a cancer survivor. He has been married many years to wife Loretta. Original Imperials member Tracey Lord is deceased.\nIn early 2014, Gourdine toured the UK with David Gest's Legends of Soul, when he performed \"Tears on My Pillow\" and \"Goin' Out of My Head\". The same year, he released his biography, Little Anthony: My Journey, My Destiny, recounting his life, his memories, and his years with The Imperials.\nIn 2014, Goldmine magazine inducted the Imperials into The Goldmine Hall of Fame. Editor Phil Marder referred to them as one of the few 1950s doo-wop groups (though the group hated that label) to consistently chart hits during the British Invasion. Goldmine also named Little Anthony and the Imperials as one of The 20 Greatest Doo-Wop Groups of All Time.\nIn 2018, Little Anthony and the Imperials were inducted into the Rhythm and Blues Music Hall of Fame in Detroit.\nAs of 2018, The Imperials were still performing. Imperials founder Collins, now retired, has been replaced by Johnny Britt. De Blanc and original members Wright and Gourdine round out the group. When the group is not touring, Gourdine does stage plays and currently also has a one-man show, which he is currently doing to support his recently released biography, and to celebrate his 55-plus years as a performer.\nThe group's most recent performance took place in May 2022. Since then, Gourdine (with Britt) has performed on the Happy Together Tour headlined by the Turtles in 2023 and 2025.\nOn April 24, 2023, Little Anthony & The Imperials were inducted into the newly established, Atlantic City Walk Of Fame presented by, The National R&B Music Society Inc. Little Anthony, Clarence Collins, Ernest Wright, Nate Rogers, and Sammy Strain were all in attendance to accept the honor. It was the first time all five were together since The Rock & Roll Hall of Fame induction in 2009. Norman Burnett of the vocal group The Tymes inducted the group. James Brown, The Delfonics and Grover Washington Jr., were also inducted in the inaugural class.\n\n## Cover versions, influence, and legacy\nOver the decades, in a measure of their profound influence, several of The Imperials' hit songs have been covered by numerous other artists of many different musical genres, including pop, jazz, MOR, rock, Latin, country, doo-wop, and R&B. Some examples:\n\n\"Hurt So Bad\" an Imperials' top ten song, was covered by Linda Ronstadt, as well as the Lettermen, Alicia Keys, Grant Green, the Delfonics, Nancy Wilson, Nancy Holloway, the Philly Devotions, Willie Hutch, Arthur Prysock, Tracy Huang, Cathy Carlson, Willie Bovain, Ramsey Lewis, Herb Alpert and The Tijuana Brass, and Nancy Holliday.\n\"I'm on the Outside (Looking In)\", a top 20 hit for the Imperials, has been covered by the Miracles, Johnny Mathis, Amy Winehouse, the Lettermen, and the Jaggerz.\n\"Tears on My Pillow\", the Imperials' first million-selling hit, has been covered by numerous artists, including the McGuire Sisters, Sha Na Na, New Edition, and S Club 8. Clem Snide recorded a cover for the Stubbs the Zombie soundtrack. \"Tears on My Pillow\" has also been covered by Timi Yuro, Chuck Jackson, Bobby Vee, Lou Christie, Martha and the Vandellas, Bobby Vinton, Johnny Tillotson, Neil Sedaka, Reba McEntire, Jodeci, Lorrie Morgan, Derrick Morgan with Lyn Tait & the Jets, Neils Children, Kylie Minogue, and the Fleetwoods.\n\"Goin' Out of My Head\", another top 10 hit, and Little Anthony and the Imperials' signature song, has had over 50 different cover versions by other artists, including the Delfonics, Vic Damone, Cilla Black, Petula Clark, Willie Bobo, Sergio Mendes and Brazil '66, Ella Fitzgerald, Lou Christie, Les McCann, the Lettermen, Ramsey Lewis, Luther Vandross, Ray Conniff, Frank Sinatra, Lawrence Welk, Florence Ballard, and the Miracles.\n\"Better Use Your Head\", the Imperials' 1966 transatlantic hit, has been covered by Barry Ryan, Robin Wilson, Dennis D'ell, and Marion Ryan.\n\"Take Me Back\", Little Anthony and the Imperials' 1965 top 20 hit, has been covered by Country Music artists Glen Campbell, Ronnie Dove and Sonny James.\n\"If I Love You\", a 1970 song by the Imperials, was later covered by The Stylistics on their first album for Avco Records two years later.\n\"The Loneliest House on the Block\", an early 1970s Imperials tune, from their album On A New Street, was covered by soul vocal group Blue Magic.\nThe Imperials' 196",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

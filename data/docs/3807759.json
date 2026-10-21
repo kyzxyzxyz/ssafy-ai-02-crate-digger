@@ -1,0 +1,537 @@
+{
+ "song_id": 3807759,
+ "full_title": "In My Feelings by Drake",
+ "queries": [
+  "In My Feelings Drake song",
+  "Lollipop Lil Wayne song",
+  "Smoking Gun Magnolia Shorty song",
+  "Drag Rap The Showboys song",
+  "Scorpion Drake album",
+  "40 record producer"
+ ],
+ "candidates": [
+  {
+   "title": "In My Feelings",
+   "url": "https://en.wikipedia.org/?curid=54534550",
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In My Feelings (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=54534546",
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Scorpion (Drake album)",
+   "url": "https://en.wikipedia.org/?curid=57145976",
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Lollipop (Lil Wayne song)",
+   "url": "https://en.wikipedia.org/?curid=15550180",
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Lil Wayne singles discography",
+   "url": "https://en.wikipedia.org/?curid=40330530",
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lil Wayne",
+   "url": "https://en.wikipedia.org/?curid=168540",
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tha Carter III",
+   "url": "https://en.wikipedia.org/?curid=5001372",
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Milli",
+   "url": "https://en.wikipedia.org/?curid=15900626",
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Uma Thurman",
+   "url": "https://en.wikipedia.org/?curid=78834",
+   "query": "Smoking Gun Magnolia Shorty song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Lollapalooza lineups by year",
+   "url": "https://en.wikipedia.org/?curid=12493136",
+   "query": "Smoking Gun Magnolia Shorty song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of film score composers",
+   "url": "https://en.wikipedia.org/?curid=317158",
+   "query": "Smoking Gun Magnolia Shorty song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Triggerman (beat)",
+   "url": "https://en.wikipedia.org/?curid=55391283",
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "DJ Spanish Fly",
+   "url": "https://en.wikipedia.org/?curid=77732672",
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Go Crazy (Chris Brown and Young Thug song)",
+   "url": "https://en.wikipedia.org/?curid=63972463",
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Like a Pimp",
+   "url": "https://en.wikipedia.org/?curid=36919019",
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ball (song)",
+   "url": "https://en.wikipedia.org/?curid=37342190",
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scorpion (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=618869",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jaded (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=57785800",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 (music producer)",
+   "url": "https://en.wikipedia.org/?curid=25499788",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "MK (record producer)",
+   "url": "https://en.wikipedia.org/?curid=2183856",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cirkut",
+   "url": "https://en.wikipedia.org/?curid=35771162",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40",
+   "url": "https://en.wikipedia.org/?curid=38345637",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 production discography",
+   "url": "https://en.wikipedia.org/?curid=28683058",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3807759",
+   "title": "In My Feelings by Drake — Genius 곡 설명",
+   "url": "https://genius.com/Drake-in-my-feelings-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“In My Feelings” is an upbeat, club-mixed love letter to “Kiki,” “KB,” and the members of City Girls. The track rides on Drake’s heartfelt singing and honest lyrics, wondering if they still love him.\n\nThe track is produced by 40, TrapMoneyBenny and BlaqNmilD. BlaqNmilD had a hand at producing another track on Scorpion, “Nice for What,” which has similar New Orleans bounce influences.\n\nThe track is heavily based on vocal samples, a staple of New Orleans bounce. One included sample is Magnolia Shorty’s “Smoking Gun,” and City Girls' vocals are written to sound similar to that track. Also sampled is Lil Wayne’s “Lollipop.”\n\nAt the end of the song, Drake samples the seventh episode of the second season of popular TV show Atlanta, which is written, directed, and acted in by Donald Glover a.k.a Childish Gambino. This episode revolved around Drake and was aptly titled “Champagne Papi,” his Instagram username and producer alter-ego.\n\nDays following the album’s release, “In My Feelings” garnered widespread media attention due to a viral video of comedian and Instagram personality, Shiggy, dancing to the song’s hook. The video evolved into the #DoTheShiggy challenge where people would try to replicate Shiggy’s original video. The challenge contributed to “In My Feelings” topping the Billboard Hot 100.\n\nThe music video for “In My Feelings” was released on August 2, 2018, starring Drake, Phylicia Rashad, La La Anthony, Shiggy, and Capito & Marley.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1524",
+   "title": "Lollipop by Lil Wayne (Ft. Static Major) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Lil-wayne-lollipop-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here, we encounter Wayne’s masterful foray into electropop. He is known to experiment with different genres hence his rock album, Rebirth.\n\nThis was his breakout single, and is to date his only song to top the Billboard Hot 100. The song has since been certified Diamond as of December 14th, 2022.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-397845",
+   "title": "Drag Rap by The Showboys — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-showboys-drag-rap-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The title of “Drag Rap” (widely nicknamed “Triggerman”) refers to the radio, television and motion-picture franchise, Dragnet which deals about the cases of a Los Angeles police detective. The television show started airing in the 1950s and this song samples the intro’s musical theme as well as paraphrasing its catchphrase:\n\nLadies and gentlemen, the story you’re about to see is true. The names have been changed to protect the innocent.\n\nhttps://www.youtube.com/watch?v=01fdCvqyzqk\n\nThe Showboys are from Queens, New York, but this  beat was widely sampled in New Orleans Bounce Music and in Hip Hop in general. It is known as the Triggerman beat. Note that “Triggerman” appears in the lyrics as a character.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-4177882",
+   "title": "God’s Plan (Demo)* by Drake (Ft. Trippie Redd) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-gods-plan-demo-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the demo version of Drake’s January 2018 song, “God’s Plan.” Trippie Redd was originally planned to appear on the original track but his verse wasn’t completed on time according to Trippie’s DJ:\n\nSnippet was out for too long. Since last year. New Year’s gained it too much traction. Trippie only finished half his verse so I’m guessing Drake wanted to capitalize off the buzz. Him and Trip got plenty shit together they good.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3315890",
+   "title": "God's Plan by Drake — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-gods-plan-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“God’s Plan” is a feel-good track that discusses Drake’s future. Being who he is in the industry, he knows that people want him to fail; however, God won’t let him do that.\n\nAnother key subject of the song is the separation Drake feels that he needs to have from those outside of his inner circle. Anyone who tries to work their way into his life must have an ulterior motive to benefit themselves.\n\nThe last key subject of this song is the fact that Drake is giving back to the life he had once, honoring the people and the environment he also once was in.\n\nThe official music video shared a different sentiment though, as Drake took the budget for the video, a whopping $996,631.90, and gave it away to families, schools, charities, and more. It was directed by Karena Evans, who also hails from Toronto, and is a protégé of Director X.\n\nDirector X has had a hand in a number of Drake music videos in the past, including “Hotline Bling” and “Started From The Bottom.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-4141489",
+   "title": "YouTube Rewind 2018: Everyone Controls Rewind by YouTube (Ft. Jake Paul) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Youtube-youtube-rewind-2018-everyone-controls-rewind-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "YouTube Rewind 2018 starred personalities such as Will Smith, Ninja, and John Oliver while featuring popular trends such as Fortnite, KPOP, and the In My Feelings Challenge.\n\nRewind 2018 received massive criticism for focusing more on non-YouTubers such as Ninja and Will Smith and approaching political topics. Public disapproval was also expressed over the exclusion of landmark events in YouTube such as Shane Dawson’s The Mind of Jake Paul series, KSI vs. Logan Paul, and mainstream media on PewDiePie.\n\nWith 14 million dislikes, “Everyone Controls Rewind” became the most disliked YouTube video toppling Justin Bieber’s Baby which previously held the title at 10 million.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-dd6c0aa4-9b13-45e3-bac9-6f45f7c0607d",
+   "title": "In My Feelings by Drake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/dd6c0aa4-9b13-45e3-bac9-6f45f7c0607d",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 In My Feelings (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Lollipop - Lil Wayne: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, southern hip hop, gangsta rap)\n- 샘플링: Smoking Gun - Magnolia Shorty: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop)\n- 샘플링: Drag Rap - The Showboys: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14882003",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14882003",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While some fans speculated that “Kiki” was singer Keshia Chanté, a credible source told Genius “Kiki” is actually model and social media personality K'yanna Barber (“KB”).\n\nDrake would go on to confirm this in July 2023, in a podcast with Bobbi Altoff:\n\nhttps://youtu.be/YrdQI3nqh7A?t=1987\n\nAlthough Barber has not directly acknowledged that she’s the Kiki in these lyrics, she tweeted about them, liked a tweet where a fan speculated they were referring to her, and even quoted the “KB” lyric in a tweet:\n\nhttps://twitter.com/4daloveofKJ/status/1016160146676781056",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14876588",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14876588",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a scene from Atlanta Season 2, Episode 7: “Champagne Papi” (named after Drake’s Instagram handle).\n\nIn the episode, Zazie Beetz’s character Van and her friends attend a New Years Eve party at Drake’s house. Though Van is hoping to get a picture with Drake (potentially to make Earn jealous), Drake ends up being out of town and on tour.\n\nSoon after the episode aired on FX, Drake posted to his Instagram story making it clear that he had watched and enjoyed the episode.\n\nhttps://pbs.twimg.com/media/Da_J_HUVwAADn_W.jpg:large",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14876695",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14876695",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JT and Yung Miami, whose real name is Caresha, make up the Quality Control-signed duo City Girls. They’re featured in the segue following this chorus.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14881972",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14881972",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a sample of Lil Wayne’s 2008 hit “Lollipop.” It was his most commercially successful song, winning him a Grammy, and it went 4x Platinum.\n\nDrake sampled another of his label mates, Nicki Minaj, on “That’s How You Feel,” which appears two songs prior to this one on the Scorpion tracklist.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14876322",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14876322",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Jenny from the Block” is Jennifer Lopez‘ nickname, and also the title of a song she dropped in 2002 featuring The Lox. The song is about Lopez never forgetting her roots in the Bronx despite her fame and fortune. In the same way Drake states that his girl has been 100 with him since day one, and has not let his fame change her.\n\nIn late 2016, after Drake and J-Lo posted some snuggly photos online, it was rumored that they were more than friendly. While Drake never publicly addressed the rumor, he seemed to imply they’d fallen out of favor on his 2017 track, “Free Smoke”:\n\nI drunk text J-Lo\nOld number, so it bounce back\n\nAnd his January 2018 single “Diplomatic Immunity”:\n\n2017 I lost a J. Lo\n\nDrake also sampled J-Lo on “Teenage Fever” from his 2017 “playlist” More Life.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14877723",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14877723",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hennessy, or Henny, is a cognac from France. It’s very popular in the African American community and countless rappers have mentioned it in their music (Drake rapped about it in 2016’s “One Dance” and 2012’s “HYFR”). Drake offers champagne, which is a symbol of sophistication and class, but Kiki and KB are more down to earth and from the block, so they prefer Henny.\n\n\n\nDrake also goes under the alias of “champagne papi,” as per his Instagram handle. Though he gives her himself (the champagne) she still refuses and prefers something else.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14890642",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14890642",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the producer tag for BlaqNmilD, who co-produced this song with TrapMoneyBenny. He also produced “Nice for What,” the other song on the Scorpion album influenced by New Orleans bounce—which is BlaqNmilD’s speciality.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14998712",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14998712",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A Wraith is a British luxury vehicle manufactured by Rolls-Royce Motor Cars. It starts at $320,000.\n\nSince the 2013 model released, many big-name rappers have been seen driving Wraiths, including Drake, who owns one in black.\nhttp://thenewswheel.com/wp-content/themes/patterns/timthumb.php?src=http://thenewswheel.com/wp-content/uploads/2016/12/Drakes-Rolls-Royce-Wraith.png&q=90&w=660&zc=1\n\nIn 2016, Birdman, Drake’s former boss, released a pointed video calling out rappers who buy Wraiths—saying the car is for ladies, in response to Rick Ross' claims of being the first with one.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14981411",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14981411",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The American Express Centurion Card, informally known as the Black Card, is an invite only charge card.\n\n\n\n American Express only issues these cards to members after they have met a variety of criteria. The $7,500 initiation fee has been enough to make the Black Card a symbol of wealth and prosperity, as it offers members features such as 24/7 concierge service and an unlimited spend limit.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15085692",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15085692",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake may be repudiating critics' claims that he has “sold out”–both as an artist and as a father/partner–in his pursuit of commercial success.\n\nFollowing the controversial revelations elucidated in Pusha-T’s “The Story of Adidon,” Drake utilizes this first line to affirm his belief that his decisions are true to himself.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15207694",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15207694",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a sample from Magnolia Shorty’s 2010 track, “Smoking Gun,” which in turn sampled Jadakiss' 2009 track of the same name. Magnolia’s version exemplifies an authentic New Orleans sound, known as Bounce, and the sample here also serves as homage to Magnolia Shorty, Drake’s former labelmate at Cash Money Records, who was murdered in 2010.\n\n\n\nMagnolia, right, standing with Cash Money founder and fellow New Orleans rapper, Birdman.\n\n“Trade” is New Orleans slang for men who’re handsome and have money.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15034493",
+   "title": "In My Feelings by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15034493",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A sample from Lil Wayne’s 2012 “S.A.S.A.R.A.F.,” this lyric was initially not included in “In My Feelings” when Scorpion dropped. Previously, there was four seconds of silence between the chorus and the breakdown, before being updated on streaming services.\n\nProducer BlaqNmilD added this sample after Drake mentioned that it would’ve been nice to have gotten Wayne on the song.\n\nhttps://youtu.be/mAr9bX_38ms?t=100",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54534550",
+   "title": "In My Feelings",
+   "url": "https://en.wikipedia.org/wiki/In_My_Feelings",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"In My Feelings\" is a song by Canadian rapper Drake from his fifth studio album Scorpion (2018). It was released to rhythmic and contemporary hit radio on July 10, 2018, as the album's fifth single. The song features additional vocals by the City Girls, though they are uncredited on the official version. The song topped the Billboard Hot 100 chart for ten weeks and broke several records.\n\n## Composition and samples\n\"In My Feelings\" is a bounce track. Upon its release, several outlets reported that the song and \"Kiki\" was about Keshia Chanté, Drake's first girlfriend and childhood friend from Toronto. It was also reported that \"KB\" was K'yanna Barber, a resident of Oakland, California. Drake also makes references to Jennifer Lopez (\"Jenny\"), whom he briefly dated in 2016, and Quality Control duo City Girls, made up of members Yung Miami (\"Resha\") and JT. The City Girls also provide uncredited vocals.\nThe track samples \"Smoking Gun (Acapella Version)\" by Magnolia Shorty for the breakdown. \"Lollipop\" by Lil Wayne is also sampled and the track ends with audio from the episode \"Champagne Papi\" from the television series Atlanta. The song was later slightly altered and re-uploaded to streaming sites with additional sampled vocals from Lil Wayne.\n\n## Release and reception\nThe song inspired an Internet meme dance challenge known as the \"Kiki Challenge\", \"In My Feelings Challenge\" or \"DoTheShiggy\", the latter being a reference to the comedian Shiggy, who posted a video on his Instagram account of him dancing to the song; this video was credited for inspiring the challenge. The dance challenge is to walk outside of moving vehicles (ghost riding) and dance in oncoming traffic. Originating in the US, the challenge later spread to other parts of the world where in some countries it caused controversy and public concern. The challenge is subject to fines on public roads in the Philippines. The challenge is featured in the heavily panned 2018 YouTube Rewind.\nThe Fader deemed the bounce track as the highlight of the double album, with writer Ben Dandrige-Lemco saying, \"it takes a whole 20 songs to get to the best part of the album, 'In My Feelings'\". The Hollywood Reporter's Jonny Coleman felt that the song, along with \"Nice for What\", \"might be two of the most enduring tracks [in the album]\". Andy Hutchins of Time called the song \"a disastrous misunderstanding of New Orleans bounce.\" Billboard named \"In My Feelings\" the 42nd-best song of 2018.\n\n## Commercial performance\nIn the Billboard magazine issue dated July 14, 2018, \"In My Feelings\" debuted at number six on the Billboard Hot 100, one of seven top 10 entries by Drake that week. The following week, partly due to the rising popularity of the dance challenge associated with the song, it ascended to the top spot of the chart, becoming Drake's sixth number-one single on the chart. On the issue dated July 28, 2018, \"In My Feelings\" broke the streaming record for the most streams in a single week with 116.2 million streams (later being broken by \"Old Town Road\" by Lil Nas X & Billy Ray Cyrus on the week of April 13, 2019, which has the current record of 143 million streams) and retained the top spot on the chart. It remained on top for ten consecutive weeks until it was unseated by \"Girls Like You\" by Maroon 5 featuring Cardi B. It ultimately remained in the top ten for 14 weeks. It also reached number one on the Canadian Hot 100 and the UK Singles Chart.\nIn the UK, it did not enter the charts on the first week due to chart rules, but the next week, due to the popularity of the dance challenge, it entered at number four. A week later, it rose to number one, becoming Drake's fifth number one in the UK and his third consecutive number one in 2018. \"In My Feelings\" spent four weeks at the top of the chart, before being replaced by \"Shotgun\" by George Ezra.\nThe success of \"In My Feelings\" made Drake the record holder for most number one hits among rappers in the history of the Hot 100 chart.\n\n## Music video\nThe song's music video was shot on July 23, 2018, in New Orleans and was directed by Karena Evans, whom Drake previously worked with on the videos for \"God's Plan\", \"Nice for What\", and \"I'm Upset\" earlier in the year.\nThe song's music video was released on August 2, 2018, on Drake's YouTube channel. \"KeKe\" is played by La La Anthony while her mother is played by Phylicia Rashad. The video takes place in New Orleans and shows people dancing to the song, including Yung Miami of the City Girls and bounce music legend Big Freedia.  Comedian Shiggy, who has been credited with inventing the viral \"In My Feelings Challenge\", makes a cameo as a production assistant as well as a dancer in the video. At the end of the music video, a small montage of celebrities and internet influencers participating in the \"In My Feelings Challenge\" is displayed. A few of these people include Will Smith, DJ Khaled, J-Hope of BTS, Steve Aoki, Odell Beckham Jr., Dua Lipa, Millie Bobby Brown, Liza Koshy, Noah Schnapp, Filipina dancer and influencer Niana Guerrero, Ryan Seacrest, Shay Mitchell, Bobby Berk, Tan France, Karamo Brown, Antoni Porowski, Jonathan Van Ness, Sonya DeVille and Ciara.\nAs of October 2026, the music video on YouTube has amassed more than 302 million views.\n\n## Personnel\nCredits adapted from the album's liner notes and Tidal.\n\nNoah \"40\" Shebib – production, recording\nNoel \"Gadget\" Campbell – mixing\nHarley Arsenault – mixing assistance, recording assistance\nGreg Moffet – mixing assistance, recording assistance\nRonald Moonoo – mixing assistance\nBlaqnmild – production\nTrapMoneyBenny – production",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-57145976",
+   "title": "Scorpion (Drake album)",
+   "url": "https://en.wikipedia.org/wiki/Scorpion_(Drake_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Scorpion is the fifth studio album by Canadian rapper Drake. It was released on June 29, 2018, by Cash Money Records, Republic Records, and Young Money Entertainment. Scorpion is a double album consisting of 25 tracks. Its first disc is primarily hip hop, while its second disc has been described as R&B and pop. It was executive produced by Drake, alongside frequent collaborator 40 and manager Oliver El-Khatib. Scorpion features guest appearances from Jay-Z and Ty Dolla Sign, as well as posthumous appearances from Michael Jackson and Static Major.\nScorpion was supported by the singles \"God's Plan\", \"Nice for What\", \"I'm Upset\", \"Don't Matter to Me\", \"In My Feelings\", \"Nonstop\", and \"Mob Ties\". All seven singles reached the top twenty on the US Billboard Hot 100, with three of them reaching number one: \"God's Plan\", \"Nice for What\", and \"In My Feelings\". In its first day of release, Scorpion broke Spotify's one-day global record for album streams with 132.45 million streams. It also broke Apple Music's single-day record with 170 million streams, breaking Drake's own record set with More Life.\nScorpion received lukewarm reviews from critics, with praise directed at the quality of its tracks but criticism directed at the album's length as a whole. Despite this, it performed well commercially, debuting atop the US Billboard 200 with 732,000 album-equivalent units, of which 160,000 came from pure sales. As of January 2019, Scorpion was certified five times platinum by the Recording Industry Association of America (RIAA). The album received five nominations at the 2019 Grammy Awards, including Album of the Year, and \"God's Plan\" won Best Rap Song. The album also won Drake a second Top Billboard 200 Album of his career at the 2019 Billboard Music Awards, among other awards.\nDrake announced the album on Instagram on April 16, 2018, followed by the announcement of its release date on June 14. Two days before release, Scorpion was confirmed to be a double album, Drake's first, after a promotional billboard alluded to the format. The double album consists of a rap-oriented side and an R&B-oriented side, the two genres that Drake focuses on.\nPrior to the album's release, Drake became engaged in a rivalry with American rapper Pusha T. In May 2018, after Drake released a diss track titled \"Duppy Freestyle\" in response to Pusha T's album Daytona, Pusha T released \"The Story of Adidon\" which alleged that Drake had a secret child. Scorpion finally addressed the rumor, and later Drake admitted to having a son named Adonis, with French porn actress Sophie Brussaux. In response to Pusha T's diss track, critics highlighted that the album's title, Scorpion, was a response to Drake's critics.\nLyrically, Scorpion sees Drake rap about topics that have been common in his discography, including claustrophobia caused by his fame, complications of relationships, and boasting about his rise from the \"underdog\" to a prominent figure in music. The production features twisted soul samples, ambient, quiet storm, R&B, pop, electronica, and trap.\nOn January 19, 2018, Drake released the two-track extended play Scary Hours. It included the singles \"Diplomatic Immunity\" and \"God's Plan\", the latter of which served as the lead single to Scorpion after debuting at number one on the US Billboard Hot 100. Following this, Drake released the album's second single \"Nice for What\" on April 6, which also charted in the same position. On May 26, the third single \"I'm Upset\" was released. On July 6, the song \"Don't Matter to Me\" was sent to British contemporary hit radio as the album's fourth single. On July 10, the song \"In My Feelings\" was sent to the US rhythmic and contemporary hit radio as the album's fifth single. The song later went on to become the third song off the album to reach number one on the US Billboard Hot 100. \"Nonstop\" was released to rhythmic radio in the US as the album's sixth single on July 31. \"Mob Ties\" was released to urban contemporary airplay in the US as the album's seventh single on January 6, 2019.\nScorpion was met with lukewarm reviews from critics. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 67, based on 26 reviews, indicating \"generally favorable reviews\". Aggregator AnyDecentMusic? gave it 6.1 out of 10, based on their assessment of the critical consensus.\nIn a mixed review, Andy Hutchins of Time said, \"[the] ponderous choice to cleave the overstuffed Scorpion into Sides A and B results in two uneven suites of songs.\" while \"a long-frustrating inability to self-edit mars [the album].\" NME's Luke Morgan Britton noted a \"lack of quality control\", and felt the album \"simply doesn't need to be\" 25-track long. Jamieson Cox of Pitchfork described Scorpion as a \"fascinating, flawed album\". He praised the consistency of the album's individual songs for a \"bloated streaming-era release\", especially those included on side B, as well as",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-15550180",
+   "title": "Lollipop (Lil Wayne song)",
+   "url": "https://en.wikipedia.org/wiki/Lollipop_(Lil_Wayne_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Lollipop Lil Wayne song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Lollipop\" is a song by American rapper and singer Lil Wayne posthumously featuring fellow American singer Static Major. A dirty rap song with hip house, trap and R&B elements, it was released on March 13, 2008 as the lead single from the former's sixth studio album Tha Carter III. The track, which heavily utilizes the Auto-Tune vocal effect, was produced by American record producers Deezle and Jim Jonsin and features lyrics about sexual desire and oral sex. A remixed version with a guest appearance from American rapper Kanye West, as well as featuring new verses from Lil Wayne, was released as a bonus track for the album on iTunes.\n\"Lollipop\" became the most successful song by both artists, as it spent five non-consecutive weeks atop the US Billboard Hot 100. Static Major died on February 25, 2008, approximately two weeks before the song's release, making it the eighth song to peak the chart after the death of a credited artist. It received diamond certification by the Recording Industry Association of America (RIAA) for selling ten million units in the United States and was ranked the number one hip hop song of 2008 by MTV. The song reached number one on the 2008 issue of Notarized by BET. The song was ranked at number five on Rolling Stone's list of the 100 Best Songs of 2008. With 9.1 million copies sold as of January 2009, \"Lollipop\" was named 2008's best-selling digital single worldwide by IFPI.\n\n## Music video\nThe music video for the song was directed by Gil Green and filmed in Las Vegas at Gavin Maloof's residence on December 31, 2007. He also filmed at 1700 East Flamingo Road in Las Vegas. The video premiered via BET's Access Granted on March 12, 2008. It also reached number one on TRL in April on MTV.\nThe limousine that Wayne and Static get into at the start of the video is based on an International XT pickup truck.\nThe video is the most-viewed video on Music Choice's video on demand service.\nJim Jonsin, Tyga, Jay Rock, Birdman and Mack 10 make cameos in the video.\nThe final frame of the video is a picture of Static praying with the words \"In memory of Stephen \"Static Major\" Garrett\".\n\n## Chart performance\nThe song won a Grammy Award at the 51st Annual Grammy Awards for Best Rap Song.\nStatic Major died unexpectedly during a medical procedure on February 25, 2008, sixteen days before the song was released. \"Lollipop\" jumped 76 spots from number 85 to number 9 on the March 28, 2008 issue of the Billboard Hot 100, becoming Lil' Wayne's highest-charting single as a lead artist, along with being his first top ten hit on the chart as a lead artist. His previous highest-charting position as a lead artist was with \"Go D.J.\", which peaked at number 14 in 2004. The following week, it reached a new peak of number 7 on the Hot 100. The single reached a new peak of number 2 on the Billboard Hot 100 on April 17, 2008, making it his highest-charting single as both a lead artist or as a featured performer. (Lil Wayne was a featured artist for Destiny's Child's number 3 (Hot 100) hit, \"Soldier\".) For the week of May 3, 2008, \"Lollipop\" reached the number-one spot on the Hot 100, his first number one on the chart. It is also Wayne's first number one on the Hot R&B/Hip-Hop Songs chart and the Hot Rap Tracks chart. On the Hot R&B/Hip-Hop Songs chart, it is the first rap song to reach number one since Ludacris' \"Money Maker\" in 2006. After one week, it slipped away from top spot, but returned three weeks later, making it the song with the longest break in between peaks in the Hot 100 since Usher's \"U Got It Bad.\"\nThe week after the release, Wayne and Mariah Carey became the number one most added and greatest gainer at both radio formats with a total of 138 adds. \"Lollipop\" has become a crossover hit on mainstream radio, as it became his first top 40 hit as a lead artist, entering at number 36, and has so far peaked at number 5. It is his first top ten on the Pop 100, where it has reached number two. It returned to number one on the Billboard Hot 100 for the second time on May 22, 2008.\nThe song has become a top ten success in Canada, peaking at number 10 as of May 29, 2008, and his most successful song in the UK, where it reached number 26 on downloads alone. It reached number 3 on the New Zealand charts and was certified double Platinum by the Recording Industry Association of New Zealand.\nIn 2008, \"Lollipop\" was the best-selling ringtone in the United States with over 2.3 million copies sold and the second best-selling digital song with over 3.1 million copies.\nTo date, \"Lollipop\" sold 4,176,000 digital copies in the United States.\n\n## Remixes and covers\nThe song was officially remixed featuring vocals from Static Major and a verse from American rapper Kanye West. There is an extended version of the remix that has Wayne talking over the original bridge and singing an altered hook, with West singing adlibs, along with a guitar solo near the end. Other remixes feature Young Jeezy, Gorilla Zoe, Ace Hood, Kurupt, V.I.C., Nicki Minaj, Wiz Khalifa, Tekitek, Rasheeda and Khia, who made a popular female version of the song. Another remix was made commemorating the 2008 NBA champion Boston Celtics. It features the instrumental used in the main song.\nDavid Banner's song \"Shawty Say\" samples the opening part of the Lil Wayne's second verse for its chorus. JJ uses elements of \"Lollipop\" in their song \"Ecstasy\". Wayne's protégé Drake samples this song on his song \"In My Feelings\" from his fifth studio album, Scorpion.\n\n## Framing Hanley cover\nThe post-hardcore band Framing Hanley covered the song as a bonus track on their album The Moment. It uses a slight bit of talkbox, but replaces almost all the other sound with electric guitar, and features a hard rock version of the lyrics sung by the band. It was certified Gold by the Recording Industry Association of America for shipping 500,000 units in the United States.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-55391283",
+   "title": "Triggerman (beat)",
+   "url": "https://en.wikipedia.org/wiki/Triggerman_(beat)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Drag Rap The Showboys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Triggerman beat, also known as Triggaman, is a one-bar drum loop that originated from sampling \"Drag Rap\" by the Showboys and \"Brown Beats\" by Cameron Paul. The one-bar drum loop and bells were known to be used in bounce music, having been used in hundreds of records. The beat has been influential in recent hip hop music, including Juvenile's \"Back That Azz Up\", David Banner's \"Like a Pimp\", T.I. and Lil Wayne's \"Ball\", Drake's \"Nice for What\" and \"In My Feelings\", \"Go Crazy\" by Chris Brown and Young Thug, and also \"Outside\" by Cardi B.\n\n## \"Drag Rap\"\nThe first beat was created in 1986 by Orville 'Buggs Can Can' Hall and Phillip 'Triggerman' Price, the duo went by the stage name the Showboys, for the song \"Drag Rap\" on Priority Records. In a studio in Hollis, Queens New York named Power Perk where owner and engineer Brian Perkins acted as the in-house keyboard session player. \"Drag Rap\" is regarded as \"a classic rap story that lifts both its sonic and structural cues directly from Dragnet.\" The song references three popular commercials of that period including Wendy's Where's the Beef, Old Spice's sea shanty jingle, and Irish Spring soap, the idea for the Old Spice whistle was suggested by Jam Master Jay. The production includes beatboxing, a xylophone riff and the 'bones' piano loop which was manually played out for 6 minutes because some of the studio equipment was malfunctioning. The 808 drum machine, instrumental ostinato arpeggio pattern, \"all right all right\" vocal ad libs, vocal clips, five variations of drum rolls, and the 'bones' piano loop were part of what has been frequently sampled.\nThe record had buzz for its first month of being released in New York City but was largely a flop  until it was later discovered in the southern hip hop community being first used by Memphis based DJ Spanish Fly on the song \"Trigga Man\" in 1990. The second song to use the triggerman beat was Kevin's 'MC. T. Tucker and DJ Irv's \"Where Dey At\" released in 1991. Tucker had bought \"Drag Rap\" at a Sam Goody during a trip to New York in 1986. After playing \"Drag Rap\" at parties back in New Orleans he claimed the song could be run for up to four hours straight at a time. DJ Irv would loop the song on two turntables while chants would be added by the MC. It was then recorded on cassettes known as \"red tapes\" and given to local radio stations being added into rotation. DJ Jimi used the beat the following year in 1992 on \"Where They At\", a follow-up record of sorts, which helped to spread the popularity in the local bounce scene. Labels like Cash Money Records began releasing several recordings with the beat including Magnolia Shorty, U.N.L.V., DJ Jubilee, and Ms. Tee.\nThe Showboys learned of the record's popularity down south after Chuck D contacted them, informing them he heard the record being played in Memphis and later a local Memphis concert promoter reached out to have the duo perform \"Drag Rap\" live. The label had initially lied to promoters who wanted to book the artists, saying they were dead or in jail so more royalties could be collected out of the artists pocket. After the rumours were dispelled the duo began performing in the south. As the track continued to rise in popularity it was then remixed by the original duo in 2000 as \"Triggerman 2000\", alongside a music video continuing on the mid-century mob theme and Dragnet references.\n\n## \"Brown Beats\" and \"Rock the Beat\"\nAs the Triggerman beat evolved it commonly would also sample the drum pattern of Cameron Paul's \"Brown Beats\" or Derek B's \"Rock the Beat\" co-produced by Simon Harris, both were  released in 1987. \"Brown Beats\" was from 'Beats and Pieces' a DJ tools series with beats and breaks which Paul produced, the song name derives from having sampled James Brown's The Boss and Get Up Offa That Thing. \"Rock the Beat\" was released by Profile Records in the United States and the signature drum break was sampled from James Brown's Funky Drummer. \nDerek B's \"Rock the Beat\" was the original \"Brown Beats\" drum pattern with Paul sampling and reprogramming it for his compilation, both records were released in 1987. Paul who was based in the San Francisco Bay Area, was a popular radio and club DJ in 1980s and 1990s, while Derek B and Simon Harris were a rapper and producer based in England. Both parties were prone to sampling older funk and hip hop records to use as club edits but their geographical distances from New Orleans left somewhat of a mystery for the origin of how the sample gained traction. \nSince their respective releases other mixtapes and DJ mashups have created variations of the beat such as DJ Money Fresh's \"Brown Beats\". The popularity of its use derived from Mannie Fresh and its first use on an instrumental which he produced for rapper Cheeky Blakk, which itself became known as the \"Cheeky Blakk beat\". Fresh gave praise to \"Brown Beats\" and \"Drag Rap\" and would go on to be part of his inspiration for the production on the southern hip hop classic \"Back That Azz Up\" by Juvenile.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54534546",
+   "title": "In My Feelings (disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/In_My_Feelings_(disambiguation)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "In My Feelings Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"In My Feelings\" is a 2018 song by Drake.\nIn My Feelings may also refer to:\n\nIn My Feelings (EP), a 2018 EP by Aja\nIn My Feelings (Goin' Thru It), a 2016 mixtape Boosie Badazz\n\"In My Feelings\", a 2014 song by Kevin Gates from Luca Brasi 2\n\"In My Feelings\", a 2015 mixtape by Lee Major\n\"In My Feelings\", a 2015 mixtape by Trevor Jackson\n\"In My Feelings\", a 2016 song by Nelson Freitas\n\"In My Feelings\", a 2017 song by Kehlani from SweetSexySavage\n\"In My Feelings\", a 2017 song by Lana Del Rey from Lust for Life",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

@@ -1,0 +1,579 @@
+{
+ "song_id": 2385,
+ "full_title": "Excursions by A Tribe Called Quest",
+ "queries": [
+  "Excursions A Tribe Called Quest song",
+  "Time The Last Poets song",
+  "The Low End Theory album",
+  "A Tribe Called Quest",
+  "Sampling in hip hop",
+  "Music copyright infringement"
+ ],
+ "candidates": [
+  {
+   "title": "Excursion",
+   "url": "https://en.wikipedia.org/?curid=26503028",
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=195618",
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beats, Rhymes & Life: The Travels of A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=35627275",
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Q-Tip production discography",
+   "url": "https://en.wikipedia.org/?curid=52563340",
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lunar: Dragon Song",
+   "url": "https://en.wikipedia.org/?curid=2181584",
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Last Poets",
+   "url": "https://en.wikipedia.org/?curid=176474",
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Last Poets (album)",
+   "url": "https://en.wikipedia.org/?curid=6429939",
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fortnight (song)",
+   "url": "https://en.wikipedia.org/?curid=76645737",
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Róisín Dubh (song)",
+   "url": "https://en.wikipedia.org/?curid=9305343",
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "This Is Madness",
+   "url": "https://en.wikipedia.org/?curid=5639190",
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=197464",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Live at Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=15444152",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bob Power",
+   "url": "https://en.wikipedia.org/?curid=46869961",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Don Killuminati: The 7 Day Theory",
+   "url": "https://en.wikipedia.org/?curid=763471",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Tribe Called Quest discography",
+   "url": "https://en.wikipedia.org/?curid=16801756",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Find a Way (A Tribe Called Quest song)",
+   "url": "https://en.wikipedia.org/?curid=4818312",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hot Sex",
+   "url": "https://en.wikipedia.org/?curid=4811951",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Sampling in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop production",
+   "url": "https://en.wikipedia.org/?curid=3555227",
+   "query": "Sampling in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Sampling in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hardcore hip-hop",
+   "url": "https://en.wikipedia.org/?curid=215896",
+   "query": "Sampling in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "Sampling in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Legal aspects of file sharing",
+   "url": "https://en.wikipedia.org/?curid=11852565",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Download",
+   "url": "https://en.wikipedia.org/?curid=349732",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2385",
+   "title": "Excursions by A Tribe Called Quest — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-excursions-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Excursions” is a song that sets the theme for the rest of the record, and arguably the group’s career. Within the song’s first few lines, Q-Tip recalls words from his father who likened the improvisational nature of jazz’s bebop to hip-hop’s freedom-filled sonic structure.\n\nThe song sets the central thesis for the album of afrocentric content delivered with witty lyricisim over minimalistic jazz grooves.\n\nIn Brian Coleman’s book Check the Technique, Q-Tip talked about the production on “Excursions”:\n\nI took the original bass line, which was in ¾ time, and I put a beat onto the last measure to make it 4⁄4. I made the drums underneath smack, so it had that big sound. And I put a reverse [Roland TR-] 808 [drum machine] behind it, right before the beat actually kicks in. I loved that Last Poets sample on there, too.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2295386",
+   "title": "Time by The Last Poets — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-last-poets-time-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From This is Madness (1971).\n\nThis poem was written as a caveat on how time is a limited resource and consumes us until our final annihilation. Umar bin Hassan is urging us to activate our mind and take care of our time before it’s too late.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-22595",
+   "title": "Clown Prince by Hilltop Hoods — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Hilltop-hoods-clown-prince-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Clown Prince was the lead single from the Hilltop Hoods #1 platinum album The Hard Road. It was their first top 40 single, peaking at number 30 on the ARIA Charts.\nThe title refers to Biz Markie, of whom The Hilltop Hoods are big fans. Biz was known as the Clown Prince of Hip Hop.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-57c74bef-8c6b-4316-aaa4-8e8e46d759f1",
+   "title": "Excursions by A Tribe Called Quest — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/57c74bef-8c6b-4316-aaa4-8e8e46d759f1",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Excursions (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Time - The Last Poets: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: spoken word)\n- 샘플링: Tribute to Obabi (Ogun) - The Last Poets: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: The Soil I Tilled for You - Shades of Brown: MusicBrainz에만 기록, Genius에는 없음\n- 샘플링: A Chant for Bu - Art Blakey & The Jazz Messengers: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-302367",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/302367",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bebop is a style of jazz music developed in the 1940s, characterized by fast tempo and improvisation.\n\n\n\nQ-Tip has said that the reason Hip Hop reminded his dad of bebop was that the vocal rhythms in rap sounded like jazz improvisation. Jazz is one of the genres that influenced the birth of hip-hop, so by comparing the two right off the bat, Tip is establishing a link between hip-hop and jazz that is prevalent throughout the album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-593539",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/593539",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "If you mess up the ascension of black people and hip hop, Tip will kick your ass with a pair of these:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2326071",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2326071",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "During his formative years, Q-tip was known as Jonathan Davis, his birth name.\n\n\n\nThis is one of the most recognizable opening lines in all of hip hop. In his interview with HipHopDX, Q-Tip explains:\n\n“My opening verse on Excursions was very personal. It was all about my dad. A lot of people don’t know about my father, but we had a real tight relationship. So that song was about my excursions of traveling in my mind. It was my travel man manifesto.\n\nAnother interpretation of this line could be paying homage to an Ice Cube stanza in “Fuck tha Police” from N.W.A’s debut album, Straight Outta Compton :\n\nFuckin' with me ‘cause I’m a teenager\nWith a little bit of gold and a pager\n\nIf so, it’s not the first time A Tribe Called Quest have cited N.W.A as an influence.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-316837",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/316837",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip is explaining to his father the cyclical style of music and style. History repeats itself when a trend dies out for a while and comes back to life when it’s “cool” again. So Tip attributes Bobby Brown’s success at the time the album dropped to being himself and placing emotion in his songs – much like the great Michael Jackson before him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2388325",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2388325",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the beginning of Umar Bin Hassan’s poem, “Time,” by The Last Poets.\n\nSample origin\n\nSample usage\n\n\n\nThis poem alludes to the absurdism of French philosopher, author, and journalist Albert Camus. In accordance with his work, Tribe accepts that the world is guided by insouciant and inherently indifferent forces, such as this one: time.\n\n“Time” is sampled again at the end of “Excursions.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-696864",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/696864",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q realizes that it can be tempting to want to strike back at your African-American brother or sister when they act out, but ultimately that just leads to unnecessary divisiveness. Instead he recommends ignoring them and continuing to spread positivity instead of stooping to their level.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-302368",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/302368",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Abstract Poet” is one of Q-Tip’s nicknames; so he is listening to old school hip hop as a youngin'.\n\n\n\nBut there’s a second possible meaning to the line that suggests that there is important “abstract” knowledge to be gained from hip hop. The album title of The Low End Theory supports this understanding of rap as philosophy.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-66156",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/66156",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip often likes to compare himself to poets rather than other rappers, to show that he has aspirations of being viewed as a legitimate artist rather than just a good rapper.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1112875",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1112875",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They are thankful for their prominent position in hip-hop and for the support of fans who helped them get there. They also promise not to slack by putting out classics each year.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-101760",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/101760",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A pager was like the cell phone of the 1980s-1990s, implying that a person had status, like doctors who needed to be on call 24/7. In the streets, having a pager also implied a person was either a drug dealer or they were successful enough to afford one, representing they had “status.”\n\nTribe even devoted a song to the importance of having a a pager on the same album, The Low End Theory, titled “Skypager”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-910058",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/910058",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Music is like drugs” is a hip-hop comparison that has been around for years – although this is one of the earliest incantations of it. André 3000, Nas, Kanye, and Jay Z have all put their spin on this idea over time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-436631",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/436631",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hip-hop music and the rhymes that come with it originate mainly in Africa where drums and clever beats are a large part of their musical culture. Africa is often referred to as “The Motherland” because there is a belief that all human beings have African origins.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-910050",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/910050",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Listen to Q-Tip’s flow and get a mental picture of where you expect it came from.\n\n\nThis could refer to the slave labour endured towards the progression of black culture.\nIt could also refer to the album artwork of the black woman painted green and red, this could make more sense as the mental picture of an album is often seen through the album artwork.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-66139",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/66139",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Afrika Bambaataa’s Zulu Nation, a general catch-all for positive New York-based hip-hop. “Get off the Zulu tip” warns you to stop pretending that you are a part of the Zulu movement if you aren’t down for what that movement stands for.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-66141",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/66141",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line echoes a quote from the famous African American intellectual W.E.B Du Bois’s The Souls of Black Folk:\n\nI sit with Shakespeare and he winces not. Across the color line I move arm in arm with Balzac and Dumas, where smiling men and welcoming women glide in gilded halls.\n\nIn both Tip’s and Du Bois’s references to Shakespeare, they are calling for black culture to be appreciated with the same respect as the Western classics like the Bard.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1112861",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1112861",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tip and ATCQ are so metaphorically grounded in the rich tradition of black music that you would need to use an actual lever to pry them away from it.\n\n\n\nThis line is about the unbreakable bond between members of their group. The line before states that “the act is so together” and the following line actually completes the thought, “you need leverage to sever the unit”, then he loops the term “unit” by thrice repetition is gives it new meaning.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-66151",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/66151",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is sampled from Umar Bin Hassan’s poem, “Time,” by The Last Poets.\n\nSample origin\n\nSample usage\n\n\n\n“Time” is sampled earlier in “Excursions” as well.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-696851",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/696851",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Hip-hop crime” in this case refers to either selling out or falling off – two things an artist/group never wants to be accused of doing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12180595",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12180595",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A common philosophy of A Tribe Called Quest was to make music with more positive messages, as they believed that music was meant to be an escape from the drama and violence of reality. ATCQ is also part of the conscious rapper camp that wanted to promote positive expression, rather than a reinforcement of negative conditions that affect black lives and their mortality rate.\n\nIn a September 1996 interview with the Los Angeles Times, Ali Shaheed Muhammad revealed:\n\nThis record is meant to uplift — not to glorify the materialism and the weed smoking that’s so common in rap… We’re not knocking people who live that lifestyle, we’re just trying to beat back those forces with righteousness and the positivity of the heart.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1242453",
+   "title": "Excursions by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1242453",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip further explains that a large part of being a good rapper and having respectable music is being truthful in his rhymes about situations that might be difficult to confront. Tip knows that neither him, nor his collective, will ever sell out.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-195618",
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/wiki/The_Low_End_Theory",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Excursions A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Low End Theory is the second studio album by American hip-hop group A Tribe Called Quest, released on September 24, 1991, by Jive Records. Recording sessions for the album were held mostly at Battery Studios in New York City, from 1990 to 1991. The album was primarily produced by group member Q-Tip, with a minimalist sound that combines bass, drum breaks, and jazz samples, in a departure from the group's debut album, People's Instinctive Travels and the Paths of Rhythm (1990). Lyrically, the album features social commentary, word play, humor, and interplay between Q-Tip and fellow member Phife Dawg.\nSupported by the lead single \"Check the Rhime\", The Low End Theory debuted at number 45 on the Billboard 200 chart. Upon its release, the album's commercial potential was doubted by music critics and Jive record executives. However, the release of two additional singles, \"Jazz (We've Got)\" and \"Scenario\", brought further attention and popularity to the group. On February 19, 1992, the album was certified gold by the Recording Industry Association of America (RIAA), with shipments of 500,000 copies in the United States, and on February 1, 1995, it was certified platinum by the RIAA, with shipments of one million copies.\nIn the years since its release, The Low End Theory has garnered recognition from music critics and writers as a milestone in alternative hip-hop. The album is regarded as Phife Dawg's breakout and is credited for helping launch rapper Busta Rhymes's successful solo career. The album's influence on artists in hip-hop, R&B and other genres has been attributed to the group's lyricism and Q-Tip's production, which bridged the gap between jazz and hip-hop. The album is widely regarded as one of the greatest albums of all time, appearing on many best album lists by music critics and writers. In 2020, it was ranked at number 43 on Rolling Stone's list of the 500 Greatest Albums of All Time. In 2022, the album was selected by the Library of Congress for preservation in the National Recording Registry for being \"culturally, historically, or aesthetically significant\".\nA month after the release of A Tribe Called Quest's debut album, People's Instinctive Travels and the Paths of Rhythm (1990), group member Phife Dawg learned that he was diabetic and considered leaving the group. After a discussion with fellow member Q-Tip, they agreed to increase his participation on their second album and to \"step it up in general as a group.\" Recording sessions for the second album began when sessions from People's Instinctive Travels kept creatively flowing. The group wanted to begin recording the album shortly after the completion of People's Instinctive Travels, for which they still had to tour and film music videos. Phife Dawg later recalled, \"Tip didn't want to stop.\" The album's title, The Low End Theory, referred to both the status of black men in society and bass frequencies in the music, while the album cover featured an altered photograph of a kneeling woman painted in Afrocentric colors.\nDuring the recording sessions, the group fired their manager Kool DJ Red Alert and joined Russell Simmons's Rush Artist Management, with Chris Lighty serving as their new manager. They also fired their lawyer, who was Red Alert's manager, and faced a lawsuit as a result. Both moves created tension within the Native Tongues collective, which was never fully resolved. After switching managers, the group demanded more advances from Jive, who eventually extended their recording contract for one more album. However, the negotiations between the group and Jive lasted over a year and strained their relationship. These events created a disillusionment with the music industry among the group, which affected \"both material and approach\" on The Low End Theory.\nThe majority of the recording sessions took place at Battery Studios in Manhattan, from 1990 to 1991, where the songs were recorded on a Neve 8068 mixing console that had been used by John Lennon. Like People's Instinctive Travels, production on The Low End Theory was primarily handled by Q-Tip, while Ali Shaheed Muhammad provided DJ scratching and co-production. Skeff Anselm produced two songs, which were programmed at Jazzy Jay's Studio in The Bronx. Producer Pete Rock created the original beat for the second single, \"Jazz (We've Got)\", before it was recreated by Q-Tip, who credited Rock in the outro of the song.\nGroup member Jarobi White, who previously appeared on People's Instinctive Travels, had verses recorded for The Low End Theory. However, he left the group during the sessions to study culinary art and his verses did not make the final cut. The song \"Butter\" was originally supposed to feature a verse by Q-Tip, but Phife Dawg insisted on rapping solo on it, causing a brief argument. It essentially became a Phife Dawg solo record, with Q-Tip performing the chorus.\nThe album is noted for its use of the double bass, \"crisp\" and \"live-sounding\" drum programming, and \"deftly",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-176474",
+   "title": "The Last Poets",
+   "url": "https://en.wikipedia.org/wiki/The_Last_Poets",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Time The Last Poets song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Last Poets is a poetry collective and musical group that arose in the late 1960s as part of the African-American civil rights movement and black nationalism. The name was inspired by revolutionary South African poet Keorapetse Kgositsile who believed he was in the last era of poetry before guns took over.\nThe group originally comprised Jalaluddin Mansur Nuriddin, Umar Bin Hassan and Abiodun Oyewole. Lineup changes and departures led to offshoots, including The Original Last Poets composed of Oyewole, Gylan Kain and David Nelson. Critic Jason Ankeny wrote: \"With their politically charged raps, taut rhythms, and dedication to raising African-American consciousness, the Last Poets almost single-handedly laid the groundwork for the emergence of hip-hop.\" The British music magazine NME stated, \"Serious spokesmen like Gil Scott-Heron, The Last Poets, and later Gary Byrd, paved the way for the many socially committed Black [emcees] a decade later.\"\n\n## Origins and 1970s\nJalal Mansur Nuriddin a.k.a. Alafia Pudim (born Lawrence Padilla), Umar Bin Hassan, and Abiodun Oyewole, along with poet Sulaiman El-Hadi and percussionist Nilaja Obabi (Raymond \"Mac\" Hurrey), are generally considered the best-known members of the various lineups. Jalal, Abiodun, Umar, and Nilaja appeared on the group's 1970 self-titled debut LP and follow-up This Is Madness featured all but Abiodun, due to his incarceration for political activism. On the third album Chastisement a third poet, Sulaiman El-Hadi, was added, then Nilija left and the African rhythms began to be replaced by jazzier backgrounds. The Jalal-Sulaiman version of the group made six albums together but recorded only sporadically without much promotion after 1977.\nThe Original Last Poets were formed on May 19, 1968, the birthday of Malcolm X, at Mount Morris Park (now known as Marcus Garvey Park) in East Harlem, New York City. The original group consisted of Gylan Kain, David Nelson and Abiodun Oyewole. The group coalesced via a 1969 Harlem writers' workshop known as East Wind. On October 24 that year, the group performed on pioneering New York television program Soul!. \nThe Last Poets contributed \"Wake Up, Niggers\" to the soundtrack of Performance, a 1970 film featuring Mick Jagger.\nWhen Nelson left, he was replaced by Felipe Luciano, who would later leave to establish the Young Lords. When Kain and Nelson began to pursue other interests (theater and ministry respectively), Abiodun Oyewole \"recruited\" Alafia Pudim (later known as Jalaluddin Mansur) and Umar bin Hassan. In an effort to coerce Kain into allowing the new group to exploit the band's name exclusively, Jalal Nuriddin and other members of the spin-off group physically assaulted founding member Gylan Kain with hammers on a New York City street threatening to murder Kain's wife and children. According to several documentaries and the personal accounts of events by the parties involved, Kain neither  retaliated nor gave in to the attackers' demands. After the assault, Kain was left unconscious in the street. Following a legal battle between the two groups concerning ownership of the band's name, The Right On album was released under the group name The Original Last Poets to simultaneously establish the founding members' primacy and distance themselves from the other group of the same name. Following the release of the refigured Last Poets first album eponymously titled The Last Poets, founding members Kain and Nelson got together with Luciano and recorded their only album Right On in 1968 (without Oyewole). This album was later the basis of a documentary film of the same name that finally distributed in 1971.\nIn 1972, they appeared on Black Forum Records album Black Spirits - Festival Of New Black Poets In America with \"And See Her Image In The River\" and \"Song of Ditla, part II\", recorded live at the Apollo Theatre, Harlem, New York.  A book of the same name was published by Random House (1972 - ISBN 9780394476209).\nHaving reached US Top 10 chart success with its debut album, the Last Poets went on to release the follow-up, This Is Madness, without then-incarcerated Abiodun Oyewole. The album featured more politically charged poetry that resulted in the group being listed under the counter-intelligence program COINTELPRO during the Richard Nixon administration. Hassan left the group following This Is Madness to be replaced by Sulaiman El-Hadi in time for Chastisment (1972). The album introduced a sound the group called \"jazzoetry\", leaving behind the spare percussion of the previous albums in favor of a blending of jazz and funk instrumentation with poetry. The music further developed into free-jazz–poetry with Hassan's brief return on Blue Thumb album At Last (1973), as yet the only Last Poets release still unavailable on CD.\nThe remainder of the 1970s saw a decline in the group's popularity in America, although they became quite popular in Europe.\n\n## 1980s and 1990s\nIn the 1980s and beyond, however, the group gained renown with the rise of hip-hop music, often being name-checked as grandfathers and founders of the new movement, often citing the Jalaluddin solo project Hustler's Convention (1973) as their inspiration. Because of this the band was interviewed in the 1986 cult documentary Big Fun In The Big Town. Nuriddin and El-Hadi worked on several projects under the Last Poets name, working with bassist and producer Bill Laswell, including 1984's Oh My People and 1988's  Freedom Express, and recording the final El Hadi–Nuriddin collaboration, Scatterrap/Home, in 1994.  The group, El Hadi, Nuriddin and Hassan, also made a guest appearance in John Singleton's 1993 film Poetic Justice. Prominent Attorney Gregory J Reed reunited Original Poets in NY the same day of Nelson Mandela was released from prison after 27 years and recorded \"Poets Live\" in Detroit's Orchestra Hall, and produced \"The Return of the Original Last Poets Docudrama\"  Kain, Luciano, Oyewole and Nelson after 20 years in 1990.\nSulaiman El-Hadi died in October 1995. Oyewole and Hassan began recording separately under the same name, releasing Holy Terror in 1995 (re-released on Innerhythmic in 2004) and Time Has Come in 1997. Meanwhile, Nuriddin released the solo CD's On The One (1996), The Fruits of Rap (1997) and Science Friction (2004) under the abbreviated name \"Jalal.\"\n\n## 21st century\nIn 2004, Jalal Mansur Nuriddin, a.k.a. Alafia Pudim, a.k.a. Lightning Rod (The Hustlers Convention 1973), collaborated with the UK-based poet Mark T. Watson (a.k.a. Malik Al Nasir) writing the foreword to Watson's debut poetry collection, Ordinary Guy, published in December 2004 by the Liverpool-based publisher Fore-Word Press. Jalal's foreword was written in rhyme, and was recorded for a collaborative album \"Rhythms of the Diaspora (Vol. 1 & 2 - Unreleased) by Malik Al Nasir's band, Malik & the O.G's featuring Gil Scott-Heron, percussionist Larry McDonald, drummers Rod Youngs and Swiss Chris, New York dub poet Ras Tesfa, and a host of young rappers from New York and Washington, D.C. Produced by Malik Al Nasir, and Swiss Chris, the albums Rhythms of the Diaspora; Vol. 1 & 2 are the first of their kind to unite these pioneers of poetry and hip hop with each other.\nIn 2005, the Last Poets found fame again refreshed through a collaboration where the trio (Umar Bin Hassan) was featured with hip-hop artist Common on the Kanye West-produced song \"The Corner,\" as well as (Abiodun Oyewole) with the Wu-Tang Clan-affiliated political hip-hop group Black Market Militia on the song \"The Final Call,\" stretching overseas to the UK on songs \"Organic Liquorice (Natural Woman)\", \"Voodoocore\", and \"A Name\" with Shaka Amazulu the 7th. The group is also featured on the Nas album Untitled, on the songs \"You Can't Stop Us Now\" and \"Project Roach.\" Individual members of the group also collaborated with DST on a remake of \"Mean Machine\", Public Enemy on a remake of \"White Man's Got A God Complex\" and with  Bristol-based post-punk band the Pop Group.\nIn 2010, Abiodun Oyowele was among the artists featured on the Welfare Poets' produced Cruel And Unusual Punishment, a CD compilation that was made in protest of the death penalty, which also featured some several current positive hip hop artists.\nIn 2011, Abiodun Oyewole and Umar Bin Hassan performed at The Jazz Cafe in London, in a tribute concert to the late  Scott-Heron and all the former Last Poets. In 2014, Nuriddin performed at the same venue with Jazz Warriors, the first live performance in 40 years of the \"Hustlers Convention\". The event was produced by Fore-Word Press and featured Liverpool poet Malik Al Nasir with his band Malik & the O.G's featuring Cleveland Watkiss, Orphy Robinson and Tony Remy. The event was filmed as part of a documentary on the \"Hustlers Convention\" by Manchester film maker Mike Todd and Riverhorse Communications. The executive producer was Public Enemy's Chuck D. As part of the event Charly Records re-issued a special limited edition of the vinyl version of Hustlers Convention to celebrate their 40th anniversary. The event was MC'd by poet Lemn Sissay and the DJ was Shiftless Shuffle's Perry Louis.\nIn 2016, The Last Poets (World Editions, UK), was published. The novel, written by Christine Otten [1], was originally published in Dutch in 2011, and has now been translated by Jonathan Reeder for English readers.\nIn May 2018, The Last Poets released Understand What Black Is, their first album since 1997. The album featured tributes to late artists Prince and Biggie Smalls.\nIn August 2022, numerous samples from The Last Poet \"Mean Machine\" were used in JID's \"Raydar\" In reference to the poet's lines about weapons, peace, and harmony.\n\n## Albums\nThe Last Poets (1970) - Re-issue Celluloid Records (1984) (Cat No: CELL-6101)\n(Poets: Abiodun Oyewole, Alafia Pudim (a.k.a. Jalaluddin Mansur Nuriddin), & Umar Bin Hassan/Percussionist: Raymond \"Nilaja/Obabi\" Hurrey)\nThe Original Last Poets - Right On Original Soundtrack (1971) Juggernaut Records\n(Poets: Felipe Luciano, David Nelson & Gylan Kain)\nThis Is Madness (March 1971) Douglas Records Douglas-7 (Cat No: Z-30583)\n(Poets: Alafia Pudim (a.k.a. Jalaluddin Mansur Nuriddin) & Umar Bin Hassan/Percussionist: Raymond \"Nilaja/Obabi\" Hurrey)\nBlack Spirits - Festival Of New Black Poets In America (1972) Black Forum Records B-456-L\n(Poets: Felipe Luciano, David Nelson & Gylan Kain [spelt Cain])\nChastisement (July 1972)\n(Poets: Alafia Pudim (a.k.a. Jalaluddin Mansur Nuriddin) & Sulaiman El-Hadi/Percussionist: Raymond \"Nilaja/Obabi\" Hurrey)\nHustlers Convention (1973)\n(Poet: Lightnin' Rod (a.k.a. Alafia Pudim & Jalaluddin Mansur Nuriddin)\nAt Last (1973)\n(Poets: Jalaluddin Mansur Nuriddin, Sulaiman El-Hadi, & Umar Bin Hassan)\nJazzoetry (Compilation) album (1976) Douglas Records Casablanca Records (Cat No: ADLP 6001. - Spoet Publishing - BMI)\n(Poets: Jalaluddin Mansur Nuriddin, Abiodun Oyewole & Umar Bin Hassan)\nDelights of the Garden (1977) Douglas Records\n(Poets: Jalaluddin Mansur Nuriddin & Sulaiman El-Hadi)\nOh My People (1984)\n(Poets: Sulaiman El-Hadi & Jalaluddin Mansur Nuriddin)\nThis Is Madness (Re-issue) (1984) (Celluloid Records)\n(Poets: Alafia Pudim, Umar Bin Hassen; Percussion: Raymond \"Nilija/Obabi\" Hurrey)\nFreedom Express (1988)\n(Poets: Sulaiman El-Hadi & Jalaluddin Mansur Nuriddin)\nRetro Fit (Compilation) (1992)\n(Poets: Sulaiman & Jalaluddin Mansur Nuriddin)\nHoly Terror (1993)\n(Poets: Abiodun Oyewole & Umar Bin Hassan)\nScatterap / Home (1994)\n(Poets: Sulaiman El-Hadi & Jalaluddin Mansur Nuriddin)\nTime Has Come (Mouth Almighty Records 1997)\n(Poets: Abiodun Oyewole & Umar Bin Hassan)\nThe Prime Time Rhyme of The Last Poets - Best Of Vol. 1 (1999) On The One Records  (Cat No: SPOA-21LP)\n(Poets: Sulaiman El-Hadi & Jalaluddin Mansur Nuriddin)\nThe Prime Time Rhyme of The Last Poets - Best Of Vol. 2 (1999) On The One Records\n(Poets: Sulaiman El-Hadi & Jalaluddin Mansur Nuriddin)\nUnderstand What Black Is (2018)\n(Poets: Abiodun Oyewole & Umar Bin Hassan)\nTranscending Toxic Times (2019)\n(Poets: Abiodun Oyewole & Umar Bin Hassan & Baba Donn Babatunde)\n\n## Appearances\nAmerican Sahara - SmCity, \"Dream Cemetery\" (2013)\nHip-Hop samit sharma Docktrine - The Official Boondocks Mixtape (2006)\nRhythms of the Diaspora Vol. 1 & 2 Featuring Gil Scott-Heron & The Last Poets (album)|Rhythms of the Diaspora Vol. 1 & 2 (2015) Mentis Records.\n(Poets: Jalaluddin Mansur Nuriddin, Malik Al Nasir, Ras Tesfa, Gil Scott-Heron)\nThe Corner - Common, \"Be\" (2005)\nProject Roach & You Can't Stop Us Now - Nas, \"Untitled\" (2008)\nMade in Amerikkka  - Reuniting The Last Poets  (2008)\nPoetic Justice (1993)\nExcursions - A Tribe Called Quest, \"The Low End Theory\" (1991)\nDiscipline 99 Pt. 0 - Quasimoto, \"The Unseen\" (2000)\nReturn of The Last Poets 1990 [Original Founding members, Kain, Lupe, Abiodune and Nelson]\n\n## Bibliography\nVibes from the Scribes - Pluto Press, 1985\nOn a Mission - Henry Holt Pub., 1996\n\n## Filmography\n1970 - \"Tamu\". Directed by Larry Clark. - \"Two Little Boys\" included in soundtrack. Los Angeles, California, 1970\n1971 - Right On!: Poetry on Film (Original Last Poets). Directed by Herbert Danska.\n1990 - The Return of Original members of Last Poets Docudrama after 20 years of separation producer atty Gregory J Reed\n2008 - The Last Poets, made in Amerikkka (réalisation: Claude Santiago. France, 2008. www.lahuit.com).\n2004 - Word-Up!: From Ghetto to Mecca Jalal Mansur Nuriddin, Gil Scott-Heron, Malik Al Nasir, Benjamin Zephaniah. Directed by Shirani Sabaratnam. Liverpool, UK\n2014 - Hustlers Convention (Feature Documentary Film) Jalal Mansur Nuriddin, Chuck D, Malik Al Nasir, Ice-T, Immortal Technique, Alan Douglas, Sonia Sanchez, Melle Mel, Fab Five Freddy. Directed by Mike Todd. Manchester, UK",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

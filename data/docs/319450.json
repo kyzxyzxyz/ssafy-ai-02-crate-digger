@@ -1,0 +1,373 @@
+{
+ "song_id": 319450,
+ "full_title": "Last Donut of the Night by J Dilla",
+ "queries": [
+  "Last Donut of the Night J Dilla song",
+  "To You With Love The Moments song",
+  "Rainbow ’65 (Full Version) Gene Chandler song",
+  "Rainbow ’65 Gene Chandler song",
+  "Donuts J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swan song",
+   "url": "https://en.wikipedia.org/?curid=410604",
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kitty (musician)",
+   "url": "https://en.wikipedia.org/?curid=37102725",
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of albums awarded 10 by Pitchfork",
+   "url": "https://en.wikipedia.org/?curid=77769973",
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Moments in Love",
+   "url": "https://en.wikipedia.org/?curid=52487503",
+   "query": "To You With Love The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Will Always Love You (Whitney Houston recording)",
+   "url": "https://en.wikipedia.org/?curid=77273721",
+   "query": "To You With Love The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Someone You Loved",
+   "url": "https://en.wikipedia.org/?curid=59565094",
+   "query": "To You With Love The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No More \"I Love You's\"",
+   "url": "https://en.wikipedia.org/?curid=13010912",
+   "query": "To You With Love The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Beach Boys Love You",
+   "url": "https://en.wikipedia.org/?curid=807243",
+   "query": "To You With Love The Moments song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Curtis Mayfield discography",
+   "url": "https://en.wikipedia.org/?curid=36723737",
+   "query": "Rainbow ’65 (Full Version) Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimi Hendrix",
+   "url": "https://en.wikipedia.org/?curid=16095",
+   "query": "Rainbow ’65 (Full Version) Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pied Piper of Hamelin",
+   "url": "https://en.wikipedia.org/?curid=142758",
+   "query": "Rainbow ’65 (Full Version) Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Godzilla: King of the Monsters (2019 film)",
+   "url": "https://en.wikipedia.org/?curid=53096288",
+   "query": "Rainbow ’65 (Full Version) Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Biology and sexual orientation",
+   "url": "https://en.wikipedia.org/?curid=51614",
+   "query": "Rainbow ’65 (Full Version) Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gene Chandler",
+   "url": "https://en.wikipedia.org/?curid=1181416",
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Rainbow (Curtis Mayfield song)",
+   "url": "https://en.wikipedia.org/?curid=56766719",
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Charles Pitts",
+   "url": "https://en.wikipedia.org/?curid=733109",
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Bo-Keys",
+   "url": "https://en.wikipedia.org/?curid=30490839",
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts EP: J. Rocc's Picks",
+   "url": "https://en.wikipedia.org/?curid=11009963",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-319450",
+   "title": "Last Donut of the Night by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-last-donut-of-the-night-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Second to last beat off of Donuts. Dilla’s label, Stones Throw Records put out a beautifully made music video to accompany this, and for further meaning on that (the music video is very thought-provoking) you can check this out\n\n“If you can eat your food while everyone else is losing theirs and blaming you, you straight, homie.” -Big Smoke",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-6923514",
+   "title": "To You With Love by The Moments — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-moments-to-you-with-love-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song was heavily sampled in Kanye West’s 2024 Song “Preacher Man” off his 11th studio album “Bully”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-e7eda442-0ba2-48dc-9be8-9d9cbcca54f9",
+   "title": "Last Donut of the Night by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/e7eda442-0ba2-48dc-9be8-9d9cbcca54f9",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Last Donut of the Night (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: To You With Love - The Moments: Genius와 MusicBrainz 모두 기록\n- 샘플링: Rainbow ’65 (Full Version) - Gene Chandler: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, funk, disco)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8999235",
+   "title": "Last Donut of the Night by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8999235",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "With the context of the preceding lines, the song’s vocals constitute “ladies and gentlemen, I give to you”, a phrase used by presenters to introduce an act at a show.\n\nAs well as continuing the reverse album concept, Dilla speaks through Goodman’s words to tell his fans that he is delivering to them his final works, Donuts. Having literally made the album on his deathbed after suffering from lupus, he likely chose these emotively spoken lines to convey the significance of this project to him.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2597207",
+   "title": "Last Donut of the Night by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2597207",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The announcer is in fact introducing Gene Chandler at the Regal Theatre to perform his hit Rainbow ‘65.\n\nIt is clear however that J Dilla is introducing himself, giving himself props for his accomplishments. The cyclical and reversible ontology of the album positions this introduction at both the beginning of the album (coming right after the Intro track, if you listen to it backwards) and at the end, if you listen to it regularly.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8998472",
+   "title": "Last Donut of the Night by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8998472",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ladies and gentlemen” being a formal introductory expression, this sample reflects Dilla’s choice to reverse the tracklist order of Donuts, having opened with the outro and finished with the intro.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3915936",
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/wiki/Donuts_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Last Donut of the Night J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donuts is the second studio album by the American hip hop producer J Dilla, as well as the final album to be released in his lifetime. It was released on February 7, 2006, by Stones Throw Records, on his 32nd birthday, just three days before his death. Produced in 2005, it is an instrumental hip-hop album structured in an infinite loop, consisting of 31 tracks with 34 different samples from rock, jazz, and soul.\nDilla's health began to decline following a tour in early 2002. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and lupus; he spent the following years in and out of hospitals, including a stay at the Cedars-Sinai Medical Center in 2005. He continued producing music in his free time. Conflicting accounts exist regarding the recording of Donuts; one states Dilla produced the album at the Cedars-Sinai Medical Center, while another, presented by writer Dan Charnas, states it originated as a homemade demo tape that was later finalized by Stones Throw art director Jeff Jank.\nDonuts received widespread critical acclaim for its dense, eclectic sampling and its perceived confrontation of mortality. Pitchfork placed the album at number 38 on their list of the top 50 albums of 2006, and at number 66 on their list of the top 200 albums of the 2000s. In 2020, Rolling Stone ranked the album at 386 in their 500 Greatest Albums of All Time. It is regarded by fans and critics alike as J Dilla's magnum opus, a classic of instrumental hip-hop, and one of the most influential hip-hop albums of all time, with artists of many genres citing it as an inspiration.\nFollowing the release of two albums with Slum Village, J Dilla left the group to focus on his solo career. In 2001, he released Welcome 2 Detroit. Shortly after, he got signed by MCA. However, the label shelved his second solo album. During that period, he also started working with Madlib, with the duo releasing Champion Sound in 2003 through Stones Throw. In the process, he befriended people running the label and continued working with them, releasing Donuts through the label.\nHints of Donuts emerged as early as 2001, during J Dilla's interview with DJ and record label owner Gilles Peterson, while promoting his debut solo album, Welcome 2 Detroit (2001). When asked about the direction of the album, J Dilla emphasized that listeners should expect something completely new.\nTwo different accounts exist regarding the recording of Donuts; according to the popular version, J Dilla worked on the album at the Cedars-Sinai Medical Center. According to this narrative, most (or a small part) of Donuts was recorded at the hospital, using a portable turntable and Boss SP-303 sampler.  Throughout the years, J Dilla shared his latest work with friends and colleagues using short demo records, called \"beat tapes\". He played one of them, titled Donuts, to Madlib and Peanut Butter Wolf, the founder of Stones Throw, who then shared it with other members of the label. All of them loved it, but Eothen \"Egon\" Alapatt, Stones Throw's general manager, did not want to release it, since he thought J Dilla should instead work on a sequel to Champion Sound. Peanut Butter Wolf convinced him that they should release an instrumental album, as J Dilla was unable to record vocals due to his deteriorating condition. They brought vinyl records, portable turntables and samplers to the hospital, allowing J Dilla to work on the album. Concerns over compensation began to arise as Stones Throw was a small company at the time. The label agreed on a deal where it was going to own Donuts as an asset while allowing J Dilla to sell his beats from the album to other artists.\nDan Charnas, the author of Dilla Time, presented a different version of events. According to his 2022 book, written based on nearly 200 interviews he conducted, the album began as a beat tape made by J Dilla but was largely finished by Stones Throw's art director Jeff Jank. Citing people close to J Dilla, Charnas asserted that the original version of Donuts was not recorded in the hospital, but rather at home, using Pro Tools audio editing software. He pointed out that time stretching used throughout the album is impossible to achieve on an Akai MPC drum machine J Dilla used previously. The author concluded that while publications created the \"dramatic creation story\" of Donuts, based on the reports of J Dilla's condition and equipment being placed in his hospital room, Stones Throw, who at the time faced financial difficulties, chose not to refute it, as it increased popularity of the record and consequently its sales.\nWhen Peanut Butter Wolf refused to ask J Dilla, weakened, for any new material, Jeff Jank came up with an idea to release an extended version of the Donuts beat tape, which originally consisted of 27 tracks and was shorter than 30 minutes. However, when they asked J Dilla about making a longer version, he replied: \"Why don't y'all do that?\" Jank agreed to work on the album, while J Dilla focused on The Shi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1181416",
+   "title": "Gene Chandler",
+   "url": "https://en.wikipedia.org/wiki/Gene_Chandler",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Gene Chandler (born Eugene Drake Dixon; July 6, 1937) is an American singer, songwriter, music producer, and record-label executive. Chandler is nicknamed \"the Duke of Earl\" or, simply, \"the Duke.\" He is best known for his most successful songs, \"Duke of Earl\" and \"Groovy Situation\", and his association with the Dukays, the Impressions, and Curtis Mayfield.\nChandler is a Grammy Hall of Fame inductee and a recipient of the Rhythm and Blues Foundation's Pioneer Award. He is one of the few singers to achieve chart success spanning the doo-wop, rhythm and blues, soul and disco musical eras, with some top-40 pop and R&B chart hits between 1961 and 1986. Chandler was inducted as a performer into the Rhythm and Blues Music Hall of Fame on August 24, 2014. In 2016, he became a double inductee in the R&B Music Hall of Fame with his induction as an R&B music pioneer.\n\n## Early years\nChandler was born Eugene Drake Dixon in Chicago on July 6, 1937. He attended Englewood High School on the city's South Side. Chandler began performing during the early 1950s with the Gaytones. He joined the Dukays with James Lowe, Shirley Jones, Earl Edwards and Ben Broyles in 1957, soon becoming their lead singer. After being drafted into the U.S. Army, Chandler returned to Chicago in 1960 and rejoined the Dukays.\n\n## Career\nThe Dukays were offered a recording contract by Nat Records and recorded a single, \"The Girl Is a Devil\" (1961), with producers Carl Davis and Bill \"Bunky\" Sheppard. This was followed by a session in August 1961 which resulted in four songs, including \"Nite Owl\" and \"Duke of Earl\". Nat Records released \"Nite Owl\", and it became an R&B success by the end of the year. Davis and Sheppard shopped \"Duke of Earl\" to Vee-Jay Records, which released it in 1962 by Dixon (known as Gene Chandler).\n\"Duke of Earl\" sold one million copies in a little over a month, and was awarded a gold disc by the RIAA. After the song spent three weeks at number one on the Billboard charts, Chandler purchased a cape, monocle, cane and top hat and advertised himself as the Duke of Earl. He appeared in costume singing \"Duke of Earl\" in Don't Knock the Twist, a 1962 film featuring Chubby Checker. Chandler's concerts became popular, and he performed encores – usually \"Rainbow\", a Curtis Mayfield song.\nChandler left Vee-Jay in the autumn of 1963 and recorded for Constellation Records, another Chicago company. After Constellation went bankrupt in 1966, he was contracted to Chess and then to Brunswick Records; for a time, Chess and Brunswick alternated in releasing Chandler's recordings. He had Top-20 hits with Constellation with \"Just Be True\" (1964) and \"Nothing Can Stop Me\" (1965), both written by Curtis Mayfield and produced by Carl Davis.\nOther successes included \"What Now,\" \"Rainbow,\" \"I Fooled You This Time,\" \"Think Nothing About It,\" \"A Man's Temptation,\" \"To Be a Lover,\" \"Rainbow '65\" (recorded live at Chicago's Regal Theater), \"Bless Our Love\" and \"You Can't Hurt Me No More.\" Chandler was also successful with his cover version of James Brown's \"There Was a Time\" and \"You Threw a Lucky Punch\", released as an answer song to Mary Wells' Motown hit \"You Beat Me to the Punch\".\nAfter several years performing concerts, Chandler decided to become more involved with music production. He formed a production company and two record labels: Bamboo and Mister Chand. Chandler produced a hit with \"Groovy Situation\", released on Mercury Records in 1970, which reached number 12 on the Billboard Hot 100 and number eight on the Billboard R&B charts: his second-greatest success, after \"Duke of Earl\". \"Groovy Situation\" sold more than a million copies and was certified gold by the RIAA in November of that year.\nChandler had produced \"Backfield in Motion\" in 1969 for Mel and Tim on Bamboo Records, which reached number three on the R&B chart and the top 10 of the Billboard Hot 100. He followed this in 1970 with \"Good Guys Only Win in the Movies\" for the duo; the song reached number 17 on the R&B chart and number 45 on the pop-music chart.\nLater that year, Chandler recorded the album Gene and Jerry: One on One with fellow Chicago artist Jerry Butler. He also was featured along with the Impressions, LeRoy Hutson and Curtis Mayfield on the live album Curtis in Chicago (1973). Chandler sang on Arthur Louis's album Knocking on Heaven's Door (1974), with Eric Clapton. A period with Curtom Records, a label co-founded by Mayfield, resulted in four self-produced singles; none charted.\nChandler had some success with disco-style music during the late 1970s, making records with his former producer Carl Davis which included \"Get Down\", \"When You're #1\" and \"Does She Have a Friend?\" Appointed executive vice-president of Davis' Chi-Sound Records, he worked with reggae singer Johnny Nash. During the mid to late 1970s, a resurgence of interest in 1950s music and pop culture inspired disc jockey Wolfman Jack to organize a tour by vintage acts, including Chandler.\n\"Duke of Earl\" was sampled by Cypress Hill on \"Hand on the Pump\" from their album Cypress Hill (1991), and Chandler's song \"Hallelujah, I Love Her So\" was sampled on their album Black Sunday (1993). In 1997, he received a Pioneer Award from the Rhythm and Blues Foundation.\nIn 1988, \"Duke of Earl\" was included on the soundtrack of Hairspray; \"Groovy Situation\" appeared on Anchorman: Music from the Motion Picture (2004). In 2002, \"Duke of Earl\" was inducted into the Grammy Hall of Fame. \"Duke of Earl\" was selected by the Rock and Roll Hall of Fame as one of its \"500 Songs That Shaped Rock and Roll\". In 2016, Chandler was honored in his hometown of Chicago by having a street named after him for his industry accomplishments, hit records, and his civic and philanthropic efforts for the city and its people.\nHis son, Defrantz Forrest, sings with the Motown group The Originals.\n\n## Albums\nSolo releases and collaborations:\n\n## Bibliography\nBetts, Graham (2004). Complete UK Hit Singles 1952–2004 (1st ed.). London: Collins. ISBN 0-00-717931-6.\nEagle, Bob; LeBlanc, Eric S. (2013). Blues - A Regional Experience. Santa Barbara, California: Praeger Publishers. ISBN 978-0313344237.\nLarkin, Colin, ed. (2011). The Encyclopedia of Popular Music (5th ed.). London: Omnibus Press. Chandler, Gene. ISBN 9780857125958.\nMurrells, Joseph (1978). The Book of Golden Discs (2nd ed.). London: Barrie and Jenkins Ltd. ISBN 0-214-20512-6.\nWhitburn, Joel (1996). Top R&B/Hip-Hop Singles: 1942–1995. Menomonee Falls, Wisconsin: Record Research Inc.\nWhitburn, Joel (2003). Top Pop Singles 1955–2002 (1st ed.). Menomonee Falls, Wisconsin: Record Research Inc. ISBN 0-89820-155-1.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-56766719",
+   "title": "Rainbow (Curtis Mayfield song)",
+   "url": "https://en.wikipedia.org/wiki/Rainbow_(Curtis_Mayfield_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rainbow ’65 Gene Chandler song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Rainbow is a popular song written by Curtis Mayfield. Recorded by Gene Chandler in 1962, the single released on Vee-Jay Records spent 12 weeks on the Billboard Hot 100 chart. In 1965, Gene Chandler scored another hit with this song when he recorded Rainbow '65 (Part 1).\nNotable artists who have recorded the song include Keith Frank, Loleatta Holloway, and Lenny Breau.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nYancey died on February 10, 2006, at his home in Los Angeles, three days after the release of his final album, Donuts. Maureen said that the cause was cardiac arrest. He is buried at Forest Lawn in Glendale, California.\nA Yancey-inspired donut shop opened in Detroit on May 3, 2016, to a great reception. Created by Yancey's uncle Herman Hayes to honor his nephew's legacy, it sold out of donuts three times on its first day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-72754623",
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/wiki/Dilla_Time",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "J Dilla",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Dilla Time: The Life and Afterlife of J Dilla, the Hip-Hop Producer Who Reinvented Rhythm is a 2022 biography of hip hop producer J Dilla written by Dan Charnas. It chronicles the life of J Dilla until his death in 2006, as well as his posthumous influence on the music industry. Described as \"equal parts biography, musicology, and cultural history,\" the book emphasizes J Dilla's signature rhythmic time-feel, which Charnas termed \"Dilla time,\" and its wide-reaching impact on modern music.\nIn the book, Charnas aims to dispel several myths about J Dilla. For one, according to Charnas, many musicians reduce J Dilla's time-feel as simply \"loose\" and \"not quantizing\", but the book describes this as an oversimplification, detailing the nuances that defined J Dilla's technique. The book also debunks the misconception that J Dilla produced his 2006 album Donuts in the hospital, instead explaining that the album was born from an earlier beat tape and edited by Jeff Jank of Stones Throw Records while J Dilla was in the hospital.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-67640947",
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla_production_discography",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "J Dilla",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The following list is a discography of production by J Dilla (also credited as Jay Dee), an American hip hop record producer and recording artist from Detroit, Michigan. It includes a list of songs produced, co-produced and remixed by year, artist, album and title.\n## J Dilla – Donuts",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

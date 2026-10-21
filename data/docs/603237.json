@@ -1,0 +1,239 @@
+{
+ "song_id": 603237,
+ "full_title": "Praise You by Fatboy Slim (Ft. Camille Yarbrough)",
+ "queries": [
+  "Praise You Fatboy Slim song",
+  "Balance & Rehearsal Hoyt Axton song",
+  "Lucky Man Steve Miller Band song",
+  "Take Yo’ Praise Camille Yarbrough song",
+  "You've Come a Long Way, Baby Fatboy Slim album",
+  "Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praising You",
+   "url": "https://en.wikipedia.org/?curid=73631780",
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Linda Ronstadt",
+   "url": "https://en.wikipedia.org/?curid=160760",
+   "query": "Balance & Rehearsal Hoyt Axton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of English signature songs",
+   "url": "https://en.wikipedia.org/?curid=2030090",
+   "query": "Balance & Rehearsal Hoyt Axton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Murder, She Wrote episodes",
+   "url": "https://en.wikipedia.org/?curid=3386101",
+   "query": "Balance & Rehearsal Hoyt Axton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1999 in music",
+   "url": "https://en.wikipedia.org/?curid=160810",
+   "query": "Balance & Rehearsal Hoyt Axton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sailor (Steve Miller Band album)",
+   "url": "https://en.wikipedia.org/?curid=3996959",
+   "query": "Lucky Man Steve Miller Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lucky Diaz and the Family Jam Band",
+   "url": "https://en.wikipedia.org/?curid=58242371",
+   "query": "Lucky Man Steve Miller Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lucky Man",
+   "url": "https://en.wikipedia.org/?curid=14956345",
+   "query": "Lucky Man Steve Miller Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "T. Rex (band)",
+   "url": "https://en.wikipedia.org/?curid=23998972",
+   "query": "Lucky Man Steve Miller Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roger Miller (rock musician)",
+   "url": "https://en.wikipedia.org/?curid=4580906",
+   "query": "Lucky Man Steve Miller Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Camille Yarbrough",
+   "url": "https://en.wikipedia.org/?curid=6552419",
+   "query": "Take Yo’ Praise Camille Yarbrough song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/?curid=571624",
+   "query": "Take Yo’ Praise Camille Yarbrough song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Virginia Slims",
+   "url": "https://en.wikipedia.org/?curid=896238",
+   "query": "You've Come a Long Way, Baby Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-603237",
+   "title": "Praise You by Fatboy Slim (Ft. Camille Yarbrough) — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-praise-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 9th and most popular track on Fatboy Slim’s You’ve Come a Long Way, Baby.\n\nThe song is one of the rare low-to-mid tempo songs on the album, containing less upbeat synths and drums than the other songs.\n\nThe lyrics of the song, although quite simple, reflect a strong positive vibe which could be interpreted as a small love letter. Also, the title of the album seems to stem from the opening sentence of this song.\n\nThe music video features a seemingly amateur dance group performing something of a dance flash mob in a mall before the term even existed. This proves Cook to be ahead of his time in more ways than one.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-8820287",
+   "title": "Praising You by Rita Ora (Ft. Fatboy Slim) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Rita-ora-praising-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Praising You” is a collaboration between British singer-songwriter, Rita Ora and British record producer/disc jockey Fatboy Slim (Norman Quentin Cook). This was released on 19 April 2023 through BMG, as the second single from her upcoming third studio album You & I (2023). The song is a re-worked version of Slim’s 1998 song “Praise You”.\n\n“At Brighton, my local football team, they play it at the end of every game. It’s bittersweet depending on whether we won or lost, but we have come a long, long way together in the hard times AND the good. Now you’ve taken it on to another generation,” he says to Ora. “This is the third incarnation now, a third different audience, and a third slightly different meaning.”\n\nBig Issue – The evolution of Praising You, Rita Ora’s new version of Fatboy Slim’s Praise You",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-4def2887-426c-4d39-a246-eb27ffd47183",
+   "title": "Praise You by Fatboy Slim (Ft. Camille Yarbrough) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/4def2887-426c-4d39-a246-eb27ffd47183",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Praise You (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Balance & Rehearsal - Hoyt Axton: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: contemporary folk, 2008 universal fire victim)\n- 샘플링: Lucky Man - Steve Miller Band: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, blues rock, psychedelic rock)\n- 샘플링: Take Yo’ Praise - Camille Yarbrough: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2896867",
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/wiki/Praise_You",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Praise You Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Praise You\" is a song by the English big beat musician Fatboy Slim. It was released as the third single from his second studio album, You've Come a Long Way, Baby (1998), on 4 January 1999. It reached number one in the United Kingdom and Iceland, number four in Canada, number six in Ireland, and number 36 in the United States. As of 1999, it had sold over 150,000 copies in the US.\n\n## Samples\nNine samples are used in the song \"Praise You\". It features a prominent vocal sample from the opening of \"Take Yo' Praise\" (1975) by Camille Yarbrough, as well as a prominent piano sample from the track \"Balance and Rehearsal\" from a test album, Sessions, released by the audio electronics company JBL in 1973. That recording session was for \"Captain America\", sung by Hoyt Axton; a snippet of Axton's vocals humming the \"Captain America\" melody can be heard in the album version of \"Praise You\" found on Fatboy Slim's You've Come a Long Way, Baby.\n\"Praise You\" also features a guitar sample from the opening of \"It's a Small World\" from the Disneyland Records album Mickey Mouse Disco, Michael Gray's theme from the cartoon series Fat Albert and the Cosby Kids \"Gonna Have a Good Time\", the electric piano riff from \"Lucky Man\" by Steve Miller Band, a guitar swell from \"You Should Be High Love\" by Billy Squier, and the drum beats from \"What'd I Say\" by Rare Earth, \"Joe Bell\" by Isaac Hayes, and \"Running Back To Me\" by Ruby.\nIn a 2021 interview with the website WhoSampled, Yarbrough said that she liked \"Praise You\" and its use of her vocals, feeling that Norman Cook (aka Fatboy Slim) kept the essence of \"Take Yo' Praise\".\n\n## Music video\nThe video for \"Praise You\" was directed by Spike Jonze with Roman Coppola. Jonze starred under the pseudonym Richard Koufey, along with the fictional Torrance Community Dance Group. The video intro described it as \"A Torrance Public Film Production\".\nThe video was shot guerrilla-style — on location without obtaining permission from the owners of the property—in front of puzzled onlookers outside the Fox Bruin Theater in Westwood, Los Angeles, California. In the video, a heavily disguised Jonze and the dance group, acting as a flash mob, dance to \"Praise You\", much to the chagrin of a theatre employee who turns off their portable stereo. One of the actor-dancers in the fictional dance group, Michael Gier, documented the making of the \"Praise You\" video on his website.\nThe \"Praise You\" video was made only because Jonze, unable to work with Fatboy Slim on the video for \"The Rockafeller Skank\", recorded and sent his own solo dance video of \"Skank\" as a gift. Jonze's 'alternative' music video was so well received by Cook that Jonze's fictional Torrance Community Dance Group was green-lighted for the video for \"Praise You\". Cook said he liked this music video more than the one for \"The Rockafeller Skank\", which he hated.\nCook is briefly seen in the video as one of the many onlookers, with the clearest view shown at the conclusion of the video, while Jonze claims his \"b-boy moves\" came from living in New York City. Cook curiously peers over Jonze to catch a glimpse of the camera before walking off to the right.\nThe video reportedly cost only US$800 to produce.\nThe video won three major awards at the 1999 MTV Video Music Awards: Breakthrough Video, Best Direction (awarded to \"Torrance Community Dance Group\"), and Best Choreography (awarded to \"Richard Koufey & Michael Rooney\"). It was also nominated for, but did not win, Best Dance Video. The group also put on a dance performance to the song at the awards. In 2001, it was voted number one of the 100 best videos of all time, in a poll to mark the 20th anniversary of MTV.\n\n## Personnel\nPersonnel are sourced from Sound on Sound and Muso.ai\n\nFatboy Slim – Studio Electronics SE-1 and Roland TB-303 synthesizers, Akai S950 samplers, Atari ST programming\nCamille Yarbrough – sampled lead vocals\nBrad Smalling – immersive mixing engineering, immersive mastering engineering\n\n## Other versions\nIn 2017, Hannah Grace and the London Contemporary Voices Choir recorded a version of the song for a Lloyds Bank advertising campaign. Grace’s version includes an extra refrain which includes lyrics from Camille Yarborough's original song.\nIn 2018, a remix by Purple Disco Machine was released, which made it to number one on the US Billboard Dance Club Songs chart.\nIn 2023, British singer Rita Ora released a re-worked version of the song, titled \"Praising You\", featuring Fatboy Slim for her album You & I, which later became an international hit after it was used in the film Ruby Gillman, Teenage Kraken.\n\n## In media and pop culture\nIn November 2017, an American TV advertisement for Forevermark Diamonds featured a cover of the Hannah Grace version, sung by Jon Kenzie.\nMeal delivery service Grubhub used an instrumental version of the song in a 2020 animated TV commercial.\nIn 2020, a TV commercial for Advil features Grace's version.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6552419",
+   "title": "Camille Yarbrough",
+   "url": "https://en.wikipedia.org/wiki/Camille_Yarbrough",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Take Yo’ Praise Camille Yarbrough song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Camille Yarbrough (born January 8, 1934) is an American singer, dancer, actress, poet, activist, television producer, and author. She is best known for the song \"Take Yo' Praise\", which was later sampled by Fatboy Slim in his song \"Praise You\". \"Take Yo' Praise\" was originally recorded in 1975 for Yarbrough's debut album, The Iron Pot Cooker, released on Vanguard Records. Yarbrough stated that the song was written for \"all the people who had come through the black civil rights movement, who had stood up for truth and righteousness and justice, because human beings need to praise and respect one another more than they do\". The Iron Pot Cooker was based on the 1971 stage dramatization of Yarbrough's one-woman, spoken word show, Tales and Tunes of an African American Griot. She toured nationally with this show during the 1970s and 1980s. Yarbrough's second album, Ancestor House, is a spoken word/soul/blues album that she released on her own record label, Maat Music, in 2003. Ancestor House was recorded live at Joe's Pub in New York City.\n\n## Biography\nYarbrough was born in 1934 and raised in the South Side of Chicago. She was the seventh and youngest child in her family. In her teens she was a dancer with the Katherine Dunham Company.\nTales and Tunes of an African American Griot was produced at La MaMa Experimental Theatre Club in the East Village of Manhattan in 1973.\nA vocal sample from the opening of Yarbrough's \"Take Yo' Praise\" features prominently in the 1999 song \"Praise You\" by Fatboy Slim. In a 2021 interview with the website WhoSampled, Yarbrough said that she liked \"Praise You\" and its use of her vocals, feeling that Norman Cook (Fatboy Slim's real name) kept the essence of \"Take Yo' Praise\".\nJournalist Kevin Powell wrote, regarding her first album: \"Without question, The Iron Pot Cooker is a precursor to Lauryn Hill's best-seller The Mis-Education [sic] of Lauryn Hill.\" Other reviews of this album include Billboard: \"Yarbrough has stylish traces of Nina Simone and Gil Scott-Heron but her own style of singing and recitation ... are outstanding. Her songs are all thought provoking\", Spin: \"Nana Camille is a 'hip-hop foremother'\", and CDNow: \"The most important rediscovery of the year …\"\nIn 1979 she authored (with illustrator Carole Byard) the children's book Cornrows, which won the Coretta Scott King Award.\nShe resides in New York City.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571624",
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way,_Baby",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Take Yo’ Praise Camille Yarbrough song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "You've Come a Long Way, Baby is the second studio album by English electronic music producer Fatboy Slim (Norman Cook). It was first released on 19 October 1998 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. You've Come a Long Way, Baby proved to be Cook's global breakthrough album, peaking at number one on the UK Albums Chart and number 34 on the US Billboard 200. Praised by critics for its sound and style, the album brought international attention to Cook, earning him a Brit Award in 1999, and was later certified four times platinum by the BPI and platinum by the RIAA. Four singles were released from the album: \"The Rockafeller Skank\", \"Gangster Tripping\", \"Praise You\", and \"Right Here, Right Now\", all of which peaked within the top ten on the UK Singles Chart. \"Build It Up – Tear It Down\" was also released as a promotional single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

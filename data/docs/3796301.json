@@ -1,0 +1,196 @@
+{
+ "song_id": 3796301,
+ "full_title": "It's Your Thing by Cold Grits",
+ "queries": [
+  "It’s Your Thing Cold Grits song",
+  "Cold Grits band",
+  "Cold Grits discography"
+ ],
+ "candidates": [
+  {
+   "title": "It's Your Thing",
+   "url": "https://en.wikipedia.org/?curid=1990806",
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Power (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=27505263",
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "James Brown discography",
+   "url": "https://en.wikipedia.org/?curid=2491191",
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Delinquent Habits (album)",
+   "url": "https://en.wikipedia.org/?curid=10103661",
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Grits & Soul",
+   "url": "https://en.wikipedia.org/?curid=47173591",
+   "query": "Cold Grits band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nine Inch Nails",
+   "url": "https://en.wikipedia.org/?curid=71966",
+   "query": "Cold Grits band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right On (Wilson Pickett album)",
+   "url": "https://en.wikipedia.org/?curid=28188666",
+   "query": "Cold Grits band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kid Rock discography",
+   "url": "https://en.wikipedia.org/?curid=8884585",
+   "query": "Cold Grits band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Little Axe",
+   "url": "https://en.wikipedia.org/?curid=13825715",
+   "query": "Cold Grits band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "George Jones",
+   "url": "https://en.wikipedia.org/?curid=229023",
+   "query": "Cold Grits discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Champagne & Grits",
+   "url": "https://en.wikipedia.org/?curid=43984976",
+   "query": "Cold Grits discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scott Storch production discography",
+   "url": "https://en.wikipedia.org/?curid=6798567",
+   "query": "Cold Grits discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-701372",
+   "title": "The Blacker the Berry by Kendrick Lamar — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kendrick-lamar-the-blacker-the-berry-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released via Empire star Taraji P. Henson’s twitter, this comes the day after Kendrick won Best Rap Song & Performance for “i” at the 2015 Grammy Awards. The song shares the name and ideals of Wallace Thurman’s novel The Blacker the Berry and has drawn comparisons to 2Pac’s “Keep Ya Head Up.” Kendrick mentioned these ideals in his Billboard cover story.\n\nTDE co-president Terrence “Punch” Henderson tweeted an image of Malcolm X and Martin Luther King, Jr. side by side.\n\nhttps://twitter.com/iamstillpunch/status/565098179884883968",
+   "collected_at": "2026-10-21T07:01:24+00:00"
+  },
+  {
+   "doc_id": "genius-song-510",
+   "title": "POWER by Kanye West — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-power-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Produced by Kanye and S1, “POWER” samples “21st Century Schizoid Man” by progressive British rock band King Crimson, the drums from the Cold Grits' rendition of “It’s Your Thing” (not the first time), and “Afroamerica” by Continent Number 6.\n\nDuring an interview with New York radio station Power 105.1, West said he spent thousands of hours working on this carefully-crafted song. “A song like ‘Power’ took 5,000 hours, like literally 5,000 man-hours to do this one record. That’s the amount of time I was putting into every song on the album,” West revealed.\n\nThe accompanying music video has received critical acclaim. Russian supermodel Irina Shayk, who sits in a chair in the video, has called it “a moving painting”.\n\nhttps://www.youtube.com/watch?v=L53gjP-TtGE\n\nGeorge Condo designed the cover art for the single. Condo also designed all five artworks for the album. The rolling head had been West’s Twitter profile picture since its release until 2018.",
+   "collected_at": "2026-10-21T07:01:24+00:00"
+  },
+  {
+   "doc_id": "genius-song-90483",
+   "title": "Collect Calls by Kendrick Lamar (Ft. Kent Jamz) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kendrick-lamar-collect-calls-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This iTunes bonus track from good kid, m.A.A.d city finds K.Dot’s friend, Dante, facing prison time and desperately reaching out to his mother for help. It was produced by THC.",
+   "collected_at": "2026-10-21T07:01:25+00:00"
+  },
+  {
+   "doc_id": "genius-song-3254",
+   "title": "Crack Music by Kanye West (Ft. The Game) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-crack-music-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The theme of “Crack Music” is comparing the crack cocaine epidemic in America to the addiction of hip-hop, while also talking about political conspiracy theories.\n\nKanye explained his thought process in the creation of this track:\n\nI started [thinking], if I was to make a song about [crack], I wanted to start where my parents told me it started. ‘How we stop the Black Panthers?/ Ronald Reagan cooked up the answer.’ You say, ‘Ronald wasn’t even the president at the time,’ but he was the governor of [California] when the CIA conspired to bring down the Black Panther Party. It goes back to artists being on the chitterling circuit and labels giving them drugs to lull them over and not be focused on their business. Crack was placed in the black community, used to separate the groups who were to protect us from police brutality and racism at the time.\n\nThe song features Game, but only on the hook (his verse didn’t fit the concept of the song, though Game has released a version with the verse). Keyshia Cole, Charlie Wilson, and Tony Williams provide backing vocals.\n\nThe track samples “Since You Came in My Life” by the New York Community Choir:\nhttps://www.youtube.com/watch?v=1_KyOKFlH3U",
+   "collected_at": "2026-10-21T07:01:26+00:00"
+  },
+  {
+   "doc_id": "genius-song-11849823",
+   "title": "2000 EXCURSION by Travis Scott, Sheck Wes & Don Toliver — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Travis-scott-sheck-wes-and-don-toliver-2000-excursion-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cactus Jack Records signees Travis Scott, Sheck Wes, and Don Toliver reunite on “2000 EXCURSION,” the second single from JACKBOYS 2. Named after the SUV Ford Excursion, a snippet first surfaced on May 9, 2025. Another snippet was teased in a promotional video on June 30 for a smoothie that the label’s artists made for the grocery store Erewhon before being surprise-released alongside the official music video eight days later.",
+   "collected_at": "2026-10-21T07:01:26+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1990806",
+   "title": "It's Your Thing",
+   "url": "https://en.wikipedia.org/wiki/It%27s_Your_Thing",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "It’s Your Thing Cold Grits song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"It's Your Thing\" is a funk single by The Isley Brothers. Released in 1969, the anthem was an artistic response to Motown chief Berry Gordy's demanding hold on his artists after the Isleys left the label in late 1968.\nThe lyrics of the chorus, which also serve as first verse, run: \"It's your thing/ Do what you wanna do/ I can't tell you/ Who to sock it to\". The song is ranked No. 420 on the Rolling Stone magazine's list of The 500 Greatest Songs of All Time.\n\n## Overview\nAfter scoring one popular hit with the label, with the song \"This Old Heart of Mine (Is Weak for You)\", the Isleys felt typecast in the role as a second-tier act while well-established Detroit acts like The Temptations, The Miracles, and the Four Tops got more promotion from the label Motown.\nThe brothers' decision to leave Motown came after their successful tour of the UK, where they had a bigger fan base than in the United States. A re-release of \"This Old Heart\" had reached number three on the UK Singles Chart. Similar success came with two more singles from their Motown catalog that were hits well after their Motown departure.\nBerry Gordy allowed the brothers to leave the label, and the Isleys reactivated their own label, T-Neck Records, which they had originally started a few years prior to their Motown signing. For Buddah Records, the Isleys recorded \"It's Your Thing\", which Ronald wrote upon arriving home after taking his daughter Tawana to school. The lead singer said that he conceived the melody and some of the lyrics in his head. His older brothers O'Kelly and Rudolph helped compose additional lyrics.\n\n## Release and reaction\nRecorded in two takes and featuring the first appearance of 16-year-old Ernie on bass and Skip Pitts on guitar. The song was released as a single on February 16, 1969, and quickly rose to the top of both the Billboard pop and R&B singles charts, peaking at No. 2 on the former, (behind Aquarius/Let the Sunshine In by The 5th Dimension), and marking their first No. 1 hit in the latter. Upon the song's release and ascent to success, Gordy threatened to sue the group for releasing it in an attempt to bring them back to Motown, but he eventually cancelled his threat, and in February 1970 the brothers became the first former Motown act to win a Grammy Award for Best R&B Vocal Performance by a Duo or Group.\n\n## Cover versions and legacy\nOver 60 artists have recorded their own version of the song.\n\nA version was recorded by Memphis soul singer Ann Peebles for her 1969 debut album This Is Ann Peebles.\nSaxophonist Lou Donaldson recorded an instrumental version on his 1969 album Hot Dog.\nIn 1969 Atlantic recording artist Lotti Golden also recorded the song in a mash-up medley with \"Sock It to Me Baby\", to promote her Atlantic Records debut LP  The medley included the only two covers that Golden recorded as an artist. In 2000, the medley featuring \"It's Your Thing\", was reissued in an Atlantic compilation, with Golden as the sole female artist in the line up.\nThe song has been credited for being one of the first fully-fledged funk songs at the time that such artists as James Brown and Sly and the Family Stone brought their own funk anthems to the scene. Brown used the musical background from the song for the songs \"It's My Thing (You Can't Tell Me Who to Sock It to)\", an answer song by Marva Whitney, and Brown's own 1974 single, \"My Thang\".\nLed Zeppelin would often perform an instrumental of the song in a medley format with \"Communication Breakdown\". Led Zeppelin included a four-bar snippet during the opening song sequence of their Playhouse Theater performance on June 27, 1969. \nIn 1969 The Temptations recorded the song for on their Puzzle People album.\nIn 1970, jazz guitar player Grant Green included the song in his album Alive!\nThe Jackson 5, who were not yet established artists, first performed the song at their television debut on the Miss Black America Pageant, later recording it during sessions for their 1970 album ABC. However, this recording remained unreleased until 1995's Soulsation! box set.\nFormer Motown label-mates The Supremes and the Four Tops recorded a duet version in 1971 that remained unreleased until 2009.\nAdriano Celentano's \"Prisencolinensinainciusol\", which was released three years later in 1972, has a very similar feel and chord structure.\nAretha Franklin recorded the song for her 1982 album Jump to It.\nThe song also has been heavily sampled by hip hop acts, most famously by rap group Salt-N-Pepa and DC go-go band E.U., who sampled it for \"Shake Your Thang\" (1988).\nThe 1989 album Girl You Know It's True by Milli Vanilli contains a cover of this song.\nLike many of their earlier singles, the song has been featured in commercials. Some Canadian commercials for the Ramada hotel chain have featured a cover version of \"It's Your Thing\", modified so the lyrics say \"Do Your Thing\" instead.\nLou Donaldson's 1969 cover has also been sampled for multiple tracks, mostly hip-hop, including Ghetto Red Hot by Super Cat, Punks Jump Up to Get Beat Down by Brand Nubian, Bitties in the BK Lounge by De La Soul and Six Million Ways to Die by Funkmaster Flex.\nThe song was covered by H-Town on the 1993 soundtrack album Addams Family Values: Music from the Motion Picture.\nIt appears in the 1999 movie Muppets from Space, the 2007 film Superbad, the ending of the 2016 movie Sausage Party and the beginning of the 2017 movie Smurfs: The Lost Village, as well as in the teaser trailer for DreamWorks Animation's 2017 movie The Boss Baby.\nThe song \"Power\" by Kanye West uses a sample from Cold Grits' instrumental cover of \"It's Your Thing\" in his 2010 album My Beautiful Dark Twisted Fantasy.\nin 2014, The Berman Brothers along with Studio Rio did a Bossa Nova of the song, in collaboration will The Isley Brothers as part of the soundtrack for the 2014 FIFA World Cup in Brazil titled: One Love, One Rhythm and part of their album Studio Rio present: The Brazil Connection.\nWalk the Moon covered the song on their 2015 Different Colors EP.\nIt also appears in the English version of the adult animated film Bad Cat (2016).\nThe song is covered by Peter Gallagher in Season 1 Episode 5 of Zoey's Extraordinary Playlist.\nIt was the last song to be played by English DJ Janice Long on what would be her final radio show in her lifetime, for BBC Radio Wales on 9 December 2021. Long died 2 weeks later.\nDave Matthews Band covered It’s Your Thing live in 2022 and in 2025, featuring Rashawn Ross on vocals\n\n## Personnel\nLead vocals by Ronald Isley\nBackground vocals by O'Kelly Isley, Jr. and Rudolph Isley\nWritten, arranged and composed by Ronald Isley, O'Kelly Isley, Jr. and Rudolph Isley\nProduced by The Isley Brothers\nDrums by Woody Woodson\nBass by Ernie Isley\nGuitar by Charles \"Skip\" Pitts\nPiano by Herb Rooney\nSaxophone and arrangement by George Patterson\nHorns arranged by The Isley Brothers",
+   "collected_at": "2026-10-21T07:01:27+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T07:01:27+00:00"
+}

@@ -1,0 +1,329 @@
+{
+ "song_id": 1382309,
+ "full_title": "The Rockafeller Skank by Fatboy Slim",
+ "queries": [
+  "The Rockafeller Skank Fatboy Slim song",
+  "Join the Gang David Bowie song",
+  "Beat Girl The John Barry Orchestra song",
+  "Peter Gunn The Art of Noise song",
+  "You've Come a Long Way, Baby album",
+  "Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "The Rockafeller Skank",
+   "url": "https://en.wikipedia.org/?curid=4411284",
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/?curid=571624",
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "David Bowie (1967 album)",
+   "url": "https://en.wikipedia.org/?curid=605891",
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Let's Dance (David Bowie song)",
+   "url": "https://en.wikipedia.org/?curid=3393868",
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fashion (David Bowie song)",
+   "url": "https://en.wikipedia.org/?curid=2183744",
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by David Bowie",
+   "url": "https://en.wikipedia.org/?curid=51156416",
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mick Ronson",
+   "url": "https://en.wikipedia.org/?curid=191861",
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beat Girl",
+   "url": "https://en.wikipedia.org/?curid=1115217",
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "John Barry (composer)",
+   "url": "https://en.wikipedia.org/?curid=199617",
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Girl Can't Help It",
+   "url": "https://en.wikipedia.org/?curid=2018791",
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eloise (Paul Ryan song)",
+   "url": "https://en.wikipedia.org/?curid=3276799",
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stars on 45 (song)",
+   "url": "https://en.wikipedia.org/?curid=3705354",
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Peter Gunn (song)",
+   "url": "https://en.wikipedia.org/?curid=25828644",
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Art of Noise",
+   "url": "https://en.wikipedia.org/?curid=179330",
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Art of Noise discography",
+   "url": "https://en.wikipedia.org/?curid=34431641",
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Best of The Art of Noise",
+   "url": "https://en.wikipedia.org/?curid=14499916",
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kiss (Prince song)",
+   "url": "https://en.wikipedia.org/?curid=1994813",
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Virginia Slims",
+   "url": "https://en.wikipedia.org/?curid=896238",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vulture Street (album)",
+   "url": "https://en.wikipedia.org/?curid=1186651",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Come on Over Baby (All I Want Is You)",
+   "url": "https://en.wikipedia.org/?curid=2443579",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1382309",
+   "title": "The Rockafeller Skank by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-the-rockafeller-skank-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of Fatboy Slim’s very well known songs that is still being played on the radio today",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-4e5f16e7-330e-4459-aa30-71a7aabac392",
+   "title": "The Rockafeller Skank by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/4e5f16e7-330e-4459-aa30-71a7aabac392",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Rockafeller Skank (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Join the Gang - David Bowie: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: glam rock, art rock, pop)\n- 샘플링: Beat Girl - The John Barry Orchestra: Genius와 MusicBrainz 모두 기록\n- 샘플링: Peter Gunn - The Art of Noise: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Vinyl Dog Vibe - Vinyl Dogs: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: I Fought the Law - Bobby Fuller Four: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Sliced Tomatoes - The Just Brothers: Genius와 MusicBrainz 모두 기록\n- 샘플링: Who You Wit II - JAŸ-Z: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop rap, east coast hip hop, hip hop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4411284",
+   "title": "The Rockafeller Skank",
+   "url": "https://en.wikipedia.org/wiki/The_Rockafeller_Skank",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The Rockafeller Skank\" is a song by English big beat musician and DJ Fatboy Slim. It was released as the lead single from his second studio album, You've Come a Long Way, Baby (1998), on 8 June 1998. The single peaked at number six on the UK Singles Chart in June 1998 and topped the Icelandic Singles Chart for a week the same month. It was the second Fatboy Slim single (after \"Praise You\") to chart on the US Billboard Hot 100, peaking at number 76. In 2022 and 2025, Rolling Stone and Billboard magazine included \"The Rockafeller Skank\" in their lists of the greatest dance songs of all time, at 199 and 83 respectively.\n\n## Critical reception\nLarry Flick from Billboard wrote, \"Using self-consciously old-school DJ techniques (scratching and repetition of a spoken phrase, dramatic tempo changes), Fatboy Slim has created an organically simple masterpiece. With the accessibility of Beck, the danceability of ska, and the sunny quality of the Beach Boys, the track has a sparse, magnetic beginning that builds in depth and intensity (with the addition of jangly guitar riffs and more complex beats) to a meticulous, frenetic climax. And the wind-down is no less danceable.\" \nWill Hermes from Entertainment Weekly called it a \"remarkable splice-rock roller coaster\". He added, \"Big, dynamic, spectacularly dumb, it grafts Duane Eddy guitar twang (via John Barry) onto Godzilla-goes-Motown beats, adds an MC non sequitur, and presses \"frappe\" on the digital blender. Result? The most potent DJ pop since \"Firestarter\". If this won't convert the techno-phobes, nothing will.\" \nA reviewer from Music & Media stated that the track \"easily matches the extremely high quality one would expect from a chart veteran with such names as the Housemartins, Beats International, The Mighty Dubcats and Pizzaman on his CV.\" He explained further, \"This time around, he's somehow managed to fuse big beat and dance with surf—seasoned with a slight pinch of punk—and has come up with what is probably the single most infectious sound around on the airwaves right now.\"\n\n## Music video\nThe music video, directed by Doug Aitken, starts with two men and a woman stealing from the supermarket in the background. (Known as Supermercado) As the song kicks in, they suddenly start running with wild, exaggerated energy — spinning, flipping, and popping in the middle of sidewalks, crosswalks, and public spaces. A woman in a car then comes to the market, wondering what was happening, as she drives off, shaking her head, before putting on an eight track tape from Fatboy Slim. (Most Likely to be Better Living Through Chemistry) When its day time, you will see the car go past two men who are dancing with a boombox, listening to the song, until meeting one with a car that starts dancing too. They then walk to a hotel, meet someone, and do a coin flip for them to come in. Once they are in, All 4 starts dancing, while 1 reveals a window with Fatboy Slim on a DJ Kit.\nIt then all changes as one of the same men from the start of the video enters a club, and then goes past a table with the sentence \"Right About Now, The Funk Soul Brother.\" The mood then changes, with a cowboy lip syncing the song, until a woman puts on The Rockafeller Skank on a jukebox, with the cowboy breaking his drink, and the DJ playing the song, with people dancing, and blowing bubblegum. It then turns to a man sleeping, until the scene changes to the beach, where they are driving a buggy, as they go surfing. A record player hovers over the sea while they show close-up shots of surfing, until the Vinyl Player explodes at the end, and shows the last close-up shot of a man surfing.\nSpike Jonze created an audition tape with the fictional dance company Torrance Community Dance Group performing to \"The Rockafeller Skank\"; a copy of this audition is featured on Fatboy Slim's Why Make Videos DVD. Jonze and the dance troupe would go on to create the official video for \"Praise You\". Fatboy Slim said it was a good idea, but he didn't really like it.\n\nVH1 ranked \"The Rockafeller Skank\" as #95 in their 100 Greatest Songs of the 90s.\n\n## Samples\nThe song features the repeated line \"Right about now, the funk soul brother / Check it out now, the funk soul brother\", which is a truncated vocal sample of rapper Lord Finesse on the track \"Vinyl Dogs Vibe\" by Vinyl Dogs. The original line, a spoken-word introduction to the instrumental track, was \"Check it out right about now, it's no other than the funk soul brother, the Lord Finesse. And you're welcome to the world of the Vinyl Dogs right about now\".\nLord Finesse spoke about his \"contribution\" for the first time in 2019. He recalled receiving a fax about Fatboy Slim wanting to use his vocal sample for \"The Rockafeller Skank\", to which he agreed. However, he was shocked to learn the song was not what he had in mind, thinking it was going to be hip-hop and not big beat. He called it a \"big mistake\" and expressed regret for not listening to the song first before sending his approval and not having someone look at the contract before he signed it. Regardless, Lord Finesse remains proud of the success of \"The Rockafeller Skank\" but says it could have been his \"retirement money\".\nThe song also features eight other samples, including a sample of the song \"Sliced Tomatoes\" by the band Just Brothers (a popular Northern soul track); The Bobby Fuller Four's \"I Fought the Law\" (featuring DeWayne Quirico's drum intro); \"Join the Gang\" by David Bowie; \"Who You Wit II\" by Jay-Z (pitched down vocals saying \"Rockafeller\"); and a sample of \"Beat Girl\" by John Barry and his Orchestra. Guitar lines were also sampled from \"Twistin' 'N' Twangin'\" by Duane Eddy and \"Why Can't You Love Me\" by Brian Poole & The Tremeloes, along with a shout from the song \"Soup\" by the J.J. All-Stars.\nFatboy Slim has stated that to clear the samples and release the song he had to release 100% of the track's royalties, meaning he receives no royalties himself.\nOn the album, the track is preceded by a short conversation between a radio DJ and a caller named Brad requesting the song. A real conversation that took place on Boston station WBCN (now known as WBMX), the tape was played for Fatboy Slim, who persuaded the station to allow him to use the audio on the album.\n\n## Legacy\nIn 2022, Rolling Stone ranked \"The Rockafeller Skank\" number 199 in their list of the \"200 Greatest Dance Songs of All Time\". In 2025, Billboard magazine ranked it number 83 in their list of \"The 100 Best Dance Songs of All Time\", writing, \"Fatboy Slim created a kaleidoscope of sound that's hypnotic and repetitive, but still manages to shift tempos and styles in the dazzling display from 1998, the era in which the English producer born Norman Cook was crossing over hard into pop culture (and the Hot 100) with his litany of era-defining hits. [...] Cook basically Frankensteins together the song from various elements, while adding his own flair to create the big beat essential.\"\n\n## \"Satisfaction Skank\"\nOn 11 December 2025, Cook released \"Satisfaction Skank\", a mashup of \"The Rockafeller Skank\" incorporating elements of the Rolling Stones' 1965 song \"(I Can't Get No) Satisfaction\". Cook had played the remix in his DJ sets for years, and it became one of the world's most bootlegged recordings. It was blocked from release until the Rolling Stones' management agreed to license its sample after several refusals. The Rolling Stones delivered the master tapes to Cook so he could create a higher-quality mix.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571624",
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way,_Baby",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Rockafeller Skank Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "You've Come a Long Way, Baby is the second studio album by English electronic music producer Fatboy Slim (Norman Cook). It was first released on 19 October 1998 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. You've Come a Long Way, Baby proved to be Cook's global breakthrough album, peaking at number one on the UK Albums Chart and number 34 on the US Billboard 200. Praised by critics for its sound and style, the album brought international attention to Cook, earning him a Brit Award in 1999, and was later certified four times platinum by the BPI and platinum by the RIAA. Four singles were released from the album: \"The Rockafeller Skank\", \"Gangster Tripping\", \"Praise You\", and \"Right Here, Right Now\", all of which peaked within the top ten on the UK Singles Chart. \"Build It Up – Tear It Down\" was also released as a promotional single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-605891",
+   "title": "David Bowie (1967 album)",
+   "url": "https://en.wikipedia.org/wiki/David_Bowie_(1967_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Join the Gang David Bowie song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "David Bowie is the debut studio album by the English musician David Bowie, originally released in the United Kingdom on 1 June 1967 through Decca subsidiary Deram Records. Produced by Mike Vernon and recorded from November 1966 to March 1967 in London, the album followed a string of singles Bowie released for Pye Records that failed to chart. Vernon hired numerous studio musicians for the album's sessions; Bowie and his former Buzz bandmate Derek Fearnley composed music charts themselves using a musical guidebook.\nThe album displays a baroque pop and music hall sound influenced by Anthony Newley and the Edwardian styles of contemporary British rock bands. The songs are primarily led by orchestral brass and woodwind instruments rather than traditional instruments in pop music at the time, although some tracks feature guitar. The lyrical content varies from lighthearted childhood innocence to drug use and totalitarianism, themes that Bowie would return to in later works. The cover artwork is a headshot of Bowie with a mod haircut and wearing a high-collared jacket.\nReleased in both mono and stereo mixes, David Bowie received positive reviews from music journalists but was a commercial failure due to a lack of promotion from Deram. Two tracks were omitted for its release in the United States in August 1967. Following its release, Bowie provided more tracks for Deram, all of which were rejected and led to his departure from the label. Retrospective reviews unfavourably compare David Bowie to Bowie's later works, but some recognise it positively on its own terms. The album was reissued in a two-disc deluxe edition in 2010, featuring both mixes and other tracks from the period.\n\n## Background\nDavid Bowie was let go from Pye Records in September 1966 following a string of singles that failed to chart. A lack of promotion from Pye also contributed to his disenchantment with the label. In order to secure him a new record contract, his soon-to-be manager Kenneth Pitt financed a recording session at London's RG Jones Recording Studios. On 18 October, Bowie and his backing band the Buzz conducted a four-hour session with a group of local studio musicians, producing a new version of the rejected Pye track \"The London Boys\" and two new songs, \"Rubber Band\" and \"The Gravedigger\". \nPitt showed acetates of the tracks to executives at Decca Records, who were impressed and signed Bowie to the label's progressive pop subsidiary label Deram Records. His contract gave him a deal that financed the production of a full-length studio album and paid £150 for the three tracks and a further advance of £100 for royalties on the album. According to the biographer Nicholas Pegg, being granted an album deal before having a hit single was a rare occurrence at the time. Decca A&R manager Hugh Mendl later said: \"I had a minor obsession about David—I just thought he was the most talented, magical person. ... I think I would have signed him even if he didn't have such obvious musical talent. But he did have talent. He was bursting with creativity.\"\n\n## Writing and recording\nBowie spent time before the album sessions writing songs, accumulating almost 30 new compositions. According to the author Paul Trynka, his songwriting focused less on traditional instrumentation and more in favour of orchestral arrangements, in the vein of the Beach Boys' recently released Pet Sounds. The sessions officially commenced on 14 November 1966 at Decca Studio 2 in West Hampstead, London with the recording of \"Uncle Arthur\" and \"She's Got Medals\". Decca in-house producer Mike Vernon handled production while Gus Dudgeon engineered. Bowie's band the Buzz contributed with the exception of keyboardist Derek Boyes. \n\nRather than hire an arranger, Bowie and Buzz member Derek \"Dek\" Fearnley used Freda Dinn's Observer's Guide to Music, a musical guidebook, to study orchestra arrangements and requested Vernon hire the appropriate musicians. Fearnley had little experience writing music charts, while Bowie could not read music at all, so Fearnley found it a daunting task, later stating: \"It was bloody hard work. I knew how to read the staves and that a bar had four crotches; David had never seen or written a note, so I was the one qualified to write stuff out.\" He found that when presenting the charts to the musicians, some of whom were members of the London Philharmonic Orchestra, they threw them back and requested new scores, which he had to do himself while Bowie monitored from the control room.\n\"There Is a Happy Land\", \"We Are Hungry Men\", \"Join the Gang\" and the B-side \"Did You Ever Have a Dream\" were completed by 24 November. Around the same time, Pitt and Bowie's current manager Ralph Horton decided that Bowie would cease live performances so he could focus on recording the album and that he would part ways with the Buzz. Bowie and the Buzz made their final live performance together on 2 December, the same day Deram issued the \"Rubber Band\" single. The sessions continued between 8 and 13 December with the recording of \"Sell Me a Coat\", \"Little Bombardier\", \"Silly Boy Blue\", \"Maid of Bond Street\", \"Come and Buy My Toys\" and \"The Gravedigger\", now titled \"Please Mr. Gravedigger\".\nBesides the orchestra, Vernon hired several uncredited session musicians who were integral to the album's sound; credited players included guitarist John Renbourn, whose playing is heard prominently on \"Come and Buy My Toys\", and multi-instrumentalist Big Jim Sullivan, who contributed banjo and sitar on \"Did You Ever Have a Dream\" and \"Join the Gang\", respectively. Fearnley's friend Marion Constable also contributed backing vocals to \"Silly Boy Blue\". Vernon recalled having \"a lot of fun\" during the sessions and described Bowie as \"the easiest person to work with\", further adding that \"some of the melodies were extremely good, and the actual material, the lyrics, had a quality that was quite unique\". Dudgeon also found the material unique, telling the biographer David Buckley that \"the music was very filmic, all very visual and all quite honest and unaffected\".\nA provisional running order was drawn up at the end of December 1966, which included tracks that were absent from the final album, such as \"Did You Ever Have a Dream\", \"Your Funny Smile\" and \"Bunny Thing\". In mid-January 1967, Bowie fired Horton as his manager after months of financial mismanagement and hired Pitt in his place. Bowie and the musicians reconvened at Decca on 26 January, recording the backing tracks for \"The Laughing Gnome\" and \"The Gospel According to Tony Day\", which were chosen as the next single; vocals were added in early February. A new version of \"Rubber Band\" was recorded for inclusion on the album on 25 February, as well as \"Love You till Tuesday\" and \"When I Live My Dream\". These tracks featured uncredited arrangements by Arthur Greenslade. The sessions completed on 1 March. \nDavid Bowie was mixed in both mono and stereo, making it one of the first albums to be released in both formats. According to Pegg, the two variants featured minor differences in instrumentation and mixing: mono editions used slightly different mixes of \"Uncle Arthur\" and \"Please Mr. Gravedigger\".\n\n## Styles and themes\nDavid Bowie consists of 14 tracks, all written entirely by Bowie. His influences at this time included Anthony Newley, music hall acts like Tommy Steele, British-centred material by Ray Davies of the Kinks, Syd Barrett's psychedelic nursery rhymes for early Pink Floyd and the Edwardian flair shared by the contemporary works of the Kinks and the Beatles. Pitt's desire for Bowie to become an \"all-around entertainer\" rather than a \"rock star\" also impacted the songwriter's style. According to the author James E. Perone, the songs include styles of up-tempo pop, rock and waltz; BBC Music retrospectively categorised David Bowie as baroque pop and music hall. Rather than using traditional instruments in pop music at the time, such as guitar, piano, bass and drums, the instruments on David Bowie likened to those in music hall and classical music, such as brass instruments (tuba, trumpet and French horn) and woodwind instruments (bassoon, oboe, English horn and piccolo). Buckley notes almost a complete absence of lead guitar in the final mix.\nBrass-led tracks include \"Rubber Band\", \"Little Bombardier\" and \"Maid of Bond Street\", woodwind-led tracks include \"Uncle Arthur\" and \"She's Got Medals\". \"Little Bombardier\" and \"Maid of Bond Street\" are in waltz time, while \"Join the Gang\" includes sitar and a musical quotation of the Spencer Davis Group's recent hit \"Gimme Some Lovin'\". Newley's influence is present on \"Love You till Tuesday\", \"Little Bombardier\" and \"She's Got Medals\". Regarding the influence, Newley himself stated in 1992: \"I always made fun of it, in a sense. Most of my records ended in a stupid giggle, trying to tell people that I wasn't being serious. I think Bowie liked that irreverent thing, and his delivery was very similar to mine, that Cockney thing.\"\n\n\"Love You till Tuesday\" and \"Come and Buy My Toys\" are among the few songs on the album with an acoustic guitar, the former heavily augmented by strings. The latter is noted by the biographer Chris O'Leary as more minimalist in nature, and exemplifies folk in a way the author Peter Doggett likens to Simon & Garfunkel. \"Please Mr. Gravedigger\", which Buckley described as \"one of pop's genuinely crazy moments\", utilises various studio sound effects and no backing instrumentation. Biographers compare it to a radio play from the 1940s and 1950s and consider it a comedic parody of the old British song \"Oh! Mr Porter\".\nLike the music, the lyrical themes on David Bowie are widespread, ranging from lighthearted, to dark, to funny to sarcastic. The characters range from societal outcasts, to losers, \"near-philosophers\" and dictators. According to O'Leary, David Bowie found Bowie composing third-person narratives compared to the first-person love stories of his previous releases, a statement echoed by Kevin Cann, who likens the song narratives to traditional folk stories. In 1976, Bowie commented that \"the idea of writing sort of short stories, I thought was quite novel at the time\". Marc Spitz writes that David Bowie contains several \"vaguely dark, arcane English story songs\" (\"Please Mr. Gravedigger\", \"Uncle Arthur\", \"Maid on Bond Street\") that Pitt envisioned Bowie performing in lounges. \"Rubber Band\", \"Little Bombardier\" and \"She's Got Medals\" all evoke the Edwardian theme.\nLighthearted themes, such as childhood innocence, are celebrated in \"Sell Me a Coat\", \"When I Live My Dream\" and \"Come and Buy My Toys\", as well as the psychedelic-influenced \"There Is a Happy Land\", which took its title and subject matter from the Andrew Young hymn of the same name. \"Silly Boy Blue\" expresses Bowie's then-recent interest in Buddhism. Darker ideals such as peer pressure and drug use are discussed in \"Join the Gang\", while \"We Are Hungry Men\" depicts a totalitarian world that reflects messianic worship and cannibalism in a comedic way. \"Little Bombardier\" concerns a war veteran who is forced to leave town after being suspected for pedophilia, and the a cappella \"Please Mr. Gravedigger\" details a child-murderer contemplating his next victim while standing in a graveyard.\n\n## Release\nDavid Bowie was released in the United Kingdom on 1 June 1967, with the catalogue numbers DML 1007 (mono) and SML 1007 (stereo). Its release coincided with the Beatles' Sgt. Pepper's Lonely Hearts Club Band. The American release, issued in August 1967, omitted \"We Are Hungry Men\" and \"Maid of Bond Street\", which Pegg speculates was possibly due to the US practice of trimming track listings in order to \"reduce publishing royalties\".\nThe sleeve photograph is a full-headshot of Bowie in a mod haircut wearing a high-collared jacket. The sleeve was taken by Fearnley's brother Gerald in his basement studio near Marble Arch, where Bowie and Dek Fearnley had conducted rehearsals for the sessions. Bowie himself chose the jacket and later recalled that he was \"very proud\" of it, quipping that \"it was actually tailored\". Spitz considers the image \"very rooted\" in the mid-1960s, while Consequence of Sound's Blake Goble called it \"perhaps the most uninteresting and dated album cover of Bowie's career\" in 2018. Pitt's sleeve notes described Bowie's vision as \"straight and sharp as a laser beam. It cuts through hypocrisy, prejudice and cant. It sees the bitterness of humanity, but rarely bitterly. It sees the humour in our failings, the pathos of our virtues.\" \nDespite promotional attempts by other countries outside the UK and US, David Bowie was a commercial failure, in part due to lack of promotion from Deram; the label were unimpressed with the \"Rubber Band\" single and one of the executives who was instrumental in Bowie's signing departed the company in May 1967, leaving little confidence in Bowie. Vernon later felt that Decca \"didn't understand what rock music was ... at all\". Bowie's other Deram singles \"The Laughing Gnome\" and a remake of \"Love You till Tuesday\", issued in April and July, respectively, both failed to chart, further signalling his downturn with the label.\n\n## Reception\nDavid Bowie received few, albeit positive, reviews from music critics on release. In the New Musical Express, Allen Evans praised the record as \"all very refreshing\" and called the artist \"a very promising talent\", with \"a fresh sound to [Bowie and Fearnley's] light musical arrangements\". Chris Welch of Melody Maker enjoyed the album as \"a singularly rewarding collection\" featuring \"excellent\" production. Welch was surprised Bowie had yet to impact the pop scene. A reviewer for Disc & Music Echo described the album as \"a remarkable, creative debut album by a 19-year-old Londoner\", declaring: \"Here is a new talent that deserves attention, for though David Bowie has no great voice, he can project words with a cheeky 'side' that is endearing yet not precious ... full of abstract fascination. Try David Bowie. He's something new.\" The journalist also suggested that Bowie could garner more attention if he \"gets the breaker and the right singles\". Pitt sent copies of David Bowie to music executives in order to generate publicity, receiving letters of admiration from Lionel Bart, Bryan Forbes and Franco Zeffirelli.\n\n## Subsequent events\nAfter the album's failure, Bowie recorded several more tracks for Deram from late 1967 to early 1968 as potential singles, all of which were rejected. Departing from the sound of David Bowie, these included \"Let Me Sleep Beside You\", \"Karma Man\", a new version of \"When I Live My Dream\", \"In the Heat of the Morning\" and a remake of \"London Bye Ta–Ta\". The failure of David Bowie, its singles and failed follow-up attempts led to Bowie's departure from Deram in May 1968. Outside of music, he acted in mime actor Lindsay Kemp's play Pierrot in Turquoise throughout early 1968, performing the David Bowie songs \"When I Live My D",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1115217",
+   "title": "Beat Girl",
+   "url": "https://en.wikipedia.org/wiki/Beat_Girl",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Beat Girl The John Barry Orchestra song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Beat Girl is a 1960 British teen exploitation drama film directed by Edmond T. Gréville. The film was released in the United States under the title Wild for Kicks.\nThe title character of Beat Girl was played by starlet Gillian Hills, who later went on to have numerous small roles in 1960s and 1970s films, such as Blowup (1966) and A Clockwork Orange (1971), and became a successful yé-yé singer in France. Beat Girl marked the first film roles of British pop idol Adam Faith and actor Peter McEnery, although it was not released until after other films featuring Faith (Never Let Go (1960)) and McEnery (Tunes of Glory (1960)) had already come out. The film also features Christopher Lee and Nigel Green as strip joint operators, and Oliver Reed in a small role as one of the \"beat\" youth.\nThe original music was composer John Barry's first film commission, and was performed by the John Barry Seven and Orchestra, Adam Faith, and Shirley Anne Field. The Beat Girl soundtrack was the first British soundtrack to be released on a vinyl LP. It reached number 11 on the UK Albums Chart, paving the way for the release of other film soundtrack albums.\n\n## Plot\nPaul Linden, a wealthy, middle-aged architect, returns home to Kensington, London. Previously divorced, he brings his new wife, 24-year-old Nichole, whom he has just married in Paris. Paul's teenage daughter, Jennifer, is resentful of his remarriage and rejects Nichole's friendly overtures. After Paul and Nichole go to bed, Jennifer sneaks out to the Off-Beat café in Soho for an evening of rock music and dancing with her friends.\nThe next day Nichole plans to meet Jennifer at Saint Martin's School of Art, where the latter studies, so they can have lunch together. At lunchtime Nichole arrives at St Martin's but learns that Jennifer has gone to the Off-Beat. There Nicole confronts Jennifer in front of her friends and reminds her to be home for Paul's important business dinner that night. While leaving, Nichole passes Greta, the star performer at the strip club across the street. Greta recognises Nichole and greets her by name. However Nichole ignores her. Jennifer suspects that Nichole was also a stripper before meeting Paul.\nAt Paul's business dinner Jennifer tries to embarrass Nichole in front of the guests by bringing up the encounter with the stripper. After the guests leave Paul questions Nichole, who says that she knew Greta in Paris and that they were in ballet together but Greta pursued a different way of life and Nichole lost track of her. Paul accepts her explanation but Jennifer goes to the strip club to ask Greta direct. Greta initially claims that she made a mistake and does not know Nichole, but under pressure from her boyfriend, strip club manager Kenny King, she reveals that she and Nichole worked together as strippers and occasional prostitutes in Paris. Jennifer, encouraged by Kenny, becomes enamoured with the idea of becoming a stripper herself. Jennifer is caught by Paul and Nichole coming home from the strip club late at night and a confrontation ensues. Jennifer reveals that she has spoken to Greta and threatens to tell Paul what she has learned if Nichole does not stay out of her life. At the strip club Nicole tells Kenny and Greta to stay away from Jennifer. Kenny says that Jennifer will be welcome there any time and that if Nichole interferes he will tell Paul about her past.\nThat night Jennifer and her friends dance at Chislehurst Caves and participate in a car race and a game of chicken on railway tracks, where the last person to leave the rails before the train arrives (Jennifer) wins. Jennifer invites everyone to continue the party at her house, since Paul is out of town and Nichole presumably will not interfere. Jennifer accepts a dare to \"strip like a Frenchie\" and begins a striptease to music, but when she gets down to her underwear Nichole bursts from her bedroom and stops her. Then Paul arrives home and breaks up the party, throwing all of the beatniks out of his house. Jennifer angrily tells Paul about Nichole's activities in Paris. Nichole, crying, admits that it is true and explains that she only did it because she was broke and hungry. Paul and Nichole profess their love for each other and reconcile.\nJennifer goes to the café but now finds it boring. She walks out on her friends and meets Kenny at the strip club. Kenny invites her to go to Paris with him, where he can train her to be a star stripper. Greta later learns that Kenny plans to leave her and go off with Jennifer. As Kenny makes a pass at Jennifer, someone stabs him to death. The club staff, thinking Jennifer has killed Kenny, lock her in a room and call the police. Jennifer screams that she did not do it and the real culprit, Greta, emerges from behind a curtain. Meanwhile Teddy Boys vandalise the car of Tony (one of Jennifer's friends) and smash the guitar of Dave (another of Jennifer's friends), initiating a confrontation between the two groups. Paul and Nichole arrive searching for Jennifer while the police drag her out of the strip club. The police release Jennifer to Paul and Nichole and they return home, arms around one another, as Dave throws his broken guitar in the rubbish.\n\n## Filming\nGeorge Minter, who ran Renown Pictures, said he wanted to make a picture \"for the kids\".\nGillian Hills had been discovered by Roger Vadim, who considered casting her in Les liaisons dangereuses. He elected not to do so, and Hills made her film debut in this movie instead.\nFilming started 27 July 1959. The movie was filmed at MGM-British Studios at Borehamwood, Hertfordshire, UK, with exteriors filmed in Soho and Chislehurst Caves (then in Kent).\nPascaline, the Haitian exotic dancer who appears in a sequence performing with a scarf, had performed in real life as an exotic dancer at the Crazy Horse Saloon in Paris.\n\n## Music\nAfter Adam Faith was cast, John Barry was asked to compose the film soundtrack, because he had already been collaborating with Faith as an arranger. \nBarry was subsequently hired to score Faith's next films, Never Let Go (1960) and Mix Me a Person (1962), leading to Barry's successful career as a composer and arranger of film music. \nIn addition to the Beat Girl soundtrack LP reaching number 11 in the album charts, the song \"Made You,\" composed by John Barry and Trevor Peacock and performed in the film by Faith, achieved minor hit status before being banned by the BBC for suggestive lyrics. A sample from the title track is used in \"The Rockafeller Skank,\" a 1998 single by Fatboy Slim, for which Barry receives a co-writer credit.\n\n## Release\nSome versions of the released film have cut the original striptease sequences (which included topless nudity), some exposition scenes set in the strip club, the \"chicken\" game scene, and/or some opening exposition scenes with David Farrar and Noëlle Adam on a train and then with Gillian Hills at their London home.\n\n## Censorship\nWhen the original script, entitled \"Striptease Girl,\" was submitted to the British Board of Film Censors in March 1959, the reviewer termed it \"machine-made dirt\" and \"the worst script I have read for some years\". The project was then renamed \"Beat Girl\" and nudity was reduced, but censors still objected to scenes of strip tease, juvenile delinquency, and teenagers playing \"chicken\" by lying on railway tracks in front of an oncoming train. Ultimately, the film received an \"X\" certificate, causing its release to be delayed because it was queued behind a glut of other X-rated films.\n\n## Critical reception\nThe film was bought for distribution by Victoria Films and did \"exceptionally well\" playing over 1,000 theatres, despite receiving bad reviews.\nKine Weekly wrote: \"JEAN-AGE melodrama, with songs. Set mainly in Soho, it's about a self-willed fifteen-year-old beatnik daughter of a successful architect, who resents her father's pretty French second wife and decides to live for kicks, but soon gets into hot water and, chastened, returns lo the old nest. The tale is not particularly original, but the principal adults' and teenagers' performances are first-class, the list of ”cool” guest artists stretches as long as your arm, and the numbers head the current hit parade. And that's not all. the film's musical score, played by topnotch John Barry and his Orchestra and sung by Shirley Ann Field and Adam Faith, is the first to be recorded in its entirety on a long-playing disc. Pre-sold, the opus can hardly miss. Outstanding British gimmick offering\"\nVariety said: \"Cheap little dualer about a London kid who gets mixed up with beatniks, striptease, murder and problems with her father and stepmother; may click with undiscriminating audiences.\"\nLeslie Halliwell called the film a \"Risible exposé-style melodrama.\"\nThe Radio Times Guide to Films gave the film 2/5 stars, writing: \"[this] failed attempt to launch Adam Faith as yet another of Britain's answers to Elvis Presley is now a great pop history lesson in teenage attitudes and rock 'n' roll rebellion, complete with cool jive talk and swinging sounds.\"\nSight and Sound said: \"Beat Girl evidently has one eye on US product such as Rebel Without a Cause, offering a largely studio set, mock ethnographic survey of the new teenage tribe frequenting Soho coffee bars and basement clubs, playing chicken on country roads and talking in a brand new argot (“Straight from the fridge, dad!\"), which screenwriter Dail Ambler quite possibly made up for the occasion. It's a film as flummoxed as super-square patriarch David Farrar's permanently creased brow, which perhaps explains why the producers hedged their bets by situating a striptease show across the street from the kids' espresso stop, allowing extensive onstage footage to be tailored for various export versions. ... Like so much British cinema of the time, It's a muddled yet fascinating affair, which somehow manages to look to the future in spite of itself.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-25828644",
+   "title": "Peter Gunn (song)",
+   "url": "https://en.wikipedia.org/wiki/Peter_Gunn_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Peter Gunn\" is the theme music composed by Henry Mancini for the television show of the same name. The song was the opening track on the original soundtrack album, The Music from Peter Gunn, released by RCA Victor in 1959. For his work writing the theme and score to \"Peter Gunn\", Mancini was nominated for an Emmy Award (Best Musical Contribution to a Television Program) and won two Grammys (Album of the Year & Best Arrangement). In 2005, the song was inducted into the Grammy Hall of Fame.\n\n## Recording and releases\nIn his 1989 autobiography, Did They Mention the Music?, Mancini states:The Peter Gunn title theme actually derives more from rock and roll than from jazz. I used guitar and piano in unison, playing what is known in music as an ostinato, which means obstinate. It was sustained throughout the piece, giving it a sinister effect, with some frightened saxophone sounds and some shouting brass. The piece has one chord throughout and a super-simple top line.\nIn the original recording of the song, the piano riff is played by John Williams, who went on to become an influential film composer. Mancini arranged the first single version of the song for trumpeter Ray Anthony in 1959. Recorded for Capitol Records at Radio Recorders and featuring tenor saxophonist Plas Johnson, it reached number eight on the Billboard Hot 100, number 12 on the R&B chart, and number 13 in Canada.\nMancini has recorded several different versions of his theme music including \"Señor Peter Gunn\" on his 1965 album, The Latin Sound of Henry Mancini, and in a new arrangement for the 1967 movie Gunn...Number One!.\nLyrics were added by Jay Livingston and Ray Evans and first recorded in 1965 by Sarah Vaughan in an arrangement by Bill Holman on her album Sarah Vaughan Sings the Mancini Songbook. Mancini also recorded a vocal version titled \"Bye Bye\" that is on his 1967 soundtrack album Gunn...Number One!.\n\n## Other charting versions\nIn addition to the many different arrangements of the \"Peter Gunn\" theme recorded by Mancini, the music has also been recorded by numerous other artists.  Versions that reached the record charts include:\n\nAn instrumental version by guitarist Duane Eddy featuring Steve Douglas on saxophone reached number six on the UK Singles Chart on June 25, 1959, number 27 on the Billboard Hot 100 on November 14, 1960, and number 30 in Canada November 28, 1960.\nDeodato released a version of the song in 1976, which reached number 20 on the US dance chart, number 84 on the Billboard Hot 100, and number 96 on the R&B chart.\nArt of Noise released a version of the song featuring Eddy in 1986, which reached number two on the US dance chart, number eight in the UK, number 14 in Canada, and number 50 on the Billboard Hot 100. It was featured on their 1986 album In Visible Silence, and was awarded a Grammy for Best Rock Instrumental Performance. In Canada, the song spent 20 weeks in the top 100, and was number 84 in the year-end chart.\nThe B-52's adapted Mancini's ostinato or riff and added lyrics for their song \"Planet Claire\". It is used as the opening track on the group's 1979 self-titled debut album. In AllMusic review, Stewart Mason describes the instrumental opening to the song as \"space sounds blend[ing] into a jumpy, speeded-up version of Henry Mancini's 'Peter Gunn' theme mixed with sounds that could have been lifted from one of Joe Meek's 'Telstar' follow-ups, followed by a lengthy wordless vocal and organ section that recalls the theme from Star Trek.\"  Released on an EP, it reached number 24 on Billboard's Disco Hot 100 chart.\nPittsburgh-based rock band The Silencers included a pounding guitar-driven cover of the song on their 1980 LP \"Rock and Roll Enforcers.\" It was the opening song of their medley video that premiered on the day that MTV began operation: August 1, 1981. It was the 40th song ever shown on the network (see list of all videos). The video was played in regular rotation on MTV and was voted the #3 most popular video of 1981.\nProgressive rock band Emerson, Lake & Palmer released a version of the song as a single from their 1979 live album Emerson, Lake & Palmer in Concert. It was nominated for best rock instrumental at the 23rd Annual Grammy Awards.\n\n## Notable media appearances\n\"Peter Gunn\" appeared as background music in various scenes of the film The Blues Brothers and on its soundtrack album, as recorded by The Blues Brothers Band.\nAn electronic arrangement of \"Peter Gunn\" plays throughout the video game Spy Hunter and Spy Hunter II.\nThe theme was used in Stitch! The Movie and The Lion King 1½, as well as Waterworld.\nThe song was featured in the video game Rock n' Roll Racing.\nThe B-52s sampled \"Peter Gunn\" for their song \"Planet Claire\".\nThe Sopranos episode \"Mr. Ruggerio's Neighborhood\" features \"Peter Gunn\" repeatedly, including as a mashup with \"Every Breath You Take\" by The Police.\n\"Peter Gunn\" served as the opening theme music for the East German TV drama, Blaulicht.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-179330",
+   "title": "Art of Noise",
+   "url": "https://en.wikipedia.org/wiki/Art_of_Noise",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Peter Gunn The Art of Noise song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Art of Noise were a British avant-garde and electronic group formed in early 1983 by audio engineer and record producer Gary Langan and programmer J. J. Jeczalik, along with keyboardist and arranger Anne Dudley, producer Trevor Horn, and music journalist Paul Morley. The group had international Top 20 hits with its interpretations of \"Kiss\", featuring Tom Jones, and the instrumental \"Peter Gunn\", which won a 1986 Grammy Award.\nThe group's mostly instrumental compositions were novel melodic sound collages based on digital sampler technology, which was new at the time. Inspired by turn-of-the-20th-century revolutions in music, the Art of Noise were initially packaged as a faceless anti- or non-group, blurring the distinction between the art and its creators. The band is noted for innovative use of electronics and computers in pop music, particularly its innovative use of sampling.\n\n## Beginnings\nThe technological impetus for the Art of Noise was the advent of the Fairlight CMI sampler. With the Fairlight, short digital sound recordings called samples could be played using a piano-like keyboard, while a computer processor altered such characteristics as pitch and timbre. Music producer Trevor Horn was among the early adopters of Fairlight. While some musicians were using samples as adornment in their works, Horn and his colleagues saw the potential to craft entire compositions with the sampler.\nIn 1981, Horn's production team included programmer J. J. Jeczalik, engineer Gary Langan and keyboard player/string arranger Anne Dudley. The team produced ABC's 1982 debut album The Lexicon of Love, increasingly using the Fairlight to tweak live-based elements of performance but also to embellish the compositions with sound effects such as a cash register's bell on \"Date Stamp\" (Dudley also co-wrote a track on the album, which launched her scoring career). The team also worked on Malcolm McLaren's 1982 album Duck Rock and would go on to work with Frankie Goes to Hollywood on what would become the album Welcome to the Pleasuredome (realised predominantly on Fairlight).\nDuring January 1983, Horn's team were working on the Yes comeback album 90125 – Horn as producer, Langan as engineer, and Dudley and Jeczalik providing arrangements and keyboard programming. During the sessions, Jeczalik and Langan took a scrapped Alan White drum riff and sampled it into the Fairlight using the device's Page R sequencer (the first time an entire drum pattern had been sampled into the machine). Jeczalik and Langan then added non-musical sounds on top of it, before playing the track to Horn. This in turn resulted in the Red & Blue Mix of Yes's \"Owner of a Lonely Heart\" single, which showcased the prototype sound of The Art of Noise.\nSeeing further potential in the idea, Horn teamed Jeczalik and Langan with Dudley in February to develop the project and brought in one of his business partners, ex-NME journalist Paul Morley, as a provider of concepts, art direction and marketing ideas. Morley came up with the project name (taken from the essay \"The Art of Noises\" by noted futurist Luigi Russolo, and finalised at Jeczalik's request by dropping the final 's'). Much later, in a July 2002 article penned for The Guardian, Morley wrote \"I loved the name Art of Noise so much that I forced my way into the group. If over the years people asked me what I did in the group, I replied that I named them, and it was such a great name, that was enough to justify my role. I was the Ringo Starr of Art of Noise. I made the tea. Oh, and I wrote the lyrics to one of the loveliest pieces of pop music ever - Moments in Love.\" Horn himself joined the new group as production advisor and provider of further ideas. This was the first time that he had been part of a group since parting company with his The Buggles' partner Geoff Downes (after they had been part of Yes). It would also be the first and last time that he would enjoy chart success as an artist since the new wave hit in 1979 with \"Video Killed the Radio Star\" (not counting writing credits on The Dollar Album).\n\n## Who's Afraid of the Art of Noise? (1983–1984)\nThe debut Art of Noise EP, Into Battle with the Art of Noise, appeared in September 1983 on Horn's fledgling ZTT label. Many of the samples originally used on 90125 reappeared on the EP, which immediately scored a hit in the urban and alternative dance charts in the US with the highly percussive, cut-up instrumental track \"Beat Box\",  a favourite among body-poppers.\nThe first Art of Noise album, Who's Afraid of the Art of Noise? was released in 1984. During this period, the group presented themselves as faceless (using masks, minimal personal appearances, or even absence from promotion to indicate that the Art of Noise was not a standard rock or pop band which promoted and mythologised its members as individuals).\n\nAnne: When the group first started, we thought it would be a good idea to have an image that wasn't based around a fashion look. We thought it would encourage people to look at the music instead of the members of the band. It didn't last for long, though.\nGary: It really doesn't seem a lot different, actually; the responsibility a lot more different; it's probably more fun, more risk to it.\nAnne: There's a very big risk in America because they think we're black; we were voted the second best new black act. We are wondering how we can quite cope with this.\nGary: There was at one point there came along an instrument that nobody had really used and we were lucky that we had one we could use. There are certain things you can do with it that you're not able to do with anything else. So it was a question of experimenting with that, and things really took off from there.\nAnne: This is the famous Fairlight music computer, which you may have heard of.\n\nGary: Which plays an important part. I really think that the music is more important than the personality. The fashion around a personality seems to change a lot quicker than that around music.\n\"Moments in Love\", a ten-minute instrumental ode to sensuality that appeared on both Into Battle and Who's Afraid, was remixed and released as a single in 1985. The song was first released in the US in 1983, where it was a moderate hit on the US R&B singles chart. It was played at one of Madonna's weddings; sampled by Mýa in her hit single \"It's All About Me,\" which featured Sisqó; used in the soundtrack of the movie Pumping Iron II: The Women; featured in the Indian movie Koi...Mil Gaya; name-dropped in the opening pages of Sister Souljah's 2011 novel Midnight and the Meaning of Love (as \"Moments of Love\"); interpolated in King Sun's song “Hey, Love”; used in a number of advertisements; and remixed, covered, and sampled by numerous other artists. It has also appeared in numerous chill out compilations and has become a staple of smooth jazz radio station playlists. \"Moments in Love\" has been remixed many times, with names such as \"Moments in Bed\" and \"Moments in love 7\" Master Rejected\". Most \"Moments in Love\" remixes can be found in the box set And What Have You Done with My Body, God?\nAn October 1984 feature in Smash Hits magazine indicated several of Morley and Horn's plans for the group's subsequent projects. These included a cover of \"Video Killed the Radio Star\", originally by The Buggles (Horn and Geoff Downes); Raiding the 20th Century, an album using sounds from throughout the 20th century as source material; the score for The Living End, a film written by Morley and directed by Godley & Creme; and the soundtrack for a ballet.\n\"Close (to the Edit)\" was issued in October that year. The single was Art of Noise's first major UK hit, reaching number eight in the UK Singles Chart in November 1984.\n\n## Split of original line-up (1985)\nIn 1985, Dudley, Jeczalik, and Langan made an acrimonious split from Morley and Horn as well as from the ZTT label.\nIn a post-split interview for Melody Maker in October 1985, Jeczalik indicated that he and Morley did not get along and that he felt Morley's writing was pretentious. Jeczalik responded to a question about the level of Morley and Horn's involvement in Who's Afraid by saying, \"It's difficult to tell. We say approximately 1.73 percent, but it could even be as high as two percent. You see, all that has happened is that Gary and I started something, it was taken away, and we have taken steps to get it back.\" In the same interview, Dudley indicated she felt parts of Who's Afraid were of dubious quality.\nMuch later, Morley would comment \"When Trevor and I left, (Jeczalik, Langan and Dudley) became a novelty group who had hits with Tom Jones.\" His disdain for the artistic direction of The Art of Noise once he was no longer involved with it was even more evident in other articles he penned, including the liner notes of the 1986 compilation album Daft (under the name Otto Flake) and a September 2002 article for The Observer.\n\n## In Visible Silence (1986)\nAfter the split, Dudley, Jeczalik, and Langan moved to the UK-based China Records label, taking the Art of Noise name with them. Some of the band's original imagery and ethos was retained for their second album, In Visible Silence. This album spawned the Grammy Award-winning cover of the Peter Gunn theme, recorded with Duane Eddy, who had a hit with Peter Gunn in 1959. The Art of Noise collaboration reached number two on the Billboard dance charts. The Peter Gunn video featured comedian Rik Mayall in a parody of the private eye film genre. The piece would later be used as the theme music for the 2008 BBC TV series Bill Oddie's Wild Side.\nFrom the same album, the \"Beat Box\"-like single \"Legs\" (using the same drum sounds) was a mild underground hit in dance clubs. In 1986, the album track \"Paranoimia\" achieved some success when a remix of it was released as a single with overdubbed vocal samples provided by Matt Frewer as the supposedly computer-generated character Max Headroom. Frewer also appeared as Max Headroom in the music video for the track.\nAround 1986, Jeczalik and Dudley started appearing in photographs without masks, alienating some fans that had come to appreciate Morley's \"art for art's sake\" aesthetic. The upcoming soundtrack pieces continued The Art of Noise's evolution into a pop band and away from Morley's faceless \"non-group.\"\n\n## In No Sense? Nonsense!, Below the Waste, and the split (1987–1990)\nBy 1987, the band's membership was down to just Jeczalik and Dudley. That year saw the release of their album In No Sense? Nonsense!  The album featured Jeczalik's most advanced rhythmic collages to date, plus lush string arrangements, pieces for boys' choir, and keyboard melodies from Dudley. It did not produce any hits, although their record label made efforts to push remixes of \"Dragnet\" into the dance clubs and the single reached No. 60 on the UK Singles Chart.\nIn 1987, The Art of Noise provided the score for two movies, Hiding Out and Dragnet, and one particular movement was used in both films. Their brass-based connecting passage between sections from the original Dragnet television show's theme song was used as incidental music during a dramatic scene—an armed chase through the rafters of a gymnasium—near the end of Hiding Out.\nIn 1988, a one-off collaboration with singer Tom Jones (a cover of Prince's \"Kiss\" – a staple in Jones' stage shows) renewed the public's interest in the Art of Noise and provided the group's biggest hit in the mainstream. The track appeared on several albums by Jones, and China Records included the song on the greatest hits compilation The Best of The Art of Noise, the first edition of which also contained tracks licensed from ZTT.\nThe follow-up album, Below the Waste, failed to achieve much success upon its release in 1989. It did spawn the memorable single \"Yebo!\" (featuring the unique vocals of Zulu performers Mahlathini and the Mahotella Queens). Both cassette and CD versions include two bonus tracks in the form of \"Robinson Crusoe\", and the \"James Bond Theme\".\nIn 1990, Dudley and Jeczalik declared that the Art of Noise had officially disbanded.\n\n## Interim (compilations, failed reformations and solo work)\nAlthough Dudley and Jeczalik had already dissolved the group, in 1990 they assisted in the promotion of the lightly remixed compilation The Ambient Collection, which the China label released to cash in on the burgeoning ambient house scene. Jeczalik approved the remixes that appeared on The FON Mixes the following year. The rest of the decade saw China Records releasing further Art of Noise compilations: The Drum and Bass Collection, Art Works, and reissues of Best of without the ZTT-era tracks. Some of these featured new remixes by other artists.\nAccording to an interview with J.J. Jeczalik reported in the ZTT fanzine Outside World  in 1991, Jeczalik, Dudley and Langan were inspired by the commercial success of The FON Mixes and had discussed reuniting the group as a trio again. In preparation to record a new album, Jeczalik and Langan travelled to Cuba to gather new source material. However, no new recordings were produced with the new line-up, and the Art of Noise remained defunct.\nDudley became well known for composing numerous film and television scores during the 1990s. The most famous of these is probably The Full Monty, which won an Academy Award for Original Music Score. She also collaborated with Killing Joke's Jaz Coleman on the 1990 album Songs from the Victorious City (inspired by a trip the two made to Egypt) and produced two tracks for the 1993 Deborah Harry album Debravation (\"Strike Me Pink\", which she also co-wrote and played keyboards on, and \"Mood Ring\").  She has scored orchestrations for dozens of pop releases over the years, and both scored and produced the album Voice for her neighbour Alison Moyet. Cathy Dennis added lyrics to one of Dudley's compositions and recorded it as \"Too Many Walls\", which became a US Top 10 hit in 1991.\nIn 1995–1997, Jeczalik and In No Sense? Nonsense! coengineer Bob Kraushaar produced a number of instrumentals oriented toward dance clubs under the name Art of Silence, issuing an album titled artofsilence.co.uk. Jeczalik also embarked on a new career in trading in futures contracts.\nThe Art of Noise also received a full writing credit for The Prodigy's \"Firestarter\", which samples the female \"hey, hey\" voice from \"Close to the Edit\". The Prodigy also contributed the remix \"Instruments of Darkness (All of Us are One People)\" to the 1991 compilation The FON Mixes. Also, an edited version of \"Close to the Edit\" is featured on the monthly educational Amiga game Ready Robot Club. The Art of Noise are also credited for the music to the ITV series The Krypton Factor.\n\n## The reunion and The Seduction of Claude Debussy (1998–2000)\nIn 1998, Horn, Morley, and Dudley began talking about the original intent of the project, its relevance in 20th-century music, and the impending turn of a new century. The group temporarily reformed, adding guitaris",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,573 @@
+{
+ "song_id": 51899,
+ "full_title": "Niggas in Paris by JAŸ-Z & Kanye West",
+ "queries": [
+  "Niggas in Paris JAŸ-Z song",
+  "Baptizing Scene Reverend W.A. Donaldson song",
+  "Niggas in Paris Jay-Z Kanye West song",
+  "Watch the Throne album",
+  "Kanye West",
+  "Hit-Boy"
+ ],
+ "candidates": [
+  {
+   "title": "Niggas in Paris",
+   "url": "https://en.wikipedia.org/?curid=33006596",
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Why I Love You (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=33019840",
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/?curid=30286002",
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Jay-Z singles discography",
+   "url": "https://en.wikipedia.org/?curid=51057997",
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fuk Sumn",
+   "url": "https://en.wikipedia.org/?curid=75524232",
+   "query": "Baptizing Scene Reverend W.A. Donaldson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wouldn't Leave",
+   "url": "https://en.wikipedia.org/?curid=57535400",
+   "query": "Baptizing Scene Reverend W.A. Donaldson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Baptizing Scene Reverend W.A. Donaldson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Cold (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=35584211",
+   "query": "Niggas in Paris Jay-Z Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jail (song)",
+   "url": "https://en.wikipedia.org/?curid=68412460",
+   "query": "Niggas in Paris Jay-Z Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne Tour",
+   "url": "https://en.wikipedia.org/?curid=33569840",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mandy Ventrice",
+   "url": "https://en.wikipedia.org/?curid=18967727",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Living So Italian",
+   "url": "https://en.wikipedia.org/?curid=84297767",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bully (album)",
+   "url": "https://en.wikipedia.org/?curid=78202554",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hit-Boy",
+   "url": "https://en.wikipedia.org/?curid=32693228",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hit-Boy production discography",
+   "url": "https://en.wikipedia.org/?curid=33704584",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scream & Shout",
+   "url": "https://en.wikipedia.org/?curid=23411317",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Goldfish (Hit-Boy and the Alchemist album)",
+   "url": "https://en.wikipedia.org/?curid=81291114",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nas",
+   "url": "https://en.wikipedia.org/?curid=146167",
+   "query": "Hit-Boy",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-51899",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-and-kanye-west-niggas-in-paris-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye West, XXL Magazine, October 2010:\n\nI am where art meets commercial. The sweet spot between the hood and Hollywood. Having a conversation with Karl Lagerfeld and Jay-Z within the same hour. When we’re in Paris dressing all crazy at fashion shows, we listening to Jeezy. Jeezy in Paris, that’s what it is\n\nThis song gains thematic weight from the long, rich history of African-Americans in Paris and the rest of France, dating back to the early nineteenth century. Paris has historically been a place where black artists could go to escape vicious racism and gain the appreciation denied them in their homeland. See a short sample list of folks who have done so here.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-781",
+   "title": "Victory by Diddy (Ft. Busta Rhymes & The Notorious B.I.G.) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Diddy-victory-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the last song the legend ever recorded, just a few days before his murder.\n\nThe video is also a reference to the Arnold Schwarzenegger film, The Running Man.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-84380",
+   "title": "The One by Kanye West, Big Sean, 2 Chainz & Marsha Ambrosius — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-big-sean-2-chainz-and-marsha-ambrosius-the-one-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The One” by Kanye West is a confident and empowering song. It reflects the artist’s determination and resilience in the face of challenges. The lyrics convey a sense of empowerment, with references to being a soldier and overcoming obstacles. Kanye compares himself to iconic figures and emphasizes his unique position. The verses from Big Sean and 2 Chainz highlight their ambition and success. The outro expresses personal growth and finding peace. Overall, the song celebrates individuality and perseverance.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1779735",
+   "title": "Caput Mundis by Genetikk — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Genetikk-caput-mundis-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Caput Mundis” ist die vierte Single des zweiten Soloalbums Achter Tag von genetikk. Sie erschien offiziell am 30. April 2015.\n\n“Caput Mundis” dreht sich hauptäschlich um die gesamte Wahrnehmung von karuzo und dessen Erfahrung mit seinem Innenleben.\n\nWie karuzo im vierten Teil ihrer INSIDE GENETIKK Dokumentation erklärt, soll das Musikvideo verdeutlichen, wie es ist, wenn man physisch, nicht nur gedanklich, in sein Innenleben eintauchen könnte.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2150314",
+   "title": "Lose It by French Montana (Ft. Lil Wayne & Rick Ross) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/French-montana-lose-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "French Montana, Lil Wayne and Rick Ross link up on the Kanye West and MeKanics produced track to give a shout out to Gucci Mane who is currently facing jail time.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-54493",
+   "title": "Niggas in Paris (Freestyle) by Meek Mill — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Meek-mill-niggas-in-paris-freestyle-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Meek gives us a hot freestyle of Watch The Throne’s “Niggas In Paris”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-5212a44f-799d-4de9-a569-373632bfa616",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/5212a44f-799d-4de9-a569-373632bfa616",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Niggas in Paris (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Baptizing Scene - Reverend W.A. Donaldson: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11937569",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 아티스트 검증 주석 (The-Dream)",
+   "url": "https://genius.com/11937569",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: The-Dream (Genius 검증 아티스트, 본인 설명)\nThere was one change where Jay’s verse started off, “Ball so hard cause niggas want to fine me.” We had heard ball or balling in a song so many times but nobody was scared to used it still because nobody had did it to a point where it was like, okay that’s it, done. Don’t nobody use it again. But he said it in such a way, the repetitive reverb Dream was like, ‘put ball so hard through the whole song.’ Every two bars, “ball so hard, ball so hard” until they just put it through the whole thing. It ended up basically in the whole thing, which is awesome.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-311998",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/311998",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There is a history of genius-level performances by individuals named Michael: Michael Jackson, a.k.a. the “King of Pop”; Mike Tyson, the former Heavyweight Boxing Champion of the World; and Michael Jordan, widely considered to be the greatest basketball player of all time.\n\n\n\nThis image is taken from the music video for Michael Jackson’s single, “Jam,” found on his November 1991 album, Dangerous.\n\nFive of Jordan’s six NBA championships ended in the sixth of a seven game series. For example, his 1998 winning-shot in Game 6 against the Utah Jazz proved to be legendary. It’s worth noting that Jordan never played a Game 7 in the NBA Finals.\n\nThe “psycho” line could be a reference to the evil, psychotic character “Michael Myers,” originally from the 1978 movie Halloween.\n\nJay is also interpolating a famous Biggie line from March 1998’s “Victory”:\n\nI perform like Mike\nAnyone—Tyson, Jordan, Jackson",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-351471",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/351471",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "PUBLIC SERVICE ANNOUNCEMENT\n\n“Cray” is just a truncated version of the word “crazy”, not a reference to the nefarious Kray twins. That misconception comes from a tumblr troll:\n\n\n\nIf you’re unsure, do you really think Kanye, the ultimate perfectionist, let The Throne’s set designers misspell the word? Furthermore Jay says “that shit crazy” at live performances. Finally, since “Paris” was inspired by the thought of bumping Jeezy in France, it seems possible “cray” was borrowed from Jeezy’s song “Lose My Mind”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-319434",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/319434",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is another sound clip from Blades of Glory. Will Ferrell’s character is trying to explain what “lady humps” are.\n\nIn this context, it is probably just Kanye’s way of saying “I’m so clever and deep that nobody else can even understand the intricacies of what I’m saying”. Which makes sense here, because we are struggling to pinpoint exactly what “going gorillas” means…\n\n  \n\n\nIn an interesting Slate article, Jonah Weiner wonders if this is just Kanye’s way of explaining “the most popular piece of Western culture to ever feature the word ‘nigga’ so prominently.”\n\nhttps://www.youtube.com/watch?v=_eRRab36XLI",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312661",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/312661",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In April 2011, JAY-Z was fined by the NBA for visiting the Kentucky Wildcats' locker room. As Jay boasts later in the song, he was a minority shareholder of the NBA’s New Jersey Nets at the time—so he wasn’t allowed to communicate with players who aren’t draft-eligible.\n\n\n\nWith his then-$450 million net worth, $50,000 wouldn’t make a dent, whereas it’s a life changing amount of money for normal people. In one Reddit post, an econ major actually laid out the math.\n\n50 grand is a recurring figure in Hova’s life. He famously dropped a $50,000 tip after spending $250,000 at Watch the Throne’s release party in Miami, and in 2001 he bet 50K that he could spit his “One Minute Man” remix verse flawless.\n\nIn 2012, Hov invited Kentucky coach John Calipari to his opening show at the new $5 billion Barclays Center in September:\n\nhttps://twitter.com/UKCoachCalipari/status/251893164955279360",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-449228",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/449228",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a line of dialogue from the 2007 Will Ferrell movie Blades of Glory:\n\nhttp://www.youtube.com/watch?v=4y3qk7SmT7M",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1274259",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1274259",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the only title-drop in the song. Kanye chose it, thinking the title would make it a bigger hit.\n\n“Going gorillas” is a reference to the phrase “going ape,” i.e. going wild. It also plays on racial prejudice. In the past, white people have often used the terms “monkey” or “ape” as a racial slur, implying that black people are further down the evolutionary ladder (because humans descended from primates) and are therefore inferior. Kanye uses this phrasing as a way of poking fun at the elite because he has just spent the entire verse proving that he’s comfortable with both “high” and “low” culture.\n\nSome of the first Black people in Paris were the first American all-black regiment to serve in Europe during WWI. Whilst serving with the French, the 369th Infantry Regiment, known as the Harlem Hellfighters (most came from New York), faced a dramatically different social climate in France. In America, there was still severe racial prejudice and discrimination, but when they came to France, they were treated like war heroes.\n\nAs was revealed in a later interview, Kanye was in Paris trying to branch out into the fashion world.\nhttp://youtu.be/PED4zgjG3Ng?t=7m20s",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-319393",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/319393",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye West alludes to the Royal Wedding of Prince William and Kate Middleton, which took place in April 2011 and was still in recent memory when this track dropped. He refers to actresses and twin sisters Mary-Kate and Ashley Olsen, playing on the name of the former—perhaps to suggest that William also should have married Pippa Middleton.\n\nInterestingly, West makes use of double syntax by combining two meanings of one word (married/Mary) into two phrases.\n\n\n\nKanye and Mary-Kate were rumored to have actually hooked up in 2011.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312699",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312699",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Certain malls have fancy auditoriums where one can have a huge wedding – Kanye will only spend that kind of “family money” on a girl who can fuck him good (even in dirty, public places). This isn’t the first instance of Yeezy discussing getting married in a bathroom, either…\n\nAdditionally, The Mall is the street which leads up to Buckingham Palace, where people gathered to see William and Kate after the Royal Wedding. Seeing as Ye mentions the Royal Couple later in the verse, it certainly seems possible he is debating getting married at the same place as royalty.\n\nThe phrase “You need to crawl before you ball” is a play on the popular idiom “You need to walk before you can run.” Ye is saying that this girl is getting ahead of herself by bringing up marriage.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313616",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313616",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "You do NOT want to let Kanye into his zone.\n\nKanye’s career has really taken off since the infamous Taylor Swift incident.  He took a year off, and returned with My Beautiful Dark Twisted Fantasy, regarded as his best album by many. Kanye felt as if he had something to prove, and that he did. Don’t let him get in his zone–he will come back stronger.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313930",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313930",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The woman Kanye is with isn’t used to the trappings of fame. In a restaurant, she orders familiar fish fillet rather than something sophisticated. She praises a car that Kanye doesn’t hold in particularly high regard. This betrays her humble background.\n\nKanye tells her to stop being awestruck and act like she normally chills with complete ballers like him.\n\nThe same thing happens in episode 4.09 of The Wire.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312659",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312659",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z used to be a minority shareholder of the New Jersey Nets, who later became the Brooklyn Nets. In the 2009-2010 season, there was a lot of talk about whether they’d end up with the worst record in NBA history. Fortunately, they ended up going 12-70.\n\n\n\nUltimately, Jay doesn’t care how many games they win or lose, because he’s still making a profit and has money invested in other successful endeavors.\n\nIn 2013, Jay left the Nets to become a certified agent for the likes of Kevin Durant.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-317062",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/317062",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Yeezy is a huge Will Ferrell fan and has gone so far as to compare himself to Ron Burgundy. His lyrics often contain references to Ferrell’s other movies. He has also been known to reference co-star Jon Heder’s previous work.\n\nFerrell himself was “completely flattered” by the homage and even gave Kanye a cameo as MTV News Reporter Wesley Jackson in Anchorman 2.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5054954",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 아티스트 검증 주석 (The-Dream)",
+   "url": "https://genius.com/5054954",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: The-Dream (Genius 검증 아티스트, 본인 설명)\nI was hanging out in Paris. Jay and Kanye found out, and told me to come to the studio. Me and the clique were sitting there, and they were playing these records.“Niggas In Paris” comes on, and I hear Jay come in: “So I ball so hard niggas wanna fine me.” I was like, “This shit is crazy. This is nuts!” I called someone at Def Jam and told her it was totally amazing, and she asked me what was going on, and at the time I didn’t tell her the name or any of the specifics, I just said they had a smash. It’s crazy. I had nothing to do with “Niggas In Paris” but I knew how it made me feel. I said “Okay, well, I would do this and this to it. Other than that, make sure you keep that ‘fish filet’ line in there because it’s the ghettoest thing I’ve ever heard, and it’s awesome.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312650",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312650",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Excuse my French” is a common phrase meaning “excuse my bad language.” Kanye West is implying that he’s allowed to say shit like “fuck that bitch” without repercussions because he is in Paris right now.\n\n\n\nHe also plays on the word “sayin'” to make it sound like “Seine,” the main river running through Paris.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-319386",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/319386",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As JAY-Z said on November 2007’s American Gangster track, “Success,”, he has watches that he hasn’t seen in months.\n\nAudemars Piguet is a luxury watch company from Switzerland. Some of their timepieces require daily calibrations in order to keep accurate time. Jay also mentions his Rolex collection. In the past, one way to spot a fake Rolex was to watch its second hand. If it ticked every second it was fake, because the real ones gave off the illusion that they were “sweeping” around the dial. All of Jay’s Rollies are real.\n\n\n\nNote that, of the ultra-luxury watch houses, Audemars Pigeut’s diamond-covered mode might be the most famous example of a diamond heavy timepiece.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312993",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312993",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Derrick Rose, playing for his native Chicago’s Bulls when this song was written, was the youngest person ever to win the NBA MVP award. Kanye also shouted out Rose on his “Don’t Like” verse.  Jay considers him just as important to the whole of Chicago as Rose was to the Bulls.\n\n\n\nJay bookends the verse with a reference to the Brooklyn Nets. However, while he is representing himself (as he is often portrayed) as the team’s “owner” and a driving force behind their move from New Jersey in 2012, Jay was actually recruited by developer Bruce Ratner to come in for a small stake in the franchise to lend the move to his native Brooklyn credibility.  In fact, Russian oligarch Mikhail Prokhorov owned a controlling 80% interest in the team, and Jay ended up selling his shares, for which he paid $4.5 million, for $350K the following year.  Nevertheless, he seems to be alluding to his relationship with the team to paint himself as the kind of “hometown hero” to Brooklyn that Rose and West were to Chicago.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313096",
+   "title": "Niggas in Paris by JAŸ-Z & Kanye West — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313096",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The woman Kanye is with isn’t used to the trappings of fame. In a restaurant, she orders familiar fish filet rather than something sophisticated. She praises a car that Kanye doesn’t hold in particularly high regard.\n\nKanye tells her to stop being awestruck and act like she normally chills with complete ballers.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33006596",
+   "title": "Niggas in Paris",
+   "url": "https://en.wikipedia.org/wiki/Niggas_in_Paris",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Niggas in Paris\" (censored as \"Ni**as in Paris\") is a song by American rappers Jay-Z and Kanye West from their collaborative studio album, Watch the Throne (2011). The song was produced by Hit-Boy with West and Mike Dean, while Anthony Kilhoffer contributed additional production. The producers served as co-writers with Jay-Z and Reverend W.A. Donaldson, the latter of whom was credited due to a sample of his work. Jay-Z envisioned the song's concept as how the two obtained their wealth, instead of showing it off. Pusha T was originally offered the beat, yet rejected it due to the playful sound. The beat was crafted by Hit-Boy and went unused until he was called by Don C, and he then provided it for the song. On September 13, 2011, the song was released to US rhythmic and urban contemporary radio stations as the album's fourth single, through Def Jam, Roc Nation, and Roc-A-Fella.\nAn uptempo hip-hop and club song with elements of West Coast rap, \"Niggas in Paris\" features a minimalist beat and samples from \"Baptizing Scene\" by Donaldson. The song also samples a couple of excerpts of Will Ferrell and Jon Heder from the sports comedy film, Blades of Glory (2007). Lyrically, it carries a theme of black empowerment as Jay-Z and West discuss defying their odds to achieve extensive wealth and success. Jay-Z envisions he would have elsewise found himself in jail, while West asserts that his doctors diagnosed him with an illness for his realness. The song received acclaim from music critics, who highlighted Jay-Z and West's verses. Some praised the synthesizer driven production and focus was also placed on the samples from Blades of Glory, while some critics saw it as an album highlight.\nThe song was named to year-end lists for 2011 by multiple publications, such as Pitchfork and Rolling Stone. It was awarded Best Rap Performance and Best Rap Song at the 55th Annual Grammy Awards, alongside winning Track of the Year and Best Club Banger at the 2012 BET Hip Hop Awards. Later appearing on retrospective lists of numerous outlets, \"Niggas in Paris\" was ranked as the 81st best song of all time by NME in 2014. The song reached number five on the US Billboard Hot 100, becoming the 11th top-five hit for Jay-Z and the 10th for West on the chart. Also in the United States, it topped the US Hot R&B/Hip-Hop Songs and Hot Rap Songs charts. The song also reached the top-10 in the likes of Canada, Scotland, and the United Kingdom. It was certified diamond in the US by the Recording Industry Association of America, standing as Jay-Z's first single to achieve this certification and West's second. The song further received triple platinum certifications in Denmark and the UK by IFPI Danmark and the British Phonographic Industry, respectively.\nAn accompanying music video was premiered at the entrance to Shoreditch High Street railway station in February 2012, using split screen kaleidoscopic effects to go between Jay-Z and West performing the song at the Staples Center and footage of their crowd. The music video received a nomination for Video of the Year at the 2012 BET Awards, while it was nominated for Best Editing and Best Hip-Hop Video at the 2012 MTV Video Music Awards. Jay-Z and West performed the song repeatedly at concerts on the Watch the Throne Tour (2011–12), providing their largest number of consecutive performances at a concert in Paris. The rappers performed the song three times for Jay-Z's set at BBC Radio 1's Hackney Weekend in 2012, three years before West delivered a performance of it at the Glastonbury Festival. The song was used as a soundtrack across different forms of media, including Otter Spice Productions' browser game, Kanye Zone (2012). Katy Perry performed an acoustic version of it for BBC Radio 1's Live Lounge in March 2012, replacing the explicit language with alternate phrases. In October 2011, the remix of \"Niggas in Paris\" was released, featuring a verse from T.I.\n\n## Background and recording\nJay-Z and West are both American rappers who have collaborated on several tracks together, such as the singles \"Swagga Like Us\" (2008), \"Run This Town\" (2009), and \"Monster\" (2010). In 2010, the two began production and recording together for a collaborative record titled Watch the Throne. West revealed that \"Niggas in Paris\" was inspired by the range of experiences he witnessed when traveling to Paris, where he had an office and a small courtyard near the retailer Colette. Speaking with GQ in November 2011, Jay-Z explained that the song's concept is focused on how him and West obtained their wealth rather than flaunting this at everybody. During a concert at Madison Square Garden in New York City for The Yeezus Tour on November 24, 2013, West said that the song would not exist if it was not for him viewing singer Lenny Kravitz as \"the first nigga in Paris\" with his rock star persona from being with models and wearing clothes from designer Rick Owens.\n\nThe song was produced by Hit-Boy, West, and Mike Dean, with additional production from Anthony Kilhoffer. The beat was made by record producer Hit-Boy, who had met West in 2007 and Jay-Z through him, and had previously crafted several rejected beats for the project. Hit-Boy had planned on giving the beat to his associate Chilly Chill before receiving a call from Don C asking for it. The producers co-wrote the song with Jay-Z, while Reverend W.A. Donaldson received a songwriting credit due to being sampled. West came up with the idea of sampling a couple of excerpts from actor Will Ferrell's character Chazz Michael Michaels in the 2007 sports comedy film Blades of Glory. During the album's sessions, West offered the beat of \"Niggas in Paris\" to fellow rapper and GOOD Music signee Pusha T, who rejected it as he felt it too playful for his disposition. Parts of the song were taken from the album's sessions at the Le Meurice hotel in Paris during November 2010, while the later sessions at The Mercer Hotel were held over three weeks in 2011.\n\n## Composition and lyrics\nMusically, \"Niggas in Paris\" is an uptempo hip hop and club song, with elements of West Coast rap. The song begins with an excerpt of Ferrell's declaration from Blades of Glory: \"We're gonna skate to one song and one song only.\" It later samples Ferrell talking about how art does not need any meaning when \"it's provocative ... it gets the people going\", which appears in the middle of West's verse and was interpreted by Rolling Stone's Matthew Perpetua as summarizing the lyrical style of hip hop. The song also features samples of Reverend W. A. Donaldson's \"Baptizing Scene\" (1960). It has a slow, cheerful minimalist beat, which incorporates bounciness. The beat is driven by a riff of stabs of looped icy synthesizers, combined with kick drums. The song includes Hit Boy's bleeps, while a braggadocio flow is used by Jay-Z and West. Jay-Z raps fast, whereas West begins in half-time before moving to a faster pace. In the middle of the song, it transitions from continuous snare shots and orchestration of staccato electronics to an 808 breakdown. The breakdown contains industrial sounds, distorted thumping sub-bass, and operatic backing vocals. For the last 30 seconds, the song is dominated by a dubstep drop. The ending features studio buzz, synthesized monk voices, and static bursts.\nThe lyrics of \"Niggas in Paris\" are themed around black empowerment, with Jay-Z and West discussing how they defied the odds of their backgrounds to obtain extensive wealth and success. Jay-Z uses his verse to envision that had he not achieved success, he would have ended up in jail with his peers as he appreciates his freedom. The rapper lists out different elements of his success such as drinks and clothing, while he justifies his arrival to Paris by rapping that if others escaped what he had they would be there \"getting fucked up too\". West references the royal theme of Watch the Throne by imagining himself as Prince William of Wales in the wake of his marriage to Catherine Middleton, deciding he would instead marry the twins Mary-Kate and Ashley Olsen. He declares that he has been diagnosed with an illness by his doctors, who apparently said he is \"suffering from realness\". The rapper teases entering his zone and offers the ad-lib \"hah?!\", as well as rapping the phrases \"going gorillas\" and \"that shit cray!\" The performers trade lines with each other, including Jay-Z boasting about having his \"hot bitch\" at home and West retorting by asking how many of these he owns himself.\n\n## Release and promotion\nOn August 8, 2011, \"Niggas in Paris\" was included as the third track on Jay-Z and West's collaborative studio album Watch The Throne, a month before they unveiled its cover art with the same motif as that of their single \"Otis\". The artwork displays the performers' names and the song's title in white letters against the colours of the French flag. Jay-Z and West invoked the cover for \"Why I Love You\", which was released as a single to rhythmic contemporary radio stations in the United States simultaneously with \"Niggas in Paris\" on September 13, 2011, through their record labels Def Jam, Roc Nation, and Roc-A-Fella. On the same date, the former was sent to US urban contemporary radio stations by the aforementioned labels. \"Niggas in Paris\" was later serviced to US mainstream radio stations by Roc-A-Fella and Def Jam on November 8, 2011.\n\nOn February 9, 2012, Jay-Z and West premiered the music video for \"Niggas in Paris\" with a projection at the front of East London's Shoreditch High Street railway station. The video followed \"Otis\" as the second visual from Watch the Throne, with its footage taken from the rappers' concert at Los Angeles' Staples Center on their accompanying tour in December 2011. After performing the song, Jay-Z announced the video had been filmed live at the venue. The music video was self-directed by West, with Jon handling the production. Good Company worked on post-production, while Daniel Pearl served as the director of photography.\nThe music video is preceded by an epilepsy warning, informing people that it may trigger their seizures and advising of viewer discretion. The video utilizes split screen kaleidoscopic effects to jump from Jay-Z and West performing the song at the Staples Center to footage of the crowd, which mostly features models. Mirror images are shown of the performance, which the camera pans in to. The visual incorporates laser-lights, roars from lions, and imagery of Paris landmarks such as Notre-Dame de Paris. For the excerpt from Blades of Glory that interrupts West's verse, a brief snippet of Ferrell's appearance in the film is displayed.\nThe music video received a nomination for Video of the Year at the 2012 BET Awards, losing the award to \"Otis\". At the 2012 MTV Video Music Awards, the visual was nominated for the awards of Best Editing and Best Hip-Hop Video. The video received a nomination for Best Hip-Hop Video\tat the 2012 Antville Music Video Awards, while it was nominated for Best International Urban Video at the 2012 UK Music Video Awards. As of June 12, 2023, the music video has received over 386 million views on YouTube.\n\n## Reception\nThe song was met with widespread acclaim from music critics, with praise going towards Jay-Z and West's performances. Writing for Pitchfork, Tom Breihan was impressed with the song's \"propulsive synth riff and gigantic drums\" as Jay-Z showcases his technical rap skills, while he highlighted West's lyrics about his apparent illness. Michaelangelo Matos of The Guardian called the \"percolating track\" a standout on Watch the Throne for invoking Wiley's production, comparing the \"sick sub-bass\" and a snare to static. Matos hailed Jay-Z and West's performances, commenting that the phrase \"that shit cray\" leaves the word crazy unfinished.\nPaste's Ryan Reed asserted that the song proves why Jay-Z and West seemingly operating on a basis of using their first takes is good, praising its hypnotic feel. Reed considered that Jay-Z's \"rhythmic gymnastics feel like spontaneous genius\" despite him sounding fully possessed, while he found the \"simple, synth-driven beat\" to be a strong match for the minimal production. The staff of XXL saw the song as an album standout and a centerpiece of the rappers' aims to \"shatter a caste system\", discussing the luxury of their watches and wealth as the rappers acknowledge being a minority in how they achieved success \"over Hit-Boy's pulsating production\". Cokemachineglow's Calum Marsh declared that it features the first earnest rapping from Jay-Z and West on the album, as the latter's \"leering flow sets the standard\". For Prefix Mag, Dave Park praised Jay-Z's lyrics about his past and commented how West \"stop[s] at nothing to match wares with his one-time idol\", interjecting himself after his lines.\nWhile Perpetua from Rolling Stone praised Jay-Z and West's performances \"over a slow, menacing beat and icy synthesizer notes\", he saw the song's highlight as the unexpected excerpt from Blades of Glory about the lack of art's meaning that essentially summarizes \"the art of hip-hop lyrics\". Erika Ramirez of Billboard felt that West is the strongest performer on Hit-Boy's \"club anthem\" and observed the underlying samples from the film. In Spin, Rob Harvilla Jesal wrote that the song's stabs of synths \"gracefully withstand\" two goofy samples from the film and \"a violent dubstep intrusion\". David Amidon of PopMatters observed the song's West Coast \"blog rap bop\" and how it feels like the true start of the album from the position of track number three.\nSome reviewers were less enthusiastic. For Urb, James Shahan felt that though West uses his signature punchline style in a humorous manner, Jay-Z's verse comes across as \"one big laundry list\" of his material possessions. Shahan found Jay-Z to be the main reason that the subjects of wealth and possessions become overwhelming, while he noted the \"knocking kick drums and teasing synths\". In a mixed review at RapReviews, Jesal 'Jay Soul' Padania assessed that the song is decent, yet a stronger one would be more suitable for its position as one of the album's first three tracks. Padania commented that the song functions suitably as \"loud, obnoxious rap music\" once listeners look past \"the ringtone melody\" and excessive bragging, considering \"Niggas in Paris\" a cringeworthy title and criticizing its heavy resemblance to fellow rapper Big Sean's Finally Famous (2011). Providing a negative review for Beats Per Minute, Sean Highkin wrote it off as sounding like a Waka Flocka Flame song with \"30 seconds of dubstep stapled to the end\".\n\"Niggas in Paris\" peaked at number five on the 2012 US Billboard Hot 100 Christmas issue, becoming Jay-Z's 11th, West's 10th, and their third collaboration to reach the top five. The song also entered Nielsen SoundScan's 200 best-selling songs list and was one of three to use an asterisk to censor its title in November 2012. In June 2023, \"Niggas in Paris\" was certified diamond by the Recording Industry Association of America (RIAA) for pushing 10 million certified units in the US, becoming Jay-Z's first to receive the certification and West's second, following his 2007 single \"Stronger\".\n\n## Live performances\nDuring the first concert on the Watch the Throne Tour at Atlanta's Philips Arena on October 28, 2011, West commanded the audience as he performed the song with Jay-Z, \"Bounce! Bounce!\" Jay-Z ordered the performance to be restarted midway, with him and West performing \"Niggas in Paris\" three times at the concert. The rappers performed the song repeatedly during encores on the tour and increased the number of occasions as they traveled to different cities in the US, performing it 10 times for their third night at the Staples Center on December 13, 2011. During a concert at Rogers Arena in Vancouver for the Watch the Throne Tour on December 18, 2011, Jay-Z and West set their new record for the most performances of the song by performing it 11 times. The rappers then continuously delivered this amount of performances on the tour and for a show at Palais Omnisports de Paris-Bercy in Paris on June 18, 2012, they broke the record by performing the song 12 times. In November 2020, the musical director Omar Edwards recalled that an ending section of songs including Jay-Z's \"Encore\" (2003) was planned instead of the repeat performances, yet it was performed repeatedly after the reactions on one night and this led to the number of performances increasing further.\nWest brought out Jay-Z as a special guest to perform the song at the 2011 Victoria's Secret Fashion Show at Lexington Avenue Armory in New York City, where his wife Beyoncé was in attendance. \nDuring Jay-Z's encore at BBC Radio 1's Hackney Weekend on June 23, 2012, he was joined by West to perform the song. The rappers performed it three times, during which they instructed the audience to engage in circle pits. During the second day of Jay-Z's appearance at the 2012 Made in America Festival, he was joined by West to perform the song for the encore. The rappers performed it three times for an encore during Samsung Galaxy's South by Southwest concert at the Austin Music Hall in Austin, Texas on March 12, 2014, accompanied by a 12-foot video cube at the center of the stage. West performed the song as one of his opening numbers at the Glastonbury Festival 2015, walking around the stage while he twirled his microphone stand around. He delivered a performance of it from a flying stage at downtown Indianapolis' Gainbridge Fieldhouse for the Saint Pablo Tour's kickoff show on August 25, 2016. After Beyoncé and Jay-Z performed their 2003 duet \"Crazy in Love\" during stops on her Cowboy Carter Tour in Paris during June and Las Vegas during July 2025, he delivered a solo rendition of \"Niggas in Paris\" with altered lyrics to mention her.\n\n## In popular culture\n\"Niggas in Paris\" was used as the introductory music of the Miami Heat in the 2011–12 NBA season. In March 2012, Otter Spice Productions made their browser game Kanye Zone available for free that is soundtracked by repetition of West's line from the song, \"Don't let me get in my zone.\" The game features West's head flying towards the zone in the center of the screen and the objective is to use keyboard buttons to prevent him from reaching there; Jay-Z and West appear if players lose with the line, \"I'm definitely in my zone.\" In April 2012, then-French president François Hollande shared a campaign video for the year's presidential election that used the song. The video shows Hollande on a two-day trip around suburbs of Paris as he meets with the likes of his black, Arab, and multi-ethnic supporters.\nAfter Jay-Z's friend Gwyneth Paltrow attended a concert in Paris on the Watch the Throne Tour in June 2012, she was criticized for a tweet from her as a white person reading, \"Ni**as in paris for real.\" Paltrow responded that she simply tweeted the title of the song, yet she had identified artists at the concert as \"niggas\" before censoring the word in this tweet. On July 9, 2013, Miami Heat player LeBron James shared two short Instagram clips of him rapping over the song that he preceded by telling his followers \"you already know what it is ...\" Rapper French Montana sampled the song for the beginning of his Lil Wayne and Rick Ross-featuring single \"Lose It\", which was produced by West with the Mekanics and released on June 25, 2015.\n\n## Remixes and cover versions\nOn March 19, 2012, singer Katy Perry delivered an acoustic cover version of \"Niggas in Paris\" with a backing band for BBC Radio 1's Live Lounge special, censoring the explicit language. Katy Perry edited lines to phrases like \"ninjas in London\" and \"that so cray\", prefacing the performance by announcing it would become \"real embarrassing\" and she wore a New York Yankees cap as Jay-Z has done. Exclaim!'s Sarah Murphy described the performance as cringeworthy and embarrassing like the singer said, while Daniel Kreps of Spin felt that her cadence seems to make Kreayshawn sound like Nas and dubbed it \"drunk karaoke rap\". On May 29, 2012, the seven-man music collective cdza, an abbreviation of Collective Cadenza, shared their piano interpretation of the song entitled \"Pianists in Paris\". The interpretation features the members taking it in turns to add piano notes to the song and a music video was released, showing the collective playing the instrument.\nOn October 13, 2011, rapper T.I. announced that he had recorded a verse for the remix of \"Niggas in Paris\", but was unsure whether it would be official. Despite not speaking to West, T.I. had allowed him to listen to the verse and thought he let Jay-Z listen in turn, although lacked certainty if the remix would be official or unofficial. The remix was released the following day and features lyrics from T.I. in French, alongside him rapping that \"Even in prison, I'm still the shit\". On October 18, 2011, singer Chris Brown released a freestyle over the song that features ad-libs from T-Pain. The freestyle was met with a lukewarm response and the next day, an accompanying music video was released that sees Brown appearing with a werewolf masks and fangs. On January 16, 2012, rapper Mos Def, under his real name of Yasiin Bey, shared his version of the song titled \"Niggas in Poorest\" for his Top 40 Underdog series of remade radio hits and this coincided with Martin Luther King Jr. Day. The version includes menacing vocal effects and vocals from Bey that were described as a rant by Stereogum, discussing American culture such as the youth's pride and wickedness. Bey also addresses economic dread and poverty in the wake of the Great Recession, declaring that \"Doctors say I'm the illest / I ain't got no insurance\".\n\n## Credits and personnel\nCredits are adapted from the album's liner notes.\nRecording\n\nRecorded at Le Meurice (Paris) and (The Mercer) Hotel (New York)\nMixed at (The Mercer) Hotel (New York)\nPersonnel\n\nKanye West – songwriter, production\nJay-Z – songwriter\nHit-Boy – songwriter, production\nMike Dean – songwriter, production\nW.A. Donaldson – songwriter\nAnthony Kilhoffer – additional production, mix engineer\nNoah Goldstein – recording engineer",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30286002",
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/wiki/Watch_the_Throne",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Niggas in Paris JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Watch the Throne is a collaborative studio album by the American rappers Jay-Z and Kanye West. It was released on August 8, 2011, by Roc-A-Fella Records, Roc Nation, and Def Jam Recordings. Prior to its release, Jay-Z and West had collaborated on various singles, and with the latter as a producer on the former's work. They originally sought to record a five-song collaborative extended play, which evolved into a full-length album. The album features guest appearances from Frank Ocean, The-Dream, Beyoncé and Mr Hudson. It also features vocal contributions from Kid Cudi, Seal, Justin Vernon, Elly Jackson, Connie Mitchell, Charlie Wilson, and Pete Rock, among others. Samples of vocals by soul musicians Otis Redding and Curtis Mayfield are both credited as guest features on the album.\nRecording sessions took place at various locations and began in November 2010, with production led by West and a variety of high-profile producers, including Mike Dean, Swizz Beatz, Pete Rock, RZA, Jeff Bhasker, The Neptunes, and Q-Tip. Expanding on the dense production style of West's fifth studio album, My Beautiful Dark Twisted Fantasy (2010), Watch the Throne incorporates orchestral and progressive rock influences, unconventional samples, and dramatic melodies in its sound. The braggadocious lyrics exhibit themes of excellence, opulence, decadence, fame, materialism, power, and the burdens of success, as well as political and socioeconomic critique. The album also expresses other topics, such as Jay-Z's thoughts on fatherhood, West's reflection on being deemed a social villain, and their success as performers. Many writers interpreted the subject matter to concern the plight of African Americans struggling with financial success in America.\nSeven singles were released for Watch the Throne, including \"H.A.M.\", \"Otis\", \"Lift Off\", \"No Church in the Wild\", and the Billboard Hot 100 top five hit \"Niggas in Paris\", with 3 of the singles receiving music videos. Jay-Z and West embarked on the Watch the Throne Tour for promotion that spanned from October 2011 to June 2012 and became the highest-grossing hip-hop concert tour in history. The album received highly positive reviews from music critics, who mostly praised the rappers' performances and the production. However, some reviewers found the lyrical content uninspiring.\nMany critics and publications named Watch the Throne to their year-end best-of lists, including Rolling Stone and The Washington Post. The album debuted at number one on the US Billboard 200, selling 436,000 copies in the first week, and broke the iTunes Store first-week sales record at the time. It reached the top ten in 11 other countries, including Canada and the United Kingdom. It was also certified quintuple platinum in the United States by the Recording Industry Association of America (RIAA) in November 2020.\nDuring the promotional stages of West's My Beautiful Dark Twisted Fantasy, a remix of the song \"Power\" surfaced featuring Jay-Z. Following this, West announced on Twitter his intention to drop a five-track EP with Jay-Z, titled Watch the Throne. Also according to the rapper, the track \"Monster\" was intended for the EP, though that failed to surface. It was later revealed by West that the project had been expanded into a full-length album in an October 2010 interview for MTV. He said in the interview that they planned to record in the south of France.\n\"It's just protecting the music and the culture. It's people that's in the forefront of the music. Watch the Throne, like protect it. You just watch how popular music shift, and how hip-hop basically replaced rock & roll as the youth music. The same thing can happen to hip-hop. It can be replaced by other forms of music. So it's making sure that we put the effort into making the best product so we can contend with all this other music, with dance music that's dominating the charts right now and indie music that's dominating the festivals.\"\nThe album's earlier sessions produced a little material that has made the final cut. West had brought a majority of his usual production crew onto the project, the same crew that had assisted in the creation of My Beautiful Dark Twisted Fantasy. One of the main exceptions was producer No I.D., who felt that the two artists weren't pushing forward enough with the music. In an interview with Complex, No I.D. commented about the project that \"you're going to sell, because you're already big. But you guys are important to push this forward. Push intelligence and decadence and all of the above forward in a creative manner.\" While his advice was acknowledged to a degree, he ultimately had very little part in the finished project. In January 2011, they regrouped and rented a block of rooms at the Mercer Hotel in New York City and invited a select group of producers and recording artists. Chauncey \"Hit-Boy\" Hollis, who produced the track \"Niggas in Paris\", said of recording at the hotel, \"There was music going on in every room. I ha",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-78710051",
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Kanye_West_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Baptizing Scene Reverend W.A. Donaldson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout the course of his career, American rapper Kanye West has been recognized for his frequent use of sampling, or the practice of taking of parts from other songs to incorporate into his own. Following the release of The Life of Pablo in 2016, Vice Media wrote: \"West's knack for picking samples, both obscure and unexpected, (and the right producers to turn them into chart-topping hits) remains unparalleled.\"",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

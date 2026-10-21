@@ -1,0 +1,255 @@
+{
+ "song_id": 1565124,
+ "full_title": "Gangster Trippin by Fatboy Slim",
+ "queries": [
+  "Gangster Trippin Fatboy Slim song",
+  "Word Play The X-Ecutioners song",
+  "Rinse (Beatbox Wash) Dust Junkys song",
+  "You Did It Ann Robinson song",
+  "Rinse Dust Junkys song",
+  "You've Come a Long Way, Baby album"
+ ],
+ "candidates": [
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gangster Tripping",
+   "url": "https://en.wikipedia.org/?curid=10338108",
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Patton",
+   "url": "https://en.wikipedia.org/?curid=225718",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rob Swift",
+   "url": "https://en.wikipedia.org/?curid=4118252",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DVLP",
+   "url": "https://en.wikipedia.org/?curid=40848600",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dust Junkys",
+   "url": "https://en.wikipedia.org/?curid=2688397",
+   "query": "Rinse (Beatbox Wash) Dust Junkys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "A Break from the Norm",
+   "url": "https://en.wikipedia.org/?curid=4061802",
+   "query": "Rinse (Beatbox Wash) Dust Junkys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Did You Know That There's a Tunnel Under Ocean Blvd",
+   "url": "https://en.wikipedia.org/?curid=72436131",
+   "query": "You Did It Ann Robinson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jo Ann Robinson",
+   "url": "https://en.wikipedia.org/?curid=1266674",
+   "query": "You Did It Ann Robinson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Smokey Robinson",
+   "url": "https://en.wikipedia.org/?curid=148170",
+   "query": "You Did It Ann Robinson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bill Robinson",
+   "url": "https://en.wikipedia.org/?curid=888285",
+   "query": "You Did It Ann Robinson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Singing Nun (film)",
+   "url": "https://en.wikipedia.org/?curid=12375241",
+   "query": "You Did It Ann Robinson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/?curid=571624",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Virginia Slims",
+   "url": "https://en.wikipedia.org/?curid=896238",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vulture Street (album)",
+   "url": "https://en.wikipedia.org/?curid=1186651",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Come on Over Baby (All I Want Is You)",
+   "url": "https://en.wikipedia.org/?curid=2443579",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1565124",
+   "title": "Gangster Trippin by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-gangster-trippin-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Other than the sample mentioned below, this track also samples (wear your seatbelt, it’s gonna be a long one) You Did It by Ann Robinson, Barkin' Up the Wrong Tree by James Young and The House Wreckers, The Turntablist Anthem by X-Ecutioners, Entropy by DJ Shadow, Your Love by Michael Prophet and Ricky Tuffy, Side B by DJ Q-Bert and Change the Mood by Jackie Mittoo.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-2882d6ff-df7b-4bae-b8b7-5139eb247be0",
+   "title": "Gangster Trippin by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/2882d6ff-df7b-4bae-b8b7-5139eb247be0",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Gangster Trippin (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Word Play - The X-Ecutioners: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Rinse (Beatbox Wash) - Dust Junkys: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: You Did It - Ann Robinson: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10338108",
+   "title": "Gangster Tripping",
+   "url": "https://en.wikipedia.org/wiki/Gangster_Tripping",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Gangster Trippin Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Gangster Tripping\" (released as a single under the name \"Gangster Trippin\", which is also the title of the clean version that censors profanity) is a song by British big beat musician Fatboy Slim. It was released on 5 October 1998 as the second single from his second studio album, You've Come a Long Way, Baby (1998).\n\n## Samples\nThe song contains samples from \"Entropy\" by DJ Shadow, \"Word Play\" and \"The Turntablist Anthem\" by the X-Ecutioners, \"Beatbox Wash\" by the Dust Junkys (this track contains the song's chorus line), \"Change the Mood\" by Jackie Mittoo, \"Sissy Walk\" by Freedom Now Brothers, and \"You Did It\" by Ann Robinson. The song was featured in the 2006 PlayStation Portable game Lumines II and the 1999 film Go. The single peaked at No. 3 in the United Kingdom and No. 49 in Switzerland.\nThe recognizable \"We gotta kick that gangsta shit\" sample comes from the first recorded live performance by jazz rap duo Pete Rock & CL Smooth (sampled by DJ Shadow on \"Entropy\"). In the radio cut, it was re-edited for censorship purposes.\nIn 2013, Nicky Lockett (aka MC Tunes) of the Dust Junkys won a three-year court case to recover unpaid royalties for use of his vocals in the main chorus of the song.\n\n## Music video\nThe music video for \"Gangster Trippin\", directed by Roman Coppola, consists simply of scenes of furniture sets exploding, shown from multiple angles, and often in slow-motion. Fatboy Slim himself makes a cameo in the video, being shown on a photograph on the mirror where a lady stands up from. According to MTV at the time, the script for the video contained just one line: \"Blow stuff up\".\nThe video shows certain similarities to the ending of Antonioni's Zabriskie Point where several pieces of furniture are blown up similarly in slow motion and from different angles. Director Coppola often praised the works of Antonioni in interviews.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2688397",
+   "title": "Dust Junkys",
+   "url": "https://en.wikipedia.org/wiki/Dust_Junkys",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rinse (Beatbox Wash) Dust Junkys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Dust Junkys are an English rap rock group, formed in Manchester and originally active between 1995 and 2000, before reforming in 2015.\nFollowing the stalling of his solo career, Nicky Lockett formed the Dust Junkys in 1995, with Sam Brox on guitar, Stephen \"OJ\" Oliver Jones on bass guitar, Mykey Wilson on drums and Ganiyu Pierre Gasper on turntables. The band concentrated on gigging in the Manchester area and then national tours, building audiences for their mix of British hip hop and rock music.\nThe Dust Junkys were signed to Polydor and released their first single \"Living in the Pocket of a Drug Queen?\" (1997), followed by \"(Nonstopoperation)\", an NME single of the week, and \"What Time Is It?\" which reached number 39 in the UK chart. The Dust Junkys music was subject to remixes by artists such as Fun Loving Criminals. The track \"Fever\" was featured on the soundtrack for the Sony PlayStation game, Driver 2.\nThe most widely recognized piece of Dust Junkys music, originally called \"Rinse (Beatbox Wash)\", released as the B-side of \"Living in the Pocket of a Drug Queen?\", came to prominence as the main hook of Fatboy Slim's \"Gangster Trippin'\". The track peaked at number 3 in the UK Singles Chart. \"Gangster Trippin'\" was also featured on the Fatboy Slim album You've Come a Long Way, Baby, where 25% of the songwriting credits were attributed to Dust Junkys and MC Tunes.\n\n## Albums\nDone and ...Dusted (Polydor, 1998)\nDone and ...Dusted Special Edition/Dub and ...Dusted (Polydor, 1998)\nReboot: Redone and Dusted (WikiBeats, 2018)\n\n## Singles\n\"Living in the Pocket of a Drug Queen?\" (Polydor, 1997)\n\"(Nonstopoperation)\" (Polydor, 1997) UK#47\n\"What Time is It?\" (Polydor, 1998) UK#39\n\"Nothin' Personal\" (Polydor, 1998) Chart No. 62\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4061802",
+   "title": "A Break from the Norm",
+   "url": "https://en.wikipedia.org/wiki/A_Break_from_the_Norm",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Rinse (Beatbox Wash) Dust Junkys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "A Break from the Norm is a compilation album arranged and released by British big beat musician Fatboy Slim, under his name of Norman Cook. It was released in 2001.\nThe album was released to illustrate where Cook obtained a number of his samples for famous Fatboy Slim songs, and as such most of the artists (and tracks) are relatively obscure.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571624",
+   "title": "You've Come a Long Way, Baby",
+   "url": "https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way,_Baby",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "You've Come a Long Way, Baby album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "You've Come a Long Way, Baby is the second studio album by English electronic music producer Fatboy Slim (Norman Cook). It was first released on 19 October 1998 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. You've Come a Long Way, Baby proved to be Cook's global breakthrough album, peaking at number one on the UK Albums Chart and number 34 on the US Billboard 200. Praised by critics for its sound and style, the album brought international attention to Cook, earning him a Brit Award in 1999, and was later certified four times platinum by the BPI and platinum by the RIAA. Four singles were released from the album: \"The Rockafeller Skank\", \"Gangster Tripping\", \"Praise You\", and \"Right Here, Right Now\", all of which peaked within the top ten on the UK Singles Chart. \"Build It Up – Tear It Down\" was also released as a promotional single.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

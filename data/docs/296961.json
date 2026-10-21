@@ -1,0 +1,425 @@
+{
+ "song_id": 296961,
+ "full_title": "Stop by J Dilla",
+ "queries": [
+  "Stop J Dilla song",
+  "Six Figures Skillz song",
+  "You’re Gonna Need Me Dionne Warwick song",
+  "Why Jadakiss song",
+  "Donuts J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Fuck the Police (J Dilla song)",
+   "url": "https://en.wikipedia.org/?curid=6073770",
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Slum Village",
+   "url": "https://en.wikipedia.org/?curid=2434821",
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Breaks (song)",
+   "url": "https://en.wikipedia.org/?curid=10724579",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Con Calma",
+   "url": "https://en.wikipedia.org/?curid=59821068",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "With Love (Hilary Duff song)",
+   "url": "https://en.wikipedia.org/?curid=8644154",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nipsey Hussle",
+   "url": "https://en.wikipedia.org/?curid=25965399",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Favourite Things",
+   "url": "https://en.wikipedia.org/?curid=9193062",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dee Dee Warwick",
+   "url": "https://en.wikipedia.org/?curid=1574935",
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dionne Warwick",
+   "url": "https://en.wikipedia.org/?curid=167293",
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Throwback (song)",
+   "url": "https://en.wikipedia.org/?curid=36289350",
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "American Idol season 5",
+   "url": "https://en.wikipedia.org/?curid=3757701",
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Albert Hammond",
+   "url": "https://en.wikipedia.org/?curid=1075239",
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Why (Jadakiss song)",
+   "url": "https://en.wikipedia.org/?curid=19385152",
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Why",
+   "url": "https://en.wikipedia.org/?curid=962487",
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jadakiss",
+   "url": "https://en.wikipedia.org/?curid=721002",
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Checkmate (Jadakiss song)",
+   "url": "https://en.wikipedia.org/?curid=73044580",
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jadakiss discography",
+   "url": "https://en.wikipedia.org/?curid=11594156",
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts EP: J. Rocc's Picks",
+   "url": "https://en.wikipedia.org/?curid=11009963",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-296961",
+   "title": "Stop by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-stop-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song seems to be Dilla’s acknowledgment of the legacy he will leave behind: the prominent and poignant sample of Dionne Warwick’s 1973 song “You’re Gonna Need Me” is telling.\n\nThat same sample was notably used two years prior by legendary producer Just Blaze throughout Usher’s song “Throwback” from his best-selling 2004 album Confessions, which features a guest verse from Jadakiss, who is sampled in this song’s intro.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-92",
+   "title": "Why by Jadakiss (Ft. Anthony Hamilton) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Jadakiss-why-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jadakiss has a lot of questions, many rhetorical.\n\nhttps://www.youtube.com/watch?v=xMa_awNfN6c",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-7016906",
+   "title": "Daylight by Vory (Ft. Kanye West) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Vory-daylight-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Daylight” is the second single for Vory’s debut album, Lost Souls.\n\nThe track was first intended to appear on Kanye West’s August 2021 album, Donda, after appearing on a couple of the early tracklists shared and a demo being played at the first listening party for the album in Las Vegas on July 18, 2021.\n\nVory later assured fans that anticipated the track on Instagram that it would land on his then-upcoming project. On January 18, 2022, this was confirmed when Vory revealed the tracklist for the album.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-9b0c6993-b196-4550-8435-a1f82d233b93",
+   "title": "Stop by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/9b0c6993-b196-4550-8435-a1f82d233b93",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Stop (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Six Figures - Skillz: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, hardcore hip hop)\n- 샘플링: You’re Gonna Need Me - Dionne Warwick: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, soul, adult contemporary)\n- 샘플링: Why - Jadakiss: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, east coast hip hop, rap)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2540722",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2540722",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Knowing that he is nearing the end of his life, Dilla gives deep advice to his listeners, warning us to examine our lives, and consider the meaning of what we are doing.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2598614",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2598614",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Repeated four times, along with the legendary Dilla scratching, “Is death real?” over the beginning of the track.\n\nHere, it means that after all of this is completed, you’re gonna miss and/or need this person back someday. Is this person Dilla?\n\nIs death real? He’s asking himself. One day (RIP Dilla) we’re gonna want him back (we already do) producing our tracks and continuing the evolution of Hip Hop in a positive way. Imagine Dilla producing beats for Kendrick, Em, Nas, Common, along w/ Kanye etc.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2540738",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2540738",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jadakiss opens up the track for us with “Haa!” from his 2001 track Why?",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2540718",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2540718",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From her 1973 song “You’re Gonna Need Me”\nhttp://www.youtube.com/watch?v=XYDtnEt0UQU",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2598631",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2598631",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Make money and look good, might this refer to business tactics?",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2540729",
+   "title": "Stop by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2540729",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From their 2003 single:\nhttp://www.youtube.com/watch?v=ML5KpfyIXCM",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-67640947",
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla_production_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The following list is a discography of production by J Dilla (also credited as Jay Dee), an American hip hop record producer and recording artist from Detroit, Michigan. It includes a list of songs produced, co-produced and remixed by year, artist, album and title.\n3. \"When the Cheering Stops\" – AZ, Ray Buchanan and Scott Galbraith (produced with Rick St. Hilaire)\n4. \"Don't Stop\"\n12. \"Don't Stop\" {released in 1996}\n3. \"Breathe and Stop\" (produced by J Dilla)\n## J Dilla – Donuts\n13. \"Can't Stop This\" (produced with The Roots and The Randy Watson Experience)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3915936",
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/wiki/Donuts_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Stop J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donuts is the second studio album by the American hip hop producer J Dilla, as well as the final album to be released in his lifetime. It was released on February 7, 2006, by Stones Throw Records, on his 32nd birthday, just three days before his death. Produced in 2005, it is an instrumental hip-hop album structured in an infinite loop, consisting of 31 tracks with 34 different samples from rock, jazz, and soul.\nDilla's health began to decline following a tour in early 2002. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and lupus; he spent the following years in and out of hospitals, including a stay at the Cedars-Sinai Medical Center in 2005. He continued producing music in his free time. Conflicting accounts exist regarding the recording of Donuts; one states Dilla produced the album at the Cedars-Sinai Medical Center, while another, presented by writer Dan Charnas, states it originated as a homemade demo tape that was later finalized by Stones Throw art director Jeff Jank.\nDonuts received widespread critical acclaim for its dense, eclectic sampling and its perceived confrontation of mortality. Pitchfork placed the album at number 38 on their list of the top 50 albums of 2006, and at number 66 on their list of the top 200 albums of the 2000s. In 2020, Rolling Stone ranked the album at 386 in their 500 Greatest Albums of All Time. It is regarded by fans and critics alike as J Dilla's magnum opus, a classic of instrumental hip-hop, and one of the most influential hip-hop albums of all time, with artists of many genres citing it as an inspiration.\nFollowing the release of two albums with Slum Village, J Dilla left the group to focus on his solo career. In 2001, he released Welcome 2 Detroit. Shortly after, he got signed by MCA. However, the label shelved his second solo album. During that period, he also started working with Madlib, with the duo releasing Champion Sound in 2003 through Stones Throw. In the process, he befriended people running the label and continued working with them, releasing Donuts through the label.\nHints of Donuts emerged as early as 2001, during J Dilla's interview with DJ and record label owner Gilles Peterson, while promoting his debut solo album, Welcome 2 Detroit (2001). When asked about the direction of the album, J Dilla emphasized that listeners should expect something completely new.\nTwo different accounts exist regarding the recording of Donuts; according to the popular version, J Dilla worked on the album at the Cedars-Sinai Medical Center. According to this narrative, most (or a small part) of Donuts was recorded at the hospital, using a portable turntable and Boss SP-303 sampler.  Throughout the years, J Dilla shared his latest work with friends and colleagues using short demo records, called \"beat tapes\". He played one of them, titled Donuts, to Madlib and Peanut Butter Wolf, the founder of Stones Throw, who then shared it with other members of the label. All of them loved it, but Eothen \"Egon\" Alapatt, Stones Throw's general manager, did not want to release it, since he thought J Dilla should instead work on a sequel to Champion Sound. Peanut Butter Wolf convinced him that they should release an instrumental album, as J Dilla was unable to record vocals due to his deteriorating condition. They brought vinyl records, portable turntables and samplers to the hospital, allowing J Dilla to work on the album. Concerns over compensation began to arise as Stones Throw was a small company at the time. The label agreed on a deal where it was going to own Donuts as an asset while allowing J Dilla to sell his beats from the album to other artists.\nDan Charnas, the author of Dilla Time, presented a different version of events. According to his 2022 book, written based on nearly 200 interviews he conducted, the album began as a beat tape made by J Dilla but was largely finished by Stones Throw's art director Jeff Jank. Citing people close to J Dilla, Charnas asserted that the original version of Donuts was not recorded in the hospital, but rather at home, using Pro Tools audio editing software. He pointed out that time stretching used throughout the album is impossible to achieve on an Akai MPC drum machine J Dilla used previously. The author concluded that while publications created the \"dramatic creation story\" of Donuts, based on the reports of J Dilla's condition and equipment being placed in his hospital room, Stones Throw, who at the time faced financial difficulties, chose not to refute it, as it increased popularity of the record and consequently its sales.\nWhen Peanut Butter Wolf refused to ask J Dilla, weakened, for any new material, Jeff Jank came up with an idea to release an extended version of the Donuts beat tape, which originally consisted of 27 tracks and was shorter than 30 minutes. However, when they asked J Dilla about making a longer version, he replied: \"Why don't y'all do that?\" Jank agreed to work on the album, while J Dilla focused on The Shi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-167293",
+   "title": "Dionne Warwick",
+   "url": "https://en.wikipedia.org/wiki/Dionne_Warwick",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "You’re Gonna Need Me Dionne Warwick song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Marie Dionne Warwick ( dee-ON WOR-wik; née Warrick; born December 12, 1940) is an American singer, actress, and television host. Born in East Orange, New Jersey, Warwick started her career as a teenager in the vocal group the Gospelaires before starting her solo career in 1962, with composers Burt Bacharach and Hal David on a series of hit singles under the Scepter Records label, including \"Don't Make Me Over\", \"Anyone Who Had a Heart\", \"Walk on By\", \"Alfie\", \"I Say a Little Prayer\" and the Grammy-winning \"Do You Know the Way to San Jose\".\nAfter a fallout with Bacharach and David and a period slump with Warner Bros Records, Warwick revived her career under the mentorship of Clive Davis at Arista Records with a series of hit singles such as \"I'll Never Love This Way Again\", \"Heartbreaker\" and \"That's What Friends Are For\". In the 1990s, Warwick gained notoriety for hosting the infomercial Psychic Friends Network. \nWarwick ranks among the 40 biggest U.S. hit makers between 1955 and 1999, based on her chart history on Billboard's Hot 100 pop singles chart. She is the second-most charted female vocalist during the rock era (1955–1999), as well as one of the most-charted vocalists of all time, with 56 of her singles making the Hot 100 between 1962 and 1998, including 12 top ten singles and two number one singles. Warwick ranks number 74 on the Billboard Hot 100 \"Greatest Artists of All Time\". \nDuring her decades-long career, Warwick has won many accolades, including six competitive Grammy Awards. Warwick has been inducted into the Hollywood Walk of Fame, the Grammy Hall of Fame, the National Rhythm and Blues Hall of Fame and the Apollo Theater Walk of Fame. In 2019, Warwick won the Grammy Lifetime Achievement Award. In 2024, Warwick was inducted into the Rock and Roll Hall of Fame in the Musical Excellence category.\n\n## Early life and career\nMarie Dionne Warrick was born in East Orange, New Jersey on December 12, 1940, the eldest of three children to Arthur Lee \"Nana\" (née Drinkard) and Mancel Leland Warrick. Her mother was manager of the Drinkard Singers, a family gospel group. Her father was a gospel record promoter and also worked as a Pullman porter, chef, record promoter, and CPA.\nWarwick was named after her maternal aunt Marie \"Reebie\" Drinkard Epps; Warwick preferred to be called by her middle name. Warwick had two younger siblings, sister Delia Juanita \"Dee Dee\" (1942-2008) and brother Mancel \"Pookie\" Jr. (1947-1968).\nHer parents were both Foundational Black American, and Warwick also has a smaller amount of Irish and English ancestry on the maternal side of her family. Warwick began singing gospel as a child at her grandfather Rev. Elzae Warrick's AME church in Newark, New Jersey, where he was pastor where at six, she sang her first church solo, \"Jesus Loves Me\".  As a teenager, she began singing at Newark's New Hope Baptist Church after her grandfather began pastoring there. \nRaised in what was a mixed-race suburban neighborhood of East Orange, Warwick was a girl scout during her adolescent years. After attending Lincoln School, she graduated from East Orange High School in 1959 and attended Hartt College of Music in West Hartford, Connecticut on a music scholarship. \nDuring her adolescence and teenage years, Warwick and her sister were being vocally mentored by their aunt Cissy Drinkard, who at one point lived at the Warricks' East Orange home in the early 1950s.\nAt fourteen, Warwick and her sister Dee Dee began singing together as part of the gospel vocal group the Gospelaires, a splinter group of the Drinkard Singers, her mother and aunt's group. The original members of the Gloryaires were the Warrick sisters and their friends Doris Troy and Sylvia Shemwell.\nIn 1959, Warwick's aunt Cissy's then-boyfriend John Houston offered to manage the group after Lee Warrick refused Houston's offer to manage the Drinkard Singers. While opening for the Drinkards at the Apollo Theater, a record scout for Atlantic Records came backstage asking for several female singers to back an R&B saxophonist named Sam \"the Man\" Taylor for a recording session. \nAccording to Warwick, she volunteered for her group. As she could recall, \"a man came running frantically backstage at the Apollo and said he needed background singers for a session for Sam 'The Man' Taylor, and old big-mouth here spoke up and said 'We'll do it!' and we left and did the session. I wish I remembered the gentleman's name because he was responsible for the beginning of my professional career.\" After the session, the Gloryaires soon became an in-demand vocal group singing for R&B and soul artists such as the Drifters, Dinah Washington, Solomon Burke and Chuck Jackson. \nIn 2002, Warwick recalled that, on weekdays after school, the girls would catch a bus from East Orange to the Port Authority Terminal, then take the subway to the recording studios in Manhattan, perform their background vocal work, and still be back at home in East Orange with time to do their school homework. Warwick's music work would continue while she pursued her studies at Hartt.\nDuring a recording session with the Drifters for the song \"Mexican Divorce\", Warwick met Burt Bacharach, who hired her to record demos featuring songs written by him and lyricist Hal David. When Warwick was unable to make another session in September 1961 for Canadian rockabilly singer Ronnie Hawkins, Warwick's aunt Cissy took her place. \nIt would be while recording background for the Drifters' \"Mexican Divorce\" that Warwick's voice and star presence were noticed by the song's composer, Burt Bacharach, a Brill Building songwriter who was writing songs with many other songwriters, including lyricist Hal David. \nAccording to a July 14, 1967, article on Warwick in Time, Bacharach stated, \"She has a tremendous strong side and a delicacy when singing softly – like miniature ships in bottles.\" Musically, she was no \"play-safe girl. What emotion I could get away with!\" During the session, Bacharach asked Warwick if she would be interested in recording demonstration recordings of his compositions to pitch the tunes to record labels, paying her $12.50 per demo recording session (equivalent to $130 in 2025). \nOne such demo, \"It's Love That Really Counts\" – destined to be recorded by Scepter-signed act the Shirelles – caught the attention of the president of Scepter Records, Florence Greenberg, who, according to Current Biography (1969 Yearbook), told Bacharach, \"Forget the song, get the girl!\"\nWarwick was signed to Bacharach's and David's production company, according to Warwick, which in turn was signed to Scepter Records in 1962 by Greenberg. The partnership would provide Bacharach with the freedom to produce Warwick without the control of recording company executives and company A&R men. Warwick's musical ability and education would also allow Bacharach to compose more challenging tunes. The demo version of \"It's Love That Really Counts\", along with her original demo of \"Make It Easy on Yourself\", would surface on Warwick's debut Scepter album, Presenting Dionne Warwick, which was released in early 1963.\nHer albums in 1971-74 spelled her named \"Warwicke\" but she dropped the trailing \"e\" in 1975.\n\n## Early stardom (1962–1965)\nIn November 1962, Scepter Records released Warwick's first solo single, \"Don't Make Me Over\", the title of which Warwick supplied herself when she snapped the phrase at producers Burt Bacharach and Hal David in anger. Warwick had found out that \"Make It Easy on Yourself\" – a song on which she had recorded the original demo and had wanted to be her first single release – had been given to another artist, Jerry Butler. From the phrase \"don't make me over\", Bacharach and David created the song, to which Warwick recorded the following day. The song became Warwick's first top 40 pop and R&B hit, peaking at number 21 on the Billboard Hot 100 and number 5 on the Hot R&B Singles chart. Warrick's name was misspelled on the single's label, and she began using the new spelling, \"Warwick\", both professionally and personally. After \"Don't Make Me Over\" hit in 1962, the 22-year-old singer answered the call of her manager, left school and went on a tour of France, where critics crowned her \"Paris' Black Pearl\", having been introduced on stage at Paris Olympia that year by Marlene Dietrich.\nAfter her two immediate follow-ups, \"This Empty Place\" and \"Make The Music Play\", barely cracked the Hot 100, her fourth release, \"Anyone Who Had a Heart\", released in November 1963, was Warwick's first top 10 pop hit, peaking at number eight on the Hot 100 and was her first international million-seller. In April 1964, Warwick released \"Walk On By\", which peaked at number six on the Hot 100 and also hit the top ten in the UK and other countries. During this period, Warwick found herself competing with many acts from the British Invasion and managed to hold her own better than most American artists. \nWarwick's success in the United Kingdom was modest as most of her songs were covered by British singers Cilla Black, Sandie Shaw and Dusty Springfield. The most notable cover of Warwick's that became a hit cover was Black's \"Anyone Who Had a Heart\", which went to No. 1 in the UK. This upset Warwick, who described feeling insulted when told that in the UK, record company executives wanted her songs recorded by someone else. Warwick met Cilla Black while on tour in Britain. She recalled what she said to Black: \"I told her that 'You're My World' would be my next single in the States. I honestly believe that if I'd sneezed on my next record, then Cilla would have sneezed on hers too. There was no imagination in her recording.\" Warwick later covered two of Cilla's songs – \"You're My World\" appeared on Dionne Warwick in Valley of the Dolls, released in 1968 and on the soundtrack to Alfie. Throughout 1964 alone, Warwick charted six hits on the Cash Box Top 100 Singles chart, resulting in Warwick being named the Bestselling Female Vocalist of 1964 in its year-end poll.\nIn Time's cover article of May 21, 1965, titled \"Rock 'n' Roll: The Sound of the Sixties\", Warwick's sound was described as:\n\nSwinging World. Scholarly articles probe the relationship between the Beatles and the nouvelle vague films of Jean-Luc Godard, discuss \"the brio and elegance\" of Dionne Warwick's singing style as a 'pleasurable but complex' event to be 'experienced without condescension.' In chic circles, anyone damning rock 'n' roll is labeled not only square but uncultured. For inspirational purposes, such hip artists as Robert Rauschenberg, Larry Rivers and Andy Warhol occasionally paint while listening to rock 'n' roll music. Explains Warhol: \"It makes me mindless, and I paint better.\" After gallery openings in Manhattan, the black-tie gatherings often adjourn to a discothèque.\nIn 1965, Eon Productions intended to use Warwick's song titled \"Mr. Kiss Kiss Bang Bang\" as the theme song of the James Bond film Thunderball, until Albert R. Broccoli insisted that the theme song include the film's title. A new song titled \"Thunderball\" was composed and recorded at the eleventh hour, performed by Tom Jones. The melody of \"Mr. Kiss Kiss Bang Bang\" remains a major component of the film score. The Ultimate Edition DVD of Thunderball has the Warwick song playing over the titles on one of the commentary track extras, and the song was released on the 30th-anniversary CD of Bond songs.\n\n## Chart success (1966–1971)\nThe mid-1960s to early 1970s were a more successful time period for Warwick, who saw a string of gold-selling albums and hit singles. \"Message to Michael\", a Bacharach-David composition that the duo was certain was a \"man's song\", became a top 10 hit for Warwick in May 1966. \nIn January 1967, Warwick released the album Here Where There Is Love, which became her first RIAA certified gold album and produced three hit singles, \"Trains and Boats and Planes\", \"I Just Don't Know What to Do with Myself\" and \"Alfie\". Initially a b-side to another single, \"Alfie\" became a radio hit when disc jockeys across the nation began to play the album cut early in 1967.\nInitially released as a b-side, Warwick's recording of \"I Say a Little Prayer\" became another huge hit, peaking at number four respectively in the US and Canada. The tune was also the first RIAA certified USA million selling single for Bacharach and David.\nHer follow-up to \"I Say a Little Prayer\", \"(Theme from) Valley of the Dolls\", was unusual in several respects. It was not written by Burt Bacharach and Hal David, it was the b-side of \"I Say a Little Prayer\", and it was a song that she almost did not record. While the film version of Valley of the Dolls was being made, actress Barbara Parkins suggested that Warwick be considered to sing the film's theme song, written by songwriting team André and Dory Previn. The song was to be recorded by Judy Garland, who was subsequently fired from the film. \nWarwick performed the song, and when the film became a success in the early weeks of 1968, disc jockeys flipped the single and made the single one of the biggest double-sided hits of the rock era and another million seller. At the time, RIAA rules allowed only one side of a double-sided hit single to be certified as gold, but Scepter awarded Warwick an \"in-house award\" to recognize \"(Theme from) Valley of the Dolls\" as a million selling tune.\nWarwick had re-recorded a Pat Williams-arranged version of the theme at A&R Studios in New York because contractual restrictions with her label would not allow the Warwick version from the film to be included on the 20th Century Fox soundtrack LP, and reverse legal restrictions would not allow the film version to be used anyplace else in a commercial LP. The LP Dionne Warwick in Valley of the Dolls, released in early 1968 and containing the re-recorded version of the movie theme (No. 2 for three weeks), \"Do You Know the Way to San Jose?\" and several new Bacharach-David compositions, hit the No. 6 position on the Billboard album chart and would remain on the chart for over a year. The film soundtrack LP, without Warwick vocals, failed to impress the public, while Dionne Warwick in Valley of the Dolls earned an RIAA gold certification.\nThe single \"Do You Know the Way to San Jose?\" became another international hit, reaching the top ten in the US, UK, Canada, Australia, South Africa, Japan and Mexico among other countries. The song resulted in Warwick winning her first Grammy Award for Best Female Pop Vocal Performance in 1969, becoming just the second black female artist to win in the category after Ella Fitzgerald while Warwick became the first female contemporary pop artist to win in the category after it switched its focus from vocal music to contemporary pop music. Other notable hits included \"Promises, Promises\", \"This Girl's in Love with You\" and \"I'll Never Fall in Love Again\". \nOther Scepter LPs certified RIAA gold included Dionne Warwick's Golden Hits Part 1 released in 1967 and The Dionne W",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19385152",
+   "title": "Why (Jadakiss song)",
+   "url": "https://en.wikipedia.org/wiki/Why_(Jadakiss_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Why\" is a protest song by American rapper Jadakiss, released on July 13, 2004 by Def Jam Recordings as the second single released from his second solo album Kiss of Death (2004). It was produced by Havoc, features a guest appearance from Anthony Hamilton, and contains a sample of Gong's 1976 song \"Mandrake\" throughout. \n\"Why\" was a crossover hit in several countries. It remains Jadakiss' highest-charting song on the Billboard Hot 100, where it peaked at number 11. The remix was produced by Elite and has an altered chorus by Hamilton, as well as appearances from Styles P, Common and Nas. \nAlthough not a remix nor a sequel, Jadakiss released the song \"What If\" that follows the same concept as \"Why\". All of the verses start with the song title. It included Nas (who - as mentioned above - was featured in the remix of \"Why\").\n\n## Controversy\nJadakiss attracted some controversy and condemnation from the political commentator Bill O'Reilly, who labeled him a \"smear merchant\" because of the lyrics in \"Why\", which state Jadakiss' belief that the September 11 attacks were an inside job, or that then-President George W. Bush caused or allowed the attacks:\n\nWhy do niggas push pounds of powder?/Why did Bush knock down the towers?\n\"Bush\" is censored in clean versions of the song. The music video shows a man holding up a picket sign reading \"BUCK FUSH\" -  a spoonerism of \"FUCK BUSH\".\nO'Reilly took the position that President Bush should be allowed to sue Jadakiss for slander. The track was eventually banned on some radio stations or played with the lyrics in question censored.\n\n## Music video\nIn the music video, Jadakiss raps while appearing as a gangsta, a news anchor, and a homeless man, and also acting out some of the lyrics. In the third verse, Jadakiss appears wearing a white t-shirt with the word \"WHY?\" on it, leading a protest. Several people also wear the same t-shirt. Anthony Hamilton also appears, first singing the chorus separately, then as part of the march at the end. In the crowd, a man is shown holding up the picket sign reading \"BUCK FUSH\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-721002",
+   "title": "Jadakiss",
+   "url": "https://en.wikipedia.org/wiki/Jadakiss",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Why Jadakiss song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Jason Terrance Phillips (born May 27, 1975), better known by his stage name Jadakiss (, JAY-də-kiss), is an American rapper who began his career in the 1990s and formed the hip hop trio the Lox alongside Styles P and Sheek Louch in 1994. The group signed with Puff Daddy's Bad Boy Records, an imprint of Arista Records to release their debut studio album, Money, Power & Respect (1998); their second album, We Are the Streets (2000) was released by Ruff Ryders Entertainment, an imprint of Interscope Records. Both peaked within the top five of the Billboard 200 and yielded critical praise; their two subsequent albums, Filthy America... It's Beautiful (2016) and Living Off Xperience (2020) were both released by Jay-Z's Roc Nation and met with continued praise.\nAfter the Lox's second album, the trio each began pursuing solo careers, and Jadakiss signed with Ruff Ryders as a solo act to release his first two solo albums, Kiss Tha Game Goodbye (2001) and Kiss of Death (2004). Both met with positive critical reception, the latter debuted atop the Billboard 200 and spawned his highest-charting single, \"Why?\" (featuring Anthony Hamilton). He then signed with Def Jam Recordings to release his third and fourth albums The Last Kiss (2009) and Top 5 Dead or Alive (2015), which peaked at numbers three and four on the chart, respectively. He has since released the collaborative album Friday on Elm Street (2017) with hometown rapper Fabolous, and his fifth solo album, Ignatius (2020) both to critical acclaim.\n\n## Early life\nJason Terrance Phillips was born on May 27, 1975, in Yonkers, New York, and had an interest in hip hop from an early age. At age 12, he began hustling after his parents asked him to earn his own money. He began freestyle rapping for money after watching other people do it on the street corner. While freestyling, he eventually met longtime friends Sheek Louch and Styles P. The three would eventually go on to form the hip-hop trio The Lox.\n\n## Career\nPhillips quickly developed a small underground fanbase and at the age of 12, entered himself into a freestyle competition in Florida where he attracted the attention of the owners of Ruff Ryders. Along with Styles and Louch, he formed a group known as The Warlox, and the trio began rapping together. They eventually met Mary J. Blige, who, impressed with their lyrics, handed their demo to Puff Daddy, who signed the group to his label Bad Boy. Phillips initially used the name J. Ski; \"Jadakiss\" originated as a mispronunciation or spoonerism of his name.\n\n## 1994–2000: The Lox\nUpon signing with Bad Boy, Puff Daddy shortened the group's name from The Warloxs to simply The Lox. They made their first appearance on Main Source's 1994 LP Fuck What You Think on the track \"Set it Off\". They immediately began writing and performing on hit songs with fellow Bad Boy artists, including Puff Daddy's \"It's All About the Benjamins\" and \"I Got the Power\", Mase's \"24 Hrs. to Live\", Mariah Carey's \"Honey\", Mary J. Blige's \"Can't Get You Off My Mind\" and The Notorious B.I.G.'s \"Last Day\". The group developed a close relationship with B.I.G., during which time Jadakiss especially was taken under his wing. The Lox's first hit song was a tribute to The Notorious B.I.G. in the wake of his 1997 death, titled \"We'll Always Love Big Poppa\". The song was chosen as the B-side to Puff Daddy's smash hit B.I.G. tribute song \"I'll Be Missing You\", and received widespread commercial success, achieving multi-platinum status from the Recording Industry Association of America (RIAA). The success and reception of the song opened the door for them to write more of their own songs, and in 1998, the Lox released their debut studio album, Money, Power & Respect. The album was both a commercial and critical success, peaking at number 3 on the Billboard 200 and number 1 on the US Top R&B/Hip-Hop Albums chart, and went on to achieve platinum status. Though the record was successful, The Lox grew unhappy with Bad Boy and Puff Daddy's glossy, radio friendly production, feeling it conflicted with their grimier street aesthetic. Following the release of their debut album, the group left the label to sign with Ruff Ryders. They released their second album, We Are The Streets, in 2000, through Ruff Ryders. The album was once again a success, peaking at number 5 on the Billboard 200 and number 2 on the US Top R&B/Hip Hop Albums chart. It featured production from Swizz Beatz and Timbaland, and spawned one single, \"Ryde or Die, Bitch\", featuring fellow Ruff Ryders artist Eve.\n\n## 2001–2007: Solo career\nJadakiss began embarking on a solo career in 2001 and his debut album, Kiss Tha Game Goodbye, was released in August 2001 on the Ruff Ryders/Interscope label. The album featured popular guests and producers such as DJ Premier, The Alchemist, DMX, Eve, Snoop Dogg, Nas and Swizz Beatz and was commercially successful, going on to be certified gold by the RIAA and selling over 200,000 copies during its first week of release. Despite commercial success, the album received negative reception from critics who criticised the album for being repetitive and uninspired. Jadakiss has acknowledged the criticism as valid, saying the record was done less out of inspiration but rather out of contractual obligations to Bad Boy. The album produced three singles, \"We Gonna Make It\" featuring Styles P, \"Knock Yourself Out\" and \"Put Ya Hands Up\". Jadakiss followed this album with Kiss of Death, released in June 2004. It features guest appearances from Snoop Dogg, Eminem, The Lox, Kanye West, Pharrell Williams, Nate Dogg, DJ Quik and more. His song \"Why?\", featuring Anthony Hamilton and produced by Havoc of Mobb Deep, became one of the year's biggest hits, spawning a remix featuring Styles P, Common and Nas. \"Why?\" remains Jadakiss' biggest hit, peaking at #11 on the Billboard Hot 100. The song also garnered controversy for a line in which Jadakiss claims that he believes George W. Bush planned the 9/11 terrorist attacks. Another single from the record, \"U Make Me Wanna\", featuring Mariah Carey peaked at number 21 on the Billboard Hot 100. The album was both a commercial and critical success, receiving better reviews than his previous album and debuted at number 1 on both the Billboard 200 and the Top R&B/Hip Hop Albums charts. In late 2007, Jadakiss signed to Jay-Z's Roc-A-Fella Records, a move Jay had been trying to arrange for a long time. The move came on the heels of increased D-Block/Roc-a-Fella collaborations; in 2006, Jadakiss and former rival Beanie Sigel collaborated on DJ Khaled's album Listennn... the Album, and in 2007, on Freeway's album Free At Last. Styles P appeared on a radio freestyle with Freeway and Sigel, and also appeared briefly in the video for Jay-Z's American Gangster single \"Roc Boys\", in which he throws up the famous Roc-A-Fella sign, \"the Diamond\".\nIn 2004, Jadakiss and Fat Joe were featured on a song by Ja Rule titled \"New York\". In this song, Ja Rule accuses 50 Cent of being a snitch, and also takes shots at G-Unit. In turn, 50 Cent released a song titled \"Piggy Bank\" in which he disses Fat Joe and Jadakiss among others for performing on the song. This caused Jadakiss to release numerous 50 Cent diss tracks, including \"Checkmate\", \"Problem Child\", \"Shots Fired\" and \"I'm Sorry Ms. Jackson\". 50 Cent along with his G-Unit crew responded with songs such as \"I Run New York\", \"Window Shopper\", and \"Death Wish\" by Lloyd Banks. Jadakiss challenged 50 Cent to an onstage battle in Madison Square Garden for 1 million dollars, but 50 Cent declined. The feud was later resolved, with Jadakiss and G-Unit performing together at 50 Cent's ThisIs50 Festival on October 3, 2009.\nIn 2004, Bill O'Reilly called Jadakiss a \"smear merchant\" due to lyrics in his hit song \"Why?\", in which Jadakiss lyrically implied George W. Bush coordinated the September 11 attacks, with the line \"Why do niggas push pounds of powder? Why did Bush knock down the towers?\" Jadakiss said the line was a metaphor for Bush administration not doing enough to stop the attacks. In the music video for \"Why?\", a man holds up a picket sign reading \"Buck Fush\" (a spoonerism of \"Fuck Bush\"). O'Reilly took the position that the President should be allowed to sue Jadakiss for slander. The track was eventually banned on some radio stations or played with the lyrics in question censored.\nIn 2005, Jadakiss released the 50 Cent diss track \"Checkmate\" under Ruff Ryders and Interscope as a promotional single on March 9, 2005. Despite releasing a single in 2005, Jadakiss focused on appearing on other artists' records. He contributed on records for Mariah Carey, Styles P, David Banner and also featured on Cuban Link's album Chain Reaction, appearing on the track \"Talk About It\".\n\n## 2009–2015: The Last Kiss and Top 5 Dead or Alive\nIn 2009, Jadakiss released his much-delayed and anticipated third studio album, The Last Kiss. The first single, \"By My Side\" featuring Ne-Yo was released in October 2008. Two more singles, \"Can't Stop Me\" and \"Death Wish\" featuring Lil Wayne, were released in 2009. One more single, \"Who's Real\", featuring Swizz Beatz and OJ Da Juiceman released later that year. In 2010, Jadakiss left Roc-A-Fella records. In 2011, he was featured on two DJ Khaled tracks, one of them titled \"It Ain't Over Til It's Over\", featuring Mary J. Blige and Fabolous, and the remix of \"Welcome to My Hood\", also featuring Ludacris, Busta Rhymes, Twista, Mavado, Birdman, Ace Hood, Fat Joe, Game, Bun B and Waka Flocka Flame. On April 26, 2012, Jadakiss released his mixtape Consignment, hosted by DJ Drama.\nOn June 4, 2013, Jadakiss released the first single from his by then upcoming fourth studio album, Top 5 Dead or Alive titled \"Big Boy Dialogue\", featuring vocals from The-Dream. The album was scheduled to be released during September or October 2013, but after much delay, the album was finally released on November 20, 2015. It features guest appearances from Akon, Future, Jeezy, Lil Wayne, Ne-Yo, Nas, Nipsey Hussle, Styles P, Puff Daddy, Sheek Louch, Swizz Beatz, Wiz Khalifa and Young Buck, and was supported by 2 singles, \"Jason\" featuring Swizz Beatz, and Ain't Nothin' New featuring Ne-Yo and Nipsey Hussle. The album debuted at number 4 on the Billboard 200, and received positive reviews from critics.\n\n## 2016–present: The Lox reunion, Friday on Elm Street, Ignatius and \"Mr. Verzuz\"\nIn 2016, The Lox released their first album in 16 years, title \"Filthy America…It's Beautiful\". The album featured guest appearances from Fetty Wap, Mobb Deep and Gucci Mane, and peaked at number 42 on the Billboard 200.\nOn February 29, 2016, Fabolous posted a picture on Instagram with Jadakiss with the caption, \"Freddy vs. Jason coming soon\", hinting at the release of a joint project with Jadakiss, titled Freddy vs. Jason. On April 2, 2016, Fabolous and Jadakiss released a freestyle of Future's \"Wicked\" from Purple Reign that was scheduled appear on Freddy vs. Jason, but did not make the final cut of the album. They also revealed that it would not be a mixtape, but instead a full album. On October 31, 2017, the album's first and only single, \"Stand Up\" featuring Future was released. On November 21, 2017, it was announced that the album title was changed to Friday on Elm Street. The album was released on November 24, 2017, and features guest appearances from Future, Jeezy, Styles P, French Montana and Yo Gotti.\nOn March 6, 2020, Jadakiss's fifth studio album Ignatius was released. On June 29 of the same year, Jadakiss defeated Fabolous in a battle on Timbaland and Swizz Beatz' Verzuz held virtually because of the COVID-19 pandemic. The following year, Jadakiss returned for another Verzuz battle, this time alongside the Lox against The Diplomats (DipSet) live with an audience at the Hulu Theater at Madison Square Garden. The Lox were widely regarded as winning decisively, with decisive moments including Jadakiss calling out the Diplomats for using full songs including their own vocals instead of TV tracks and then performing his freestyle over The Notorious B.I.G.'s \"Who Shot Ya?\", originally released on his 2010 mixtape The Champ Is Here, Pt. 3, and answering Cam'ron's remark before performing \"Welcome to New York City\" that the Lox did not have a New York record that could not beat it with his verse on \"New York\" (Jadakiss also performed the verse when Fat Joe – who was in the audience for the Lox-Diplomats Verzuz – and Ja Rule faced each other in the subsequent Verzuz at the same venue).\nFollowing their victory, streams of Lox music increased by 215%, including Jadakiss' \"Who Shot Ya?\" freestyle (both studio and live versions) being added to the iTunes Store and Apple Music 11 years after its initial release. Jadakiss was also dubbed \"Mr. Verzuz\" after becoming the first artist to win two battles and was able to restructure his Def Jam contract. Just over a year after the battle while they were performing at LL Cool J's Rock The Bells festival at Forest Hills Stadium in Queens, Jadakiss presented Styles P and Sheek Louch with Lox championship rings and unveiled his.\n\n## Business ventures\nAlong with longtime friend and business associate, Jay Jackson and Jadakiss launched an online multimedia creative collective called SoRaspy that also serves as an umbrella company for his business endeavors which include an online publication, record label, apparel, and a YouTube channel.\nReinvesting in their community, in the summer of 2014, Jadakiss and Styles P opened a juice bar in Yonkers, New York, called Juices For Life. Together, they have gone on to open two more branches in The Bronx and one in Brooklyn.\nIn October 2022, Jadakiss launched a family-owned coffee company called Kiss Café with his father and son.\n\n## In political discourse\nJadakiss' phrase \"we outside\" was mentioned by New York City Mayor Zohran Mamdani at his inauguration on January 1, 2026. Mamdani mentioned the phrase again on January 17, 2026 during his announcement of Tricia Shimamura as his New York City Parks Commissioner.\n\n## Legal issues\nOn July 5, 2004, Jadakiss was arrested in North Carolina on marijuana and illicit gun possession charges. Several months later, he reached a plea agreement on misdemeanor charges and was ordered to pay a $900 fine.\nOn October 7, 2006, Jadakiss was once again arrested in his hometown of Yonkers, New York, on gun and drug possession charges. A Yonkers Police Department spokesperson said Jadakiss was one of four men sitting in a 2006 Toyota Camry that was parked near the intersection of Nepperhan Avenue and Elm Street in Yonkers at around 5 a.m. Saturday. Officers said the vehicle's driver was behaving oddly and said they noticed a strong odor of marijuana while approaching the car. Inside the vehicle, police found a .38 caliber revolver that had been reported stolen. According to The Associated Press, the weapon was loaded. All occupants were charged with possession of a stolen firearm; Jadakiss was al",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nYancey died on February 10, 2006, at his home in Los Angeles, three days after the release of his final album, Donuts. Maureen said that the cause was cardiac arrest. He is buried at Forest Lawn in Glendale, California.\nA Yancey-inspired donut shop opened in Detroit on May 3, 2016, to a great reception. Created by Yancey's uncle Herman Hayes to honor his nephew's legacy, it sold out of donuts three times on its first day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

@@ -1,0 +1,589 @@
+{
+ "song_id": 497,
+ "full_title": "99 Problems by JAŸ-Z",
+ "queries": [
+  "99 Problems JAŸ-Z song",
+  "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+  "The Big Beat Billy Squier song",
+  "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+  "Get Me Back On Time Wilson Pickett song",
+  "Engine Number 9 Wilson Pickett song"
+ ],
+ "candidates": [
+  {
+   "title": "99 Problems",
+   "url": "https://en.wikipedia.org/?curid=4291380",
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Black Album (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=417917",
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Kingdom Come (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=6996009",
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wilson Pickett",
+   "url": "https://en.wikipedia.org/?curid=165712",
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Light-Years (Nas and DJ Premier album)",
+   "url": "https://en.wikipedia.org/?curid=76674854",
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ain't 2 Proud 2 Beg",
+   "url": "https://en.wikipedia.org/?curid=9300030",
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Niggaz4Life",
+   "url": "https://en.wikipedia.org/?curid=1768259",
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Indigo (Chris Brown album)",
+   "url": "https://en.wikipedia.org/?curid=60957814",
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Big Beat (song)",
+   "url": "https://en.wikipedia.org/?curid=40775147",
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Billy Squier",
+   "url": "https://en.wikipedia.org/?curid=1261916",
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Emotions in Motion (song)",
+   "url": "https://en.wikipedia.org/?curid=63620852",
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Big Beat",
+   "url": "https://en.wikipedia.org/?curid=22820344",
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Prince of Darkness (Big Daddy Kane album)",
+   "url": "https://en.wikipedia.org/?curid=7249624",
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Woodstock",
+   "url": "https://en.wikipedia.org/?curid=33884",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of performances and events at Woodstock Festival",
+   "url": "https://en.wikipedia.org/?curid=23972861",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1969 in music",
+   "url": "https://en.wikipedia.org/?curid=160403",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jefferson Airplane",
+   "url": "https://en.wikipedia.org/?curid=72806",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "History of the hippie movement",
+   "url": "https://en.wikipedia.org/?curid=13802159",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Keep Me Hangin' On",
+   "url": "https://en.wikipedia.org/?curid=1236851",
+   "query": "Get Me Back On Time Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Engine No. 9",
+   "url": "https://en.wikipedia.org/?curid=43959393",
+   "query": "Get Me Back On Time Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Everybody Needs Somebody to Love",
+   "url": "https://en.wikipedia.org/?curid=13464991",
+   "query": "Get Me Back On Time Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Duane Allman",
+   "url": "https://en.wikipedia.org/?curid=293877",
+   "query": "Get Me Back On Time Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Straight Outta Compton (song)",
+   "url": "https://en.wikipedia.org/?curid=11047979",
+   "query": "Engine Number 9 Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Convicts (Convicts album)",
+   "url": "https://en.wikipedia.org/?curid=48910625",
+   "query": "Engine Number 9 Wilson Pickett song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-497",
+   "title": "99 Problems by JAŸ-Z — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-99-problems-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Decoded, Jay states he used “99 Problems” to confuse critics and point out their own ignorance by hiding a deeper story behind a superficial chorus.\n\nThe chorus hook “I got 99 problems, but a bitch ain’t one” is taken from the Ice-T single “99 Problems” from the album Home Invasion (1993). The hook was coined during a conversation between Ice-T & Brother Marquis of Miami-based 2 Live Crew.\n\nJay went old-school for the beat—he linked with Def Jam Recordings co-founder Rick Rubin, who was a key producer of seminal, hard-hitting beats for the Beastie Boys, Run-DMC and other early rap icons. This song samples the classic breakbeat from Billy Squire’s “Big Beat,” popular with many tunes from that era.\n\nThe video became controversial for its ending, where Jay gets shot in a metaphorical end to his rap career. The clip was only aired with a disclaimer in which MTV’s head of programming defended its artistic value.\n\nIf you have time to read it, here’s a 20 page analysis of the second verse by a law professor, discussing its legal accuracy.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-260535",
+   "title": "Long Red (Live at Woodstock, Bethel, NY - August 1969) by Mountain — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Mountain-long-red-live-at-woodstock-bethel-ny-august-1969-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This live version of Leslie West’s “Long Red,” played with Mountain live at Woodstock, is given new life again and again—and not from being streamed. This live version is a crack hit for countless producers and DJs for one reason: West’s introductory intro, which is not in the studio recording, along with the drums.\n\nSince 2017, the intro has been sampled over 600 times.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-46853",
+   "title": "Touched by UGK (Ft. Mr. 3-2) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Ugk-touched-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Touched” is a song which explores and highlights the ways in which UGK and Mr. 3-2 are provoked and the implications and consequences of how they have been talked to or treated.\n\nSpecifically, each of the three artists teach those who are ignorant or oblivious to how you don’t treat them – if you don’t want to get beaten up or shot – by committing those acts, to show them what happens if the people are ‘out of line’.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2695",
+   "title": "99 Problems by Ice-T (Ft. Brother Marquis) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Ice-t-99-problems-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ice T song which inspired Jay-Z’s single of the same name. This song is all ‘bout hoes and Ice T shows he has a lot of em. The Ice-T persona is a pimp, he is heavily influenced by Iceberg Slim a real life pimp (between 1937-1961) and one of the best-selling African-American authors who wrote Pimp: The Story Of My Life.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3203055",
+   "title": "KSI Exposed by W2S — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/W2s-ksi-exposed-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“KSI Exposed” serves as a response to KSI’s diss track towards W2S, “Little Boy”.\n\nW2S is revealing many unknown facts about KSI, including drug use and losing his virginity to a prostitute. In the beginning of the music video, Harry lets everybody know that everything he said in this song is “straight facts.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-687832",
+   "title": "Sushi & Cocaina by Marracash (Ft. Luchè) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Marracash-sushi-and-cocaina-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Prodotta da D-Ross e Luchè, la strumentale del brano incorpora un campionamento del taiko, tamburo tradizionale giapponese, mentre il testo è incentrato sul raccontare Milano, una metropoli moderna, tra sushi e cocaina.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-62790",
+   "title": "Young & Black by Kendrick Lamar — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kendrick-lamar-young-and-black-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “take these dudes to war” vocal sample was grabbed from Nas' One Mic (Remix)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-5dd3b69d-7ed1-4914-a927-9c4f591f2e87",
+   "title": "99 Problems by JAŸ-Z — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/5dd3b69d-7ed1-4914-a927-9c4f591f2e87",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 99 Problems (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) - Wilson Pickett: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, soul and reggae, deep soul)\n- 샘플링: The Big Beat - Billy Squier: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, pop rock)\n- 샘플링: Long Red (Live at Woodstock, Bethel, NY - August 1969) - Mountain: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hard rock, blues rock, jam band)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4815893",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4815893",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nJay didn’t have any lyrics in place. I played him the track and he loved it.\n\nI told him this idea that Chris Rock had about “99 Problems.” He said “There’s this Ice-T song called ‘99 Problems’ and the hook is really great, and there’s probably an interesting song to be made with that hook, so talk to Jay about that.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4816224",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4816224",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nWhen we were finished, when we were putting it together, I was taking that ad-lib out, and he was like “No, no. That stays in.” I was like, “Really?” I come from an era of hip hop where we didn’t do shoutouts. A pre-shoutout era.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4832456",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4832456",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nThis is the one verse that he wrote down. It’s the first time I ever saw him write anything down.\n\nHe read it off his laptop. He wrote it the night of.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4815871",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4815871",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nJay came into my studio every day for like a week, I kept trying things that I thought would sound like a Jay record, and after like three or four days he said, “I want to do something more like one of your old records, Beastie Boys-style.” Originally that’s not what I was thinking for him, but he requested that vibe, and we just started working on some tracks.\n\nMusically, there were a couple of different ideas that [engineer] Jason [Lader] and I were working on independently that we played back together, and the way the beats overlapped was really interesting. It wasn’t planned out, it was more experimenting.\n\nThere was a part where it really sounded crazy and the beats were fighting each other. Jason was operating the Pro-Tools, and I’m saying “Move to the left, move to the right, try this beat, add this, do this,” and then he makes it do it. There’s nothing live on the track.\n\nIt’s a combination of three samples — “The Big Beat” by Billy Squier, “Long Red” by Mountain, and “Get Me Back On Time” by Wilson Pickett — and two programmed beats coming in and out.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4815908",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4815908",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nJay wrote the first verse in about twenty minutes, sitting in the back of the control room. He would just be kind of humming, and we’d keep looping the track, and maybe after thirty minutes he jumped up and was like “We got it!” And he did it ten times, and every time he did it, it was different. Most of the words were the same, but the phrasing was different. He’d written and memorized the words and then was playing with different ways of doing it. It was incredible.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17463",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (theBloodyDrummer)",
+   "url": "https://genius.com/17463",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: theBloodyDrummer (Genius 검증 아티스트, 본인 설명)\nThis hook is interpolated from Ice-T’s song also called “99 Problems.”\n\nAs Jay Z notes in his 2010 released autobiography, Decoded, this line refers to an incident in 1994 where he was pulled over, refused to let the cops search his car, and police dogs (literally, ‘bitches’) were called in to sniff his car for drugs but never showed up, which fits, considering that the song is about racial profiling. So he’s got hella problems, but a bitch isn’t one of them.\n\nThe line is clever on another level, though, when considering that he is paralleling the problems dudes have with women to not having a problem with a literal bitch (a police dog).\n\nThe hook itself has been profiled repeatedly over the years as an example of misogyny in hip-hop. You can see Jay decoding the song, discussing that perception, here:\n\nhttp://www.youtube.com/watch?v=fSP7cY2uzPY\n\nSee also this interview from NPR’s Fresh Air.  The discussion of “99 Problems” begins at 35:33.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4832374",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4832374",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nI think Jay literally makes lyrics up. He may have concepts in his head, like I don’t know, but I’m guessing there will be ideas for songs in his head, subject matter-wise. I don’t think it’s just a blank.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17525",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/17525",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rick Rubin, the producer of this song and co-founder of Def Jam. He got his start producing early hip-hop classics for T LaRock, LL Cool J, The Beastie Boys, and more, but hadn’t worked on a rap record for many years prior to this very song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17466",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17466",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “hip-hop police” (police, particularly NYPD, officers unofficially assigned to urban music industry figures) are after Jay and looking for him to have illegal guns. This is actually true – he was arrested on a gun charge in 2001 after his bodyguard was found outside a Manhattan nightclub with a loaded Glock\n\nStrangely enough, Jay predicted this arrest in song. On “Streets is Talking” from the year before, he rapped:\n\nYou see me with a bodyguard, that means police is watchin'\nAnd I only use his waist to keep my Glock in\n\nUm, Jay, how about not telling the cops where you keep your unlicensed guns? Just a thought…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17425",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17425",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song came out in April of 2004, at the same time Illinois v. Caballes, 543 U.S. 405, was pending before the Supreme Court\n\nSo when Jay’s officer says, “we’ll see how smart you are when the canine comes,” no one actually knew whether a dog-sniff of the exterior of a car during a routine traffic stop was Constitutional without any kind of articulable suspicion\n\nThen, in January of 2005, the Supreme Court decided (sadly) that the cop was right\n\nHOWEVER, the police officer cannot extend the stop of the car (a 4th Amendment seizure) beyond the (reasonable) scope of the stop–that is, longer than is reasonable for a traffic stop. A seizure legal when the police first stop you can turn into an illegal one if the seizure lasts longer than is reasonable. Therefore, if the time it takes to get a canine is unreasonable, the seizure would be illegal–and any drugs discovered would be inadmissible (suppressed) in a trial.\n\nNow, assuming Jay Z was driving in New York, post 2010, Jay-Z would be wrong to be worried about the canine sniff in “99 Problems,” thanks to new federalism under the NY Constitution.\n\nPolice need a founded suspicion of criminal activity to conduct a canine sniff of a vehicle. Simply asserting (what he believed to be) his rights does not indicate criminal activity. See People v. Devone",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-50085",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/50085",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The canine, “bitch,” that was supposed to show up to sniff his car for drugs never arrived. Thus, it’s not a problem.\n\nJay-Z states in Decoded that he intentionally left this outcome unclear.\n\n…But in the song I left the outcome ambiguous-does he get away or not?  I like ambiguous endings, like Shane staggering off into the sunset at the end of the movie.  Does he die or does he live? And the larger question: Should he die or live?  I leave it to the listener to decide.“ (Page 61)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-36132",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/36132",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Oh, so you’re one of them ‘educated negroes’ I’ve heard so much about?\n\nLet’s hear what Jay Z has to say about it:\n\n This dialogue is about the tension between a cop who knows that legally he’s dead wrong for stopping someone with no probable cause other than race, and a narrator who knows that legally he’s dead wrong for moving the crack.  But legality aside, they both think they’re justified-and the fact is that they’re both used to getting away with it.  So they’re playing this cat-and-mouse game, taking sarcastic shots at each other, arguing over the law.  The confrontation is casual and confrontational all at once and shows how slippery language is, depending on which side of the conversation you’re on.“-Jay-Z (Decoded, Page 61)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17560",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17560",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 4th Amendment protection is not quite so broad; although during a routine traffic stop (which this seems to be) the police can only search your “wingspan” for weapons (and the locked glove compartment would be off-limits).\n\nHowever, police can search the locked glove compartment if they have a reasonable belief that evidence of the crime for which the person was just arrested is in the car (and remember that cops make stuff up).\n\nSo don’t get too comfortable with the “Jay-Z Rule”…\n\nWhen this song was written and recorded Atwater and Belton cases both gave the police enormous discretionary powers to both search and arrest based upon any legal violation (including 55 in a 54). Years later Arizona v Gant states that the police can only search a vehicle without a warrant for either personal safety (wingspan weaponry) or to preserve evidence.  In either case a locked trunk or glove box would be technically exempt.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17526",
+   "title": "99 Problems by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17526",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “bitch” Jay does not have problems with changes in each verse: from critics in the first to actual “bitches” – female dogs – in the second to weak men attempting to challenge him in the third\n\nHowever, in none of the verses is the “bitch” a woman.\n\nAnd of course, some people tried to think what the 99 problems could be.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4830897",
+   "title": "99 Problems by JAŸ-Z — Genius 아티스트 검증 주석 (Rick Rubin)",
+   "url": "https://genius.com/4830897",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Rick Rubin (Genius 검증 아티스트, 본인 설명)\nhttps://vimeo.com/110496766\n\nMark Romanek did this video. Mark’s a good friend of mine and I played him the song and he liked it, and he pitched Jay on doing it. Jay looked at his other work and was like, absolutely. This video is one of the greats. He also did the Johnny Cash “Hurt” video.\n\nI like all the stuff with the bridge, how cool it looks black and white. And I don’t know if we ended up in Jay’s old apartment, but it is his building. We went to the record store he used to shop in. We walked all around that area.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4291380",
+   "title": "99 Problems",
+   "url": "https://en.wikipedia.org/wiki/99_Problems",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"99 Problems\" is the third single released by American rapper Jay-Z from The Black Album. It was released on April 27, 2004. The chorus of \"I got 99 problems, but a bitch ain't one\" is taken from the Ice-T song \"99 Problems\", from the album Home Invasion (1993).\nIn the song, Jay-Z tells a story about dealing with rap critics, racial profiling from a police officer who wants to search his car, and an aggressor. The song reached number 30 on the Billboard Hot 100.\n\n## Production\nThe track was produced by Rick Rubin, his first hip hop production in many years. Rubin provided Jay-Z with a guitar riff and stripped-down beat that were once Rubin's trademarks. In creating the track, Rubin used some classic 1980s sample staples such as \"The Big Beat\" by Billy Squier, \"Long Red\" by Mountain, and \"Get Me Back On Time\" by Wilson Pickett. Featuring the same Billy Squier drum beat sample, Dizzee Rascal released \"Fix Up, Look Sharp\" in August 2003 prior to The Black Album's release.\n\n## Origin of lyrics\nThe title and hook are derived from Ice-T's song of the same name, from his 1993 album Home Invasion, which featured Brother Marquis of the Miami-based 2 Live Crew. The original song was more profane and describes a wide range of sexual conquests. The hook was coined during a conversation  between Ice-T and Brother Marquis. Marquis also used the phrase in the 1996 2 Live Crew song \"Table Dance\". Ice-T would re-record his version of the song with the Rubin/Jay-Z guitar riff for Body Count's 2014 album Manslaughter in order to \"reclaim\" the hook from being mis-attributed to Jay-Z. Portions of Ice-T's original lyrics were similarly quoted in a song by fellow rapper Trick Daddy on a track also titled \"99 Problems\" from his 2001 album Thugs Are Us. Jay-Z begins his third verse directly quoting lines from Bun B's opening verse off the track \"Touched\" from the UGK album Ridin' Dirty.\n\n## Analysis\nThe second verse, describing Jay-Z's traffic stop, has received much more attention than the rest of the song.\nThe second verse was based on an actual experience of Jay-Z in the 1990s in New Jersey. He wrote that in 1994, when he was pulled over by police while carrying cocaine in a secret compartment in his sunroof. He refused to let the police search the car and the police called for drug-sniffing dogs. However, the dogs never showed up and the police had to let him go. Moments after he drove away, he saw a police car with the dogs drive by. In a discussion at the Celeste Bartos Forum at the New York Public Library, Jay-Z described the second verse of the song as representing \"a contest of wills\" between the car's driver who is \"all the way in the wrong\" for carrying illegal drugs, and a racist police officer who pulls over the driver not for any infraction but for being African American. \"Both guys are used to getting their way\" and thus reluctant to back down, Jay-Z notes, and the driver \"knows a bit about the law because he's used to breaking it\" and asserts his legal rights.\nIn 2011, Southwestern Law School Professor Caleb Mason wrote an article with a line-by-line analysis of the second verse of the song from a legal perspective referencing the Fourth Amendment to the United States Constitution, citing it as a useful tool for teaching law students search and seizure law involving search warrants, Terry stops, racial profiling, the exclusionary rule, and the motor vehicle exception. Mason writes that some of Jay-Z's lyrics are legally accurate and describe prudent behavior (e.g., identifying when police ask for consent to search, specifically asking if one is under arrest, and complying with the police order to stop rather than fleeing which would certainly result in a search of the car and might authorize police to use lethal force to stop a high speed chase). However, Mason also notes the song lyrics are legally incorrect in indicating that a driver can refuse an order to exit the car and that police would need a warrant to search a locked glove compartment or trunk—in fact, police would only need probable cause to search a car. In 2012, Professor Emir Crowne of the University of Windsor Faculty of Law wrote an article concluding that Jay-Z's lyrics may be legally correct under Canadian law.\nJay-Z, in his book Decoded, clarified that the \"bitch\" in the chorus refers to a different subject in each verse; in the second, it refers to a police dog, but in the third, it refers to a cowardly individual.\n\n## Reception\nThe song garnered widespread acclaim. The song came in at No. 2 on Rolling Stone's top 100 songs of the '00s. On the updated list of the 500 Greatest Songs of All Time, the song was added and came in at No. 172. In 2019, they ranked the song number four on their list of the 50 greatest Jay-Z songs. The song was listed at No. 14 on Pitchfork Media's top 500 songs of the 2000s (decade) and in October 2011, NME placed it at number 24 on its list \"150 Best Tracks of the Past 15 Years\".\nJack White has hailed the song, describing it as \"the story of America ... in a nutshell, [it's] the story of all the struggles in America, black or white, [and of] class systems\".\nThe song won Best Rap Solo Performance at the 47th Grammy Awards.\n\n## Covers and performances\nIn 2008, the single was covered by Barry Chuckle of British children's comedy duo The Chuckle Brothers as part of BBC Radio 1's Scott Mills show. Mills described the cover as \"superior, in essence, to the original\".\nOn January 21, 2009, Jay-Z performed the single as part of his set at the Staff Ball, the last official event of Barack Obama's inauguration. The ball was exclusively for 4,000 staffers who had worked on Obama's campaign. Jay-Z tweaked the lyrics to suit the historic atmosphere, and the crowd sang along: \"I got 99 problems but a Bush ain't one\", replacing \"bitch\" with the name of the former President. At a rally for President Barack Obama in November 2012 Jay-Z changed the lyrics of the song to \"If you having world problems I feel bad for you son / I got 99 problems but Mitt ain't one.\" President Obama quipped in his monologue at the White House Correspondents' Dinner on April 27, 2013: \"Some things are beyond my control. For example, this whole controversy about Jay-Z going to Cuba. It's unbelievable. I've got 99 problems and now Jay-Z is one.\"\nEminem referenced the lyrics in his track \"So Much Better\" on The Marshall Mathers LP 2 album, with the lines \"I got 99 problems and a bitch ain't one/ She's all 99 of 'em; I need a machine gun\".\nDanger Mouse remixed this track with samples from \"Helter Skelter\" by The Beatles as part of his oft-bootlegged album The Grey Album. The track was also remixed with Linkin Park for the EP Collision Course, being mixed with the Linkin Park songs \"Points of Authority\" and \"One Step Closer\". The thrash metal group Body Count combined the lyrics of Ice-T's \"99 Problems\" with the guitar riff from Jay-Z's \"99 Problems\" for the track \"99 Problems BC\" on the album Manslaughter. Big Sean referenced the lyrics in Drake's \"All Me\" with the line \"I got 99 problems, getting rich ain't one\". Iggy Azalea referenced the lyrics in Ariana Grande's \"Problem\" with the line \"I got 99 problems but you won't be one\". In 2009, fellow rapper and collaborator Kid Cudi, referenced the hook in the opening verse of his song \"Soundtrack 2 My Life\" with the line \"I got 99 problems and they all bitches\". The singer Hugo recorded a bluegrass cover in 2011, with all different lyrics except for the hook, and featured in the end credits of Fright Night as well as \"Girlfriends\", the fourth episode of the TV series Reboot. There have been several remixes of the track including versions by The Prodigy and Linkin Park. In particular, Jay-Z had been quoted as saying that The Prodigy remix is one of his favorites by keeping the main guitar riff but heavier and darker which in turn was the inspiration for The Prodigy track \"Spitfire\" written by Liam Howlett and released in 2005.\n\n## Music video\nThe music video premiered in April 2004 and was directed by Mark Romanek. It received praises from critics such as Armond White, and was nominated for four MVPA awards in 2005, of which it won three. It also won the MTV Video Music Awards for Best Rap Video, Best Director, Best Editing and Best Cinematography, as well as gaining nominations for Video of the Year and Best Male Video. It was criticized, however, by the Humane Society of the United States for scenes in the video that glorified dog fighting.\nThe video accompanied The Black Album which, at the time, was to be Jay-Z's final release. Jay-Z has stated that he wanted the video to be as auto-biographical as the rest of the album. The goal for the video was to create a portrait of where Jay-Z grew up. In a conversation with the video's director, Jay-Z stated that he wanted the video to \"make a pissy wall look like art\". The job of directing this video was originally intended for Quentin Tarantino, however Rick Rubin suggested that Jay-Z offer the job to Mark Romanek.  Due to the research and influence of Romanek and the videos cinematographer, Joaquin Baca Asay, the video borrows visual characteristics from many New York street photographers and black and white photographs (Martin Dixon and Eugene Richards to name a few). The video is shot entirely on black-and-white film. It consists mainly of scenes filmed in close proximity to Jay-Z's childhood home, The Marcy Houses in Bedford Stuyvesant. These include:\n\nJay-Z and Rubin in a Lexus GS300 being stopped by the police (lyrical reenactment).\nJay-Z in the Marcy Houses housing project where he grew up.\nBreak dancers and a group doing a rhythm choreography.\nJay-Z performing in Transit Wheelers Motorcycle/Van Club House.\nJay-Z on the Brooklyn Bridge.\nA woman putting on makeup.\nInmates of a prison in the Bronx known as Vernon C. Bain Correctional Center.\nRick Rubin walking with Vincent Gallo.\nA funeral director making preparations.\nA rabbi praying.\nA dogfight with many spectators, and the owners of the dogs taunting them in preparation for the fight.\nMembers of Alpha Phi Alpha performing a complex stepping routine.\nJay-Z's lawyer, facilitating bail then reacting to news of his death.\nAfrican-American motorcycle clubs in front of Transit Wheelers MC Club House in Brooklyn, New York, performing street stunts.\nJay-Z being shot with multiple bullets by unseen assailants with special effect devices called bullet hit squibs. This final scene was very controversial as music video networks normally remove any scenes with violent content. On MTV, every airing of the video featured an introduction by John Norris explaining why the network felt it was proper to air the video unedited. The introduction also featured Jay-Z explaining why he felt the scene was important to the video. Jay-Z also made a special introduction for BET. Jay-Z explained that the depiction of a shooting is analogous to the \"death\" of Jay-Z, and the \"rebirth\" of Shawn Carter.\n\n## 99 Problems/My 1st Song\nA-Side\n\n99 Problems (Clean)\n99 Problems (Main)\n99 Problems (Instrumental)\nB-Side\n\nMy 1st Song (Clean)\nMy 1st Song (Main)\nMy 1st Song (Instrumental)\n\n## 99 Problems/Dirt Off Your Shoulder, Pt. 1\n99 Problems\nDirt Off Your Shoulder\n\n## 99 Problems/Dirt Off Your Shoulder, Pt. 2\n99 Problems\nDirt Off Your Shoulder\n99 Problems (Video)\nDirt Off Your Shoulder (Video)\n\n## 99 Problems/Dirt Off Your Shoulder, Vinyl\nA-Side\n\n99 Problems\n99 Problems (Clean)\nB-Side\n\nDirt Off Your Shoulder\nDirt Off Your Shoulder (Clean)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-417917",
+   "title": "The Black Album (Jay-Z album)",
+   "url": "https://en.wikipedia.org/wiki/The_Black_Album_(Jay-Z_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "99 Problems JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Black Album is the eighth studio album by American rapper Jay-Z, released on November 14, 2003, through Roc-A-Fella Records and The Island Def Jam Music Group. It was advertised as his final album before retiring, which is also a recurring theme throughout the songs, although Jay-Z resumed his recording career in 2005. For the album, Jay-Z wanted to enlist a different producer for each song, working with Just Blaze, Kanye West, the Neptunes, Eminem, DJ Quik, Timbaland, 9th Wonder and Rick Rubin, among others. The album also features an uncredited guest appearance by Pharrell Williams.\nThe Black Album was promoted with a retirement tour by Jay-Z. It was also supported by three singles: \"99 Problems\", also the Billboard top-ten hits \"Change Clothes\" and \"Dirt off Your Shoulder\". The album received widespread acclaim from music critics and was a massive commercial success. It debuted at number one on the US Billboard 200, selling 463,000 copies in its first week. It became Jay-Z's top selling record of the 2000s decade, and was certified quadruple platinum by the Recording Industry Association of America (RIAA) in 2023. The songs \"Encore\", \"Dirt off Your Shoulder\", and \"99 Problems\" are all on the mashup EP, Collision Course with Linkin Park. In 2004, American musician Danger Mouse released The Grey Album, a mashup/remix album which features the vocals of The Black Album and the instrumental of The Beatles' self-titled album, colloquially known as the \"White Album\", which became as controversial as the original album.\nAccording to the review aggregator Metacritic, The Black Album received \"universal acclaim\" based on a weighted average score of 84 out of 100 from 19 critic scores. AllMusic's John Bush claimed Jay-Z was retiring at his peak with the album. Vibe magazine said it was remarkable as an apotheosis of his genuinely thoughtful songwriting and lyrics \"delivered with transcendent skill\", while Steve Jones from USA Today said even with \"top-shelf work\" from elite producers, the album was elevated by Jay-Z's uniquely deft and diverse rapping style. Writing for The A.V. Club, Nathan Rabin felt Jay-Z returned to \"brevity and consistency\" on an album that demonstrated his lyrical abilities and, more importantly, hip hop's best producers. Jon Caramanica wrote in The Rolling Stone Album Guide (2004) that The Black Album was both \"old-school and utterly modern\", showcasing Jay-Z \"at the top of his game, able to reinvent himself as a rap classicist at the right time, as if to cement his place in hip-hop's legacy for generations to come\".\nSome reviewers were less enthusiastic. In Rolling Stone, Touré determined that The Black Album was slightly inferior to Jay-Z's best records, namely Reasonable Doubt (1996) and The Blueprint (2001). Dave Simpson from The Guardian was more critical, dismissing the music as \"an aural equivalent of that old American favourite, the schmaltzy biopic.\" In The Village Voice, Robert Christgau gave the record a back-handed compliment: \"[Jay-Z] raps like a legend in his own time—namely, Elvis in Vegas\". Nonetheless, in a retrospective review in 2011, Christgau stated that he was impressed by the stretch of songs from \"Encore\" to \"Justify My Thug\" and thought \"the fanfares, ovations, maternal reminiscences, and vamp-till-ready shout-outs were overblown at best\" at the time of its release, but they came to sound \"prophetic\" because of the entrepreneurial success and fame he continued to achieve afterwards. \"He's got a right to celebrate his autobiography in rhyme because he's on track to become a personage who dwarfs any mere rapper,\" Christgau wrote, \"and not only can he hire the best help dark green can buy, he can make it sing.\"\nIn 2005, The Black Album was nominated for a Grammy Award for Best Rap Album, losing to Kanye West's The College Dropout at the 47th Grammy Awards. It was ranked number 349 on Rolling Stone's 2012 edition of The 500 Greatest Albums of All Time list, and rose to number 155 on the list's 2020 edition. Pitchfork ranked The Black Album at number 90 on its decade-end list of the top 200 albums from the 2000s, while Slant Magazine ranked it seventh best on a similar list. In 2012, Complex named it one of the \"classic\" records of the previous decade.\nThe Black Album debuted at number one on the US Billboard 200 chart, selling 463,000 copies in its first week, according to Nielsen Soundscan. This became Jay-Z's sixth US number one album. Another note on the alter was that the Black Album also blocked the soundtrack to the Tupac Shakur documentary, Tupac: Resurrection, and the G-Unit debut album, Beg for Mercy, from the top position. Both albums charted at numbers two and three respectively. In its second week, the album dropped to number four on the chart, selling an additional 288,000 copies. In its third week, the album climbed to number one on the chart, selling 288,000 more copies. In its fourth week, the album dropped to number ten on the chart, selling 124,000",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-165712",
+   "title": "Wilson Pickett",
+   "url": "https://en.wikipedia.org/wiki/Wilson_Pickett",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Get Me Back On Time, Engine Number 9 (Pt. 1 & Pt. 2) Wilson Pickett song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Wilson Pickett Jr. (March 18, 1941 – January 19, 2006) was an American singer and songwriter.\nA major figure in the development of soul music, Pickett recorded more than 50 songs that made the US R&B charts, many of which crossed over to the Billboard Hot 100. Among his best-known hits are \"In the Midnight Hour\" (which he co-wrote), \"Land of 1000 Dances\", \"634-5789 (Soulsville, U.S.A.)\", \"Mustang Sally\", \"Funky Broadway\", \"Engine No. 9\", and \"Don't Knock My Love\".\nPickett was inducted into the Rock and Roll Hall of Fame in 1991, in recognition of his impact on songwriting and recording.\n\n## Early life and family\nPickett was born March 18, 1941, in Prattville, Alabama, and sang in Baptist church choirs. He was the fourth of 11 children and called his mother \"the baddest woman in my book\", telling historian Gerri Hirshey: \"I get scared of her now. She used to hit me with anything, skillets, stove wood ... [one time I ran away and] cried for a week. Stayed in the woods, me and my little dog.\" Pickett eventually left to live with his father in Detroit in 1955.\n\n## Early musical career (1955–1964)\nPickett's forceful, passionate style of singing was developed in the church and on the streets of Detroit, under the influence of recording stars such as Little Richard, whom he referred to as \"the architect of rock and roll\".\nIn 1955, Pickett joined the Violinaires, a gospel group. The Violinaires played with another gospel group on concert tour in America. After singing for four years in the popular gospel-harmony group, Pickett, lured by the success of gospel singers who had moved to the lucrative secular music market, joined the Falcons in 1959.\nBy 1959, Pickett recorded the song \"Let Me Be Your Boy\" with the Primettes as background singers. The song is the B-side of his 1963 single \"My Heart Belongs to You\".\nThe Falcons were an early vocal group bringing gospel into a popular context, thus paving the way for soul music. The group featured notable members who became major solo artists; when Pickett joined the group, Eddie Floyd and Sir Mack Rice were members. Pickett's biggest success with the Falcons was \"I Found a Love\", co-written by Pickett and featuring his lead vocals. While only a minor hit for the Falcons, it paved the way for Pickett to embark on a solo career. Pickett later had a solo hit with a re-recorded two-part version of the song, included on his 1967 album The Sound of Wilson Pickett.\nSoon after recording \"I Found a Love\", Pickett cut his first solo recordings, including \"I'm Gonna Cry\", in collaboration with Don Covay. Pickett also recorded a demo for a song he co-wrote, \"If You Need Me\", a slow-burning soul ballad featuring a spoken sermon. Pickett sent the demo to Jerry Wexler, a producer at Atlantic Records. Wexler gave it to the label's recording artist Solomon Burke, Atlantic's biggest star at the time. Burke admired Pickett's performance of the song, but his own recording of \"If You Need Me\" became one of his biggest hits (No. 2 R&B, No. 37 pop) and is considered a soul standard. Pickett was crushed when he discovered that Atlantic had given away his song. When Pickett—with a demo tape under his arm—returned to Wexler's studio, Wexler asked whether he was angry about this loss. He denied it, saying: \"It's over\". Pickett's version was released on Double L Records as his debut solo single and was a moderate hit, peaking at No. 30 R&B and No. 64 pop.\nPickett's first significant success as a solo artist came with \"It's Too Late\", an original composition (not to be confused with the Chuck Willis standard of the same name). Entering the charts on July 27, 1963, it peaked at No. 7 on the R&B chart (No. 49 pop); the same title was used for Pickett's debut album, released in the same year. Compiling several of Pickett's single releases for Double L, It's Too Late showcased a raw soulful sound that foreshadowed the singer's performances throughout the coming decade. The single's success persuaded Wexler and Atlantic to buy Pickett's recording contract from Double L in 1964.\n\n## Rise to stardom: \"In the Midnight Hour\" (1965)\nPickett's Atlantic career began with the self-produced single \"I'm Gonna Cry\". Looking to boost Pickett's chart chances, Atlantic paired him with record producer Bert Berns and established songwriters Barry Mann and Cynthia Weil. With this team, along with arranger, conductor Teacho Wiltshire Pickett recorded \"Come Home Baby\", a duet with singer Tami Lynn, but this single failed to chart.\nPickett's breakthrough came at Stax Records' studio in Memphis, Tennessee, where he recorded his third Atlantic single, \"In the Midnight Hour\" (1965). This song was Pickett's first big hit, peaking at No. 1 R&B, No. 21 pop (US), and No. 12 (UK). It sold more than one million copies, and was awarded a gold disc. It garnered Pickett his first Grammy nomination for Best Rhythm & Blues Recording at the 8th Annual Grammy Awards.\nThe genesis of \"In the Midnight Hour\" was a recording session on May 12, 1965, at which Wexler worked out a powerful rhythm track with studio musicians Steve Cropper and Al Jackson of the Stax Records house band, including bassist Donald \"Duck\" Dunn. (Stax keyboard player Booker T. Jones, who usually played with Dunn, Cropper and Jackson as Booker T. & the M.G.'s, did not play on the studio sessions with Pickett.) Wexler said to Cropper and Jackson: \"Why don't you pick up on this thing here?\" He performed a dance step. Cropper explained in an interview that Wexler told them that \"this was the way the kids were dancing; they were putting the accent on two. Basically, we'd been one-beat-accenters with an afterbeat; it was like 'boom dah,' but here was a thing that went 'um-chaw,' just the reverse as far as the accent goes.\"\n\n## Stax/Fame years (1965–1967)\nPickett recorded three sessions at Stax in May and October 1965. He was joined by keyboardist Isaac Hayes for the October sessions. In addition to \"In the Midnight Hour\", Pickett's 1965 recordings included the singles \"Don't Fight It\" (No. 4 R&B, No. 53 pop), \"634-5789 (Soulsville, U.S.A.)\"(No. 1 R&B, No. 13 pop), and \"Ninety-Nine and a Half (Won't Do)\" (No. 13 R&B, No. 53 pop). All but \"634-5789\" were original compositions that Pickett co-wrote with Eddie Floyd or Steve Cropper or both; \"634-5789\" was credited to Cropper and Floyd alone.\nFor his next sessions, Pickett did not return to Stax, as the label's owner, Jim Stewart, had decided in December 1965 to ban outside productions. Wexler took Pickett to Fame Studios, a studio also with a close association with Atlantic Records, located in a converted tobacco warehouse in nearby Muscle Shoals, Alabama. Pickett recorded some of his biggest hits there, including the highest-charting version of \"Land of 1000 Dances\", which was his third R&B No. 1 and his biggest pop hit, peaking at No. 6. It was a million-selling disc.\nOther big hits from this era in Pickett's career included his remakes of Mack Rice's \"Mustang Sally\" (No. 6 R&B, No. 23 pop), and Dyke & the Blazers' \"Funky Broadway\", (R&B No. 1, No. 8 pop). Both tracks were million sellers. The band heard on most of Pickett's Fame recordings included keyboardist Spooner Oldham, guitarist Jimmy Johnson, drummer Roger Hawkins, and bassist Tommy Cogbill.\n\n## Later Atlantic years (1967–1972)\nNear the end of 1967, Pickett began recording at American Studios in Memphis with producers Tom Dowd and Tommy Cogbill, and began recording songs by Bobby Womack. The songs \"I'm in Love\", \"Jealous Love\", \"I've Come a Long Way\", \"I'm a Midnight Mover\" (co-written by Pickett and Womack), and \"I Found a True Love\" were Womack-penned hits for Pickett in 1967 and 1968. Pickett recorded works by other songwriters in this period; Rodger Collins' \"She's Lookin' Good\" and a new arrangement of the traditional blues standard \"Stagger Lee\" were Top 40 hits Pickett recorded at American. Womack was the guitarist on all recordings.\nPickett returned to Fame Studios in late 1968 and early 1969, where he worked with a band that featured guitarist Duane Allman, Hawkins, and bassist Jerry Jemmott. A No. 16 pop hit remake of the Beatles' \"Hey Jude\" came out of the Fame sessions, as well as the minor hits \"Mini-Skirt Minnie\" and \"Hey Joe\" (a remake of the Jimi Hendrix hit).\nLate 1969 found Pickett at Criteria Studios in Miami. His remakes of the Supremes' \"You Keep Me Hangin' On\" (No. 16 R&B, No. 92 pop) and the Archies' \"Sugar, Sugar\" (No. 4 R&B, No. 25 pop), and the Pickett original \"She Said Yes\" (No. 20 R&B, No. 68 pop) came from these sessions.\nPickett then teamed up with established Philadelphia-based hitmakers Gamble and Huff for the 1970 album Wilson Pickett in Philadelphia, which featured his next two hit singles, \"Engine No. 9\" and \"Don't Let the Green Grass Fool You\", the latter selling one million copies.\n\nFollowing these two hits, Pickett returned to Muscle Shoals and the band featuring David Hood, Hawkins and Tippy Armstrong. This lineup recorded Pickett's fifth and last R&B No. 1 hit, \"Don't Knock My Love, Pt. 1\". It was another Pickett recording that rang up sales in excess of a million copies. Two further hits followed in 1971: \"Call My Name, I'll Be There\" (No. 10 R&B, No. 52 pop) and \"Fire and Water\" (No. 2 R&B, No. 24 pop), a cover of a song by the rock group Free.\nIn March 1971, Pickett headlined the Soul To Soul concert in Accra to commemorate Ghana's 14th Independence Day. He is featured on the soundtrack album, Soul To Soul, which peaked at No. 10 on the Billboard Soul LPs chart.\nPickett recorded several tracks in 1972 for a planned new album on Atlantic, but after the single \"Funk Factory\" reached No. 11 R&B and No. 58 pop in June 1972, he left Atlantic for RCA Records. His final Atlantic single, a recording of Randy Newman's \"Mama Told Me Not to Come\", was culled from Pickett's 1971 album Don't Knock My Love. However, six years later, the Big Tree division of Atlantic released his album, the disco-influenced Funky Situation in 1978.\nIn 2010, Rhino Handmade released a comprehensive compilation of these years titled Funky Midnight Mover – The Studio Recordings (1962–1978). The compilation included all recordings originally issued during Pickett's Atlantic years along with previously unreleased recordings. This collection was sold online only by Rhino.com.\n\n## Post-Atlantic recording career\nPickett continued to record sporadically with several labels over the following decades (including Motown), occasionally making the lower to mid-range of the R&B charts, but he had no pop hit after 1974. His career was hindered by his addictions. His alcoholism was exacerbated by heavy cocaine use, and he became increasingly violent towards his family and bandmates.\nThroughout the 1980s and '90s, despite his personal troubles, Pickett was repeatedly honored for his contributions to music. During this period, he was invited to perform at Atlantic Records' 40th Anniversary concert in 1988, and his music was prominently featured in the 1991 film The Commitments, with Pickett as an off-screen character.\nIn the late 1990s, Pickett returned to the studio and received a Grammy Award nomination for the 1999 album It's Harder Now. The comeback resulted in his being honored as Soul/Blues Male Artist of the Year by the Blues Foundation in Memphis. It's Harder Now was voted 'Comeback Blues Album of the Year' and 'Soul/Blues Album of the Year.'\nPickett spent the twilight of his career playing dozens of concert dates every year until the end of 2004, when he began suffering from health problems and took what was initially intended to be year-long break from performing. \nOn September 10, 2014, TVOne's Unsung program aired a documentary that focused on Pickett's life and career. In 2023, Rolling Stone ranked Pickett at number 76 on its list of the 200 Greatest Singers of All Time.\n\n## Personal life\nPickett was the father of four children. At the time of his death, he was engaged.\n\n## Legal problems and drug abuse\nPickett's struggle with alcoholism and cocaine addiction led to run-ins with the law.\nIn 1991, Pickett was arrested for yelling threats while drunkenly driving his car over the front lawn of Donald Aronson, the mayor of Englewood, New Jersey. He faced charges of drunk driving, refusing to take a breath test, and resisting arrest. Pickett agreed to perform a benefit concert in exchange for having the disorderly conduct and property damage charges dropped.\nIn 1992, Pickett struck 86-year-old pedestrian Pepe Ruiz with his car in Englewood. Police allegedly found six empty miniature vodka bottles and six empty beer cans in Pickett's car. Ruiz, who had helped organize the New York animation union, died later that year. Pickett pleaded guilty to drunk driving charges. He agreed to rehab and received a reduced sentence of one year in jail and five years probation. A week after this incident, a judge ordered Pickett to move out of his home after his live-in girlfriend charged him with threatening to have her killed and throwing a vodka bottle at her.\nIn 1996, Pickett was arrested for assaulting his girlfriend Elizabeth Trapp while under the influence of cocaine; she refused to press charges. Pickett was charged with cocaine possession.\n\n## Death\nPickett died on January 19, 2006, as a result of a heart attack. He had been suffering from health problems for the last year of his life and had spent considerable time in the hospital. He died at a hospital in Reston, Virginia. At the time of his death, Pickett was living in Ashburn, Virginia. He was laid to rest in a mausoleum at Evergreen Cemetery in Louisville, Kentucky. Pickett spent many years in Louisville. Pastor Steve Owens of Decatur, Georgia, presided over his funeral, and Little Richard, a long-time friend of Pickett's, delivered the eulogy.\n\n## Grammy Awards\nPickett was nominated for five Grammy Awards during the course of his career.\n\n## Live albums\nLive in Japan (1974, RCA Victor CLP2-0669 [2LP])\nLive and Burnin' – Stockholm '69 (2009, Soulsville Records SVR-25305 67390)\nWilson Pickett Show: Live in Germany 1968 (2009, Crypt Records WP-1968)\n\n## Bibliography\nRoss, Andrew and Rose, Tricia (Ed.). (1994). Microphone Fiends: Youth Music and Youth Culture. Routledge: New York. ISBN 0-415-90908-2\nHirshey, Gerri. Nowhere to Run: The Story of Soul Music. Da Capo Press; Reprint edition (September 1, 1994), ISBN 0-306-80581-2\nHirshey, Gerri (February 9, 2006). Wilson Pickett, 1941–2006. Rolling Stone No. 933.\nSacks, Leo. Liner notes to A Man and a Half: The Best of Wilson Pickett (1992, Rhino).\nGuralnick, Peter (1999). Sweet Soul Music: Rhythm and Blues and the Southern Dream of Freedom. Back Bay Books. ISBN 978-0-316-33273-6. OCLC 41950519.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40775147",
+   "title": "The Big Beat (song)",
+   "url": "https://en.wikipedia.org/wiki/The_Big_Beat_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Big Beat Billy Squier song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Big Beat is a 1980 song by Billy Squier from his debut album The Tale of the Tape. While it never charted, the song has become a sampling staple in hip-hop music. As of 2020, the song has been sampled in almost 300 recordings. The \"big beat\" itself was performed by drummer Bobby Chouinard overdubbed with Squier himself beating a snare case with his hands.\n\n## Critical reception\nDantana of Okayplayer.com said The Tale of the Tape begins with \"The Big Beat\", and in retrospect set Squier's career off to a flying start with the kind of chorus, vocals, and power riffs that made him famous. Much of the playing in this song, from the slide guitar to that big booming sound of Chouinard's drums, would become Squier's trademark sound and it is great to hear it before it became too pop.\".\nRecord World said that \"Squier cries, sasses and yells emphatically in the upper ranges while the bulldozer rhythm plows a hard, straight-ahead rock'n'roll path.\"\n\n## Samples\n“The Big Beat” has been sampled in:\n\nBeck - \"Soul Suckin' Jerk\"\nJay-Z – “99 Problems”\nKanye West and Pusha T – “Looking for Trouble”\nDizzee Rascal – “Fix Up, Look Sharp”\nNas featuring will.i.am – “Hip Hop is Dead”\nPuff Daddy – “Can’t Nobody Hold Me Down”\nA Tribe Called Quest – “We Can Get Down”\nBig Daddy Kane – “Put Your Weight On It,” “Get Down,” “Ain’t No Half Steppin,” “The Beef Is On” and “3 Forties and a Bottle of Moet”\nFoster The People - \"Houdini\"\nIce Cube – “Jackin’ for Beats”\nAlicia Keys – “Girl on Fire”\nGrandmaster Flash and the Furious Five – “Magic Carpet Ride”\nWhistle - I Am (1992)\nRun-D.M.C – “Here We Go,” \"Jam-Master Jammin'\"\nUnkle – “The Knock”\nUTFO – \"Roxanne, Roxanne\"\nRed Hot Chili Peppers – \"Higher Ground (X-Ecutioners Remix)\"\nAlessia Cara - \"Scars to Your Beautiful\"\nLittle Mix - “Black Magic”\nThe track opens The Prodigy's The Dirtchamber Sessions Volume One mix.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33884",
+   "title": "Woodstock",
+   "url": "https://en.wikipedia.org/wiki/Woodstock",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Woodstock Music and Art Fair, commonly referred to as Woodstock, was a music festival held from August 15 to 18, 1969, on Max Yasgur's dairy farm in Bethel, New York, 60 miles (95 km) southwest of the town of Woodstock. Billed as \"an Aquarian Exposition: 3 Days of Peace & Music\", it attracted an audience of more than 460,000. Thirty-two acts performed outdoors despite overcast skies and sporadic rain. It was one of the largest music festivals in history and would become the peak musical event to reflect the counterculture of the 1960s.\nThe festival has become widely regarded as a pivotal moment in popular music history, as well as a defining event for the silent and early baby boomer generations. The event's significance was reinforced by a 1970 documentary film, an accompanying soundtrack album, and a song written by Joni Mitchell that became a major hit for both Crosby, Stills, Nash & Young and Matthews Southern Comfort. Musical events bearing the Woodstock name were planned for anniversaries, including the 10th, 20th, 25th, 30th, 40th, and 50th. In 2004, Rolling Stone magazine listed it as number 19 of the 50 moments that changed the history of rock and roll. In 2017, the festival site became listed on the National Register of Historic Places.\n\n## Planning and preparation\nWoodstock was initiated through the efforts of Michael Lang, Artie Kornfeld, Joel Rosenman, and John P. Roberts. Roberts and Rosenman financed the project. Lang had some experience as a promoter, having co-organized the Miami Pop Festival on the East Coast the previous year, where an estimated 25,000 people attended the two-day event.\nEarly in 1969, Roberts and Rosenman were New York City entrepreneurs who were in the process of building Mediasound, a recording studio complex in Manhattan. Lang and Kornfeld's lawyer, Miles Lourie, who had done legal work on the Mediasound project, suggested that they contact Roberts and Rosenman about financing a similar but much smaller studio, Kornfeld, that Lang hoped to build in Woodstock, New York. Unpersuaded by this Studio-in-the-Woods proposal, Roberts and Rosenman counter-proposed a concert featuring the kind of artists known to frequent the Woodstock area, such as Bob Dylan and the Band. Kornfeld and Lang agreed to the new plan, and Woodstock Ventures was formed in January 1969. The company offices were located in an oddly decorated floor of 47 West 57th Street in Manhattan. Burt Cohen and his design group, Curtain Call Productions, oversaw the psychedelic transformation of the office.\nFrom the start there were differences in approach among the four. Roberts was disciplined and knew what was needed for the venture to succeed, while the laid-back Lang saw Woodstock as a new, \"relaxed\" way of bringing entrepreneurs together. When Lang was unable to find a site for the concert, Roberts and Rosenman, growing increasingly concerned, took to the road and found a venue. Similar differences about financial discipline made Roberts and Rosenman wonder whether to pull the plug or to continue pumping money into the project.\nIn April 1969, Creedence Clearwater Revival became the first act to sign a contract for the event, agreeing to play for $10,000 (equivalent to $88,000 in 2025). The promoters had experienced difficulty in landing big-name groups until Creedence committed to play. Creedence drummer Doug Clifford later commented: \"Once Creedence signed, everyone else jumped in line and all the other big acts came on.\" Given their 12:30 am start time and omission from the Woodstock film (at Creedence frontman John Fogerty's insistence), Creedence members have expressed bitterness over their experiences regarding the festival.\nWoodstock was conceived as a profit-making venture. It became a \"free concert\" when circumstances prevented the organizers from installing fences and ticket booths before opening day. Tickets for the three-day event cost US$18 in advance and $24 at the gate (equivalent to about $160 and $210 today). Ticket sales were limited to record stores in the greater New York City area, or by mail via a post office box at the Radio City Station Post Office located in Midtown Manhattan. Around 186,000 advance tickets were sold. The organizers had anticipated that approximately 50,000 festival-goers would turn up.\n\n## Selection of venue\nThe original plan was for the festival to take place in the town of Woodstock on a site owned by Alexander Tapooz. After local residents rejected that idea, Lang and Kornfeld thought they had found another possible location at the Winston Farm in Saugerties, New York. But they were mistaken, as the landowner's attorney made clear in a brief meeting with Roberts and Rosenman. Growing alarmed at the lack of progress, Roberts and Rosenman took over the search for a venue, and discovered the 300-acre (120 ha; 0.47 sq mi; 1.2 km2) Mills Industrial Park (41.4782°N 74.3641°W﻿ / 41.4782; -74.3641) in the town of Wallkill, Orange County, New York, which Woodstock Ventures leased for US$10,000 (equivalent to $88,000 today) in the Spring of 1969. Town officials were assured that no more than 50,000 would attend. Town residents immediately opposed the project. In early July, the Town Board passed a law requiring a permit for any gathering of over 5,000 people. The conditions upon which a permit would be issued made it impossible for the promoters to continue construction at the Wallkill site. Reports of the ban, however, turned out to be a publicity bonanza for the festival.\n\nIn his 2007 book Taking Woodstock, Elliot Tiber relates that he offered to host the event on his 15-acre (6.1 ha; 650,000 sq ft; 61,000 m2) motel grounds, and had a permit for such an event. He claims to have introduced the promoters to dairy farmer Max Yasgur. Lang, however, disputes Tiber's account and says that Tiber introduced him to a realtor, who drove him to Yasgur's farm without Tiber. Sam Yasgur, Max's son, agrees with Lang's account. Yasgur's land formed a natural bowl sloping down to Filippini Pond on the land's north side. The stage would be set up at the bottom of the hill with Filippini Pond forming a backdrop. The pond became a popular skinny dipping destination. Filippini was the only landowner who refused to sign a lease for the use of his property. The organizers again told Bethel authorities that they expected no more than 50,000 people.\nDespite opposition from the residents and signs proclaiming, \"Buy No Milk. Stop Max's Hippy Music Festival\", Bethel Town Attorney Frederick W. V. Schadt, building inspector Donald Clark and Town Supervisor Daniel Amatucci approved the festival permits, although the Bethel Town Board refused to issue the permits formally. Clark was ordered to post stop-work orders. Rosenman recalls meeting Don Clark and discussing with him how unethical it was for him to withhold permits which had already been authorized, and which he had in his pocket. At the end of the meeting, Inspector Clark gave him the permits. The stop work order was lifted, allowing the festival to proceed pending backing by the Department of Health and Agriculture, and removal of all structures by September 1, 1969.\nThe late change in venue did not give the festival organizers enough time to prepare. At a meeting three days before the event, Rosenman was asked by the construction foremen to choose between (a) completing the fencing and ticket booths, without which Roberts and Rosenman would be facing almost certain bankruptcy after the festival, or (b) trying to complete the stage, without which it would be a weekend of half a million concert-goers with no concerts. The next morning, on Wednesday, it became clear that option (a) had disappeared. Overnight, 50,000 \"early birds\" had arrived and had planted themselves in front of the half-finished stage. For the rest of the weekend, concert-goers simply walked on to the site with or without tickets. The festival left Roberts and Rosenman close to financial ruin, but their ownership of the film and recording rights turned their finances around when the Academy Award-winning documentary film Woodstock was released in March 1970.\n\n## Festival\nThe influx of people to the rural concert site in Bethel created a huge traffic jam. The town of Bethel did not enforce its codes, fearing chaos as crowds flowed to the site. Radio and television descriptions of the traffic jams eventually discouraged people from setting off to the festival. Arlo Guthrie made an announcement that was included in the film saying that the New York State Thruway was closed, although the director of the Woodstock museum said that this did not happen. To add to the problems and difficulty in dealing with the large crowds, recent rain had created muddy roads and fields. The facilities were not adequate to provide sanitation or first aid for the number of people attending, and hundreds of thousands found themselves in a struggle against bad weather, food shortages and poor sanitation.\nThe event's security was to be handled by a group of 346 off-duty New York City police officers, but the officers were forced to withdraw when they were warned that they were violating regulations against moonlighting. On the morning of Sunday, August 17, New York governor and future vice president Nelson Rockefeller called festival organizer John P. Roberts and told him that he was thinking of ordering 10,000 National Guard troops to the festival site, but Roberts persuaded him not to. Sullivan County declared a state of emergency. During the festival, personnel from nearby Stewart Air Force Base helped to ensure order and air-lifted performers in and out of the site.\nJimi Hendrix was the last to perform at the festival, taking the stage at 8:30 Monday morning after delays caused by the rain. By that point the audience numbers had fallen to about 30,000 from an estimated peak of 450,000. Many left during Hendrix's performance, having waited to catch a glimpse of him. Hendrix and his new band Gypsy Sun and Rainbows were introduced as the Experience, but he corrected this and added: \"You could call us a Band of Gypsies\". They performed a two-hour set, including his psychedelic rendition of the national anthem, which became \"part of the sixties Zeitgeist\" after it was captured in the Woodstock film.\n\nThe festival was remarkably peaceful given the number of people and the conditions involved, although there were three recorded fatalities: two drug overdoses and another caused when a tractor ran over a 17-year-old sleeping in a nearby hayfield. Births were claimed to have occurred, one in a car caught in traffic and another in hospital after an airlift by helicopter, but extensive research by a book author could not confirm any births. Several miscarriages were reported (sources range from four to eight) and over the course of the three days there were 742 drug overdoses.\nMax Yasgur, who owned the site, spoke of how nearly half a million people had spent the three days with music and peace on their minds. He stated, \"If we join them, we can turn those adversities that are the problems of America today into a hope for a brighter and more peaceful future\".\n\n## Sound\nSound for the concert was engineered by sound engineer Bill Hanley. \"It worked very well\", he said of the event. \"I built special speaker columns on the hills and had 16 loudspeaker arrays in a square platform going up to the hill on 70-foot [21 m] towers. We set it up for 150,000 to 200,000 people. Of course, 500,000 showed up.\" ALTEC designed marine plywood cabinets that weighed half a ton apiece and stood 6 feet (1.8 m) tall, almost 4 feet (1.2 m) deep, and 3 feet (0.91 m) wide. Each of these enclosures carried four 15-inch (380 mm) JBL D140 loudspeakers. The tweeters consisted of 4×2-Cell & 2×10-Cell Altec Horns. Behind the stage were three transformers providing 2,000 amperes of current to power the amplification setup. For many years this system was collectively referred to as the Woodstock Bins. The live performances were captured on two 8-track Scully recorders in a tractor trailer backstage by Eddie Kramer and Lee Osbourne on 1-inch Scotch recording tape at 15 ips (0.38 m/s), then mixed at the Record Plant studio in New York.\n\n## Lighting\nLighting for the concert was engineered by lighting designer and technical director E. H. Beresford \"Chip\" Monck. Monck was hired to plan and build the staging and lighting, ten weeks of work for which he was paid $7,000 (equivalent to $61,000 today). Much of his plan had to be scrapped when the promoters were not allowed to use the original location in Wallkill, New York. The stage roof that was constructed in the shorter time available was not able to support the lighting that had been rented, which wound up sitting unused underneath the stage. The only light on the stage was from spotlights.\nMonck used twelve 1300 Watt Super Trouper follow spots rigged on four towers around the stage. The follow spots weighed 600 pounds (270 kg) each and were operated by spotlight operators who had to climb up on the top of the 60-foot-high (18 m) lighting towers.\nMonck also was drafted just before the concert started as the master of ceremonies when Michael Lang noticed he had forgotten to hire one. He can be heard and seen in recordings of Woodstock making the stage announcements, including requests to \"stay off the towers\" and the warning about the \"brown acid\".\n\n## Artists\nThirty-two acts performed over the course of the four days:\n\n## Declined invitations or missed connections\nThe Beatles were recording Abbey Road at the time and on the verge of breaking up. Promoter Michael Lang, realizing the Beatles were not an option, invited John Lennon and the Plastic Ono Band. Due to Lennon's position on Vietnam and 1968 drug bust in England, Richard Nixon and the U.S. government reportedly did not want him in the country. Apple Corps sent a letter to the promoters offering the Plastic Ono Band, but the letter arrived as promoters were losing the location in Wallkill, so distractions did not allow arrangements to be finalized.\nThe Jeff Beck Group disbanded prior to Woodstock. \"I deliberately broke the group up before Woodstock,\" Beck said. \"I didn't want it to be preserved.\" Beck's piano player Nicky Hopkins performed with Jefferson Airplane.\nBlues Image agreed to appear at the Woodstock festival, according to a 2011 interview with percussionist Joe Lala. Their manager did not want them to go and said, \"There's only one road in and it's going to be raining, you don't want to be there\". The band instead took a gig at Binghamton.\nThe Byrds were invited but chose not to participate, believing that Woodstock would be no different from any of the other music festivals that summer. There were also concerns about money. Bassist John York later said, \"We had no idea what it was going to be. We were burned out and tired of the festival scene.\"\nChicago had initially been signed to play at Woodstock, but they had a contract with concer",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

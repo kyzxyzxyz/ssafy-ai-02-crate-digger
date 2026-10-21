@@ -1,0 +1,579 @@
+{
+ "song_id": 180511,
+ "full_title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé)",
+ "queries": [
+  "Part II (On the Run) JAŸ-Z song",
+  "Believe in Me One Way song",
+  "Magna Carta Holy Grail",
+  "Timbaland",
+  "J-Roc",
+  "Jay-Z sampling controversies"
+ ],
+ "candidates": [
+  {
+   "title": "Part II (On the Run)",
+   "url": "https://en.wikipedia.org/?curid=39933290",
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "On the Run Tour (Beyoncé and Jay-Z)",
+   "url": "https://en.wikipedia.org/?curid=42607742",
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "On the Run II Tour",
+   "url": "https://en.wikipedia.org/?curid=56819711",
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "On the Run",
+   "url": "https://en.wikipedia.org/?curid=6248531",
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Make Believe (Weezer album)",
+   "url": "https://en.wikipedia.org/?curid=1595551",
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Believe in Angels Believe in Me",
+   "url": "https://en.wikipedia.org/?curid=7658227",
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Believe (Cher song)",
+   "url": "https://en.wikipedia.org/?curid=4814950",
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
+   "url": "https://en.wikipedia.org/?curid=28311298",
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Made Me Believe in Magic",
+   "url": "https://en.wikipedia.org/?curid=22079214",
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Magna Carta Holy Grail",
+   "url": "https://en.wikipedia.org/?curid=39696085",
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Holy Grail (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=39856824",
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Magna Carter World Tour",
+   "url": "https://en.wikipedia.org/?curid=40077210",
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tom Ford (song)",
+   "url": "https://en.wikipedia.org/?curid=40172196",
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland",
+   "url": "https://en.wikipedia.org/?curid=401017",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Justin Timberlake",
+   "url": "https://en.wikipedia.org/?curid=69323",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland discography",
+   "url": "https://en.wikipedia.org/?curid=3104358",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shock Value (Timbaland album)",
+   "url": "https://en.wikipedia.org/?curid=8248330",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland production discography",
+   "url": "https://en.wikipedia.org/?curid=13604065",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J-Roc",
+   "url": "https://en.wikipedia.org/?curid=32030387",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J-Roc (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=36885585",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trailer Park Boys",
+   "url": "https://en.wikipedia.org/?curid=437332",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Trailer Park Boys characters",
+   "url": "https://en.wikipedia.org/?curid=8740244",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brooklyn's Finest (song)",
+   "url": "https://en.wikipedia.org/?curid=34845599",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Grey Album",
+   "url": "https://en.wikipedia.org/?curid=18935693",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay Electronica",
+   "url": "https://en.wikipedia.org/?curid=20139015",
+   "query": "Jay-Z sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-180511",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-part-ii-on-the-run-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released as the 3rd single off Magna Carta… Holy Grail, the record serves as a spiritual sequel to the consummation of their budding relationship: “03' Bonnie and Clyde”, released way back in 2002, off The Blueprint 2.\n\nIt’s an homage to the privacy that has surrounded their relationship from it’s outset. They are “fugitives” from the clutches and trappings of fame; the drugs, ego, and ultimate heartbreak that seems to accompany so many musical nuptials.\n\nIt’s success spawned the incredibly popular On The Run Tour, which grossed well north of $100m and was witnessed by almost 1 million people.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-57",
+   "title": "Back That Azz Up by Juvenile (Ft. Lil Wayne & Mannie Fresh) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Juvenile-back-that-azz-up-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Back That Azz Up”, which still stands as one of Juvenile’s biggest hits, is connected to the genre of bounce, a form of party music that first emerged in New Orleans in the early 1990s (for more information on the origins of bounce, we recommend the 2004 documentary Dirty States of America: The Untold Story of Southern Hip-Hop).\n\nThe sound of the drum at 0:14 is a sample of Movin' by Bass Construction from 1975\nhttps://www.youtube.com/watch?v=bHW59Vr-3CY",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-65e83192-48fd-4f77-9882-99f1ad16ee32",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/65e83192-48fd-4f77-9882-99f1ad16ee32",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Part II (On the Run) (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: Believe in Me - One Way: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, r&b)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1915981",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1915981",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z and Beyoncé don’t really care about being a role model couple nor living a fairy tale love – that’s just a cliché. They’d rather live a life of sin like Bonnie and Clyde.\n\n\n\nThe “hero love” saving the day is a popular film trope ingrained in the psyche of pop culture. The idea that a perfect man will come along and sweep the woman off her feet, shower her with riches, and live happily ever after.\n\nBeyoncé claims this is an unrealistic situation. Ironically, to the rest of the world, their relationships seems almost perfect. This is a rare glimpse out of their eyes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1943737",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1943737",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "She’s saying: “I don’t care, I’ll never give up on our relationship and this love. I will give all of me away to this love.”\n\nIf I ain’t got nothing, I got you\nIf I ain’t got something, I don’t give a damn\nCause I got it with you\nI don’t know much about algebra, but I know “1+1” equals “2”\nAnd it’s me and you\nThat’s all we’ll have when the world is through",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1916107",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1916107",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Since 2002 they have essentially been on the run, attempting to live a relatively normal, private life away from prying eyes. Those same prying eyes induced Beyoncé’s ire in the intro. “Loving you is a crime” refers to the various gossip sites claiming they are not right for each other.\n\nYet their love is blatant, even considering their reluctance to show it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1916190",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1916190",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Beyoncé can handle herself. Shit, she could probably take you and your crew.\n\n\n\nIt’s also a subliminal diss towards Lil Wayne with whom Jay had a minor rivalry during this period, after Wayne rapped:\n\nTalkin ’bout baby money? I got your baby money\nKidnap your bitch, get that “how-much-you-love-your-lady” money",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1915990",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1915990",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another nod to spiritual predecessor “‘03 Bonnie & Clyde,” which borrowed the hook from 2Pac’s “Me and my Girlfriend” and inspired the theme of that track.\n\nOutlawz was also the name of the group Pac founded, their most notable track being “Hit Em Up.”\n\nHov is saying his and Bey’s relationship lives on an “[Us] Against The World” mentality; one that 2Pac made notorious with his 1995 album Me Against The World.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1916097",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1916097",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After Beyoncé’s dismissal of cliché love, Jay begins his verse with a trope-tastic line that begins all “great” love stories.\n\nIt turns out that he does indeed meet the perfect woman. Hottest woman in the game, total boss, and one that will indulge in any dirty work that needs to be done.\n\nHe employs a triple entendre) to solidify the point:\n\n\n“Busting a cap”, or shooting. This is the reason the cops come running and it is part of the Bonnie & Clyde comparison.\n“Busting a nut”, or ejaculating. “Girl get the bustin” relates to sex, and she’s turned on by the possibility of them being caught.\n“Bust” as in breasts. Don’t forget Jay likes to hide weaponry on the person of his girl. There’s a weapon concealed in her large breasts.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1916035",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1916035",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay-Z and Beyoncé have matching tattoos on their ring fingers of the Roman numeral “IV” (their favorite number, “4”) to commemorate their engagement date (December 4, 2007), wedding date (April 4, 2008) and the fact they were both born on the fourth day of the month (Beyoncé in September, Hov in December). They also named their firstborn Blue IVy in celebration of their favorite number.\n\n\n\nJay isn’t a big fan of wearing his wedding band in public. This line addresses the relentless rumours that because neither of them regularly sport their rings, they’re planning to divorce.\n\nThanks to the symbolic ink etched into their skin their love, and relationship, is permanent.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1943713",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1943713",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bey channels her husband in this line, adding a double meaning to her opening remark. “Give me life” refers to both a life sentence in jail, and death, if they are caught and punished for their crimes (whatever they may be).\n\nIt also continues the narrative surrounding the paparazzi. If their life is to be lived in the spotlight, so be it. Because?\n\nTheir love. It is pure and beautiful enough to wash away the pain of constantly being chased, or being caught and locked away. Bey’s “life” is different to how life is normally viewed. A life sentence in jail is not a punishment, because her life is provided by Jay, so the only way it can be taken away is if he is taken away.\n\nEven then, Jay will find a way for them to be together.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1947238",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1947238",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Via Vanity Fair:\n\n\nJay confirms that the line on his latest album, “She was a good girl ’til she knew me” is about Beyoncé.\n\n[Asked] if she’s not a good girl anymore, Jay laughs, saying, “Nah. She’s gangsta now.”\n\n\n\n\nCareful, Jay!\n\nOnce a good girl’s gone bad, she’s gone forever\n—Jay Z, “Song Cry”\n\nA “uey” is a U-turn, illegal in some circumstances, and necessary when confronted with police.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1916056",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1916056",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sirens symbolize the past: the paranoia of the past to be specific, or the paranoia of the Bonnie & Clyde “bad,” “while we make love,” even during our most pleasurable moments.\n\nThose sirens represent both the police (the past) and the gossip sites/paparazzi (the present). Neither can touch something as pure as their union. It is screamed at them, loud as “hell”, longing to break them up or wriggle between them. It’s not even on their radar.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1944302",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1944302",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay get’s biblical with a reference to Adam and Eve. The story goes that God created Eve out of Adam’s rib, and Eve became the thing he cherished most. In order to defend his own “Eve”, he will hurt another man’s ability to procreate, or hurt those he has created.\n\n\n\nIt also quite simply refers to the heart, which is located behind the rib cage.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8046052",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8046052",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "You may not be able to turn a bad girl good, but Jay’s career is testament to the male equivalent being possible.\n\nMost criticism surrounding their relationship stemmed from Jay’s nefarious past, and Beyoncé’s clean cut image. Gossip sites were awash with stories of Jay’s alleged infidelity, and of rift’s with her father, claiming Beyoncé’s immaturity led her to court the affections of dangerous men. This is a defiant statement: I’m my own woman, and I’ve chosen the right person.\n\nTime is the great purifier. The black hour glass signifies the passing of dirty time, moving towards a pure future. Clichés surrounding “thug loving” are made to be broken.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1971859",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1971859",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Love can be a euphoric place filled with wonder and excitement, and clearly this is the situation they find themselves in. As she said on “Crazy In Love”,\n\nTennis shoes, don’t even need to buy a new dress\nIf you ain’t there ain’t nobody else to impress\n\n“Without you I’m nothing” is a trope trotted out in romance novels the world over. Bey gives it an updated feel, completing her thugification with a heartfelt message of loyalty.\n\nThe literal meaning is the lavish locations Jay has access to via his vast wealth. Don’t forget, he doesn’t use traditional airports.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8059739",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8059739",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To “chuck the deuces” means to throw up the peace sign.\n\n\n\nFurther enhancing their laid-back nature is the addition of the cognac D'USSÉ , a brand that Jay heavily endorses, featuring references on “Drunk In Love”, the sister to this song.\n\nIt’s a very hippie attitude. Jay’s dislike for the boys in blue (police) is well known, and he compares their relentless pursuit of him to that of gossip sites and paparazzi, with their rumour-mongering.\n\nPeace. They don’t care.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1942330",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1942330",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There’s few greater acts of devotion in the drug-dealing game than someone holding an incriminating weapon for you, especially if it has bodies on it. Beyoncé is the ultimate down chick, embracing thug love.\n\nGiving up both his heart and a gun also leaves him physically and emotionally vulnerable – a metaphor for openness in a relationship with someone you trust. Trust is something Jay had a lot of issues with. After his father left he became closed off emotionally, so for him to put that much trust in another human is a huge step and significant of the strength of their love.\n\nThere is also the innuendo of “holding your gun,” being, uh… beyond being just a literal firearm.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1919016",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1919016",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Click clack is onomatopoeia to indicate a gun, it’s the sound it makes when you cock it.\n\n\n\nIn “Brooklyn High” Hova said:\n\nKidnap mine? Nigga I will click clat, push your wig back\n\nThat line was an answer to Jim Jones' diss track “Kingdom Done”.\n\nHe also uses the vocal cadence from “Back That Azz Up” by Juvenile. Using a play on words of  of his Juvenile past and the rapper’s name.\n\nJay caught his first case as a juvenile, claiming in Decoded that he was at high school with product on him when he was arrested, but released because of his age.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1961759",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1961759",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Most of this verse is aimed squarely (but subliminally) at Lil Wayne and his song “It’s Good”.\n\nDespite some exuberant violent claims, Wayne has been accused of being a studio gangster – someone who raps about the street life, but doesn’t partake in it. Whilst Jay has softened his stance on these individuals of late, he isn’t above calling them out if his woman is threatened.\n\nTheir marriage is unbreakable. “Till death do us part”, and to avoid that situation, he won’t hesitate to tote a weapon and rain hell upon anyone who attempts to bring death to his doorstep. “Obvi” means obvious.\n\nHe plays on “tec” and “tech”, which means both a gun (Tec-9) and “technology”. A geek is someone fascinated with intellectual matters, and in that sense Jay is a geek about his girl and keeping her safe by whatever means necessary.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1917408",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1917408",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Triple Entendre:\n\n1. Simply, so be it: “whatever, fuck it.”\n2. Beyoncé pun: “If it’s you (Beyoncé) and me against the world:” Then so Bey it.\n3. So be it literally means Amen.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8091118",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8091118",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Beyoncé’s love is total. The intimation is that they will die together, and with Jay’s dark past and his wife’s perfection, chances are he’ll be stuck downstairs in the afterlife.\n\nAs a true ride or die girl, Beyoncé wouldn’t hesitate to sneak her man some marijuana (an L is a marijuana joint).\n\nThis also resurrects one of Jay’s earliest recorded punchlines. On his famous “7 Minute Freestyle” with Big L, Jay rapped:\n\nEven if they won’t let me in Heaven, I raise hell, till it’s Heaven\n\nIn this instance, the marijuana will get him high enough to ascend from the depths of hell to the awaiting arms of his girl in heaven.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8065332",
+   "title": "Part II (On the Run) by JAŸ-Z (Ft. Beyoncé) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8065332",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The sirens represent the encroaching public, who are hungry and desperate for information on their relationship. It’s also a literal statement. If the police do come and arrest her, she’s unflinching in the knowledge she would rather be locked up and in love than free and alone.\n\nThe message was expressed visually in the “03 Bonnie and Clyde” video as well as the visuals for the On The Run Tour.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-39933290",
+   "title": "Part II (On the Run)",
+   "url": "https://en.wikipedia.org/wiki/Part_II_(On_the_Run)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Part II (On the Run) JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Part II (On the Run)\" is a song recorded by American rapper Jay-Z from his twelfth studio album Magna Carta Holy Grail (2013) featuring American singer-songwriter Beyoncé. The song was written by Jay-Z, James Fauntleroy, Timbaland, and J-Roc while the production was handled by the latter two. It is viewed as a sequel to Beyoncé and Jay-Z's 2002 collaboration \"'03 Bonnie & Clyde\", a song which was rumored to be about their relationship. \"Part II (On the Run)\" is a slow-tempo Electro-R&B ballad instrumentally complete with synths and drums, and its lyrics refer to a rebellious couple in love and describe their dangerous relationship.\nThe song charted at numbers 93 and 81 on the UK Singles Chart and US Billboard Hot 100, respectively, based on downloads alone, following the release of Magna Carta Holy Grail. It was sent to U.S. contemporary hit radio stations as the third single to be released from the album on February 18, 2014.\n\n## Background\n\"Part II (On the Run)\" was written by Jay-Z, James Fauntleroy, Timbaland and J-Roc, while the production was handled by the latter two. It contains a sample of \"Believe in Me\" by American band One Way and Jay-Z uses Juvenile's \"Back That Azz Up\" flow when he rhymes \"Push your ma'fucka wig back, I did that/I been wilding since a Juve.\" \"Part II (On the Run)\" is viewed as a sequel to Beyoncé and Jay-Z's collaboration \"'03 Bonnie & Clyde\" (2002), when rumors about the pair dating started, as before that neither artist had never talked about it. The lyrics of the song were revealed by Jay-Z prior to its official release on June 27, 2013 thru a Samsung smartphone application. However, on July 4, 2013, the song leaked on the Internet prior to its official premiere.\n\"Part II (On the Run)\" was sent to U.S. contemporary hit radio stations on February 18, 2014 as the third single to be released from Magna Carta Holy Grail.\n\n## Composition\n\"Part II (On the Run)\" is a smooth slow-tempo electro-R&B love ballad which is equipped with a steamy, retro and retro-futuristic groove that creates an acute level of moody texture. It is instrumentally complete with keyboards and drums. Jon Pareles, a writer of The New York Times noted that it was the closest song to pop music on Magna Carta Holy Grail. Pareles further noted that Timbaland's production sets aside his usual brittle tones to hint at the keyboard confections of 1980's Lionel Richie and Don Henley. Lyrically, the song speaks about a rebellious couple that is desperately in love. The song opens with an airy prelude during which Beyoncé sings the lines, \"Who wants that perfect love story anyway anyway / Cliché cliché cliché. Who wants that hero love that saves the day anyway, cliché cliché cliché\" in dreamy lead vocals along with breathy harmonies. Jay-Z and Beyoncé further trade verses about fugitives finding romance, with Beyoncé singing, \"I hear sirens while we make love\" and slowly exhaling in the song, singing in her lower register, swearing that she can still hold her lover's heart and gun. She further denounces the couple's own love story as \"a toast to clichés in a dark past\" over dizzy, diving synths and drums which sound like \"they came out of Eric B's basement,\" as stated by Grant Jones of the website Rap Reviews. With the lines: \"If it's you and me against the world/ Then so be it,\" Jay-Z notes the criticism towards the couple when they first went public with \"'03 Bonnie & Clyde\" and the lines referencing Tupac Shakur in the song. He further acknowledges that if anyone attacks his girlfriend he would kill them: \"Cross the line, speak about mine/ I'mma wave this TEC, I'm a geek about mine/ Touch a ni--a where his rib at/ I click clat/ Push your muh'fuckin' wig back.\"\n\n## Critical reception\nJosh Grossberg of E! Online labelled the song as a \"worthy and sultry sequel.\" Glenn Gamboa from Newsday wrote that \"Part II (On the Run)\" was one of the songs that created a new standard for R&B, showing how \"strong grooves can coexist with strong lyrical concepts\", noting that it contained a twist to the expected R&B love song. Critics praised the collaboration of Jay-Z and Beyoncé,  with PopMatters Colin McGuire stating that \"[it] prove[s] the value of teamwork in the hip-hop world,\" and DJ Booth's Nathan S. referencing the song as \"as good as R&B-rap collaborations get.\" Nathan S. further concluded: \"Whether it's making babies or making music, it seems like Jay and Beyoncé just can't miss when they're together.\" Many reviewers referenced the song as a continuation of the pair's \"love story,\" praising the lyrical content for being \"both endearing and dangerous,\" and \"about their love and devotion to each other.\"\nJake Jenkins of AbsolutePunk wrote that \"Beyoncé steals the show\"  and Insanul Ahmed and David Drake of Complex called it a \"really great Beyoncé song.\" Further critique referenced the lyrical content, with Helen Brown of The Daily Telegraph writing that it was a \"shame about the clichéd lyrics about, er, cliché,\" and Alex Macpherson from The Guardian stating \"acknowledging your song is a cliché in the opening lines doesn't make it less of one.\" It was also questioned for its \"lack of pop appeal,\" with Tom Quickfall from The Fly describing it as a \"throwaway\" song, Alex Macpherson's review for The Guardian disregarding it as an \"aimless mid-tempo\" and Kyle Ellison of The Quietus calling it \"passionless.\" Mike Diver from Clash magazine described the song as \"an incongruously positioned, piano-dominated R&B cut sandwiched between a pair of what are, essentially, interludes,\" going on to say: \"It's like the track had no natural home, so the rapper constructed a standalone spot for it, isolated by design, so as not to disappoint the wife.\"\n\n## Chart performance\nFor the week ending July 14, 2013, \"Part II (On the Run)\" charted at number 81 on the US Billboard Hot 100 chart. With the song appearing on the chart together with six other songs from Magna Carta... Holy Grail, Jay-Z was ranked at the fifth place for the most appearances in the Hot 100's archives. \"Part II (On the Run)\" also became the pair's fifth collaboration to reach the chart. As Beyoncé and Jay-Z married in 2008, the song marked their first Hot 100 hit as husband-and-wife. The same week it also appeared at number 29 on the US Hot R&B/Hip-Hop Songs chart.\nIt also debuted at number 93 on the UK Singles Chart and at number 187 on the French Singles Chart, following its release with Magna Carta Holy Grail.\n\n## Music video\nOn April 17, 2014, Jay-Z and Beyoncé were seen filming the music video for \"Part II (On the Run)\" atop a motorcycle with Jay-Z in black leather biker gear and Beyoncé sporting a short white dress and veil.\nThe music video was later revealed to be a \"faux-trailer\" entitled \"RUN\", featuring \"Part II (On the Run)\" in the background. The video was released on May 17, 2014 to promote Beyoncé and Jay-Z's On the Run Tour. The video, which features multiple celebrity cameos including Don Cheadle, Guillermo Díaz, Jake Gyllenhaal, Blake Lively,  Sean Penn, Emmy Rossum, Rashida Jones and Kidada Jones shows Beyoncé and Jay-Z out on a Bonnie and Clyde expedition, filled with action, crime, love and guns. Multiple other snippets of tracks from Magna Carta Holy Grail carry the video, alongside \"Part II (On the Run)\" The video was directed by Melina Matsoukas.\n\n## Alternate version\nOn July 7, 2013 a solo version of \"Part II (On the Run)\" sang only by Beyoncé appeared on the Internet. Christina Lee of the website Idolator wrote in her review of the solo version: \"'Without you, I got nothing to lose' Beyoncé sings in 'Part II (On the Run)'... In a strange way, she turned out to be right.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7658227",
+   "title": "Believe in Angels Believe in Me",
+   "url": "https://en.wikipedia.org/wiki/Believe_in_Angels_Believe_in_Me",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Believe in Me One Way song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Believe in Angels Believe in Me is the only solo studio album by American singer Angel. It was released on August 10, 2004, by Midas Records. The album was released a year after her departure from the girl group No Secrets. Believe in Angels Believe in Me failed to chart but did receive multiple reviews from well-known sources. Its singles reached the Billboard Hot Dance Tracks chart. A second album was recorded but never released. Angel went on to announce that she was leaving the entertainment industry to follow her dreams of higher education.\n\n## Singles\n\"Just the Way I Am\"\n\"How Can I Lie\" Week Of Nov 27 2004 \n\"Lessons in Love\" Week Of Mar 26 2005 \n\"Love Song with a Twist\"\n\"Love Is\"\n\n## Production\nExecutive Producer: Mark Clapper\nA&R: Andrew Nast",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-39696085",
+   "title": "Magna Carta Holy Grail",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta_Holy_Grail",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Magna Carta Holy Grail",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Magna Carta Holy Grail (alternatively written and stylized as Magna Carta... Holy Grail) is the twelfth studio album by American rapper Jay-Z. It was made available at first for free digital download for Samsung customers via the Jay-Z Magna Carta app on July 4, 2013. It was released for retail sale on July 8, 2013 by Roc Nation, Roc-A-Fella, Island Def Jam, and Universal Music Distribution, as well as the final release by Roc-A-Fella before the label was shuttered. The album features guest appearances by Justin Timberlake, Nas, Rick Ross, Frank Ocean and Beyoncé. Most of the album was produced by Timbaland and Jerome \"J-Roc\" Harmon, while other producers included Boi-1da, Mike Will Made It, Hit-Boy, Mike Dean, No I.D., The-Dream, Swizz Beatz, and Pharrell Williams among others. The album was promoted through various commercials presented by Samsung and was not preceded by any retail singles.\nThe album spawned three successful singles, \"Holy Grail\", \"Tom Ford\" and \"Part II (On the Run)\" featuring Beyoncé. Multiple other songs on the album achieved chart success including, \"FuckWithMeYouKnowIGotIt\", \"Oceans\", \"Heaven\" and \"Picasso Baby\". Additionally, the album was supported by three concert tours: Legends of the Summer (co-headlined with Justin Timberlake), Magna Carter World Tour and On the Run Tour (co-headlined with his wife Beyoncé).\nUpon its release, Magna Carta... Holy Grail was met with mixed reviews from music critics. Some complimented the album's production and composition, while others were disappointed with its overall theme and found many songs repetitive. It debuted at number one on the US Billboard 200, selling 528,000 copies in its first week, making it Jay-Z's 13th consecutive studio album to top the chart. On September 2, 2013, it was announced that the album was certified double platinum by the RIAA, for shipments of two million copies. At the 56th Annual Grammy Awards, the album was nominated in six categories, winning the award for Best Rap/Sung Collaboration for \"Holy Grail\" featuring Justin Timberlake.\nLeading up to the release of the album, Jay-Z released selected lyrics of each song daily, via the Samsung app. This included \"Holy Grail\", \"Heaven\", \"Oceans\", \"Part II (On the Run)\", \"BBC\", \"Jay Z Blue\", \"Versus\", \"La Familia\", \"Tom Ford\", \"Beach Is Better\", \"Crown\", \"Picasso Baby\", \"F.U.T.W.\", \"Nickels & Dimes\" and \"SomewhereInAmerica\" in order. On July 3, 2013, the cover art of the album was revealed in a photo where it was placed next to one of the four surviving copies of the album's namesake (the 13th-century English charter) in Salisbury Cathedral, England, and it remained on display there until the end of July. The logo for the album was inspired by an art piece by Be Andr from 2009 named 'Untitled (art)'.\nOn September 26, 2013, the album's second single \"Tom Ford\" was serviced to urban contemporary radio in the United Kingdom and then on October 15, 2013, to rhythmic contemporary in the United States. Prior to its single release, the song peaked at number 39 on the US Billboard Hot 100. \"Part II (On the Run)\" featuring Beyoncé was serviced to contemporary hit radio stations on February 18, 2014 as the album's third single. The song has since peaked at number 80 on the Billboard Hot 100.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

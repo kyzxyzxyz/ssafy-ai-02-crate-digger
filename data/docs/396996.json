@@ -1,0 +1,363 @@
+{
+ "song_id": 396996,
+ "full_title": "Lesson One (Tablo's Words) by EPIK HIGH (에픽하이)",
+ "queries": [
+  "Lesson One (Tablo’s Words) EPIK HIGH (에픽하이) song",
+  "Skit 2 Rakim song",
+  "Flamboyant Big L song",
+  "The 6th Sense Common song",
+  "Lesson One (Tablo's Words) EPIK HIGH song",
+  "Map of the Human Soul EPIK HIGH album"
+ ],
+ "candidates": [
+  {
+   "title": "The 18th Letter",
+   "url": "https://en.wikipedia.org/?curid=3456486",
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Don't Be Dumb",
+   "url": "https://en.wikipedia.org/?curid=74900022",
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Death of Slim Shady (Coup de Grâce)",
+   "url": "https://en.wikipedia.org/?curid=76742579",
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cozy Tapes Vol. 2: Too Cozy",
+   "url": "https://en.wikipedia.org/?curid=54120641",
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Always Strive and Prosper",
+   "url": "https://en.wikipedia.org/?curid=48876947",
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Flamboyant (Big L song)",
+   "url": "https://en.wikipedia.org/?curid=34315425",
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Big L",
+   "url": "https://en.wikipedia.org/?curid=597981",
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Flamboyant (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=18999685",
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Big L discography",
+   "url": "https://en.wikipedia.org/?curid=10517405",
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Big Picture (Big L album)",
+   "url": "https://en.wikipedia.org/?curid=1886793",
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The 6th Sense",
+   "url": "https://en.wikipedia.org/?curid=6324665",
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Sixth Sense",
+   "url": "https://en.wikipedia.org/?curid=953130",
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Light (Common song)",
+   "url": "https://en.wikipedia.org/?curid=7888843",
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Used to Love H.E.R.",
+   "url": "https://en.wikipedia.org/?curid=3247603",
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Indigo (RM album)",
+   "url": "https://en.wikipedia.org/?curid=72229172",
+   "query": "Lesson One (Tablo's Words) EPIK HIGH song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of The Return of Superman episodes",
+   "url": "https://en.wikipedia.org/?curid=50285268",
+   "query": "Lesson One (Tablo's Words) EPIK HIGH song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Map of the Human Soul",
+   "url": "https://en.wikipedia.org/?curid=10268222",
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "High Society (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=10268284",
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=24567758",
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tablo",
+   "url": "https://en.wikipedia.org/?curid=17241270",
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이",
+   "url": "https://ko.wikipedia.org/?curid=68556",
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이의 음반 목록",
+   "url": "https://ko.wikipedia.org/?curid=415827",
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Swan Songs",
+   "url": "https://ko.wikipedia.org/?curid=143462",
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E (에픽하이의 음반)",
+   "url": "https://ko.wikipedia.org/?curid=370443",
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Map of the Human Soul",
+   "url": "https://ko.wikipedia.org/?curid=127160",
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "selected": true,
+   "relation": "album"
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-38570",
+   "title": "Skit 2 by Rakim — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Rakim-skit-2-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is Rakim letting us know what this album and his return to rap are all about and how he feels about it.\n\nThis is his debut as a solo artist following a five year hiatus after his last album, Don’t Sweat the Technique with DJ Eric B. It also showcases him as exclusively a rapper (he was known to have done beat-making and production work when he was together with Eric B. as a duo). These skits work to kind of get across a mission statement or theme of the album – Rakim Allah, the God, has returned.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-9829",
+   "title": "Flamboyant by Big L — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Big-l-flamboyant-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released more than a year after his death, “Flamboyant” became Big L’s biggest hit, reaching #39 on the Billboard Hot 100 and topping the Rap chart for 3 weeks in June 2000.\n\nThe track’s title is a reference to Flamboyant Entertainment, an independent label founded by Big L in 1998.\n\nDuring a February 1999 interview with Mike Lewis in Amsterdam, the New York emcee spoke on why making his own label was so important:\n\nHaving your own label is financially rewarding and it’s good for long term growth. I’ve got total control of what I put out and don’t have anybody telling me what to do. A lot of A&R people never even grew up on rap so how can they tell a rapper what kind of records they should make? Basically they want you to be a copycat of whoever’s selling the most records at the time. If you went back to ‘93 they would probably tell you to sound like Snoop. DMX is hot right now so they’d want you come out like that. [The A&R people] don’t let artists be themselves.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-4617",
+   "title": "The 6th Sense by Common (Ft. Bilal) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Common-the-6th-sense-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Sixth Sense” represents Com at the peak of his creative and lyrical powers, blending the limber wordplay of Resurrection with the more introspective rhyming of One Day It’ll All Make Sense.\n\nThe skit at the end of the track leads to the next track, “A Film Called (Pimp)”. It features Common talking to a female fan on the streets who asks for his autograph. Common engages the woman in conversation about how he tries to “portray women in a better light”. Then the skit takes a turn for the weird when one of Common’s hoes shows up refusing to work the corner to get his money. Common then proceeds to pimp slap her and tell her to get back on the corner. When he returns to talk to the fan she is disgusted by his actions.\n\nThe skit is pure irony since the topic of the song is about Hip-Hop providing a better message to the fans, and then he turns around and does the exact opposite.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3158108",
+   "title": "Lesson One (Tablo's Words) by EPIK HIGH (에픽하이) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3158108",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Refers to a famous quote attributed to former Prime Minister of the UK, Winston Churchill.\nWars are often fought in the name of freedom, truth and liberty. But whoever wins will always create their version of the truth to pass on in history. We will never receive the truth, only the winner’s version of it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-10268222",
+   "title": "Map of the Human Soul",
+   "url": "https://en.wikipedia.org/wiki/Map_of_the_Human_Soul",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Map of the Human Soul is the debut Korean studio album by Korean hip hop group Epik High.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-127160",
+   "title": "Map of the Human Soul",
+   "url": "https://ko.wikipedia.org/wiki/Map_of_the_Human_Soul",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "에픽하이 Lesson One",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "Map of the Human Soul(맵 오브 더 휴먼 소울, '인간 영혼의 지도')은 3인조 힙합 그룹 에픽하이의 데뷔 음반이자 정규 1집 음반이다. 2003년 10월 23일에 발매되었으며 2004년에 정규 2집 High Society와 더불어 재발매되었다.\nMap of the Human Soul의 프로듀서인 J-Win이 만든 자리에서 언더그라운드에서 활동중이었던 타블로와 미쓰라 진, 그리고 클럽/공연장에서 활동중이던 DJ 투컷이 만나 대화를 통한 음악적 교류를 통해서 뜻을 모아 팀을 결성하게 되었고 이후 여러 활동과 음반이 나오기 전 TBNY, CB 매스 등 여러 아티스트의 피쳐링과 언더그라운드 공연으로 서서히 이름을 알리기 시작하였다.\n소위 VIP 사건 때문에 예정보다 미뤄진 데뷔 음반은 곧바로 CB 매스의 전 멤버였던 개코와 최자 (다이나믹 듀오) 그리고 J-Win, TBNY의 도움으로 우여곡절 끝에 발매하게 된다. 2003년에 발표된 첫 정규 음반 Map of the Human Soul은 리스너들에게 그간에는 듣지 못했던 문학적 가사와 참신한 비유로 좋은 평가를 받게 된다. 타이틀 곡은 \"I Remember\"였는데, 타이틀 곡과 음반 모두 대중적인 면과 상업적인 측면에서는 성공 못하였다. 신인치고는 화려한 피쳐링 진(다이나믹 듀오, TBNY, 주석, 린 등)은 화제가 되었다. 한국 블랙 뮤직 사이트인 힙합플레이야의 2003년 어워드에서는 올해의 아티스트 부분 2위, 올해의 앨범 1위, 올해의 신인 1위, 올해의 곡 5위(\"I Remember\") 등을 차지하여 매니아층에선 높은 관심과 인정을 받았다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3456486",
+   "title": "The 18th Letter",
+   "url": "https://en.wikipedia.org/wiki/The_18th_Letter",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Skit 2 Rakim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The 18th Letter is the debut solo album by American emcee Rakim. It was released on November 4, 1997, through Universal Records in the United States. The album features production by DJ Clark Kent, Pete Rock, Father Shaheed, Nick Wiz and DJ Premier. It contains lyrical themes that concern hip hop's golden age, Rakim's rapping prowess, and the state of hip hop.\n\n## Background\nThe album was Rakim's first release of new material following a five-year hiatus after Don't Sweat the Technique (1992) as duo Eric B. & Rakim. The album's title refers to the letter \"R\" being the eighteenth letter of the English alphabet.\n\n## Deluxe version\nA deluxe version of The 18th Letter was sold with the compilation disc The Book of Life (UD2-53111), an Eric B. & Rakim greatest hits collection. The Book of Life was also issued separately as a double vinyl LP.\n\n## Commercial performance\nThe 18th Letter debuted at number four on the U.S. Billboard 200 chart and was certified Gold in the United States.\n\n## Critical reception\nThe New York Times wrote that the album \"features gripping, richly textured backing tracks and kinetic wordplay filled with references to the Koran; his masterly command of rhyming has only deepened with time.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-34315425",
+   "title": "Flamboyant (Big L song)",
+   "url": "https://en.wikipedia.org/wiki/Flamboyant_(Big_L_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Flamboyant Big L song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Flamboyant\" is a song by American rapper and songwriter Big L. It appears as the tenth track on his second studio album The Big Picture, posthumously released. It was his fifth released and first posthumous single. It topped the US Rap charts, while it peaked at number 39 on the US R&B charts.\n\n## Release\nThe single topped the US Rap charts on June 24, 2000 and stayed there for three weeks, then spending 28 weeks on the charts. It also spent fourteen weeks on the US R&B charts.\n\n## Personnel\nBig L - vocals, songwriter\nDee Ervin - songwriter\nMike Heron - songwriter, producer\nWes Farrell - songwriter\nMax Vargas - recorder\nDJ Sebb - scratcher\nLouis Alfred III - mixer",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6324665",
+   "title": "The 6th Sense",
+   "url": "https://en.wikipedia.org/wiki/The_6th_Sense",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The 6th Sense Common song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The 6th Sense\" is the first single from Common's 2000 album Like Water for Chocolate. It was produced by DJ Premier, making it the only song on Common's 2000 album not produced by a member of the Soulquarians. It features Premier's trademark chorus with scratched samples; the samples are from \"Memories Are Here to Stay\" by the Intruders and \"Allustrious\" by Mobb Deep. The chorus also features singing by neo-soul artist Bilal. The song's lyrics discuss afrocentricity, hip hop culture and various social issues. \"The 6th Sense\" begins with an introduction in which Common states \"the revolution will not be televised, the revolution is here\" referencing the famous Gil-Scott Heron song named \"The Revolution Will Not Be Televised\". \"The 6th Sense\" was also a B-side of the following single, \"The Light\".\nThe song reached No. 87 on the Hot R&B/Hip-Hop Singles & Tracks chart and No. 14 on the Hot Rap Singles chart.\nA music video directed by Andrew Dosunmu was made for \"The 6th Sense\". The video features Common rapping in a stationary car alongside Bilal, while chaos ensues outside of the car.\n\n## Critical reception\n\"The 6th Sense\" received positive recognition from multiple sources: Mark Anthony Neal of PopMatters considered it to be a classic song and Common's best single besides \"I Used to Love H.E.R.\" AllMusic writer Steve Huey considered \"The 6th Sense\" as well as \"The Light\" as \"quintessential Common, uplifting and thoughtful [songs that] helped bring him a whole new audience.\" Rashaun Hall of BarnesandNoble.com said that \"[t]he freestyle-sounding lead single [...] showcases Common's fluid flow backed by a dense, DJ Premier beat that knocks harder than the NYPD.\" Pitchfork Media writer Taylor Clark declared that on \"The 6th Sense\", \"Common gets iller than syphilis over an addictive track supplied by Gang Starr's DJ Premier.\"\nThere is a popular remix of the song produced by 9th Wonder, which utilizes the same scratches by DJ Premier, and was shared on many P2P networks as a free download. The remix was also featured on some of 9th Wonder's remix compilations.\n\n## A-side\n\"The 6th Sense (Album Version)\"\n\"The 6th Sense (Instrumental)\"\n\"The 6th Sense (Acapella)\"\n\n## B-side\n\"Dooinit (Album Version)\"\n\"Dooinit (Instrumental)\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2510753",
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/wiki/Epik_High",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Map of the Human Soul EPIK HIGH album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Epik High (Korean: 에픽하이) is a South Korean hip-hop trio formed in 2002, composed of rapper, record producer, and songwriter Tablo, rapper and lyricist Mithra Jin, and DJ and beatmaker DJ Tukutz. Based in Korea, the trio first met in 2002 before signing with Woollim Entertainment and released their first two studio albums, Map of the Human Soul (2003) and High Society (2004). The trio rose to fame with the release of their follow-up studio albums, Swan Songs (2005), Remapping the Human Soul (2007), and Pieces, Part One (2008), spawning the hit singles \"Fly\", \"Paris\", \"Fan\", \"Love Love Love\", \"One\" and \"Umbrella\" (of which Tukutz played no part in). Although the majority of these albums were censored by the Ministry of Culture and Tourism due to strong language and themes of crimes, war, religion, and education, Epik High established themselves as one of the leading hip-hop artists in the country, gaining a cult following and critical acclaim.\nThe trio's first performance together was to a small audience at the amusement park Everland in 2002. Preparations for their first album were delayed due to them and their producer being defrauded and the lack of financial backing from a major label, forcing the members to work part-time jobs to raise the necessary funds. They signed with newly established Woollim Entertainment and released their debut album, Map of the Human Soul, in 2003. This was followed by a second album, High Society in 2004. As the genre was unpopular among mainstream audiences, the releases were met with a lukewarm response from the public, with critics seeing little market for \"lyrically complex music\" that starkly contrasted the popular trends of the era which favored songs with simple lyrics or was choreography-focused.\nMap of the Human Soul (2003)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,435 @@
+{
+ "song_id": 24142,
+ "full_title": "E=MC² by J Dilla (Ft. Common)",
+ "queries": [
+  "E=MC² J Dilla song",
+  "Another Batch 18 (MC Squared) J Dilla song",
+  "E=MC² Giorgio Moroder song",
+  "Midnight Theme Manzel song",
+  "Another Batch 18 MC Squared song",
+  "The Shining J Dilla album"
+ ],
+ "candidates": [
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Welcome 2 Detroit",
+   "url": "https://en.wikipedia.org/?curid=3565028",
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michigan rap",
+   "url": "https://en.wikipedia.org/?curid=75476193",
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E=MC² (Giorgio Moroder album)",
+   "url": "https://en.wikipedia.org/?curid=31335649",
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Giorgio Moroder discography",
+   "url": "https://en.wikipedia.org/?curid=39413121",
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Giorgio Moroder song)",
+   "url": "https://en.wikipedia.org/?curid=45146771",
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Giorgio Moroder",
+   "url": "https://en.wikipedia.org/?curid=189285",
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "E=MC2 (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=15738879",
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Manzel (band)",
+   "url": "https://en.wikipedia.org/?curid=23893984",
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Rump Shaker (song)",
+   "url": "https://en.wikipedia.org/?curid=16924222",
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How I Could Just Kill a Man",
+   "url": "https://en.wikipedia.org/?curid=5644118",
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Forever Everlasting",
+   "url": "https://en.wikipedia.org/?curid=6123607",
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fire Squad",
+   "url": "https://en.wikipedia.org/?curid=45324645",
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pinoy Big Brother: Otso",
+   "url": "https://en.wikipedia.org/?curid=58907600",
+   "query": "Another Batch 18 MC Squared song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1989 Tiananmen Square protests and massacre",
+   "url": "https://en.wikipedia.org/?curid=44534",
+   "query": "Another Batch 18 MC Squared song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Enema of the State",
+   "url": "https://en.wikipedia.org/?curid=143263",
+   "query": "Another Batch 18 MC Squared song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Invincible (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1023623",
+   "query": "Another Batch 18 MC Squared song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jerry Lee Lewis",
+   "url": "https://en.wikipedia.org/?curid=98419",
+   "query": "Another Batch 18 MC Squared song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-24142",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-e-mc2-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As well as being on The Shining, “E=MC²” is featured on the 2k8 soundtrack along with two other J Dilla tracks.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1845",
+   "title": "Jump Around by House of Pain — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/House-of-pain-jump-around-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Jump Around” was a humongously popular hit  and has enjoyed a long life ever since, thanks to sync and licensing, and rowdy pubs. House Of Pain were never able to follow the success of their first single from their first album, ‘though group leader Everlast later scored big as a solo artist. “Jump Around” was produced by DJ Muggs.\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5237581232001",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2240266",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2240266",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dilla sampled a few tracks to create this beat. The core MC squared part comes from electronic music pioneer Giorgio Moroder’s track “E=mc2”:\n\nhttps://youtu.be/2kw-X1dNuzI?t=263\n\nThe yodel-esque, octave jumping “you” that can be heard at 2:01 comes from Brenton Wood’s “Me and You”:http://www.youtube.com/watch?v=xNBg2tzS3YY\n\nThe drums that drops at 0:13 come from Manzel’s “Midnight Theme”:\n\nhttps://youtu.be/Vo3e2hhDk4A?t=4",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9113842",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9113842",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From Dilla’s label Stones Throw Records: “One of the original turntablists, J. Rocc founded the Beat Junkies in 1992 with Melo-D and Rhettmatic, but has done just as much on his own as in a group setting. He began DJing in the mid-‘80s with a California group named PSK. Soon after forming, the Beat Junkies became a seminal force in the rise of instrumental hip-hop.” J. Rocc is credited on “Body Movin',” the ninth track on this album; he later assisted Madlib on his tribute to Dilla, Beat Konducta Vol. 5-6. Given his particular skill set and the placement of this shoutout, J. Rocc’s most likely responsible for the scratched voices.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2491936",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2491936",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dilla referencing the classic “Jump Around” by House Of Pain, specifically:\n\nGet up, stand up, c'mon throw your hands up\nIf you’ve got the feeling, jump up, touch the ceiling",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-953663",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/953663",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Common uses some wordplay to drop a reference to Afrika Bambaataa’s 1982 classic track “Planet Rock.” He could be speaking from the perspective of hip-hop in saying that song began the rise of rap’s popularity, or that the song inspired him to either breakdance or write his own rhymes every day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-569873",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/569873",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Radio Rashid” is a reference to Radio Raheem, a character in the 1989 Spike Lee movie Do the Right Thing, but a play on it with Common’s real name, Lonnie Rashid Lynn, Jr. Radio Raheem is often memorialized in hip-hop because he stood in defiance against “The Man” by blasting music out of his boombox, another popular street icon of the era.\n\n\n\nAs a tie-in, Common mentions “party for your right to fight,” which is the title of a 1988 track by Public Enemy, whose 1989 anthem “Fight the Power” was the Do the Right Thing theme song blasting from Radio Raheem’s boombox.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1505667",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1505667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The block is hot is a term used when saying that there is police nearby. Common is saying that he’s as hot as the block is when the Popo is there.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-514320",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/514320",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He stays vigilant not to confuse sex drive with love to a girl that may not be worth it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2491999",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2491999",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Com begins to spell out his name in the same manner as he did in the hook for “Dooinit,” another Dilla-produced track off Like Water For Chocolate\n\nC O double M O to the N",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2240694",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2240694",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Common references how hot his rhymes are by invoking the chorus of the old-school rap track “The Roof Is On Fire” by Rock Master Scott & The Dynamic Three:\n\nThe roof, the roof, the roof is on fire…",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-532361",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/532361",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Common is referencing musician Cody Chesnutt, who is an R&B and neo soul musician. They both have worked with The Roots and producer Twilight Tone.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468706",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468706",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "His unrealistic goals/wishes are many and long, as compared to the fight scenes of Matrix.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468707",
+   "title": "E=MC² by J Dilla (Ft. Common) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468707",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Scorpios are known to be the most sexual of all horoscopes.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-67640947",
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla_production_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The following list is a discography of production by J Dilla (also credited as Jay Dee), an American hip hop record producer and recording artist from Detroit, Michigan. It includes a list of songs produced, co-produced and remixed by year, artist, album and title.\n3. \"The Shining\" (produced with Young RJ)\n## J Dilla – The Shining\n9. \"So Far to Go\" (featuring D'Angelo) {alternate version released on The Shining}",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5698237",
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/wiki/The_Shining_(J_Dilla_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "E=MC² J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Shining is the third studio album by American hip-hop producer and rapper J Dilla, who died on February 10, 2006. The Shining was incomplete at the time of J Dilla's passing and was posthumously completed by producer Karriem Riggins. Discounting the instrumental album Donuts, The Shining was the first full-length solo release by J Dilla (featuring newly recorded vocals) since Welcome 2 Detroit five years earlier, and as such was highly anticipated. It was released on August 22, 2006, through BBE Records. It was his final album with his creative input, and an instrumental version of the album followed its release shortly afterward.\nIn the works for many years under working titles such as the rumored Welcome 2 LA, Dilla's manager, Tim Maynor, said in November 2005 that The Shining would come out in February 2006 on BBE and that the Dilla self-titled album would follow in the same year. While J Dilla underwent treatment at Cedars-Sinai Medical Center for complications brought on by TTP and a form of lupus, he worked on two albums: Donuts and The Shining using a Boss SP-303 sampler and a small 45 record player his friends brought him. Records his mother and friends would bring were used as sample sources. She recalled it in the Crate Diggers documentary:\nA few of the tracks on The Shining are vocal versions of previously heard material such as \"So Far to Go\" (Donuts track \"Bye\" revamped and extended to serve as an intended remix to Common's \"Go!\"). This song was originally to be released by Common during the last quarter of 2005, as part of a Be special edition package. In 2007, an alternate version of \"So Far to Go\" containing new verses and a new mix was released on Common's Finding Forever album.\nDilla features some of his past collaborators, such as the aforementioned Common on two songs, Busta Rhymes, D'Angelo, Madlib, and Black Thought on the LP. The closing track, \"Won't Do\", is the only song to feature Dilla rhyming solo. He also performs on \"Baby\" together with Madlib and Guilty Simpson and provide the chorus for \"E=Mc2\". \"Won't Do\" was also issued as a single (as The Shining EP2), accompanied by a video that premiered on December 12, 2006. The video included appearances by Common, Slum Village, will.i.am, Frank-N-Dank, Karriem Riggins, Black Thought, Talib Kweli, and J Dilla's younger brother, Illa J.\nThe advance copy of the album contains samples from The Shining over the tracks to prevent sharing. These samples are not in the retail version but the advance copy is available on the internet, leading many to believe that the samples are part of the album.\nAccording to J Rocc of the Beat Junkies, Dilla's original idea for the cover of The Shining was to use a photograph of him wearing the CPAP mask used to treat his thrombotic thrombocytopenic purpura at the time; the cover used instead was chosen after his death before the album's completion.\nAt the time of its release, The Shining was widely considered J Dilla's last opus as it showcased his broad set of talents, showcasing his ability to create distinct beats that would complement each performer that he worked with. The album showed off the growth that he made before his passing by showcasing his experimental nature in different ways throughout this album.\nAt Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream critics, The Shining received an average score of 80% based on 21 reviews, indicating \"generally favorable reviews\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-31335649",
+   "title": "E=MC² (Giorgio Moroder album)",
+   "url": "https://en.wikipedia.org/wiki/E%3DMC%C2%B2_(Giorgio_Moroder_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "E=MC² Giorgio Moroder song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "E=MC² is a 1979 studio album by Italian producer Giorgio Moroder. It has been billed as the \"first electronic live-to-digital album.\" The album peaked at number 4 (listed as all cuts) on Billboard's Dance Club/Disco chart.\n\n## Critical reception\nAlex Henderson of AllMusic said: \"This is the electronic dance music that preceded the rise of techno, house, and industrial noise, and it came at a time when hip-hop was in its infancy and the rave subculture had yet to be invented.\" He described it as \"a historically interesting LP that anyone who has enjoyed electronic dance rhythms needs to check out.\" Kyle Fowle of The A.V. Club wrote, \"The title track includes some of Moroder's finest vocoder work while songs like 'I Wanna Rock You' and 'Baby Blue' see Moroder delivering some of his most polished disco efforts, removed from the rawness of those Donna Summer tracks but still very indebted to them.\"\n\n## Personnel\nCredits adapted from liner notes.\n\nGiorgio Moroder – production\nHarold Faltermeyer – production, engineer, mixing, programming\nKeith Forsey – drums, percussion\nJules Bloomenthal – computerized digital editing\nBruce Rothaar – computerized digital editing\nBrian Gardner – mastering\nHenry Vizcarra – artwork\nGlenn Parsons – artwork\nRon Slenzak – photography\nDavid Ingebretsen – computer photography\nShusei Nagaoka – illustration",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-23893984",
+   "title": "Manzel (band)",
+   "url": "https://en.wikipedia.org/wiki/Manzel_(band)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Midnight Theme Manzel song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Manzel was an American instrumental funk band from Lexington, Kentucky, which formed in 1973 and disbanded in 1978. They consisted of Manzel Bush (keyboards), John Larry Van Dyke (guitar) and Steve Garner (drums). In 1976, they recorded some sessions at Counterpart Creative Studios in Cincinnati, Ohio, which resulted in the songs \"Space Funk\", \"Jump Street\", \"Midnight Theme\" and \"Sugar Dreams\". The first two were released in 1977, and the latter two were released in 1979. While very obscure, Manzel have been widely sampled by hip hop musicians, including J Dilla, De La Soul, Cypress Hill, Ghostface Killah, Eric B. & Rakim and Ultramagnetic MCs. \"Space Funk\" was also sampled by Grandmaster Flash in the late 1970s.\n\n## Singles\n1977 – \"Space Funk\"/\"Jump Street\"\n1979 – \"Sugar Dreams\"/\"Midnight Theme\"\n2017 – \"High and Tight\"/\"Standing on Mars\"",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

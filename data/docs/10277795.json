@@ -1,0 +1,631 @@
+{
+ "song_id": 10277795,
+ "full_title": "Push Ups by Drake",
+ "queries": [
+  "Push Ups Drake song",
+  "What’s Beef? The Notorious B.I.G. song",
+  "Boi-1da",
+  "Tay Keith",
+  "Drake discography",
+  "Push Ups Drake sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "Push Ups (song)",
+   "url": "https://en.wikipedia.org/?curid=76608066",
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Family Matters (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=76814041",
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Taylor Made Freestyle",
+   "url": "https://en.wikipedia.org/?curid=76683316",
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life After Death",
+   "url": "https://en.wikipedia.org/?curid=195803",
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=142510",
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Notorious (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=47769539",
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brooklyn's Finest (song)",
+   "url": "https://en.wikipedia.org/?curid=34845599",
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Who Shot Ya?",
+   "url": "https://en.wikipedia.org/?curid=7285375",
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Boi-1da",
+   "url": "https://en.wikipedia.org/?curid=18613626",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Boi-1da production discography",
+   "url": "https://en.wikipedia.org/?curid=27467724",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bizzle",
+   "url": "https://en.wikipedia.org/?curid=27869015",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 production discography",
+   "url": "https://en.wikipedia.org/?curid=28683058",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/?curid=48982820",
+   "query": "Boi-1da",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Tay Keith",
+   "url": "https://en.wikipedia.org/?curid=58480577",
+   "query": "Tay Keith",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tay Keith discography",
+   "url": "https://en.wikipedia.org/?curid=64269175",
+   "query": "Tay Keith",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sexyy Red",
+   "url": "https://en.wikipedia.org/?curid=73998906",
+   "query": "Tay Keith",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pooh Shiesty",
+   "url": "https://en.wikipedia.org/?curid=66130325",
+   "query": "Tay Keith",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Iceman (album)",
+   "url": "https://en.wikipedia.org/?curid=80358516",
+   "query": "Tay Keith",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake singles discography",
+   "url": "https://en.wikipedia.org/?curid=24633870",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nick Drake discography",
+   "url": "https://en.wikipedia.org/?curid=7052233",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake Bell discography",
+   "url": "https://en.wikipedia.org/?curid=23715096",
+   "query": "Drake discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Like That (Future, Metro Boomin and Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=76418210",
+   "query": "Push Ups Drake sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of diss tracks",
+   "url": "https://en.wikipedia.org/?curid=62259576",
+   "query": "Push Ups Drake sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Marshall Heights (Washington, D.C.)",
+   "url": "https://en.wikipedia.org/?curid=8336195",
+   "query": "Push Ups Drake sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trouble Man: Heavy Is the Head",
+   "url": "https://en.wikipedia.org/?curid=33825268",
+   "query": "Push Ups Drake sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-10277795",
+   "title": "Push Ups by Drake — Genius 곡 설명",
+   "url": "https://genius.com/Drake-push-ups-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Push Ups” sees Drake respond to a flurry of shots, but primarily those from Kendrick Lamar, Future & Metro Boomin, in the wake of “Like That,” their collaborative diss track against Drake.\n\nThe title, “Push Ups,” is a reference to a viral 2023 video of Lamar doing “prison push-ups,” while simultaneously addressing what Drake sees as a bunch of music industry subordinates attempting to “push up” to his level.\n\nTwo versions of the track leaked on April 13, 2024. On the same day, a teaser billboard & digital banner from Spotify hinted at a new song from Drake that may be associated with the diss track:\n\nHip-Hop is a competitive sport.\nDrake is on the way.\n\nDrake would formally release the song to streaming services on April 19, 2024. The cover art displays a US shoe size of 7, referencing a line in the first verse where Drake clowns  Lamar for his shoe size & height:\n\nHow the fuck you big steppin’ with a size-seven men’s on?",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-156",
+   "title": "What's Beef? by The Notorious B.I.G. — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-notorious-big-whats-beef-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Notorious B.I.G. is sick of all the rap feuds involving rappers trading insults over songs and calling it “beef.” For Biggie, real beef involves sticks and stones—not words.\n\nBiggie died soon after this song was released (most likely under circumstances related to his beef with 2Pac).\n\nThe drums sampled in “What’s Beef?” are drums Biggie has spat over before—on two of his other tracks.\n\nFor more on this song’s sampling, click here.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2408611",
+   "title": "Wicked by Future — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Future-wicked-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Wicked” talks about all the, uh, wicked aspects of his life: his baby mama, how wicked (evil) he can do people who try to mess with him, and some of the wicked parts of his everyday life.\n\nhttps://twitter.com/1future/status/738876166375903232\n\nThe official video was premiered on June 3rd on Apple Music, after it became a single in April.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10125497",
+   "title": "Like That by Future, Metro Boomin & Kendrick Lamar — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Future-metro-boomin-and-kendrick-lamar-like-that-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Like That” sees Future and Metro Boomin enlist rap legend Kendrick Lamar for a hard-hitting track, where the two get a few things off their chest. Lamar takes it a step further, pronouncing himself alone as the best in the game.\n\nThe track samples Eazy-E’s 1988 hit single “Eazy-Duz-It” and the 1986 track “Everlasting Bass” by Rodney O & Joe Cooley. The song also takes inspiration from E-40’s 1999 single “Look at Me,” which also sampled “Everlasting Bass.”\n\nFuture and Metro Boomin first performed “Like That” at Rolling Loud California during the duo’s set with Travis Scott on March 17, 2024, just days before the song’s release with WE DON’T TRUST YOU on March 22. The live rendition featured a different cut of Future’s verse not present on the album version.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-10245204",
+   "title": "7 Minute Drill by J. Cole — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/J-cole-7-minute-drill-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“7 Minute Drill” serves as the anticipated response to Kendrick Lamar’s disses on “Like That,” which were aimed at Cole and Drake. Establishing this track as “a warning shot”, Cole interpolates lyrics from his mentor JAY-Z’s famous Nas diss track “Takeover” and casts shade on the consistency and quality of Kendrick’s discography.\n\nThis is the second time Cole’s used the 12th and final track of a project as a diss response, the first time being “1985” on his 2018 project KOD.\n\nThis track’s title references Cole’s “7 Minute Drills,” where he gives himself seven minutes to write as an exercise. He has spoken about this practice numerous times in interviews and documentaries, and has taught this practice to his Dreamville artists and frequent collaborators. This title implies that this response was composed during a seven-minute drill,  which was likely chosen to emphasize the ease that Cole can write with.\n\nNot even 48 hours after the song’s release, Cole would publicly apologize for the track and insist on removing it from streaming platforms during his performance at Dreamville Fest 2024 on April 7th:\n\nI moved in a way that I spiritually feel bad on. I tried to jab my nigga back and keep it friendly, but at the end of the day, when I listen to it and when I see the talk, that shit don’t sit right with me with my spirit. That shit disrupts my fucking peace. So what I want to say right here tonight, is that in the midst of me doing that – trying to find a little angle and downplay this nigga’s catalog and greatness – how many people here think Kendrick Lamar is one of the greatest motherfuckers to ever touch the fucking microphone? […] I ain’t gonna lie to y'all, [the] past two days felt terrible, like, it let me know how good I been sleeping these past ten years […] We taking that song off of fucking streaming services, nigga.\n\nThe song was promptly removed from streaming services on April 12, 2024.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-8854c61c-8459-4d38-bc76-8597f57d1132",
+   "title": "Push Ups by Drake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/8854c61c-8459-4d38-bc76-8597f57d1132",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Push Ups (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: What’s Beef? - The Notorious B.I.G.: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, gangsta rap, east coast hip hop)\n- 샘플링: Gettin' Money (The Get Money remix) (dirty version) - Junior M.A.F.I.A.: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429512",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429512",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake references his and Kendrick Lamar’s prior comparisons to two megastars, being Michael Jackson and Prince.\n\nDrake had previously compared himself to Michael Jackson on “First Person Shooter,” where he raps:\n\nWhat the fuck, bro? I’m one away from Michael\nNigga, beat it, nigga, beat it, what?\n\nIn a similar fashion, Kendrick likened himself to Prince on “Mask Off (Remix)”:\n\nShe said she broke down when Prince died (It’s alright)\nBitch, my hair down, Prince live through me (I am Prince)\n\nDrake then acknowledges Kendrick Lamar’s bar from Future and Metro Boomin’s track, “Like That” from just three weeks prior, where Kendrick raps:\n\nYour best work is a light pack\nNigga, Prince outlived Mike Jack’, nigga, bum\n\nKendrick is saying that Prince—who passed away in 2016—outlived Michael Jackson—who passed away in 2009—implying that Drake will not live as long as him. Additionally—despite Michael’s much more broader mainstream appeal—many critics saw Prince to be the much more subversive, artistic, and risk-taking artist of the duo which Kendrick uses to compare his and Drakes music.\n\nDrake claps back at this comment by referring to himself as a “king\"—as Michael Jackson’s nickname was “The King of Pop”—and Kendrick Lamar as a “prince,” given Lamar’s prior comparisons to Prince. Drake points out that a King—being the father of a prince—has more power than his son, essentially calling Kendrick his bitch.\n\nMichael Jackson also has a son named Prince Jackson.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31430101",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31430101",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On Drake’s 2023 J. Cole-assisted collaborative track “First Person Shooter,” J. Cole asked who the “G.O.A.T.” (greatest of all time) of the music industry is, between him, Drake, and Kendrick Lamar:\n\nIs it K-Dot? Is it Aubrey? Or me?\nWe the big three like we started a league, but right now, I feel like Muhammad Ali\n\nKendrick Lamar, however, in his feature on the controversial 2024 hit “Like That,” clapped back at both Cole and Drake, mocking For All The Dogs for being “the worst Drake album ever” (the album “First Person Shooter” was on):\n\nAh, yeah, huh, yeah, get up with me\nFuck sneak dissin', first-person shooter, I hope they came with three switches\nI crash out like, “Fuck rap,” diss Melle Mel if I had to\n[…]\nMotherfuck the big three, nigga, it’s just big me\nNigga, bum\n[…]\n‘Fore all your dogs gettin’ buried\nThat’s a K with all these nines, he gon' see Pet Sematary (Yeah)\n\nDrake states that fellow artists SZA, Travis Scott, and 21 Savage have all “wiped out” Kendrick (slang for destroying or passing something), likely alluding to Billboard placements.\n\nAs of the day that this song leaked (April 13, 2024), Kendrick’s most recent album, Mr. Morale & The Big Steppers, sold only 295,500 album-equivalent units, which has been surpassed by SZA’s SOS (2022)\n which sold 365,000 units, Travis Scott’s UTOPIA (2023) which sold 496,000 units, and Drake’s and 21 Savage’s collaborative Her Loss (2022) which sold 404,000 units.\n\nDrake may also be referring to the fact that the artists mentioned above have all made a #1 hit with him, including 2023’s “Slime You Out” with SZA, 2018’s “SICKO MODE” with Travis Scott, and 2022’s “Jimmy Cooks” with 21 Savage. It’s also worth noting that Drake and 21 also have a #2 hit titled “Rich Flex.”\n\nAdditionally, on April 13, 2024, SZA responded to her being name-dropped in the song with the iconic Nene Leakes meme, “Now, why am I in it?”\n\nThis may also be a subtle shot at J. Cole with Drake leaving him out of the big three conversation, which initially revolved around Cole, Kendrick and Drake. Two weeks after “Like That”, Cole dropped “7 Minute Drill” in response. However, Cole would go on to retract the track not even 48 hours later during his performance at Dreamville Festival 2024, and even removed “7 Minute Drill” from streaming services a week later. Drake may have seen this as such a weak move that Cole does not warrant a place in the Big Three anymore.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429652",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429652",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake responds to Future, who seemed to go after Drake on “We Don’t Trust You,” the title track of Future’s 2024 collab album with Metro Boomin where he rapped:\n\nYou a nigga number-one fan, dog\nSneak dissin', I don’t understand, dog\nPillowtalkin', actin' like a fed, dog\nI don’t need another fake friend, dog\nCan’t be ‘bout a ho, 'cause we sharin’, dog\nIn your feelings, nigga, why you playin', dog?\n\nDrake claps back by insisting that he was the one who granted Future his first song to chart number one, which is true: Drake’s “Way 2 Sexy” from his 2021 project Certified Lover Boy was the first song featuring Future to top the Billboard 100.\n\nThis also invokes Drake’s reputation as one of the most commercially influential feature artists in popular music history, as he’s helped elevate 33 artists to their highest charting position in the 2010’s and given six artists their first song to chart #1. In the same vein, Drake later insists that he was the sole reason Rick Ross charted in the prime of his career:\n\nCan’t believe he jumpin' in, this nigga turnin' fifty\nEvery song that made it on the chart, he got from Drizzy",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429507",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429507",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake goes after Metro Boomin after tension between the two have been rising for months. At the time of this song, Drake’s last produced record by Metro Boomin was “More M’s” with 21 Savage, which released over one and a half years prior. On the track, Drake reportedly dissed Metro Boomin in his verse on the track with multiple subliminals.\n\nNiggas ain’t got love for the boy, so they fake it\nCrack a couple jokes to some bitches on some snake shit\n\nOver the following months, Drake and Metro Boomin made more subliminals towards each other. On December 3, 2023, Metro Boomin made a tweet attacking Her Loss for winning awards over HEROES & VILLAINS despite HEROES & VILLAINS having higher streaming numbers in which Drake responded the same day with an Instagram story and by unfollowing Metro Boomin on Instagram. On January 15, 2024, a few days after 21 Savage released american dream, Drake posted a song off the album to his Instagram story but covered Metro Boomin’s name. On March 22, 2024, Future & Metro Boomin released their first collaborative album WE DON’T TRUST YOU which had many subliminal disses towards Drake but the main diss being “Like That” featuring Kendrick Lamar in which Kendrick Lamar took multiple shots at Drake.\n\nSay, it’s a lot of goofies with a check\n[…]\nFuck sneak dissin', first-person shooter, I hope they came with three switches\n[…]\nMotherfuck the big three, nigga, it’s just big me\n[…]\n‘Fore all your dogs gettin’ buried\nThat’s a K with all these nines, he gon' see Pet Sematary\n\nIn the days after “Push Ups” leaked, Drake trolled Metro with a series of Instagram stories. One had Metro’s face superimposed onto a clip of the 2002 film Drumline, another showed a marching band playing outside a venue where Metro had promoted WE STILL DON’T TRUST YOU, and a third showcased a Merengue remix (though, with Mexican Huapango dancers) of this line.\n\nhttps://twitter.com/XXL/status/1779996874293883375\n\nhttps://x.com/nfr_podcast/status/1780231596592787477\n\nhttps://x.com/raptalksk/status/1780223093543178253",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31431372",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31431372",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This was taken from an infamous Twitch stream by DJ Akademiks, showing his admiration for Drake before listening to his 2021 album Certified Lover Boy:\n\nhttps://www.youtube.com/watch?v=OHXmY51y-R4\n\nAkademiks was talking about Kendrick Lamar’s feature on Baby Keem’s 2021 smash hit “family ties,” where Kendrick rapped:\n\nSmokin' on top fives\nMotherfuck that album, fuck that single\nBurn that hard drive\n\nBoth Drake and Akademiks don’t think Kendrick is “smoking on” anyone.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429450",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429450",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake clowns Kendrick Lamar for catering to the mainstream by making reference to his features on “Bad Blood (Remix)” and “Don’t Wanna Know” by mainstream pop acts Taylor Swift and Maroon 5 respectively. “Swifties” is the nickname of the former’s fanbase.\n\n\n\nKendrick Lamar and Taylor Swift in the music video for “Bad Blood (Remix.)”\n\nFrom Drake’s perspective, this is important to point out since Kendrick is widely considered to be the savior of “real” hip hop while Drake’s music has been criticized for prioritizing mainstream appeal over quality. Drake implies that Lamar is just as prone to musical inauthenticity as any other artist signed to a record label, saying that Kendrick will submit to the wishes of “top,” shorthand for the CEO of Kendrick’s former record label Anthony “Top Dawg” Tiffith, when demanded.\n\nExemplifying this, Drake suggests Kendrick’s label would force him to perform “in the bity” or cities with a high population of Blood gang members despite Kendrick’s documented indifference to the gang affiliations that pervaded his youth.\n\nThis jab applies to Future as well, as he collaborated with Swift on “End Game” and Maroon 5 on “Cold.”\n\nDrake praised Swift’s status in the music industry a while back on “Red Button” from his 2023 release For All The Dogs Scary Hours Edition when he rapped:\n\nTaylor Swift the only nigga that I ever rated\nOnly one could make me drop the album just a little later\n\nIronically, Drake would formally release “Push Ups” on April 19, 2024, the same day Swift released THE TORTURED POETS DEPARTMENT, her eleventh studio album. Even more ironically, Drake and Swift were featured on a November 2016 commercial for Apple Music where Drake sang “Bad Blood:”\nhttps://youtu.be/86D7AGm5sHk?si=xKirtBP_cG_jOSUg&t=13",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429750",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429750",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Drop and give me fifty” is a double entendre. Firstly, it references a viral 2023 video of rapper Kendrick Lamar doing “prison push-ups” outside. Secondly, it refers to Kendrick “dropping” music and having to give 50 percent of his earnings to his former label, Top Dawg Entertainment.\n\nhttps://youtu.be/yNWDQpYBxic?feature=shared&t=4\n\nWhile the specifics of Lamar’s previous deal with the label aren’t public, he signed his record deal in 2004 at the age of 16, thanks in part to his father’s good will with label CEO Anthony “Top Dawg” Tiffith. Though Lamar has mythologized their story as a divine coincidence, Drake alleges that Lamar left out the less flattering detail of how Lamar’s deal made him split half the earnings of his music with Tiffith. It should be noted that Lamar left his label on good terms in 2022 after dropping five studio albums and various mixtapes.\n\nNote how Drake punctuates the phrase with a “huh” adlib the first time he says it. This interpolates that of “Silent Hill” from Lamar’s 2022 release Mr. Morale & The Big Steppers, a project that Drake mocks later.\n\nThe phrase is also an interpolation of Mike Jones’ 2007 record, “Drop & Gimme 50.” The way Drake repeats the line in the chorus and the similar tempo of the song’s beat are similar to Jones' song.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429831",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429831",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake directly responds to Kendrick Lamar, who threatened to snatch his chain on “Like That” from WE DON’T TRUST YOU by Future & Metro Boomin when he rapped:\n\nGot 2TEEZ with me, I’m snatchin' chains and burnin' tattoos, it’s up\n\nDrake makes a punchline out of Mr. Morale & The Big Steppers, the title of Lamar’s 2022 release that he slanders later on. Drake jokes that Lamar can’t be a “big stepper” with such a presumably small shoe size due to his short height of roughly 5'5.\n\n The height difference between Drake, who is roughly 6'0\", and Kendrick Lamar.\n\nThe song’s official cover art is in direct reference to this joke, it being a shoe tag displaying a US mens size 7:\n\n\n\nOn an Instagram post by media network Complex discussing the diss, Los Angeles sneaker boutique RIF LA came to Lamar’s defense in the comment section, clarifying that his actual shoe size is 8.5-9 mens:\n\nLol I’ve given Kdot dozens of free shoes and he’s a size 8.5-9 mens. One time he squeezed into a 9.5 😂 Facts only\n\nDrake doubles down on the short jokes later by calling Kendrick “pipsqueak” and a “little midget.”  This is similar to how J. Cole attacked Kendrick on “7 Minute Drill,” his now retracted diss track wherein he too used Kendrick’s short stature to demean him:\n\nGet a nigga stretched if I feel the disrespect, uh\nYour arms might be too short to box with the god",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429414",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429414",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake clarifies that the shots thrown at him and J. Cole by “Dot” or Kendrick Lamar on “Like That” were not the impetus of their beef. This gives credence to the history of subliminal shots between Drake and Lamar tracing all the way back to 2013 where Kendrick famously declared war against Drake and the rest of his peers by name on “Control:”\n\nI’m usually homeboys with the same niggas I’m rhymin' with\nBut this is hip-hop, and them niggas should know what time it is\nAnd that goes for Jermaine Cole, […] Drake […]\nI got love for you all, but I’m tryna murder you niggas\n\nDrake insists that tension between him and Lamar has been brewing since then. That tension would pressure J. Cole to drop “7 Minute Drill,” a diss track in response to Lamar where he controversially insisted that Lamar’s 2015 sophomore album To Pimp a Butterfly was overrated:\n\nYour first shit was classic, your last shit was tragic\nYour second shit put niggas to sleep but they gassed it\n\nCole would go on to retract these lines not even 48 hours later during his performance at Dreamville Festival 2024, admitting that he was denying the greatness of Lamar’s discography:\n\nI want to say tonight, in the midst of me […] tryna find a lil angle and downplay this nigga’s fucking catalog and his greatness, how many people think Kendrick Lamar is one of the greatest motherfuckers to ever touch a microphone? Dreamville, y'all love Kendrick Lamar, correct? As do I.\n\nAfter then indicting the diss track as “the lamest shit [he’s] ever did in [his] fucking life,” Cole deleted it from streaming platforms a week later. Despite this, Drake insists that Cole was right to call To Pimp a Butterfly a weak record.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429780",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429780",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake claims the people that are against him are only known in America whilst he is global, with his name reaching to Japan. At the time of this song, Drake had seventy-seven top ten songs and sixteen top ten albums, with thirteen being number one songs and thirteen being number one albums on the Billboard Hot 100 & Billboard 200 charts.\n\nOn the original demo of the song, there’s a slight change in the lines:\n\nI’m the hitmaker y'all depend on\nTough on record; in my city, it was friend zone\n\nDrake says that people rely on him and without him many other artists would not be getting the same level of attention or streams as they are getting now. However, Drake states that behind closed doors some people who throw shots at him are friendly to him despite the beef they portray to the public.\n\nThis line also references Alphaville’s 80s hit “Big in Japan.”\n\nHowever, this may also be alluding to a girl known as Just Tokyo, who is rumoured to be the girl Drake and Future are beefing over.\n\nIn September 2023, she was at Drake’s It’s All A Blur Tour in Miami, spotted backstage. Months later in March 2024, she posted a picture of herself backstage at Future’s Rolling Loud show, and has been linked romantically to Future for years. Just Tokyo is Japanese, so by Drake saying he’s “big in Japan”, he may be insinuating that he slept with her.\n\nJapan is actually Drake’s worst market commercially, and he has never performed in Japan. Therefore, this lends credence to the fact Drake is talking about Just Tokyo, and is another one of Drake’s famous subliminals.\n\nJust Tokyo repping Future’s merch at Rolling Loud",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429690",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429690",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake notes how lopsided his beef with Kendrick Lamar has become, as the decade-long conflict has grown to involve Metro Boomin, Future, A$AP Rocky, and The Weeknd, all big names who took shots at Drake with Lamar on Future & Metro’s 2024 WE DON’T TRUST YOU duology. Shots also came from Rick Ross, addressed later in the song.\n\nAfter “Push Ups” leaked on April 13, 2024, Drake posted an Instagram story of the iconic scene from the 2003 film Kill Bill where character Beatrix Kiddo, played by Uma Thurman, fends off an army of 88 men on her own, likely in reference to the “twenty-v-one” sentiment:",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31430876",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31430876",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake finishes the track with a double entendre. Parental Guidance, or “PG,” is a content rating given to a film that is suitable for anyone over the age of around 8 years-old. Drake wanted to keep his image clean and didn’t want things to get nasty – but now it’s Rated R.\n\n“PG” is also a reference to pgLang, a company specialized in music and visual media production founded by Kendrick Lamar and Dave Free in 2020. This could mean that Drake was trying keep the disses focused at Kendrick, but ended up having to reply to other artists such as Future, The Weeknd, and Rick Ross due to the shots they’ve been taking at Drake.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31432879",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31432879",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a shot at Kendrick and his record label Interscope Records. Interscope supposedly begged Kai Cenat to stream with Kendrick as you can see in this video. Many rappers and artists go on stream with Kai for publicity before a drop, as 21 Savage did a stream with Kai Cenat prior to his release of american dream.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31430105",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31430105",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2022, it was rumoured Drake signed to Universal Music Group for $500 million whilst being able to keep all his masters. Drake has seemingly confirmed this record deal in his song “Major Distribution”:\n\nFive-hundred million, just for Aubrey\n\nDrake states that other artists do not have his same freedom and privileges, making him curious to see their contracts to see how much their splits are.\n\nDrake also very cleverly plays on the homonym “split”, eliciting multiple meanings. Firstly, it refers back to Drake claiming Kendrick Lamar had to split 50% of his earnings with his previous label, Top Dawg Entertainment. This also refers to Kendrick splitting from Top Dawg in 2022, “pull[ing] his contract” from the label.\n\nFurthermore, on Drake’s May 2024 diss track “Family Matters”, he claimed Kendrick split from his fiancée, Whitney Alford. Kendrick would have to split 50% of his earnings with Whitney if they did separate, just like he supposedly did with Top Dawg.\n\nFinally, the splits is a gymnastics move which if performed too many times, can often cause your pants to rip, playing on the number of different “splits” Kendrick is figuratively performing.\n\nKendrick and Anthony Tiffith, founder of TDE",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429808",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429808",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The first line is directed towards The Weeknd, who has resided in New York and Los Angeles since he became successful, most recently buying a $70M house in Bel Air, Los Angeles, unlike Drake who has stayed put in Toronto all these years.\n\nDrake then goes after CashXO who is The Weeknd’s manager, stating that he is giving out high amounts of The Weeknd’s money to men in the form of “tricking”, which describes when rich people fly women out and buy them extravagant gifts in exchange for sex.\n\nDrake also mentions the high amount of features The Weeknd gave Future & Metro Boomin’s WE DON’T TRUST YOU and WE STILL DON’T TRUST YOU. Across the two albums, The Weeknd is featured on “Young Metro”, “We Still Don’t Trust You”, “All to Myself” and “Always Be My Fault”. Drake states with the amount of features The Weeknd has given to Future and Metro Boomin, he’s generating a high amount of money for CashXO, Future and Metro Boomin as the tracks will likely gain high attraction due to his featuring.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31431239",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31431239",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a jab towards Rick Ross, who unfollowed Drake on IG soon after Metro Boomin and Future dropped We Don’t Trust You, which he appears on. Other than that, Rick Ross posted an IG story of him listening to Kendrick’s diss towards Drake in “Like That”.\n\nRick Ross responded to the diss several hours later with “Champagne Moments” where he clarifies the reason for unfollowing Drake, which was that Drake allegedly sent a cease and desist to French Montana over a Metro Boomin' produced collab on “Mac & Cheese 5”.\n\nDrake making it clear that he could make anyone’s girl his and ‘cuff them' is a nod to Rick Ross’s past career as a correctional officer in 1995.\n\nDrake has also personally invited Cristina Mackey (Rick Ross’s ex-girlfriend) to the Sunrise, Florida stop of It’s All a Blur – Big as the What tour. She posted VIP tickets on her IG after Rick Ross unfollowed him.\n\nThe Canadian rapper shares his shock over Rick Ross’s decision to be involved with the beef because of his relatively mature age (48 years old) and his chart success from Drake’s contributions on “Aston Martin Music”, “Stay Schemin'”, “Diced Pineapples” and “Gold Roses” as well as many more where they are both featured artists.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31431267",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31431267",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the producer tag of DJ Whoo Kid. The tag, voiced by himself, was first heard on the 1999 Mixtape, “90 Minute Shootout Pt. 1.”\n\nThe Haitian-American producer is known for his broadcast personality and high-profile mixtapes with 50 Cent, which are full of diss tracks. As Whoo Kid did not contribute to the production on “Push Ups”, Drake is setting the tone for this war via this sample. He is letting the people know he’s ready to take on the plethora of artists dissing him, similar to how 50 did on “How To Rob”, and is going to replicate 50’s brutal, fearless approach to diss records. Drake even likened himself to 50 later on this track:\n\nNiggas really got me out here talkin’ like I’m 50, ayy\n\nDJ Whoo Kid and 50\n\nIn Drake’s May 2024 Kendrick Lamar diss track “Family Matters”, Drizzy claimed one of Kendrick’s kid’s biological father is Dave Free, Lamar’s right hand man. Drake may have sampled this producer tag to foreshadow this future diss, as we learnt who Kendrick’s kid’s dad really is.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31430378",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31430378",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "With “First Person Shooter”, Drake tied Michael Jackson’s record as the male solo artist with the most No. 1s on the Billboard Hot 100 chart.\nIn the same song, Drake compares himself to Michael Jackson with the following lyrics:\n\nNiggas talkin' ‘bout when this gon’ be repeated\nWhat the fuck, bro? I’m one away from Michael\nNigga, beat it, nigga, beat it, what?\n\nIn this line, he is drawing the same comparison, but points out that Michael Jackson back then was peaceful, and did not diss nor involve himself in beef, but the new Mike (or in this case Drake) is ready for war.\n\nThis is also a reference to a line on “Like That” where Kendrick raps:\n\nYour best work is a light pack\nNigga, Prince outlived Mike Jack’, nigga, bum\n\nDrake is stating that like Michael Jackson has now passed, Kendrick’s career is past its prime.\n\nIt’s worth mentioning that “Mike now” could also be referring to Mike Tyson.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429845",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429845",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to Future’s 2016 song “Wicked,” produced by Metro Boomin. Specifically, Drake repeats the word “wicked” similar to Future’s flow on the chorus of that song:\n\nhttps://www.youtube.com/watch?v=3gt-rxxs-RQ&t=14",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31429844",
+   "title": "Push Ups by Drake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31429844",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake goes after Kendrick Lamar’s album Mr. Morale & The Big Steppers stating that it did not do well in the long run. At the time of this song’s release, Mr. Morale & The Big Steppers was Kendrick’s latest album and was met with mixed feedback from people as they felt the album was not as good as his previous work. Before apologizing to Kendrick Lamar, J. Cole attacked Mr. Morale & The Big Steppers on his song “7 Minute Drill”.\n\nyour last shit was tragic\n\nThis caused a high amount of controversy on social media with a high amount of mixed opinions on the album. According to the numbers, Mr. Morale & The Big Steppers is Kendrick Lamar’s shortest charting album on the Billboard 200 “only” being on the charts for 70 weeks before departing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-76608066",
+   "title": "Push Ups (song)",
+   "url": "https://en.wikipedia.org/wiki/Push_Ups_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Push Ups Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Push Ups\" is a diss track written and recorded by Canadian rapper Drake. It was released on April 19, 2024, through OVO Sound and Republic Records. The track serves as a response to several songs from Metro Boomin and Future's collaborative albums We Don't Trust You and We Still Don't Trust You (primarily \"Like That\" with Kendrick Lamar). \"Push Ups\" targets Metro Boomin, Future, Kendrick Lamar, Rick Ross, the Weeknd, and Ja Morant.\nA demo version of \"Push Ups\" leaked on April 13, 2024, featuring samples from \"Get Money\" by Junior M.A.F.I.A. and an alternate outro. Due to the low audio technical quality of the initial demo, some fans speculated that the track was a product of artificial intelligence rather than a genuine song. This was debunked once the track officially released on April 19.\nTwo tracks were released in response to the song, Ross's \"Champagne Moments\" and Lamar's \"Euphoria\". \"Push Ups\" is the second song serving as a response to \"Like That\", after J. Cole's \"7 Minute Drill\", which was released on April 5 but was removed from streaming services a week later.\n\n## Background\nDrake and Kendrick Lamar have had a long history with one another, with Lamar featuring on Drake's 2011 album Take Care on the song \"Buried Alive Interlude\" and Drake featuring on Lamar's 2012 song \"Poetic Justice\" from Lamar's album Good Kid, M.A.A.D City. The two have also been featured on ASAP Rocky's 2012 posse cut \"Fuckin' Problems\". Following these collaborations, Lamar featured on Big Sean's 2013 song \"Control\", where he called out Drake and other rappers, saying \"I got love for you all but I'm trying to murder you niggas.\" Lamar later attacked artists who used ghostwriters in a 2017 interview, with some considering it to be a reference to Drake's past use of outside writers. The two also dissed one another on several songs during this period, but neither ever mentioned the other by name.\nOn Drake's 2023 song \"First Person Shooter\" with J. Cole, Cole said that he, along with Drake, and Lamar made up the \"Big Three\" of modern rap music. Six months later, Lamar responded to \"First Person Shooter\" through a surprise appearance on Future and Metro Boomin's single \"Like That\", from their collaborative album We Don't Trust You (2024), where he dismissed J. Cole's \"Big Three\" remark and claimed that he alone rules the rap scene. Lamar also makes several references to Drake, calling his \"best work\" a \"light pack\" and comparing their rivalry to that of Michael Jackson and Prince, saying \"Prince outlived Mike Jack.\" \"Push Ups\" was seen by many as a response to \"Like That\", as well as a culmination of the feud between Lamar and Drake.\nBefore it was formally released, two versions of the track surfaced online on 13 April 2024, one contained a preview\nof \"Family Matters\" through a snippet. Earlier that day, a teaser billboard and digital banner from Spotify hinted at a new release from Drake, believed to be associated with the diss track:\n\nHip-Hop is a competitive sport.Drake is on the way.\nThe song was later officially released on April 19.\n\n## Lyrics\nIn the song, Drake begins with the lines \"I could never be nobody number-one fan / Your first number one, I had to put it in your hand\", which have been interpreted as a response to Future's lyrics in \"We Don't Trust You\", notably the verses \"Fake written all over you / Hate written all over you\" and \"You a nigga number one fan, dog / Sneak dissin', I don't understand, dog / Pillowtalkin', actin' like a fed, dog / I don't need another fake friend, dog / Can't be 'bout a ho, 'cause we sharin', dog / In your feelings, nigga, why you payin', dog?\" Drake and Future have collaborated extensively since 2011, including on the 2015 mixtape What a Time to Be Alive, as well as US top-15 singles such as \"Wait for U\", \"Life Is Good\", \"Way 2 Sexy\", \"Jumpman\", and \"Used to This\". The song \"Way 2 Sexy\" notably became Future's first number-one hit on the US Billboard Hot 100 chart. Additionally, Drake appears to reference Future's assistant, Just Tokyo, with the line \"I'm out in Tokyo because I'm big in Japan\", and indirectly mentions Future's ex-fiancée Ciara with \"Rolling Loud stage, y'all were turnt, that was slick as hell / Shit'll probably change if your BM start to kiss and tell.\"\nDrake also criticizes Metro Boomin in the song, instructing him to \"shut [his] hoe ass up and make some drums, nigga\". Moreover, he targets the Weeknd's manager, CashXO, and the Weeknd himself, comparing their relationship to that of a pimp and his trick: \"Y'all nigga manager was Chubbs lil' blunt runner / [...] / Cash blowin' Abel bread, out here trickin' / Shit we do for bitches, he doin' for niggas.\" He also includes a line perceived as addressing the Weeknd and his XO record label: \"Hugs and kisses, man, don't tell me 'bout no switches\".\nThe song predominantly features Drake addressing Lamar, asserting \"You won't ever take no chain off of us\" in response to Lamar's line in \"Like That\" (\"I'm snatchin' chains and burnin' tattoos\") and mocking Lamar's stature with \"How the fuck you big steppin' with a size-seven men's on?\" referring to Lamar's 2022 album Mr. Morale & the Big Steppers. Drake further criticizes Lamar's record deal with Top Dawg Entertainment, suggesting it allows the CEO, Anthony \"Top Dawg\" Tiffith, to claim 50% of Lamar's career earnings: \"Top told you, 'Drop and give me fifty,' like some push-ups\". He questions Lamar's musical authenticity with \"You better do that motherfuckin' show inside the bity / Maroon 5 need a verse, you better make it witty / Then we need a verse for the Swifties\". Jordan Rose of Complex notes these lines highlight a perceived contrast in artistic integrity between Lamar and Drake. He wrote that some criticize Drake for capitulating to mainstream audiences, but Drake uses this line to say that this criticism should also be levied at Lamar.\nDrake also responds to the idea of a \"Big Three\" in rap, implied in \"Like That\" and \"First Person Shooter\", by stating artists like SZA, Travis Scott, and 21 Savage surpass Lamar. He also accuses Lamar of jealousy, saying \"I'm at the top of the mountain, so you tight now\" and elevates himself above Lamar by countering Lamar's comparison of himself to Prince and Drake to Michael Jackson with \"What's a prince to a king? He a son, nigga\". He also makes a reference to Lamar's wife, Whitney Alford, with \"I be with some bodyguards like Whitney\" and clarifies that his feud with Lamar extends beyond \"Like That\": \"And that fuckin' song y'all got did not start the beef with us / This shit been brewin' in a pot, now I'm heatin' up / I don't care what Cole think, that Dot shit was weak as fuck\".\nIn addition, Drake addresses Rick Ross in the song, implying a potential romantic interest in Ross's partner and criticizing Ross's age and reliance on collaborations with Drake: \"I might take your latest girl and cuff her like I'm Ricky / Can't believe he jumpin' in, this nigga turnin' fifty / Every song that made it on the chart, he got from Drizzy / Spend that lil' check you got and stay up out my business\". He also mentions professional basketball player Ja Morant, alluding to a personal grievance: \"Shout out to the hooper that be bustin' out the griddy / We know why you mad, nigga, I ain't even trippin' / All that lil' heartbroken Twitter shit for bitches\".\n\n## Aftermath\nRick Ross responded to the track with \"Champagne Moments\", which premiered in snippets on April 13, the same day \"Push Ups\" was leaked. It was later officially released on April 15. The song alleges Drake uses ghostwriters; that he sent a cease-and-desist to block a collaboration with French Montana; that Drake purposefully leaked \"Push Ups\"; and that he had plastic surgeries.\nKendrick Lamar responded to the track with \"Euphoria\", released April 30, 2024. Metro Boomin responded with the diss track beat \"BBL Drizzy\" on May 5, 2024. ASAP Rocky responded with the song \"Ruby Rosary\" featuring J. Cole, released on September 6, 2024.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-195803",
+   "title": "Life After Death",
+   "url": "https://en.wikipedia.org/wiki/Life_After_Death",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Life After Death is the second and final studio album by American rapper the Notorious B.I.G., released on March 25, 1997, by Bad Boy Records and distributed by Arista Records. A double album, it was released sixteen days after his murder. It features collaborations with guest artists such as 112, Jay-Z, Lil' Kim, Mase, R. Kelly, The Lox, Angela Winbush, Darryl McDaniels of Run-DMC, Bone Thugs-n-Harmony, Too Short, and Puff Daddy. Life After Death exhibits the Notorious B.I.G. further delving into the mafioso rap subgenre. The album is a sequel to his first album, Ready to Die, and picks up where the last song, \"Suicidal Thoughts\", ends.\nLife After Death sold 690,000 copies in its first week, peaking at No. 1 on the Billboard 200. It received widespread critical acclaim upon release and was nominated for Best Rap Album, Best Rap Solo Performance for its first single \"Hypnotize\", and Best Rap Performance by a Duo or Group for its second single \"Mo Money Mo Problems\" at the 40th Annual Grammy Awards. The album is widely considered to be one of the greatest hip hop albums of all time. In 2020, it was ranked at No. 179 on Rolling Stone magazine's list of the 500 Greatest Albums of All Time.\n\n## Background\nTwo and a half years before the album's release, the Notorious B.I.G., who had married Faith Evans, became East Coast's icon in the East Coast–West Coast hip hop rivalry and featured on albums by Michael Jackson and R. Kelly amongst others. The album had numerous planned release dates, but Biggie was involved in a car accident in September 1996 that delayed the finalizing of the album. It was pushed back to 1997.\nAs he explained on BET's Rap City, Biggie aimed to reach a wider audience with Life After Death, collaborating with a wider variety of artists than on his debut. In addition to Bad Boy labelmates Mase, the LOX and 112, and label owner Puff Daddy, guests include Jay-Z, Angela Winbush, Too Short, Lil Kim, and Bone Thugs-n-Harmony. A record with Bay Area rapper E-40 was not included on the final track listing.\n\n\"Most artists, you can tell they're working by the movement of their pen, but Big didn't have a pen and paper. So if a person walked in, they'd think there wasn't any work being done. There'd be conversations going on, the music would be blaring, there'd be smoke in the air, drinks all over the place, girls running around. You would think that a party was going on, but meanwhile Big was sitting in his little corner, just nodding.\" – Deric 'D-Dot' Angelettie\nProduction was handled by DJ Premier, Easy Mo Bee, Havoc, Buckwild, RZA, Clark Kent and members of Bad Boy's in-house production team, the Hitmen. Q-Tip submitted a beat, which Biggie enjoyed; however, the album had already been completed and turned into Bad Boy. The beat was later used for A Tribe Called Quest's song \"The Love\", from their 1998 album The Love Movement.\nIn 1995, during production on Life After Death, Notorious B.I.G. contacted in-house Bad Boy producer Rashad Smith to create two tracks built around the samples of Al B. Sure's \"Nite and Day\" and Grace Jones' 1983 song \"My Jamaican Guy\". Smith completed the productions and B.I.G. approved of the tracks; however, the album's budget had not yet been approved by Arista Records, and Smith did not receive payment as expected. Around this time, Chris Lighty, a Def Jam executive overseeing LL Cool J's sixth studio album, Mr. Smith, called Smith to his office to hear some of his beats. During the session, the tracks intended for B.I.G. were played, and Lighty immediately requested them for LL Cool J, offering double the original price. Smith agreed, and the beats became \"Loungin\" and \"Doin' It\" for Mr. Smith. This decision caused a falling out between B.I.G. and Smith, leaving him off of Life After Death. \nBiggie traveled to the West Coast in February 1997 to promote the album, and shoot the video for the lead single, \"Hypnotize.\" Two weeks before its release, on March 9, he was shot four times in a drive-by shooting and later pronounced dead at Cedars-Sinai Medical Center in Los Angeles.\n\n## Critical reception\nLife After Death received widespread acclaim from critics upon release. Jon Pareles of The New York Times described the album as \"flaunting affluence with a leisurely swagger, midtempo grooves and calmly arrogant raps\". Anthony DeCurtis of Rolling Stone magazine called it a \"conscious continuation of Ready to Die\", and stated \"Life After Death captures crime's undeniable glamour but doesn't stint on the fear, desperation and irretrievable loss that the streets inevitably exact\". Cheo Hodari Coker from the Los Angeles Times wrote that \"Life After Death reflects both the dark and the heartfelt sides of the rapper's Gemini personality. It's not only a complex testament to who he was in his private life, but also a demonstration of his amazing rhyming ability. In key moments, B.I.G. does a marvelous job of surfing between accessible music fare tailored for the radio, and more challenging material that will be savored by hard-core rap fans who have long admired B.I.G.'s microphone skills. Rarely has a rapper attempted to please so many different audiences and done it so brilliantly\". In a five-mic review for The Source, Michael A. Gonzales felt that it would \"undoubtedly become a classic to any true hip-hop fan\". Although David Browne of Entertainment Weekly was unfavorable of the album's long length, and some of its violent and materialistic content, he commended Notorious B.I.G.'s \"bicoastal respect\" by working with other hip-hop styles and artists from other regions of the United States.\n\n## Retrospect\nSince its release, Life After Death has received retrospective acclaim from critics. Rob Sheffield, writing in The Rolling Stone Album Guide (2004), called it \"a filler-free two-disc rush of musical bravado\" and commented that the Notorious B.I.G.'s voice and lyrics were \"deeper\" than before. AllMusic's Jason Birchmeier wrote, \"It may have taken the Notorious B.I.G. a few years to follow up his milestone debut, Ready to Die, with another album, but when he did return with Life After Death, he did so in a huge way. The ambitious album, intended as somewhat of a sequel to Ready to Die, picked up where its predecessor left off.\" Birchmeier further said, \"Over the course of only two albums, he achieved every success imaginable, perhaps none greater than this unabashedly over-reaching success.\" Evan McGarvey of Stylus magazine wrote in his review, \"Life After Death is a grand exercise in personal mythology, narrative sweep, and truly diverse, universal pop excellence. As a double album it is the very definition of cinematic; it essentially perfected the concept and standard in hip-hop ... Sequenced as an unpacking of sorts, the album's progression from song to song is an essay itself.\" In 2013, VIBE named Life After Death the greatest Hip-Hop/R&B album since 1993.\n\n## Commercial performance\nLife After Death was released to a significant amount of critical praise and commercial success. The album sold 690,000 copies in its first week. In 2000, the album was certified Diamond by the Recording Industry Association of America (RIAA), denoting shipment of 10 million copies (the threshold for double albums) and it has been credited as one of the best-selling rap albums of all time. It also made the largest jump to number one on the Billboard 200 chart in history, jumping from number 176 to number one in one week. Also, it spent four weeks at number one on the Billboard Top R&B/Hip-Hop Albums chart and ended up as the top album on the Billboard Year-End chart for the Top R&B/Hip-Hop Albums chart in 1997.\nIt spent its four consecutive weeks at number one on the Billboard 200 from the weeks of April 12 to May 3, 1997, later being displaced from the top entry by singer Mary J. Blige's third studio album, Share My World, which released on April 22.\n\n## Legacy and influence\nAlthough released in the wake of B.I.G.'s fatal shooting, Life After Death signaled a stylistic change in gangsta rap as it crossed to the commercial mainstream. After Life After Death, Puff Daddy's Bad Boy Records continued to bring pop and gangsta rap closer together: the references to violence and drug dealing remained, as did the \"gangsta\" rhetoric, but the previously dark production changed to a cleaner, sample-heavy, more upbeat sound that was fashioned for the pop charts, as seen in the single \"Mo Money Mo Problems\". The Notorious B.I.G. is often credited with initiating this transition, as he was among the first mainstream rappers to produce albums with a calculated attempt to include both gritty and realistic gangsta narratives as well as radio-friendly productions.\n\n\"It sounded for the first time like an East Coast artist had been able to make the perfect record. It was a pop record, a radio record, a street record, a club record. It embodied every type of song that a hip-hop artist could make – would wish to make, would try to make – in one project. His death magnified the meaning, but ultimately the finished product was super-substantial.\" – Busta Rhymes\nThe majority of the album was produced by Steven \"Stevie J\" Jordan, Deric \"D-Dot\" Angelettie, Carlos \"July Six\" Broady, Ron Lawrence, and Nashiem Myrick. However, notable hip-hop producers such as Easy Mo Bee, DJ Premier, Havoc from Mobb Deep,  and RZA from Wu-Tang Clan contributed beats.\nVarious artists were specifically influenced by songs on Life After Death. Evidence's \"Down in New York City\" is essentially \"Going Back to Cali\" from the perspective of a West Coast hip hop artist. Jay-Z borrows four bars from \"The World Is Filled...\" in his song \"I Just Wanna Love U (Give It 2 Me)\", as well as the chorus from his song \"Squeeze first\" from \"Hypnotize\", a line in \"The Ruler's Back\" from \"Kick in the Door\" and \"You're Nobody ('Til Somebody Kills You)\" on \"D.O.A. (Death of Auto-Tune)\". Ice Cube borrows the chorus from \"Kick in the Door\" for his song \"Child Support\". As with B.I.G.'s \"I Love the Dough\" Monica's 2010 song \"Everything to Me\" samples \"I Love You More\" by René & Angela. The official remix includes a verse from B.I.G. that originally appeared on \"I Love the Dough\". SWV sampled \"Ten Crack Commandments\" on the opening track \"Someone\" featuring B.I.G.'s former protege and friend Puff Daddy. The French rapper Rohff named his album \"La Vie Avant La Mort\" (Life Before Death) (2001) as a tribute to B.I.G, Joey Badass interpolated the lines 'Kick in the Door' on \"Super Predator\" from All-Amerikkkan Badass (2017).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-142510",
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/wiki/The_Notorious_B.I.G.",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "What’s Beef? The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Christopher George Latore Wallace (May 21, 1972 – March 9, 1997), known professionally as the Notorious B.I.G. or Biggie Smalls, was an American rapper and songwriter. Rooted in the East Coast hip-hop and gangsta rap traditions, he is widely considered one of the greatest rappers of all time. Wallace became known for his distinctive, laidback lyrical delivery, offsetting his lyrics' often grim content. His music was semi-autobiographical, telling of hardship and criminality but also of debauchery and celebration.\nWallace was born and raised in Brooklyn, New York City. In 1993, he became the first artist to sign with Sean Combs's Bad Boy Records and gained recognition for his guest appearances on other artists' singles. His debut studio album, Ready to Die (1994), received acclaim and included the successful singles \"Juicy\", \"Big Poppa\", and \"One More Chance\". Ready to Die made Wallace the central figure of East Coast hip-hop and helped restore its prominence at a time when the West Coast was dominating the genre. In 1995, Wallace was named Rapper of the Year at the Billboard Music Awards, and with his protégé group, Junior M.A.F.I.A.—which included longtime friends like Lil' Kim and Lil' Cease—released the album Conspiracy.\nWhile working on his second album in 1995, Wallace became embroiled in the growing East Coast–West Coast hip-hop rivalry, including a feud with his former friend Tupac Shakur. After Shakur was murdered in a drive-by shooting in Las Vegas in September 1996, rumors circulated suggesting that Wallace might have been involved, given the two artists' feud. On March 9, 1997, six months after Shakur's murder, Wallace was also killed in a drive-by shooting by an unknown assailant, while visiting Los Angeles. Two weeks later, Life After Death (1997) was released as a posthumous double album; it debuted atop the Billboard 200, yielded the Billboard Hot 100 number-one singles \"Hypnotize\" and \"Mo Money Mo Problems\", and received diamond certification by the Recording Industry Association of America (RIAA).\nThree more posthumous albums followed: Born Again (1999), Duets: The Final Chapter (2005) and The King & I (with Faith Evans; 2017). Wallace's certified U.S. sales exceed 28 million copies, including 21 million albums. Rolling Stone called him the \"greatest rapper that ever lived\", and Billboard named him the greatest rapper of all time in 2015. The Source named him the greatest rapper of all time in its 150th issue. In 2006, MTV ranked him at No. 3 on their list of The Greatest MCs of All Time, calling him possibly \"the most skillful ever on the mic\". In 2020, he was inducted into the Rock and Roll Hall of Fame.\n\n## 1972–1990: Early life\nChristopher George Latore Wallace was born at Cumberland Hospital in Brooklyn, New York City, on May 21, 1972. Wallace was the only child of Jamaican immigrant parents; his mother, Voletta Wallace (died 2025), was a preschool teacher, while his father, Selwyn George Latore, was a welder. At the age of five, he began attending preschool at Quincy-Lexington Open Door Day Care Center, where he was already bigger than most of the other children. Three months before Wallace's third birthday, his father left the family, leaving his mother to raise him while working two jobs. He grew up in Brooklyn's Clinton Hill, near the border of Bedford-Stuyvesant. As a child, Wallace spent most of his time on Fulton Street, where he was introduced to drug dealing, alcoholism, and gambling. Raised as a Jehovah's Witness, Wallace attended St. Peter Claver Church in Brooklyn, graduating from the parish elementary school in 1982. He excelled in English at Queen of All Saints Middle School. He attended Westinghouse High School, a public school attended by several future celebrities, including Jay-Z and Busta Rhymes.\nWhile attending Westinghouse High School, Wallace weighed 91 kilograms (201 lb), which earned him the nickname \"Big\". During this period, his interest in drug dealing intensified, having been influenced by the crack epidemic of the 1980s and 1990s. A friend introduced him to buying and selling marijuana when he was around the age of twelve. Having grown up in a strict household, Wallace concealed the money he earned on the roof of his apartment. His mother had no idea about this; she only discovered it when he was twenty years old. Despite being an honor student, Wallace dropped out of school at the age of sixteen due to his growing interest in drug dealing. In 1989, he was arrested in Brooklyn on weapons charges and sentenced to five years of probation. The following year, he was arrested for violating that probation. A year later, Wallace was arrested in North Carolina for dealing crack cocaine and spent nine months in jail before making bail.\n\nEarly in his life, Wallace was influenced by Black artists like the Dramatics, Blue Magic, Teddy Pendergrass, Stevie Wonder, and Marvin Gaye. He was also well acquainted with the performances of Parliament-Funkadelic, Earth, Wind & Fire, Kool & the Gang, and Chic. During visits to Jamaica he was influenced by its prominent native genres, including jazz, reggae, soul, and mento. As Wallace entered adolescence, he started listening to artists like Run-DMC and LL Cool J. Wallace adopted the stage name MC CWest and formed the Techniques with his two friends Michael Bynum and Hubert Sams. Wallace met Donald Harrison, a saxophonist from New Orleans, and the Techniques worked on their first songs together at Harrison's home studio. As the trio grew older, their interests shifted; Sams became focused on high school football, while Bynum lost interest in the music industry. Wallace adopted his second stage name, Biggie Smalls, from Calvin Lockhart's character in the 1975 film Let's Do It Again.\n\n## 1991–1994: Early career and first child\nAfter his release from jail, Wallace produced his first demo tape in 1991 called Microphone Murderer with a disc jockey named 50 Grand. Although Wallace reportedly had little ambition for the tape, local disc jockey Mister Cee, known for his work with Big Daddy Kane and the Juice Crew, discovered and promoted it. Mister Cee sent the tape to Matteo Capoluongo (aka Matty C), an editor at The Source magazine, who featured the track in the \"Unsigned Hype\" section in March 1992, a chart dedicated to showcasing promising rappers. That year, Wallace started gaining exposure; after reading the \"Unsigned Hype\" section, Sean Combs arranged to meet him. Combs connected Wallace to rhyme on the remix of Mary J. Blige's hit \"Real Love\".\nIn 1992, Wallace's girlfriend, Jan Jackson, became pregnant, and he was signed to Uptown Records in March by Combs. Wallace's first chance to record a solo track for Uptown Records, rather than featuring on another artist's remix, came in 1993 when Combs was creating a song for the soundtrack of the hip-hop comedy Who's the Man? The song was \"Party and Bullshit\", produced by the Brooklyn-based Easy Mo Bee. The song was heavily inspired by \"When the Revolution Comes\" by the Last Poets, which uses sarcasm, frustration, and humor to critique young Black people's lack of seriousness in the struggle for equality. In the track, vocalist Umar Bin Hassan delivers lines like \"niggas will party and bullshit, and party and bullshit\". Development on Wallace's first album began at Capoluongo's apartment in late 1992. Wallace appeared on Heavy D & the Boyz's 1992 album Blue Funk, on the track \"A Buncha Niggas\".\nIn July 1993—a month before Wallace's first child was born—Combs was fired from Uptown Records by his mentor Andre Harrell, resulting in the loss of access to the songs recorded at that time. Jan gave birth to T'yanna Dream Wallace on August 8, 1993. Wallace promised his daughter \"everything she wanted,\" believing that if he had experienced the same support in his own childhood, he would have graduated at the top of his class. Soon after he was fired, Combs started his own record label, Bad Boy Records, and promptly signed Wallace to the label. Combs discovered that Wallace continued dealing drugs and insisted he stop. When Wallace found out the name Biggie Smalls was already taken, he adopted a new moniker, settling on the Notorious B.I.G. Wallace explained that the acronym \"B.I.G.\" stood for \"Business Instead of Game\". Combs and Clive Davis, then CEO of Arista Records, reached an agreement in which Davis provided Combs with a $1.5 million advance and full creative control. Combs promptly used the money to repurchase the tracks recorded for Wallace's album from Harrell.\nAround this time, Wallace formed a friendship with fellow rapper Tupac Shakur in Los Angeles. Lil' Cease remembered the two as being very close, often traveling together when they were not working. He noted that Wallace frequently visited Shakur's home, and they spent time together whenever Shakur was in California or Washington, D.C. Yukmouth, an Oakland emcee, stated that Wallace's style was influenced by Shakur.\nThe \"Real Love\" remix single was followed by a remix of a Mary J. Blige song, \"What's the 411?\" Wallace's success continued, though to a lesser extent, with remixes of Neneh Cherry's \"Buddy X\" and reggae artist Super Cat's \"Dolly My Baby\" in 1993. In July 1994, Wallace appeared alongside LL Cool J and Busta Rhymes on a remix of Craig Mack's track \"Flava in Ya Ear\", which reached No. 9 on the Billboard Hot 100. \"Flava in Ya Ear\" reached No. 1 on the rap chart for three consecutive weeks.\n\n## 1994: Ready to Die and marriage to Faith Evans\nOn August 4, 1994, Wallace married R&B singer Faith Evans, whom he first met in June 1994 at a promotional photoshoot. Wallace and Mo Bee originally wanted \"Machine Gun Funk\" as Wallace's upcoming album's first single due to its \"funky, upbeat\" sound, but Combs preferred a \"smoother\" sound for the release. The upcoming album's first song to be released was the title track, \"Ready to Die\", followed by \"Gimme the Loot\", \"Things Done Changed\", \"Machine Gun Funk\", and \"Warning\". Wallace had his first pop chart success as a solo artist with double A-side, \"Juicy / Unbelievable\", which reached No. 27 as the lead single to his debut album.\nRecorded at the Hit Factory between 1993 and 1994, Wallace released his debut studio album, Ready to Die, on September 13, 1994. Inspired by Snoop Dogg's bold, violent, and darkly humorous hit records, Wallace sought to create a similar style with Ready to Die, infused with an East Coast influence. Wallace originally wanted to name the album The Teflon Don, drawing inspiration from John Gotti, who was then making headlines for his ability to avoid legal troubles. Combs disagreed, arguing that the title should make an impact in a way that would \"represent for the masses\". Wallace agreed to follow Combs' decision, and the two conceived the name Ready to Die.\nReady to Die reached No. 15 on the Billboard 200 chart, sold 57,000 copies in its first week, and was certified four times platinum. The album shifted attention back to East Coast hip-hop at a time when West Coast hip-hop dominated U.S. charts. It received positive reviews upon release and has been widely praised in retrospect. In addition to \"Juicy\", the album produced two other hit singles: the platinum-selling \"Big Poppa\", which topped the U.S. rap chart; and \"One More Chance\", which sold one million copies in 1995 (the year of its release). Busta Rhymes recalled seeing Wallace handing out copies of Ready to Die from his home, which the former saw as \"his way of marketing himself\". In 1994, Wallace formed the hip-hop group Junior M.A.F.I.A., which included many of his childhood friends, such as Lil' Kim and Lil' Cease. The name is a backronym for \"Masters at Finding Intelligent Attitudes\".\nWallace also befriended basketball player Shaquille O'Neal. O'Neal said they were introduced during a listening session for \"Gimme the Loot\"; Wallace mentioned him in the lyrics and attracted O'Neal to his music. O'Neal requested a collaboration with Wallace, which resulted in the song \"You Can't Stop the Reign\". According to Combs, Wallace would not collaborate with \"anybody he didn't really respect\" and that Wallace paid O'Neal his respect by \"shouting him out\". In 2015, Daz Dillinger, a frequent collaborator with Shakur, said that he and Wallace were \"cool\", with Wallace traveling to meet him to smoke cannabis and record two songs.\n\n## 1995: Collaboration with Michael Jackson, Junior M.A.F.I.A. success, and coastal feud\nJunior M.A.F.I.A. began working on their debut studio album in 1994. On August 29, 1995, Conspiracy was released via Undeas Recordings. It achieved gold certification and sold over 500,000 copies in the U.S. The first single, \"Player's Anthem\", features Wallace, Lil' Kim, and Lil' Cease, and was produced by Clark Kent. The third single, \"Get Money\", a battle-of-the-sexes track featuring Wallace and Lil' Kim, became their most popular song. \"Player's Anthem\" and \"Get Money\" charted within the top 20 in the U.S. and also earned gold and platinum status, respectively. Wallace continued collaborating with R&B artists, working with groups like 112 on \"Only You\" and Total on \"Can't You See\", both of which reached the top 20 on the Hot 100. By the end of the year, Wallace had become the top-selling male solo artist and rapper on both the U.S. pop and R&B charts. In July 1995, Wallace appeared on the cover of The Source with the caption \"The King of New York Takes Over,\" a nod to his alias Frank White, inspired by the character from the 1990 film King of New York. At The Source Awards in August 1995, he won Best New Artist, Lyricist of the Year, and Live Performer of the Year, while his debut album was named Album of the Year. He was also honored as Rap Artist of the Year at the Billboard Awards.\nIn 1995, Wallace became embroiled in the East Coast–West Coast hip-hop rivalry, which involved his now-former friend, Shakur. In an April 1995 interview with Vibe while serving time in Clinton Correctional Facility, Shakur accused Harrell, Combs, and Wallace of having prior knowledge of a robbery on November 30, 1994, during which he was shot five times and lost thousands of dollars' worth of jewelry. They denied any involvement. Wallace stated, \"I had nothing to do with that, it just happened to be a coincidence that he was in the studio. He couldn't really say who really had something to do with it at the time, so he just kind of leaned the blame on me\". In 2012, Dexter Isaac, who was serving a life sentence for unrelated crimes, claimed responsibility for the attack on Shakur that night, stating that the robbery was orchestrated by entertainment executive and former drug trafficker James Rosemond. After his release from prison, Shakur signed with Death Row Records in October 1995. This made Bad Boy Records and Death Row business rivals, further escalating the conflict between Shakur and Wallace.\nIn October 1995, Wallace revealed that he still had not received any earnings from Ready to Die, despite the album having",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-48982820",
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/wiki/Views_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Boi-1da",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Views is the fourth studio album by Canadian rapper Drake. It was released on April 29, 2016, by Cash Money Records, Republic Records, and Young Money Entertainment. Recording sessions took place from 2015 to 2016, with both Drake and his longtime collaborator and record producer 40 serving as the record's executive producers. 40 also primarily handled the production on the album alongside Nineteen85, Maneesh Bidaye, Kanye West, and Jordan Ullman, among others. It also features guest appearances by PartyNextDoor, the late Pimp C, Dvsn, Wizkid, Kyla, Future, and Rihanna.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

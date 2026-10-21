@@ -1,0 +1,600 @@
+{
+ "song_id": 196551,
+ "full_title": "All Me by Drake (Ft. 2 Chainz & Big Sean)",
+ "queries": [
+  "All Me Drake song",
+  "Ol’ Time Killin’ Kardinal Offishall song",
+  "My Man Abbey Lincoln song",
+  "Nothing Was The Same Drake album",
+  "KeY Wane",
+  "Noah '40' Shebib"
+ ],
+ "candidates": [
+  {
+   "title": "All Me (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=40131785",
+   "query": "All Me Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Up All Night (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=27768349",
+   "query": "All Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thank Me Later",
+   "url": "https://en.wikipedia.org/?curid=23031540",
+   "query": "All Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All Me",
+   "url": "https://en.wikipedia.org/?curid=44491583",
+   "query": "All Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fancy (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=27763832",
+   "query": "All Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kardinal Offishall",
+   "url": "https://en.wikipedia.org/?curid=2555755",
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ol' Time Killin'",
+   "url": "https://en.wikipedia.org/?curid=20722458",
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Belly Dancer (Kardinal Offishall song)",
+   "url": "https://en.wikipedia.org/?curid=20484459",
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kardinal Offishall discography",
+   "url": "https://en.wikipedia.org/?curid=24698244",
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quest for Fire: Firestarter, Vol. 1",
+   "url": "https://en.wikipedia.org/?curid=9685373",
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Abbey Is Blue",
+   "url": "https://en.wikipedia.org/?curid=37003507",
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Don't Explain (song)",
+   "url": "https://en.wikipedia.org/?curid=15492017",
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Julian Ovenden",
+   "url": "https://en.wikipedia.org/?curid=3813755",
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Downton Abbey",
+   "url": "https://en.wikipedia.org/?curid=28890581",
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dead Man's Ransom",
+   "url": "https://en.wikipedia.org/?curid=21238800",
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nothing Was the Same",
+   "url": "https://en.wikipedia.org/?curid=38484036",
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Iceman (album)",
+   "url": "https://en.wikipedia.org/?curid=80358516",
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wu-Tang Forever (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=40554158",
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Key Wane",
+   "url": "https://en.wikipedia.org/?curid=39612874",
+   "query": "KeY Wane",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Twenty88",
+   "url": "https://en.wikipedia.org/?curid=49980434",
+   "query": "KeY Wane",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wane",
+   "url": "https://en.wikipedia.org/?curid=3876968",
+   "query": "KeY Wane",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Detroit (mixtape)",
+   "url": "https://en.wikipedia.org/?curid=36939268",
+   "query": "KeY Wane",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hall of Fame (Big Sean album)",
+   "url": "https://en.wikipedia.org/?curid=37264028",
+   "query": "KeY Wane",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 (music producer)",
+   "url": "https://en.wikipedia.org/?curid=25499788",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donald Shebib",
+   "url": "https://en.wikipedia.org/?curid=4445863",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Over My Dead Body (song)",
+   "url": "https://en.wikipedia.org/?curid=36816022",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Toronto sound (hip-hop)",
+   "url": "https://en.wikipedia.org/?curid=63387938",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-196551",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 곡 설명",
+   "url": "https://genius.com/Drake-all-me-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake, 2 Chainz and Big Sean team up for a hilarious bar fest over a menacing Key Wane beat (originally intended for Sean’s Hall of Fame).\n\nDrake oozes with the self-confidence that inevitably comes with an eight-figure bank account, 2 Chainz brags about his dick setting off a metal detector, and Sean does his thing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2695",
+   "title": "99 Problems by Ice-T (Ft. Brother Marquis) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Ice-t-99-problems-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ice T song which inspired Jay-Z’s single of the same name. This song is all ‘bout hoes and Ice T shows he has a lot of em. The Ice-T persona is a pimp, he is heavily influenced by Iceberg Slim a real life pimp (between 1937-1961) and one of the best-selling African-American authors who wrote Pimp: The Story Of My Life.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3565503",
+   "title": "Marble Soda by shawn wasabi — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Shawn-wasabi-marble-soda-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Marble Soda is a live mashup performed by Shawn Wasabi, complied of “a bunch of my favorite songs and sounds :)” Said song was performed on a Midi Fighter 64 Shawn Wasabi Special Edition, custom-built by Michael Mitchell and using the program Ableton Live 9\n\nThis song includes samples from artists 813, ABSRDST, Anamanaguchi, AOBeats, Cashmere Cat, Jack U, Kero Kero Bonito, Porter Robinson, Pusher, as well as various other sounds.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-63a5be40-2fdb-4c4f-bf14-b12b8bc55239",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/63a5be40-2fdb-4c4f-bf14-b12b8bc55239",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 All Me (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Ol’ Time Killin’ - Kardinal Offishall: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, pop rap, rap)\n- 샘플링: My Man - Abbey Lincoln: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: jazz, vocal jazz)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2107523",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 아티스트 검증 주석 (Big Sean)",
+   "url": "https://genius.com/2107523",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Big Sean (Genius 검증 아티스트, 본인 설명)\ni learn lessons everyday… one of them is never shit where you eat.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053396",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053396",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sean brings the track to an absolute hype-line stop before going through with his verse, no better way to make an entrance.\n\nAccording to the artist himself, he came up with this opening line playing around.\n\nI’m having fun and that very first line — that’s what you feel like saying to some people. I don’t know how many times a day I roll around feeling like, ‘H—, shut the f—– up!’ That’s just real.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2264128",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 아티스트 검증 주석 (2 Chainz)",
+   "url": "https://genius.com/2264128",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: 2 Chainz (Genius 검증 아티스트, 본인 설명)\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5236769626001",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053512",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053512",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To his broke antagonists, Givenchy, a luxury clothing brand, sounds like nothing more than a sneeze. If you’re broke, there’s no need to know about it since you can’t even afford it.\n\n\n\nThe way 2 Chainz delivers the word “Givenchy” in this line is meant to sound like a sneeze.\n\nAlso you can buy a Givenchy shirt with the overprint: “God bless Givenchy Paris”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053360",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053360",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "At the time of this song’s release, Big Sean was dating the famous actress, Naya Rivera who played Santana Lopez on Glee. Given Glee’s success, it’s entirely possible that Rivera could outweigh Sean’s stacks. Also note the reference to another popular Fox show, New Girl.\n\nNaya Rivera then flipped this line after their breakup to accuse Sean of stealing a Rolex in a tweet but quickly deleted it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053178",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053178",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Shortly after this song’s release, Drake sat down with Chelsea Handler on her late night show Chelsea Lately, and he told a story about an older woman who he was infatuated with when he was about 15. Drake did say “years later” from when he was 6 years old, so this could be what he is referring to",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053137",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053137",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a line from Raaaaaaaandy, Aziz Ansari’s character in the Judd Apatow comedy Funny People:\n\nI’m really stepping up my game. These bitches gotta start paying me for this. Can’t get no more free Randy. I just fucked that crowd in the ass. Yeah.\n\nhttp://www.youtube.com/watch?v=QYduKTRtXHE\n\nhttps://twitter.com/Drake/statuses/362790543727661056\n\nhttps://twitter.com/Drake/status/362825049243254784\n\nAs to why he put it in the song? Maybe to emphasize that he just happened to be able to make money off of his widely popular persona, much like Raaaaaaaaaaaaaaandy.\n\nAlternatively, this could be a reference to Drake’s music: he’s just released a series of free tracks and now that his album is about to come out, folks gotta pay for that music.\n\nThis sample along with everything after Big Sean’s verse was removed from the album version of the song, possibly stemming from clearance issues.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053143",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053143",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake was born on October 24, 1986 at St. Michael’s hospital in Toronto, Canada.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2054984",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2054984",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://twitter.com/Royceda59/status/362826216677457920\n\nBig Sean originally wanted the Key Wane beat for his own album, “Hall of Fame.” Sean explained what went down:\n\n“I had done a verse to [Key Wayne’s beat] and didn’t know [Drake] did a song to it,” Sean said. “I sent him the verse and [Drake’s] like, ‘You bodied this shit.’ Then we had the song forever. He was like, ‘I already did my verse and 2 Chainz did his verse, but we’ve gotta get the right chorus,’ and that took a while. But everything happened at the right time.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053482",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053482",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sean’s mentor/friend Kanye mentioned his own “bullet proof condoms” back on Watch the Throne. Of course, Kanye’s condoms aren’t so bullet proof anymore.\n\n\n\nBig Sean is also referring to the trust issues that he mentions in the previous line. Even if he had a bullet-proof condom, he would still pull out because he wouldn’t trust the condom’s integrity. Perhaps this is hinting at the idea that he has too much to lose if he got a girl pregnant.\n\nAdditionally, this line may also refer to his perception of the strength of his sperm, and can be seen as him flaunting his virility. A bullet-proof condom would not be enough to stop a girl from getting pregnant because he has strong swimmers.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053385",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053385",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to JAY-Z’s 2003 hip hop anthem, “99 Problems,” the song itself borrows lyrics from Ice-T 1993 “99 Problems,” the chorus from both songs goes:\n\nIf you’re havin' girl problems, I feel bad for you, son\nI got 99 problems, but a bitch ain’t one\n\nSean doesn’t have a problem making money either, he’s been working all goddamn year, and it’s definitely paying off. He is already worth 2 million dollars, and the 25-year-old rapper also has a highly anticipated album coming out later this summer called Hall of Fame, which will only add to his fortune.\n\nIt’s also noteworthy that Sean is signed to Roc Nation, Jay Z’s entertainment company that houses a record label.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053268",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/2053268",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "2 Chainz is speaking about his past when he sold drugs. He made a million off selling crack. Crack is cooked in a kitchen and he plays with dinner fork, because those too are used in a kitchen\n\nHe explains in his Verified Annotation that it has nothing to do with his “cook book”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053463",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053463",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This picture of Keith Sweat lets you know just how high Drake is setting the bar for himself.\n\n\n\nSweat is a New Jack Swing crooner and Drake makes a reference to his song “Make It Last Forever,” though the Sweat song was about sex lasting a while and here Drake wants his success to last\n\nSweat’s being name-dropped all over the place these days, including having 2 tracks named after him:\n\n\n\n“Fuckin' Problems” by A$AP Rocky\n\n“OK: by Mac Miller\n\n“Keith Sweat” by Chuck Inglish\n\n“Keith Sweat” by Lil B\nJ Cole’s verse on “Diamonds” by French Montana\n\n\n\nand that’s just in the past year!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053173",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053173",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring to the previous line, Drake hates the rapper’s new shit, he’s saying that he literally won’t play his music.\n\nDrizzy continues the In Living Color references here.  “Homie don’t play that” is the catchphrase of Homie D. Clown, also played by Wayans.\n\nhttp://www.youtube.com/watch?v=_QhuBIkPXn0#t=1m01s\n\nDrake also used a similar line on Rick Ross’s “Made Men”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053519",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053519",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While Drake’s dad was spending jail time he was only allowed to talk to him through a window, just like a drive-through at a fast food restaurant.\n\n\n\nDrake has spoken on his dad’s incarceration before:\n\n“My dad went to jail for, like, a year on – I don’t even know what he was in jail for – an assault charge or a drug charge or something.\n\nHe also spoke about this also in an interview for Rolling Stone.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053423",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053423",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Most likely a reference to the advance check he received from signing his record label OVO Sound to Warner Music Group. Reportedly, the deal is worth $10 million dollars, something Drake rapped about on “Us”:\n\nNew deal on the table look like bout like 10 milla\nShout my lawyer man he a contract killa",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2213803",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2213803",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This verse was removed from the album version of the song, due to the production on this section having an uncleared Kardinal Offishall sample.\n\nhttp://www.youtube.com/watch?v=dMW6EW5hDcI",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2053194",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2053194",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a fair assessment.  As of late, Drake seems to have been dropping some really amazing tracks: “Started From The Bottom”, “Versace”, “5AM in Toronto” and “The Motion”.\n\n\n\nKanye once made a similar boast:\n\nRight when magazines wrote Kanye West off\nI dropped my new shit, it sound like a ‘best of’",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2626429",
+   "title": "All Me by Drake (Ft. 2 Chainz & Big Sean) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2626429",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The drums and snares used by Key Wane here brings the beat to a start. With kicks and horns used later, it brings it to near perfection. But then he really sent this home with the track’s 2 samples:\n\n\n“My Man” is used as a vocal sample, slowed down with a slightly deeper tone that fits into the beat very well. You can catch it in the back starting at 0:39 and it continues throughout this track. The exact sample is said by singer Abbey Lincoln at 0:19 all the way back in 1957:\n\n\n\nhttp://youtu.be/5AdEUekAoIM?t=17s\n\n\nThe second sample is more recent than the last. It is called “Ol' Time Killin'” from Kardinal Offishall. The exact sample starts at the beginning in the original, but in this track Wane brings it in at 4:34.\n\n\n\nWatch Key Wane break down the beat himself here:\n\nhttps://www.youtube.com/watch?v=RytwTdntLGA",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40131785",
+   "title": "All Me (Drake song)",
+   "url": "https://en.wikipedia.org/wiki/All_Me_(Drake_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "All Me Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"All Me\" is a song by Canadian rapper Drake featuring American rappers 2 Chainz and Big Sean from the former's third studio album Nothing Was the Same (2013). The song was serviced to urban contemporary radio as the album's third official single on September 24, 2013. Produced by Finally Famous' Key Wane and Noah \"40\" Shebib, the song peaked at number 20 on the US Billboard Hot 100 chart.\n\n## Background\nOn August 1, 2013, Drake released \"All Me\" featuring Big Sean and 2 Chainz, with production from Key Wane. The song also featured an intro by comedian Aziz Ansari. Key Wane gave Drake and Noah \"40\" Shebib credit for adding the Ansari sample and the ending breakdown. However, the intro and ending of the song are not included on the album. The Ansari intro features a sample of one of Ansari's alter egos, \"Randy\", from the movie Funny People.\nKey Wane originally played the instrumental backing track used for \"All Me\" through his iPad at a photoshoot for Sean's clothing line. Sean took interest in the beat and decided to use it for his upcoming album Hall of Fame. However, the song would go unfinished for several months. After a period without progress on the track, Wane tweaked it and sent the song to Drake, who was coincidentally in the studio with 2 Chainz. Drake and 2 Chainz immediately became interested in the song and recorded verses over the instrumental. While spending time at Drake's Los Angeles home, Sean discovered that they both had recorded verses over the track. Key Wane then pressured Sean to send Drake his verse so he could use the song on his album, Nothing Was the Same.\n\n## Release and promotion\nOn August 1, 2013, Drake released \"All Me\" for free download via his SoundCloud account. However, as Nothing Was the Same's September 24 release was approaching, it was removed from SoundCloud. The song was originally reported to be Nothing Was the Same's second single, before \"Hold On, We're Going Home\" 's release.\nThe song would be released to DJs as a promotional single that same month. Then on September 24, 2013, Drake serviced \"All Me\" to urban contemporary radio in the United States as Nothing Was the Same's third official single.\n\n## Critical reception\n\"All Me\" was met with rave reviews upon its release, including praise from Spin, Fuse and Vice, among others. Acclaim was mainly directed at the verses, and the production. DJBooth.net, Paste and The Fader called the song a summer anthem. Although he praised  Nothing Was the Same overall, Jesal 'Jay Soul' Padania of Rapreviews.com said that the deluxe edition tracks, including \"All Me\", were stronger than most of other tracks appearing on the standard version of the album.\nJon Blistein of Rolling Stone praised the song, stating that \"Drake emphasizes his self-made come up and bank account size over a gorgeous bed of subdued synths; when it drops after the hook, it's into hollow bell rings, a warped monastic vocal sample and a characteristically ridiculous 2 Chainz verse.\" Complex praised Big Sean's appearance as the thirteenth best verse of 2013.\n\n## Live performances\nIn August 2013, Drake performed \"All Me\" at Kylie Jenner's Sweet 16, in a medley of other songs including \"Started From the Bottom\", \"HYFR\", and \"No New Friends\". Drake performed the song as a part of his regular set list, throughout the Would You like a Tour? concert tour. On December 16, 2013, during the tour's stop in Detroit, Big Sean made a surprise appearance and performed the song with Drake.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-20722458",
+   "title": "Ol' Time Killin'",
+   "url": "https://en.wikipedia.org/wiki/Ol%27_Time_Killin%27",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Ol’ Time Killin’ Kardinal Offishall song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ol' Time Killin'\" is a hip-hop song by Kardinal Offishall featuring Jully Black, Allistair, IRS, and Wio-K, released in 2001. Produced by Mr. Attic, it was the second single from his second album Quest for Fire: Firestarter, Vol. 1.\n\n## Background\nOne day after performing at a club in New York City, Kardinal was in his hotel room talking to Saukrates, when he heard an infectious beat coming from downstairs. Saukrates told him that Mr. Attic of Da Grassroots was playing beats in his room, then Kardinal went downstairs to check it out. In an interview, he said:\n\nAttic has these interludes that are the craziest beats you've ever heard, but to him they’re just interludes. Ol' Time Killin' was a 20-second interlude on his beat CD, so I kept hearing this beat coming and I had to write the whole song to that. 'This is not an interlude, this is crazy!'\nThe featured rappers, Wio-K and IRS (Korry Deez and Black Cat) from Scarborough's Monolith crew, were chosen by Kardinal, because he used to hang out with them, and musically, they shared the same level of energy. In order, Kardinal, Wio-K, and Korry Deez perform the first verse, followed by Black Cat and Kardinal in the second verse, followed by Kardinal, Korry Deez, Wio-K, and Black Cat in the third verse. Jully Black and Allistair sing the chorus and outro.\nSamples\nThe song's chorus contains samples from \"The MC\" by KRS-One, \"Murderer\" by Barrington Levy, and \"Murder She Wrote\" by Chaka Demus & Pliers.\nRemix\nThe remix features Busta Rhymes.\nPart 2\nIn 2011, Kardinal released \"Anywhere (Ol' Time Killin' Part 2)\".\n\n## Music video\nThe music video was shot by Little X, as he was then named (now Director X), on a $100,000 budget. It used a brand new visual concept which was never seen on TV before. After the video was released, many people in the hip hop industry became a fan of Kardinal, including Pharrell Williams, Clipse, and Pete Rock. The song \"Maxine\" is featured at the end of the video.\n\n## CD single\n\"Ol' Time Killin'\" (Radio Edit Version)\n\"Ol' Time Killin'\" (Instrumental)\n\"Money Jane\" (Remix)\n\"Maxine\" (Radio Edit Version)\n\"Maxine\" (TV track)\n\"Ol' Time Killin'\" (LP Version)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-37003507",
+   "title": "Abbey Is Blue",
+   "url": "https://en.wikipedia.org/wiki/Abbey_Is_Blue",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "My Man Abbey Lincoln song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Abbey Is Blue is the fourth album by American jazz vocalist Abbey Lincoln featuring tracks recorded in 1959 for the Riverside label.\n\n## Reception\nAllMusic awarded the album 4½ stars, with the review by Scott Yanow stating: \"Abbey Lincoln is quite emotional and distinctive during a particularly strong set... very memorable\". All About Jazz also gave the album 4½ stars, with David Rickert calling it \"a breakthrough performance in jazz singing\", and observing: \"With the civil rights movement looming over the horizon, no longer did singers need to stick with standards and Tin Pan Alley tunes and could truly sing about subjects that mattered to them. Lincoln picked up Billie Holiday's skill at inhabiting the lyrics of a song and projecting its emotional content outward, and these songs, all of which deal with sorrow, are stark and harrowing accounts of loss and injustice.\" Chris Ingalls of PopMatters commented: \"The choice of compositions is consistently interesting... and stands apart from so much of the music released during this time... Lincoln was intent on infusing the album with elements of civil rights issues so important to her then and throughout the rest of her life, and it doesn't hurt that her vocals on these standards absolutely soar with emotion and deft technique.\"\n\n## Personnel\nAbbey Lincoln - vocals\nKenny Dorham (tracks 2, 4, 7–9), Tommy Turrentine (tracks 1, 3, 6, 10)  - trumpet\nJulian Priester - trombone (tracks 1, 3, 6, 10)\nStanley Turrentine - tenor saxophone (tracks 1, 3, 6, 10)\nLes Spann - guitar (tracks 2, 4, 7–9), flute (track 5)\nWynton Kelly (tracks 2, 4, 5), Cedar Walton (tracks 3, 6), Phil Wright (tracks 7–9) - piano\nBobby Boswell (tracks 1, 3, 6, 10), Sam Jones (tracks 2, 4, 5, 7–9) - bass\nPhilly Joe Jones (tracks: 2, 4, 5, 7–9), Max Roach (tracks: 1, 3, 6, 10) - drums\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-38484036",
+   "title": "Nothing Was the Same",
+   "url": "https://en.wikipedia.org/wiki/Nothing_Was_the_Same",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Nothing Was The Same Drake album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Nothing Was the Same is the third studio album by the Canadian rapper Drake. It was released on September 24, 2013, through OVO Sound, Young Money Entertainment, Cash Money Records, and Republic Records. Work on the record began in 2012 and continued through 2013. As an executive producer, Drake enlisted collaborators such as 2 Chainz, Big Sean, Majid Jordan, Jay-Z, Jhené Aiko and Sampha for guest appearances on the album. The album's production was primarily handled by 40 and other OVO Sound producers; including Boi-1da, Mike Zombie, Nineteen85 and Detail.\nThe album was supported by the seven successful singles; \"Started from the Bottom\", \"Hold On, We're Going Home\", \"All Me\", \"Pound Cake\", \"The Language\", \"Too Much\" and \"Worst Behavior\". \"Wu-Tang Forever\" was released prior to the album as a promotional single. \"Started from the Bottom\" and \"Hold On, We're Going Home\" were both top 10 hits on the US Billboard Hot 100. Drake also toured with Future, Miguel and PartyNextDoor from October through December 2013, on the Would You Like a Tour? concert tour.\nDrake premiered a song from Nothing Was the Same, titled \"All Me\", via SoundCloud on August 1, 2013. The song features guest appearances from rappers 2 Chainz and Big Sean, and was produced by Key Wane. On the album's US release date of September 24, 2013, Drake sent \"All Me\" to urban contemporary radio as the album's third single. The song peaked at number 20 on the Billboard Hot 100.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

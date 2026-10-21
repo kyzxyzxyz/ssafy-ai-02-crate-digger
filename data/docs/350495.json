@@ -1,0 +1,550 @@
+{
+ "song_id": 350495,
+ "full_title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt)",
+ "queries": [
+  "Robes Freddie Gibbs song",
+  "Sweet Dreamer Lenny White song",
+  "Waterfalls TLC song",
+  "Robes Freddie Gibbs & Madlib song",
+  "Piñata Freddie Gibbs & Madlib album",
+  "Madlib producer"
+ ],
+ "candidates": [
+  {
+   "title": "Piñata (Freddie Gibbs and Madlib album)",
+   "url": "https://en.wikipedia.org/?curid=40927786",
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Henry Paget, 5th Marquess of Anglesey",
+   "url": "https://en.wikipedia.org/?curid=3619439",
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kaytranada",
+   "url": "https://en.wikipedia.org/?curid=43010553",
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Domo Genesis discography",
+   "url": "https://en.wikipedia.org/?curid=49833277",
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Origins of rock and roll",
+   "url": "https://en.wikipedia.org/?curid=944646",
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "Sweet Dreamer Lenny White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brian Wilson",
+   "url": "https://en.wikipedia.org/?curid=81425",
+   "query": "Sweet Dreamer Lenny White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Neil Sedaka",
+   "url": "https://en.wikipedia.org/?curid=518843",
+   "query": "Sweet Dreamer Lenny White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Robby Turner",
+   "url": "https://en.wikipedia.org/?curid=55359954",
+   "query": "Sweet Dreamer Lenny White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Toxic (song)",
+   "url": "https://en.wikipedia.org/?curid=1957284",
+   "query": "Sweet Dreamer Lenny White song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Waterfalls (TLC song)",
+   "url": "https://en.wikipedia.org/?curid=2035956",
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "TLC (group)",
+   "url": "https://en.wikipedia.org/?curid=169414",
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "TLC discography",
+   "url": "https://en.wikipedia.org/?curid=11333889",
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Waterfall (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=1148430",
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Creep (TLC song)",
+   "url": "https://en.wikipedia.org/?curid=3281622",
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2024 albums",
+   "url": "https://en.wikipedia.org/?curid=74099603",
+   "query": "Robes Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2023 albums",
+   "url": "https://en.wikipedia.org/?curid=71572939",
+   "query": "Robes Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Earl Sweatshirt discography",
+   "url": "https://en.wikipedia.org/?curid=39953435",
+   "query": "Robes Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs discography",
+   "url": "https://en.wikipedia.org/?curid=45474081",
+   "query": "Piñata Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib",
+   "url": "https://en.wikipedia.org/?curid=1629703",
+   "query": "Piñata Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib discography",
+   "url": "https://en.wikipedia.org/?curid=10569769",
+   "query": "Piñata Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/?curid=49893925",
+   "query": "Piñata Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib Medicine Show",
+   "url": "https://en.wikipedia.org/?curid=27131840",
+   "query": "Madlib producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madvillainy 2: The Madlib Remix",
+   "url": "https://en.wikipedia.org/?curid=18395955",
+   "query": "Madlib producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quasimoto",
+   "url": "https://en.wikipedia.org/?curid=1821462",
+   "query": "Madlib producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shades of Blue: Madlib Invades Blue Note",
+   "url": "https://en.wikipedia.org/?curid=4961347",
+   "query": "Madlib producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-350495",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 곡 설명",
+   "url": "https://genius.com/Freddie-gibbs-and-madlib-robes-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Track 11 on Piñata  by Freddie Gibbs & Madlib\n\nThe sample heard through the song that forms the chorus is Sweet Dreamer by Lenny White.\n\nhttp://www.youtube.com/watch?v=xlcUm451nWY",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1942",
+   "title": "Waterfalls by TLC — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Tlc-waterfalls-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Waterfalls” is a Grammy-nominated 1995 single by TLC from their second album CrazySexyCool and arguably the group’s signature song.\n\nThe song was produced by Organized Noize and written by Marqueze Etheridge, TLC member Lisa “Left Eye” Lopes, and Organized Noize.\n\n“Waterfalls” was nominated for Record of the Year and Best Pop Performance by a Duo or Group with Vocal at the 38th Annual Grammy Awards.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1221873",
+   "title": "Two Occasions by The Deele — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-deele-two-occasions-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The ballad was released as the album’s second single in 1988. It’s the only song on the album that features Babyface on lead vocals, which alternate between himself, Bristol, and Carlos “Satin” Greene throughout the course of the song. It has since been remade into a live version with added vocals from Babyface with all original vocals from The Deele intact; this version appeared on the 12\" maxi single and also three years later on his album, A Closer Look.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-47655",
+   "title": "Cross ’Em Out And Put A ’K by Westside Connection — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Westside-connection-cross-em-out-and-put-a-k-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the many tracks from the Westside Connection crew aimed at Cypress Hill in a beef they had with de facto group leader Ice Cube. The song also contains disses towards A Tribe Called Quest rapper Q-Tip.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-a6b9199c-7008-4109-972e-a4d386714124",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/a6b9199c-7008-4109-972e-a4d386714124",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Robes (Freddie Gibbs)의 샘플링 관계를 확인한 결과.\n- 샘플링: Sweet Dreamer - Lenny White: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: jazz, jazz fusion, jazz-funk)\n- 샘플링: Waterfalls - TLC: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, pop rap, contemporary r&b)\n- 샘플링: Lady Ostrich - Pookah: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2748356",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2748356",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is part of the original song that was sampled here, “Sweet Dreamer” by Lenny White: http://www.youtube.com/watch?feature=player_embedded&v=xlcUm451nWY",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2732829",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2732829",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Earl’s father–the Nobel-nominated South African poet Keorapetse Kgositsile–left Earl’s family circa 2001 according to Earl’s first verse from “Chum”, which would have been when Earl was very young–six or seven years old. Because his father was absent for so much of his life, when he growing up and needed his guidance, support and love the most, Earl feels like he never had a father.\n\n\n\nA low Caesar is a haircut, Earl might be talking about balding. His own hairline is kind of receded, his hairline is leaving like his dad left his family.\n\nEarl uses some wordplay with low Caesar and “cold pizza” from the next line–Little Caesars is a popular pizza chain.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2732889",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2732889",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Continuing the discussion of his father, Earl has dourly concluded that his father abandoned him because he never wanted a son.\n\nEarl reunited with his father in 2012, an experience which he described on Twitter:\n\nhttps://twitter.com/earlxsweat/status/183049527115255808\n\n\n\nEarl compares his father’s apparent dislike for him to cold pizza, something most people don’t like eating. “Low Caesar” of the previous line ties directly into this line – Little Caesars is a low-priced pizza restaurant.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11363918",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11363918",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This hilarious outro starts off with Gibbs ranting about some record label paying an exorbitant amount of money for a low-quality producer that doesn’t match the quality of the rapper’s skill or proficiency.\n\nDon’t go chasing waterfalls\nPlease stick to them dicks and balls that you’re used to, punk ass motherfucker\n\n– “Cross ‘Em Out And Put a 'K” by Westside Connection\n\nDon’t go chasing waterfalls\nPlease stick to the rivers and the lakes that you’re used to\n\n– “Waterfalls” by TLC\n\nHe sings the ending lines of the song, “Cross ‘Em Out and Put A 'K”, in similar tune to the song, “Waterfalls”, by the girl trio TLC, which the former is referencing to and whose problematic record deal only granted them seven percent in revenue from album sales is also referenced in the same outro by the Freddie.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2928362",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2928362",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Though this is an interpolation of “Two Occasions” by The Deele, the drunk and high spin on this lyric is most likely inspired by “One Night” by The Game.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2733726",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2733726",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Earl apologizes for smelling like weed.\n\n\n\nIn “Sunday,” he raps that he stopped smoking weed but in an interview with Pitchfork, he said he started up again and only quit because he had pneumonia.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2733770",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2733770",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Earl’s “team” is the Hip-Hop collective Odd Future, who have become quite successful since their formation in 2006-07.\n\n\n\nJust about a year prior, in 2013, both Earl and OF leader Tyler, The Creator released critically-acclaimed albums that made it onto many “Best of 2013” album lists, including RapGenius’s.\n\n\n\nOdd Future’s sometimes shocking lyrics can be described as “cold-hearted”–they’ve openly rapped about rape and murder in the past, which has drawn very harsh criticism from some.\n\nLastly, Earl finds a more creative way to say Odd Future “spits shit” by saying they “spit feces”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2732794",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2732794",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "According to Domo, struggle is what makes someone who they are. If you have lived a life in which everything has been handed to you, you aren’t shit to Domo.\n\nDomo makes the point that one must have worked for something before they can “flex”, or show-off what they have accomplished, in the same sense that one must hit the weights before they are able to flex their muscles.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14464004",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14464004",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to two things:\n\n1) Master P’s No Limit distribution deal with Priority Records: No Limit would keep the rights to its artists' master recordings and 85% of its record sales and Priority would only get the other 15% of its sales.  This allowed Master P to become one of the richest rappers alive.\n\n2) Master P’s song “‘Bout It, 'Bout It II”, which also happens to be the name of Freddie’s 2012 mixtape.\n\nContinuing from the previous lines, Freddie is using this example to show how lopsided the record deal is in his favor.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2736176",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2736176",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Domo enters the spiritual realm with this line.\n\nThe “third eye”, or inner eye, is the mystical concept of a hypothetical invisible eye that provides one with a deeper perception than regular vision, leading to higher consciousness and symbolizing a state of spiritual and psychological enlightenment.\n\nThis isn’t the first reference to the third eye in Hip-Hop–fellow West Coast group the Hieroglyphics’s debut album was called “3rd Eye Vision”.\n\n\n\nSeeing “skies align” can be interpreted as experiencing the feeling of a balance of sorts in one’s life–perhaps of future and destiny–essentially it means being on the right path in life.\n\nDomo’s proclaiming that he possesses a profound understanding of the universe and feels that his future is unfolding in the right direction. He’s likely referring to his increasing success as a rapper.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2922762",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2922762",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He’s talking about buying a kilo (36oz) of cocaine, a drug Gibbs has been known to mention, so “keisha” here refers to kilo. He’s charging 1,500 (Brandon Marshall) for a quarter pound (quad), 400 (Bret Favre) for a zone (1oz), and 5,000 for a whole pound. Do the math and all these amounts add up with bulk pricing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2733735",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2733735",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Earl compares himself to a pimp checking his pager when he checks press releases about himself or possibly things he’s interested in.\n\n\n\nIn reality, Earl is most likely checking his iPhone – an anachronism used to complete the image of the classic pimp.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2736658",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2736658",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Diamond in the rough” is a metaphorical expression used to describe someone or something that has exceptional characteristics or potential, but is hidden or unrecognized.\n\nDomo feels he’s an excellent artist who’s still developing his skills and hasn’t been widely acknowledged yet–he’s certainly underrated. However, he will soon find his “light”–or success–he deserves. Note the reference to “This Little Light Of Mine”, the gospel song written in the 1920s by Harry Loes.\n\nIn the second line uses “light” to refer to his lighter when he sparks up his weed–hence he experiences his “highest times”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3273229",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3273229",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A soul sample based instrumental made of vocals, guitars, bells and much more. It contains 2 samples:\n\n\nSeveral parts of “Sweet Dreamer” by\nLenny White within the 1st minute of the track.\nPookah´s “Lady Ostrich” at the end of the record.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2975670",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2975670",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“A&R” is the “artists and repertoire” department of a music label. Someone from a label tried to sign Freddy, but he turned them down.\n\nGibbs is bragging about how independent he is. In the past, unsigned rappers were thought of as amateurs, but due to music being basically free now it often doesn’t make economic sense to be signed. But it doesn’t really sound hard when you say it like that, so Gibbs condenses it into a two-bar-long boast about his contempt for institutions and bureaucracy and his job security.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2733904",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2733904",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gibbs blew up in popularity after signing with Jeezy’s label CTE World in 2011. He left in 2012 because he wanted to expand his own brand and didn’t agree with the way Jeezy ran things:\n\nI felt like I was wasting time pushing someone else’s brand when I could push my own and do my own thing. Because that’s what he was concerned with, pushing Jeezy\n\nHe later began publicly dissing Jeezy via Twitter, and hinted that a dis track would be released.\n\nhttps://twitter.com/FreddieGibbs/status/409559322243637248\n\nBecause of this beef, there are some haters who side with Jeezy. Gibbs isn’t worried about them though–he feels that without these haters motivating him, he wouldn’t be as successful.\n\nAs Gibbs himself said:\n\nIf everybody love you and nobody hate you, it could be all over just like that, cause they’ll turn their back on you real quick. I just feel like, gotta be some type of opposition. Gotta be some type. Or it ain’t as sweet when you get to the top.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2736413",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2736413",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Domo continues the spiritual dialogue of the previous line with a multi-meaning line.\n\n\n\nFirst off, Domo is part of Odd Future Wolf Gang Kill Them All. Wolves are said to have a special connection with the moon, as they often howl at it. Also, werewolves are said to make their transformations during a full moon.\n\nTo be “one with the moon” is an esoteric idea that implies Domo feels he has a spiritual connection to the universe. The moon has long been said to have a spiritual impact on humans.\n\nHowever, Domo quickly dismisses this thought by calling it “some other shit”. Perhaps it’s too complicated of a discussion to start towards the end of his verse, or maybe he thinks it sounds preposterous and improbable.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18792614",
+   "title": "Robes by Freddie Gibbs & Madlib (Ft. Domo Genesis & Earl Sweatshirt) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18792614",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Earl employs the word “smang”, a combination of the words, “sex”, and “bang”, to illustrate that the sex is so good that he’s rid of his demons at the moment.\n\nThe term was first popularized in 2010 by Yung Humma in the song, “Lemme Smang It”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40927786",
+   "title": "Piñata (Freddie Gibbs and Madlib album)",
+   "url": "https://en.wikipedia.org/wiki/Pi%C3%B1ata_(Freddie_Gibbs_and_Madlib_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Robes Freddie Gibbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Piñata is the first collaborative studio album by American rapper Freddie Gibbs and record producer Madlib, also known as MadGibbs. It was released on March 18, 2014, by Madlib Invazion. Entirely produced by Madlib, the 17-track LP features contributions from Raekwon, Earl Sweatshirt, Danny Brown, Domo Genesis, Scarface, BJ the Chicago Kid, Ab-Soul, Casey Veggies, Meechy Darko and Mac Miller, among others. The album was recorded by Josh \"The Goon\" Fadem and Glenn \"G-Wiz\" Browder between January 2011 and October 2013. It was mixed and mastered by Dave Cooley for Elysian Masters, except for \"Shame\" and \"Terrorist\", mixed by Kelly Hibbert.\nPiñata was preceded by three EPs including Thuggin' (2011), Shame (2012) and Deeper (2013). The album received widespread acclaim from critics and debuted at number 39 on the US Billboard 200, with first-week sales of 9,000 copies in the United States.\nIn a press release, Freddie Gibbs described Piñata as \"a gangster Blaxploitation film on wax. I will show you my flaws, I'll show you what I've done wrong and what I've fucked up at... I don't regret shit, but I'll show you the things I'm not proud of. I'm about to show niggas how to rap again. As long as I keep satisfying them, everybody else is going to fall in line\". Additionally, Madlib, added \"My stuff, it ain't fully quantized… it has more of a human feel, so it might slow down or speed up. So you have to be the type of rapper, like [MF Doom] or Freddie, who can catch that, or else you'll be sounding crazy\".\nPiñata was met with widespread critical acclaim. At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream publications, the album received an average score of 82, based on 19 reviews. Aggregator AnyDecentMusic? gave it 7.7 out of 10, based on their assessment of the critical consensus.\nBrian Josephs of Consequence said, \"Piñata comes with just enough to reduce the daunting 17-track length to a non-factor, although it drags a bit with overt nostalgia toward the fourth quarter. But sometimes nostalgia is good, especially when it's interpreted with the right amount of imagination\". Nate Patrin of Pitchfork said, \"It doesn't matter if Gibbs and Madlib were once considered artists playing to different audiences -- united in their uncompromising, independent-as-fuck visions, they put together something hardcore hip-hop heads on both sides should feel\". Simon Vozick-Levinson of Rolling Stone said, \"At its best, Piñata recalls the dark-alley vibes of Raekwon's classic, RZA-produced 1995 debut, Only Built 4 Cuban Linx... It's no coincidence that one of the strongest tracks features an excellently grim guest verse from Rae himself\".\nJoe Sweeney of Slant Magazine said, \"Piñata does suffer from a bloated middle, with a few too many beats derived from '70s slow jams (imagine Shaft with less Richard Roundtree gunplay and more Richard Roundtree 'gunplay'). But by the time the title track hits its groove to close things out, it's clear that all the foreplay was worth it\". Paul MacInnes of The Guardian said, \"It doesn't always seem a perfect fit – Gibbs' rough edges scrap up against Madlib's strings, and sometimes Piñata sounds like a low-key affair. It also feels a little dated, because Madlib has been practicing this kind of project for a decade – alongside similarly independent-minded artists like J Dilla and Doom. A-list guest appearances from Raekwon, Scarface and Earl Sweatshirt enliven the recipe, however\". David Jeffries of AllMusic said, \"Startling numbers like the block-rockin' then dissolving \"Real\" crop up throughout the album and make this project even more than a sum of its parts, and with the track list flowing smoothly as attractive guests (Danny Brown, Raekwon, Scarface, Mac Miller, and the list goes diversely and gloriously on) come and go, Piñata winds up excellent overall. Extra points are added for being a peerless success while still giving fans of Mobb Deep, Slum Village, Young Buck, Odd Future, and David Banner enough familiar touchstones for easy access\".\nJay Balfour of HipHopDX said, \"As Gangster Rap, Piñata is free of conceptual pretense; it's a slice more than a thesis. It's also a new benchmark for Gibbs and may end up as a career calling card. If nothing else, it quickly sounds like one of the year's best\". Ben Cardew of NME said, \"At its best – as on the heart-rending 'Deeper' – Piñata sounds like a close cousin to Raekwon's classic Only Built 4 Cuban Linx (indeed Raekwon guests on Piñata track 'Bomb'). And that is a compliment indeed. The only complaint, surely, is that the duo dropped the original title: Cocaine Piñata\". Kevin Jones of Exclaim! said, \"While the beats and rhymes – helped along to varying degrees by guests Domo, Earl Sweatshirt, Ab-Soul and Danny Brown, among others – are as tight and efficient as you might expect, the record's many time-honoured hood tropes and (admittedly restrained) Blaxploitation elements simply fail to inspire through certain segments\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2035956",
+   "title": "Waterfalls (TLC song)",
+   "url": "https://en.wikipedia.org/wiki/Waterfalls_(TLC_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Waterfalls TLC song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Waterfalls\" is a song by American girl group TLC, released on May 29, 1995, by LaFace and Arista as the third single from the group's second album, CrazySexyCool (1994). The song addresses the illegal drug trade, promiscuity, and HIV/AIDS. \"Waterfalls\" was the first number-one song to refer to AIDS, according to BMG's Jarett E. Nolan.\nOften considered one of the group's signature songs, \"Waterfalls\" was an international hit, topping the charts in many countries. The song spent seven weeks at No. 1 on the Billboard Hot 100, giving the group their second US No. 1; it was the No. 2 song of the year on the Billboard 1995 year-end chart. \"Waterfalls\" also peaked at No. 1 in New Zealand, Switzerland and Zimbabwe while reaching the top 10 in several other countries, including Australia, Canada and the United Kingdom. \"Waterfalls\" received critical acclaim, earning two Grammy nominations at the 38th Annual Grammy Awards in 1996 for Record of the Year and Best Pop Performance by a Duo or Group with Vocal.\nThe song's music video, directed by F. Gary Gray, reflected its socially conscious lyrics via a million-dollar budget. It became an MTV staple, making TLC the first act to stay atop the MTV Video Monitor chart for over a month. The video won four MTV Video Music Awards in 1995, including Video of the Year, making them the first African-American act to receive the trophy.\n\n## Background\n\"Waterfalls\" is an R&B, hip-hop and pop song written by TLC band member Lisa \"Left Eye\" Lopes with Marqueze Etheridge and Organized Noize, who also produced the song. Rozonda \"Chilli\" Thomas and Tionne \"T-Boz\" Watkins perform the song with Lopes, who also provides a rap verse (which is removed from some edits). The members of TLC, as well as Debra Killings and CeeLo Green, provide background vocals, while the improvised bass line is provided by LaMarquis \"ReMarqable\" Jefferson. Of Green's involvement, Watkins noted, \"He was in Goodie Mob, we grew up together, we go way back. He (sang on the track) and it was amazing! I love his voice.\" Green later recalled to The Guardian on March 22, 2008, \"I was working at the same studio and of course I know the girls too, because we were on the same label, so they just asked me. I didn't realize at the time what a big song it was going to be.\"\nThe song's lyrics refer to issues such as the HIV/AIDS epidemic and violence associated with the illegal drug trade. Watkins said that it was important for the group to \"get the message across without seeming like preaching.\"\nThe TLC song shares elements with Paul McCartney's song of the same name, which opens with the line \"Don't go jumping waterfalls, please keep to the lake.\" McCartney himself noted the resemblance, stating \"In fact, somebody had a hit, a few years ago, using the first line...then they go off into another song. It's like, 'Excuse me?'\"\nLopes' rap verse expresses personal problems that she was dealing with at the time. She had a very turbulent relationship with Atlanta Falcons football player Andre Rison, and on June 9, 1994, she burned numerous pairs of Rison's newly purchased tennis shoes in his fiberglass bathtub, which set his entire $2 million mansion ablaze. She pled guilty to arson and was sentenced to five years of probation and a $10,000 fine, but eventually reconciled with Rison.\n\n## Critical reception\n\"Waterfalls\" received universal acclaim from music critics. J.D. Considine from The Baltimore Sun described it as \"tuneful and intoxicating\". Entertainment Weekly viewed it as a \"Prince-inspired ballad\" that \"hint[s] at the artistic greatness TLC might achieve if freed from commercial concerns\". Simon Price from Melody Maker felt the song \"is worthy of the symbolic sex dwarf himself.\" In a separate review, Price named it Single of the Week, writing, \"'Waterfalls' is nothing we haven't already heard in 'Sign O' the Times' or 'The Message': a cautionary, moral tale about a bad livin' young brother who upsets his mom by gangbanging and ends up with Aids, and personally, I left all that behind with Aesop's fables. I'm more interested in the sonics here, the opulent Paisley Park-ish production, the way the freeze-dried, shrink-wrapped street soul beats are wickedly at odds with T-Boz's languorous, husky vocals and Left Eye and Chilli's river-of-clear-honey harmonics.\" A reviewer from Music Week gave it four out of five, calling it \"yet another radio-friendly hit\", remarking that \"TLC swap wackiness for a more mature affair\".\nJames Hamilton from the Record Mirror Dance Update deemed it a \"slinkily croaking and cooing girls' US smash rolling slow sombrely worded message song\". Charles Aaron from Spin described it as \"a Princely cautionary groove, in which pop's most intriguing trio offers a more harshly vivid portrait—that of a loved one (who should have known better) gone wanna-be dopeman. When T-Boz croons, \"She gives him loving that his body can't handle / But all he can say is baby it's good to me\", her resigned frustration is palpable. And every time Left Eye raps, \"Dreams are hopeless aspirations in hopes of comin' true\", I wince a little.\" Nigel Butler of Sputnikmusic compared it to esteemed artists such as Sly and the Family Stone, Ray Charles and Stevie Wonder. Butler wrote, \"The arrangement and instrumentation is absolutely fantastic – if a bunch of great melodies had an orgy, the result would something a little like this – and the lyrics are the best on an album that maintains a shockingly high standard of songwriting. Left-Eye drops the album's best rap on this track too.\"\nThe song was nominated for two Grammys at the 1996 Grammy Awards: Record of the Year and Best Pop Performance by a Duo or Group with Vocal. Billboard named it No. 11 on their list of \"100 Greatest Girl Group Songs of All Time\". It was also ranked 13th in VH1's \"100 Greatest Songs of the Past 25 Years\" and 8th on VH1's \"100 Greatest Songs of the 1990s\". In 2010, Billboard awarded the song the top position of summer songs in 1995.\n\n## Music video\nThe accompanying music video for \"Waterfalls\", directed by American director and producer F. Gary Gray and filmed at Universal Studios Hollywood from June 8–9, 1995, visualizes the two verses of the song, particularly during extended instrumental breaks after each verse:\n\nAn inner-city teen (played by Shyheim) ignores the pleas of his mother (played by Ella Joyce) to quit selling drugs; her spirit stands in front of him silently begging him to stop, but he is shot dead by a rival dealer (played by Bokeem Woodbine) as he is about to make a sale on a street corner. At the end of the video, the dead teen's own spirit is futilely trying to embrace his mother as she walks down the street, but as she can no longer see him, she walks through his ghostly form each time.\nA woman (played by Gabrielle Bramford) eschews protection as she and her boyfriend (played by Paul J. Alessi) have sex. Over time, looking in a mirror, he notices that his face shows early symptoms of AIDS. A small twin photo frame nearby shows her picture in the left while a rapid montage of all her previous lovers flashes in the right. At the end, the two wordlessly sit at the edge of her bed as the man and his picture both fade away; the woman briefly sits alone until she and her picture also fade away, after which the unused condom appears in front of the now-empty frames.\nThe video also intercuts scenes of liquefied versions of TLC performing to the song while standing atop an ocean and performing in front of a real waterfall. Watkins later admitted that filming the group's scenes atop an ocean was very frightening, as they were standing on an unstable plastic platform and she was unable to swim; she recalled, \"I thought I was gonna fall in. That's why my feet are planted wide and still. You never see my feet move ever. You couldn't move to the front or back, you could only go side to side.\" The numerous computer-generated effects were created by the visual design company Homer & Associates, which used motion capture technology to generate the images. The company used the same technique in their previous work on the video for \"Steam\" by Peter Gabriel and in the 1992 film The Lawnmower Man.\nIn an interview with Billboard in 2021, Thomas explained that when discussing the video with Gray, she imagined the trio performing as water spirits, similar to the 1989 James Cameron film The Abyss; Watkins conceptualized the storylines described in the verses, while Lopes pictured the trio traversing through outer space, passing planets before arriving on Earth; Gray modified Lopes' idea to show the trio coming straight from the sky.\nAs Clive Davis, the president of Arista at the time, initially disliked the song, TLC had to force their mentor L.A. Reid to convince Davis to allow release as a single and promotion for the song as well as the budget for the music video; the video went on to win four awards at the 1995 MTV Video Music Awards: Video of the Year, Best Group Video, Best R&B Video, and the Viewer's Choice Award. Watkins stated in retrospect that the \"video spoke for a whole epidemic.\"\n\n## Live performances\nThe song was performed at many awards shows, including the 1995 MTV Video Music Awards and the 1996 Grammy Awards. The group performed \"Waterfalls\" at the 1995 MTV Movie Awards wearing black tops and silver pants. The performance \"was theatrical and kept true to the lyrical story.\" They also performed the song at MTV's 20th Anniversary on August 1, 2001, making it Left Eye's final performance with the group before her death. In September 1995, TLC performed \"Waterfalls\" in a medley with \"Creep\" and \"Diggin' on You\" on the British TV chart show Top of the Pops, aired on BBC One in the United Kingdom.\nRemaining members T-Boz and Chilli performed the song along with Alicia Keys and fellow girl groups En Vogue and SWV at the 2008 BET Awards. Thomas and Watkins appeared on Good Morning America on October 15, 2013, to perform the song during promotion for the greatest hits 20 and the VH1 biopic CrazySexyCool: The TLC Story.\nOn November 24, 2013, TLC performed at the 2013 American Music Awards with special guest Lil Mama, who performed Left Eye's rap as a tribute to her.\n\n## Legacy\nIn December 1995, NME ranked \"Waterfalls\" number 10 in their list of \"NME Writers' Top 50 Singles of 1995\". In 2009, the song was ranked number 32 on Entertainment Weekly's \"The 100 Greatest Summer Songs\", saying, \"Sad stories from the ghetto, a buoyant hook, and a water image — '90s summer hits don't get any more timely or irresistible.\" In 2019, About.com included it in their ranking of \"The Best 100 Songs From the 1990s\". Bill Lamb stated that \"slinky, gently insistent backing horns and guitar combine with smooth, languid vocals to create an instant R&B classic.\" He also felt that the song is \"a disturbing commentary on street violence and its impact on the lives of young black men.\" Same year, Daryl McIntosh from Albumism said it is \"a rare example of perfect production, poignant songwriting, and flawless vocal delivery.\" McIntosh added, \"The lyrics offer cautionary tales of the allure of street life and uncontrolled sexual exploration. Interwoven by the melodic chorus\". AllMusic's Stephen Thomas Erlewine wrote that \"Waterfalls, \"with its gently insistent horns and guitar lines and instantly memorable chorus, ... ranks as one of the classic R&B songs of the '90s.\" \nChristine Werthman from Complex wrote that it \"is drenched in water-droplet synth notes, live drums, rising horns, and a bass line that walks wherever it pleases.\" She noted that \"it's a heavy song, but the warnings in the verses are buoyed by a rich, singable chorus, which certainly helped it get radio play.\" Jeff Benjamin of Fuse felt that the track was \"far more than just another pop hit: The track told a cautionary tale of HIV and AIDS, and its video depicted a man who didn't wear a condom with his girlfriend and later watched his body degenerate in the mirror.\" Sputnikmusic's Butler asserted that \"any list of the best singles of the 90s that does not include this in the top 15 — at least — is among the worst lists ever written.\" Australian music channel Max placed the song at No. 196 on their list of \"1000 Greatest Songs of All Time\" in 2012. In 2017, Paste ranked the song number two on their list of the 10 greatest TLC songs, and in 2022, The Guardian ranked the song number one on their list of the 20 greatest TLC songs. In October 2023, Billboard magazine ranked it among the \"500 Best Pop Songs of All Time\".\nAfter Lopes' death in a car crash in La Ceiba, Honduras on April 25, 2002, the lyrics to her verse were engraved upon her casket.\n\n## Bette Midler version\n\"Waterfalls\" was recorded by singer and actress Bette Midler for her fourteenth album, It's The Girls! (2014). The track was made into a ballad and has a much slower tempo and its production is stripped down with a piano and a soft drum beat echoing in the background. Midler's cover does not include the rap part of the song.\n\n## Stooshe version\nBritish girl band Stooshe recorded \"Waterfalls\" in November 2012. The band turned the track's rap, performed by Lisa Lopes, into a three-part harmony. A music video was released alongside the recording, which included a cameo from the two surviving members of TLC, Rozonda Thomas and Tionne Watkins. The music video featured Stooshe in a warehouse, standing on the top of a stage made of graffitied scaffolding. A group of modern and breakdancers performed below, acting out the storyline of the lyrics. Coloured water was used during the music video, and was sprayed over the set and dancers during the chorus of the song. Green Screen technology was also used on some of the lower scaffolding, to make it look like the graffiti was moving. Stooshe later \"disowned\" their cover of \"Waterfalls\", claiming that recording their version of the song was not their decision and \"wasn't supposed to happen.\"\n\n## In popular culture\nThe song was referred to in the film The Other Guys as one of many references to songs by TLC made by one of the characters. Thomas and Watkins rerecorded \"Waterfalls\" with Japanese pop and R&B singer Namie Amuro in 2013 for the song's twentieth anniversary. The song peaked at No. 12 on Japan's Hot 100 chart. That same year, the song was referred to in the film We're the Millers as Will Poulter performs Lopes's rap. The song also appears in the film's end credits. In 2015, the horror-comedy show Scream Queens featured the song in the pilot and is referred to numerous times in other episodes. It appears in the 2019 Marvel Studios film Captain Marvel, which is set in 1995, and in the 2009 film Couples Retreat.\n\n## Bibliography\nThe Billboard Book of Number 1 Hits (fifth edition)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

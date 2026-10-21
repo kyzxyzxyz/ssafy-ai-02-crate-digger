@@ -1,0 +1,539 @@
+{
+ "song_id": 52020,
+ "full_title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream)",
+ "queries": [
+  "No Church in the Wild JAŸ-Z song",
+  "K-Scope Phil Manzanera song",
+  "Tristessa Orchestra Njervudarov song",
+  "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+  "No Church in the Wild Jay-Z Kanye West song",
+  "Watch the Throne album"
+ ],
+ "candidates": [
+  {
+   "title": "No Church in the Wild",
+   "url": "https://en.wikipedia.org/?curid=33400284",
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Oceans (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=40003237",
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gotta Have It (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=33968612",
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "K-Scope",
+   "url": "https://en.wikipedia.org/?curid=52445894",
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Wetton/Manzanera",
+   "url": "https://en.wikipedia.org/?curid=70793919",
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Diamond Head (Phil Manzanera album)",
+   "url": "https://en.wikipedia.org/?curid=19195923",
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Phil Manzanera",
+   "url": "https://en.wikipedia.org/?curid=1521199",
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "John Wetton",
+   "url": "https://en.wikipedia.org/?curid=1032344",
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/?curid=30286002",
+   "query": "Tristessa Orchestra Njervudarov song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Live to Tell",
+   "url": "https://en.wikipedia.org/?curid=2550622",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chris Brown",
+   "url": "https://en.wikipedia.org/?curid=2627820",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Noel Gallagher",
+   "url": "https://en.wikipedia.org/?curid=194961",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "If I Did It: Confessions of the Killer",
+   "url": "https://en.wikipedia.org/?curid=7954797",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "David Allan Coe",
+   "url": "https://en.wikipedia.org/?curid=168267",
+   "query": "Don’t Tell a Lie About Me and I Won’t Tell the Truth on You James Brown song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Made in America (Jay-Z and Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=36233326",
+   "query": "No Church in the Wild Jay-Z Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Clique (Kanye West, Jay-Z and Big Sean song)",
+   "url": "https://en.wikipedia.org/?curid=36962156",
+   "query": "No Church in the Wild Jay-Z Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Otis (song)",
+   "url": "https://en.wikipedia.org/?curid=32490739",
+   "query": "No Church in the Wild Jay-Z Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne Tour",
+   "url": "https://en.wikipedia.org/?curid=33569840",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mandy Ventrice",
+   "url": "https://en.wikipedia.org/?curid=18967727",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Living So Italian",
+   "url": "https://en.wikipedia.org/?curid=84297767",
+   "query": "Watch the Throne album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-52020",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-and-kanye-west-no-church-in-the-wild-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“No Church in the Wild” is an existential renunciation of traditional, organized religious worship. Its theme is reminiscent of a famous line delivered by Cassius in William Shakespeare’s Julius Caesar:\n\nThe fault, dear Brutus\nIs not in our stars\nBut in ourselves\nThat we are underlings.\n\nThis song won the award for “Best Rap/Sung Collaboration” at the 55th Annual Grammys in 2013.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-11784086",
+   "title": "No Church (V2) by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Jay-z-and-kanye-west-no-church-v2-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "OG Filename: B – No Church Voc Dn\nVersion 2 of No Church In The Wild from Watch The Throne from July 2011. Has a different Kanye vocal take and two alternate lines towards the end of the verse, and one alternate line from The-Dream. Was called “No Church” right up until release.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-7955406",
+   "title": "No D&D by Nesty Gzz, Tripping Trapz, Yus Gz, Ek DaOoter, Assasin & Lee Drilly — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Nesty-gzz-tripping-trapz-yus-gz-ek-daooter-assasin-and-lee-drilly-no-d-d-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is a response track to Sha Ek and Blockworks 2021 track “D&D” which took shots at The YGz and Drillys.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3739086",
+   "title": "To the Clique by Will Smith — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Will-smith-to-the-clique-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song has yet to be released, but a long preview was shared on Will Smith’s YouTube channel., under the title, Messing around in the studio… The song contains references to Smith’s family and career, both musical and in film, and reminds many of Smith’s style when he was a youth.\n\nThe song is set to drop “soon.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-62851a84-b837-4356-9e05-ebd8b68c0dad",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/62851a84-b837-4356-9e05-ebd8b68c0dad",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 No Church in the Wild (JAŸ-Z)의 샘플링 관계를 확인한 결과.\n- 샘플링: K-Scope - Phil Manzanera: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: rock, glam rock, art rock)\n- 샘플링: Tristessa - Orchestra Njervudarov: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Don’t Tell a Lie About Me and I Won’t Tell the Truth on You - James Brown: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, film soundtrack)\n- 샘플링: Sunshine Help Me - Spooky Tooth: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, blues rock, rock)\n- 샘플링: Don’t Tell a Lie About Me and I Won’t Tell the Truth About You - James Brown: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-356508",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/356508",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On face value, these lines refer to ideas such as the Great Chain of Being, a hierarchy of life with God at the top and kings above all other humans. Asking “what’s a god to a non-believer?” is a way of subverting the chain. Not only is the non-believer not ruled by god, to him he doesn’t even exist.\n\nThe subtle message is that power derives from belief, something Kanye and Hov have both discussed in their solo work. Humans in a mob are only less powerful than a king because they believe they are. The same can be argued with the other comparisons; political and religious systems thrive only as long as we continue to believe in them.\n\nLet’s not forget also that Frank Ocean sings the hook and he talks about this very thing in “We All Try”:\n\nI still believe in man\nA wise one asked me why\n‘Cause I just don’t believe we’re wicked\nI know that we sin but I do believe we try",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10216609",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 아티스트 검증 주석 (88-Keys)",
+   "url": "https://genius.com/10216609",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: 88-Keys (Genius 검증 아티스트, 본인 설명)\nI saw the name Frank Ocean and “Novacaine” trending on Twitter trending before I heard any of his music.\n\nI asked him if he wrote the hook and he kind of shrugged it off like, “Yeah.” And I’m like, “You wrote this just now?” I was blown away. I went home and immediately got all his music.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-314340",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/314340",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Probably a rap first: a reference to Plato’s Euthyphro.\n\n\n\nThe Euthyphro dilemma arises when Socrates asks Euthyphro:\n\nIs the pious loved by the gods because it is pious, or is it pious because it is loved by the gods?\n\nFor sake of argument, Socrates and Euthyphro agree that the first is true, but Socrates argues that if the second is also true and something is pious because the gods love it, then the first and second together would yield a self-perpetuating cycle.\n\nThe dialectic gets at some of the central questions of morality (sovereignty, omnipotence, freedom of the will, morality without God) and has implications not only for metaphysics and theology, but also for epistemology.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-319920",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/319920",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Neither Jesus nor Yeezus were held in high regard in their early days; Jesus worked manual labor as a carpenter, and Ye hustled his instrumentals around in hopes to make it big. It wasn’t until the Holy Spirit descended upon Jesus at his Baptism that he was able to begin his ministry, and Kanye couldn’t begin a career as a rapper until Jay endorsed him.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5054960",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 아티스트 검증 주석 (The-Dream)",
+   "url": "https://genius.com/5054960",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: The-Dream (Genius 검증 아티스트, 본인 설명)\nAs they were wrapping up Watch The Throne, Jay says “Are we finished? Is this it? Okay, cool, I want to play you a record that’s gonna be on my album.” He plays “Holy Grail,” and of course a shitstorm happens. Kanye’s not an idiot. Kanye says “This track is crazy, it needs to be on Watch the Throne.” And Jay says “No, that’s a single from my album.” And that’s how I got the phone call asking me to try to do a record close to that one.\n\nI get to New York, and we’re at the Mercer Hotel, working. We had the whole floor. I get in, Frank Ocean’s sitting there, and they’re just starting on “No Church In The Wild.” So “Holy Grail” itself inspired them to change Watch the Throne. Because of that record, six other records got made at that point, including “Otis.”\n\nI go in the next room with my engineer, and just sing eight or twelve bars for “No Church.” Right after Ye’s verse, I sing that whole part. I got a Grammy for that. I end up doing the same kind of thing with “Umbrella” where I’m singing this part, and I think it’s awesome, to myself. I didn’t know what they were trying to do. Like, can I go back to my habitat on the golf course?\n\nMe and Jay went out, we went to eat, hung out with Leonardo DiCaprio that night—that’s what I remember. And the next day we worked more on a couple other things, I don’t remember. Later my friend called and said “Yeah, so there’s an album getting ready to drop and you’re on it, but you don’t know you’re on it, but I just wanted to let you know.” I didn’t even remember what I had written. I just recorded it and left it alone.\n\nSo that’s what “Holy Grail” was, that little nudge. Jay finally admitted what went on around the record in an interview. He talked about playing the record and how there was a little fight about “Holy Grail.” Of course that’s flattering. Kanye is so great, he’s only most of the time just being challenged by himself. It’s a blessing when it happens to any of us, for a record to come out of left field and push you to a thing.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313322",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313322",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As Jay-Z said on “Empire State of Mind”: “Jesus can’t save you, life starts when the church ends.”\nThe ‘wild’ is God-forsaken, and everyone has to fight to survive.\n\nBefore and after Watch The Throne was released, Kanye and Jay have referred to themselves as gods in the first and third person. Similar to the 5% Nation of Islam, The Throne believe they, themselves, are gods.\n\nKanye & Jay rely on self, “higher powers” only help those who help themselves. Sitting and praying to be saved will do nothing; “God” may give you the will and the power, but you have to choose what to do with it.\n\nCould this also be a very vague reference to a line in “Young Goodman Brown” by Nathaniel Hawthorne?\n\n\nThe hoofs clattered again; and the voices, talking so strangely in the empty air, passed on through the forest, where no church had ever been gathered or solitary Christian prayed.― “Young Goodman Brown” by Nathaniel Hawthorne",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2717565",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/2717565",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Frank opened up about working with Hov and working with the The Throne in an interview with RapUp.com. The R&B star appeared on the hook of this song and “Made In America”.\n\nOn working with The Throne:\n\nI rarely do collabs, so that’s just one of the ones you absolutely do. It’s like a no-brainer. I didn’t really think about any of it. The last thing on my mind was working with artists who I’ve held in high esteem for years.\n\nOn recording with Jay-Z:\n\nThe first seven minutes or so of working with Jay was – I won’t even say it was seven minutes – but it’s like the initial walk-in, sit down, put your bag down, and he wasn’t saying anything, and I was nervous, as soon as we started talking [it was fine]. He’s super cool. I think he was just tryna make me nervous, make me sweat. It seemed a little intentional.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313913",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313913",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Unlike the ancient Pharaohs, Ye can’t take his riches into the afterlife. He’d rather spend his wealth on enjoying what little time he has left.\n\n\n\n“Pain” also means “champagne.” Ye drains his bank account sipping expensive bubbly.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312230",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312230",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The clergy assisted colonists in cheating and killing Native Americans in colonial times. Thanksgiving supposedly commemorates a historic feast shared by Native Americans and colonists, but the actual origins of the celebration are very much up for debate.\n\nThis line also refers to broader corruption and abuse on the part of those in religious power throughout history.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-316856",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/316856",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The bridge sets up ‘Ye’s verse which explores the idea of love replacing religious dogma. Despite the “fire” of criticism and moral judgment they’ll get because of it, Kanye believes that two people in a relationship should forge their own rules, rather than trying to live up to often unrealistic, or unsatisfying expectations of monogamy.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-320694",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/320694",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A perfect apostle for the Church of Yeezy. The tattoos spell out his new philosophy–there’s no shame in rejecting monogamy, as expectations of monogamy doom sacred love. That may not be what most Christian churches teach, but w/evs, ‘Ye’s not going to hell anyway.\n\n\n\n“Love is Cursed by Monogamy” can be read in two different ways:\n\n\nMonogamy is a curse and you cannot express your love and yourself because of that. It’s a chain that doesn’t allow you to give love to anyone that deserve it. You cannot fuck around.\nMonogamy is just how the real world is. You cannot pretend to be in love with thousand of women. The only way to find the real love is to choose your own and unique princess.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-314398",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/314398",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay compares the death of a king to that of a gladiator. In Ancient Rome, Emperors were mourned, and laid to rest in mausoleums, while gladiators merely provided entertainment—nobody wept for them.\n\nJay was influenced by Ancient Rome once before in “What More Can I Say?”, sampling audio from the film Gladiator.\n\n\n\nThis line is also similar in delivery and content to a Run-DMC line from “My Adidas”:\n\nMy Ahhh-didas, walk through concert doors\nAnd roam all over coliseum floors\n\nJay Z’s rhyming of “mausoleum floor//colosseum doors ” may have been inspired by a 2010 Pusha T freestyle on Funkmaster Flex in which he rhymes,\n\nkicking up dust like the Colosseum floors\nwalls full of safes like they mausoleum doors",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-315650",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/315650",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lyrics continue the themes of free will in the hook, as well as the concept developed in Jay’s verse of himself and Ye as the new “God figures”.\n\n\n\nYe makes it clear that the type of love/affection that he needs is open, honest, ethical nonmonogamy. He has thrown off the shackles of traditional (or religious) expectations of what a relationship is, declaring that as long as everything either party does is consensual and okayed by their partner (i.e. there is permission) it’s not a sin. Breaking the trust necessary for this kind of relationship to work is the only serious offense.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312698",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312698",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Jungle Fever” is a derogatory/colonialist term for sexual attraction between blacks and whites. Kanye twists it around here, draining it of its hurtful racist connotations by instead making it about black-on-black attraction, mediated by cocaine, which is white. Also, note the zebra-like poster for the namesake film that this line references.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-313847",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/313847",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hov’s whip is so expensive, it’s generally reserved for the rich, white upper class – not black crack dealers-turned-rappers. Jay knows the cops want to pull him over, so it’s better to stay out of sight.\n\n\n\nChris Rock has a similar line in one of his shows, finishing the joke with “black people have to fly to get to where white people just walk”. Ie: Jay had to become one of the greatest rappers of all time to buy what any doctor could.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-314401",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/314401",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay provides us with a rap first: a reference to Plato’s Euthyphro dilemma: a conflict between two biases or opinions. Since it is tough to find an objective answer to questions such as “Is Pious pious cause God loves pious?”, your answer is going to be shaped by personal opinion, and bias rather than actual evidence.\n\nThe dialectic gets at some of the central questions of morality (sovereignty, omnipotence, freedom of the will, morality without God) and has implications not only for metaphysics and theology, but also for epistemology.\n\n\n\nHowever, Jay seems to ignore the fact that Socrates rejected the dilemma for the most part. Instead he came up with the the Socratic Method, which he felt could discern objective truth through reasoning. Don’t get mad at Hov though – both halves of The Throne seem to prefer a slightly revisionist take on Socrates.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-314412",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/314412",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Plato was Socrates' prime student. Most of what we know of Socrates is contained in his writings.\n\nWhile at an event for NYPL supporting Decoded, Jay called himself Plato to Biggie’s Socrates. However, the idea first came to him while visiting a Princeton seminar with Cornel West, who recalled the encounter:\n\nJay Z did come to class as a result of that. He came to my class… I had been talking about Plato and Socrates and how he said “I am going to preserve the memory of my teacher for as long as I live, and I am in deep mourning for Socrates who died unfairly, and I will make sure that the world never forgets that there was once a man named Socrates”. And that’s when Jay-Z said: I am Plato to Biggie’s Socrates. Isn’t that a beautiful thing?\n\nJay is attempting to do just this. By living the life Biggie can no longer live, and continuing to “ball”, Jay keeps his memory alive. He uses a basketball metaphor to compare his figurative balling/stunting to the actual ballers who screech their sneakers on the hardwood, similar to a line of his from “So Ambitious”.\n\nThis is a double entendre also as it could be heard both as All for play though, screech AND All for Plato though, screech\n\nThe subsequent lines begin a basketball metaphor which shows Jay-Z tight wordplay in being able to switch/end topics with beautiful entendres.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-312722",
+   "title": "No Church in the Wild by JAŸ-Z & Kanye West (Ft. Frank Ocean & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/312722",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cocaine seats are literal and symbolic. Cocaine white is a designer color for automobile interiors, but is clearly a reference to Jay’s unlawful past, – he cleaned up his act by bleaching his ride and lifestyle.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33400284",
+   "title": "No Church in the Wild",
+   "url": "https://en.wikipedia.org/wiki/No_Church_in_the_Wild",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "No Church in the Wild JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"No Church in the Wild\" is a song by American rappers Jay-Z and Kanye West, featuring American singers Frank Ocean and The-Dream, from the former two's collaborative studio album, Watch the Throne (2011). Opening the album, the song explores themes of religion and decadence. The track received highly positive reviews from music critics, who praised Ocean's vocal hooks, the depth of the verses, the cinematic production and the song's power as an opening track.\nThe track was released as the seventh and final single from Watch the Throne. The song peaked at number 72 on the US Billboard Hot 100 and entered the top 40 on both the US Billboard Hot Rap Songs and Hot R&B/Hip-Hop Songs charts. The song received a music video directed by Romain Gavras released on May 29, 2012. The video features anarchic riot footage and large street fights. The video received positive reviews from critics who praised the visuals and the unique aesthetic presented in the video. The video was shot in Prague, Czech Republic.\nJay-Z and West performed the song as part of the setlist of their Watch the Throne Tour and Ocean performed his portion of the song on several occasions during his November 2011 tour through North America and Europe. The song received a nomination for Best Original or Adapted Song at the 2013 Black Reel Awards, along with two nominations at the 55th Grammy Awards for Best Short Form Music Video and Best Rap/Sung Collaboration, winning the latter.\n\n## Background\nJay-Z and Kanye West were close friends and American rappers who have collaborated on several tracks together, such as singles like \"Swagga Like Us\", \"Run This Town\", and \"Monster\". In 2010, they began production and recording on a collaborative record Watch the Throne. Frank Ocean is an R&B singer who released his debut mixtape Nostalgia, Ultra in early 2011 to critical acclaim. The release of the mixtape interested West, who was reported to be a big fan. West invited Ocean to write and sing on two songs on the record. Frank wrote and provided vocals on tracks \"No Church in the Wild\" and \"Made in America\" and the songs were recorded in New York. The production of the track was handled by 88-Keys and Kanye West.\n88 Keys randomly visited West to say hello, and stumbled upon a Watch the Throne session, in a room with Jay-Z, Q-Tip, No I.D., and engineer Noah Goldstein, 88-Keys played 20 of his beats that were catalogued on SoundCloud. \"Everybody in the room just started going crazy,\" 88-Keys said. An hour later, they had singled out the beat that would become \"No Church in the Wild.\" West  told 88-Keys what additions he wanted made, \"add an extra kick drum on there ... a heavier bass line and strings\". The next day, 88-Keys met Frank Ocean for the first time and heard the chorus as well as an unreleased spoken word intro. Over the next few days, Jay-Z recorded his 16 bars and Kanye recorded an eight-bar verse. For a while, the song remained unfinished but was completed close to the album release.\n88-Keys did not hear the final version until Jay-Z showcased it at the invite-only listening session at the Museum of Natural History's planetarium in August 2011. Record producer and singer The-Dream sings a verse on the track using Auto-Tune. The track impacted urban radio as the seventh and final single from Watch the Throne on March 20, 2012.\n\n## Composition\n\"No Church in the Wild\" features a cinematic production style and serves as an \"ominous opener\". According to Billboard, Odd Future singer Frank Ocean and The-Dream lend their voices to the album's \"grim opener\", which sets the mood with a \"gnarled guitar sample\". It features a bass-heavy beat with guitar riffs, synthesizers, and drums. The song begins with Frank Ocean's chorus followed by a Jay-Z verse about various topics including philosophy, braggadocio and religion. On Ocean's chorus, Los Angeles Times writer Randall Roberts stated \"with it the listener enters a bejeweled realm, one filled with musings on the spoils of riches and the chaos that accompanies it.\" The chorus \"underpins Jay Z's contemplation of the relevance of the clergy and ancient philosophers to someone who makes his living on the streets, while R&B star Frank Ocean questions, \"What's a god to a non-believer who don't believe in anything?\". The chorus then repeats and The-Dream performs a bridge, preceding West's verse where he boasts \"You will not control the threesome\". West's verse included references to Socrates, the perils of monogamy, \"implied regicide\" and both rappers \"take turns describing a night of decadence that leaves blood on the coliseum walls\". The song contains samples from \"K-Scope\" as performed by Phil Manzanera, \"Sunshine Help Me\" as performed by Spooky Tooth and \"Don't Tell a Lie About Me and I Won't Tell the Truth About You\" as performed by James Brown. According to Alexis Petridis of The Guardian, the track utilizes \"unlikely samples\" with \"Ocean's haunting vocal against Roxy Music's Phil Manzanera playing a tricksy prog riff\".\n\n## Promotion\nThe track was performed by West and Jay on their Watch the Throne Tour. Ocean performed his hook of the song at some of the performances during his 2011 concert series through the United States and Europe. The song was used in the promotional advertising and the end credits for the film Safe House, the promo advertising for The Great Gatsby, and in an advertising series for the 2013 Dodge Dart automobile.\n\n## Music video\nA music video was filmed in late April 2012 in the areas surrounding Prague's Jan Palach Square and National Theatre, as well as near Škoda Palace in Jungmannova Street, by the Greek-French director Romain Gavras. There were two hundred extras, divided into police and rioters. The final video was released on May 29, 2012. The video is \"influenced by the protests and civil unrest that took place all across the country\".  The video's final shot bears similarity to an image from visual artist UnkleLuc's project The Wild. Rolling Stone reported that the \"clip for 'No Church in the Wild' depicts a grim clash between a large number of protesters and heavily armed and violent riot police\".\n\n## Nominations\n\"No Church in the Wild\" received three nominations at the 2012 UK Music Video Awards; Best International Urban Video, Best Cinematography in a Video, and Best Telecine in a Video.\nCredits\n\nDirector: Romain Gavras\nProduction Company: Somesuch & Co\nProducer: Mourad Belkeddar\nLine Producer: Charlotte Marmion\nDirector of Photography: Mattias Montero\nProduction Designer: Jan Houllevigue\nEditor: Walter Mauriot\nStylist: Hannah Edwards\nColorist: Simon Bourne\nLocal Production: Unit + Sofa\n\n## Reception\n\"No Church in the Wild\" received mostly positive reviews from music critics and was often described as a highlight from Watch the Throne. Andy Gill of The Independent stated \"the best track is surely the opener 'No Church in the Wild', whose deep, detuned twang groove, over a marching organ motif, is the most striking music on the album, promising rather more than the rest of the record is able to deliver. Both this and the other stand-out track, \"Made In America\", feature assured vocal refrains from Frank Ocean, while the two rappers muse over familiar themes of loyalty, sexuality and maternal solidarity.\" Rolling Stone claimed that it is one of the most musically impressive songs on Watch the Throne and described the production as an \"ominous, darkly funky bass groove and chilly synths tailor-made for Ocean's off-kilter crooning\". Matt Popkin from American Songwriter praised Jay-Z's verse and the menacing vibe of the song. NOW claimed that the \"uncomfortably visceral opener 'No Church In The Wild' – with its filthy Phil Manzanera guitar sample and mournful Frank Ocean chorus – cuts to the heart of Watch The Throne's power dynamic.\" However, PopMatters criticized that the verses \"feel a little out of focus compared to the hook and beat's opulence\". Sputnikmusic's Tyler Fisher commented \"88-Keys creates a positively epic opening track with 'No Church in the Wild', full of creeping guitar riffs and pulsating bass, building tension that simply never releases.\" Rolling Stone named the track the sixth best song of the year, reporting that \"with Hov and Yeezy getting deep into arcane theology, this track is just another high\".\nDagbladet named it the 12th best song of 2011. In 2019, XXL named the song as one of the 25 best Hip-Hop album intro's since 2000.\n\n## Media usage\nThe song was used in both the trailer, and a scene in the film, for the 2013 film The Great Gatsby.\n\"No Church in the Wild\" was featured in a UFC 189 promo for fight between Conor McGregor and José Aldo.\nThe track was featured in the trailer and the film of the 2012 film Safe House.\n\"No Church in the Wild\" was used in an Audi Quattro commercial.\nThe song is featured at the beginning of the \"Out of Our Own\" episode, part 1 of the BBC Silent Witness, series 18.\n\"No Church in the Wild\" appeared in a Dodge Dart (PF) advertisement entitled: How to Change Cars Forever, that featured American footballer Tom Brady.\nThe remix version of the song was used in the 2017 Indian Malayalam film Comrade in America titled \"Kerala Manninayi\". A credit was given to Kanye West and Jay-Z in the video of the song as inspiration.\nThe song was used in the trailer for Gladiator II.\n\n## Credits and personnel\nProduced by 88-Keys, Kanye West and Mike Dean\nFrank Ocean and The-Dream's vocal production by Om'Mas Keith\nRecorded by Noah Goldstein, Ken Lewis and Brent Kolatalo\nAdditional recording: Pat Thrall\nMixed by Mike Dean\nAdditional instruments: Ken Lewis\nAdditional vocals: The-Dream\nMixed and recorded at The Mercer Hotel",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52445894",
+   "title": "K-Scope",
+   "url": "https://en.wikipedia.org/wiki/K-Scope",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "K-Scope Phil Manzanera song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "K-Scope is the second studio album by Phil Manzanera, released in 1978.\n\n## History\nK-Scope was released by Polydor Records in December 1978.\nThe album was re-released in 1991 featuring three bonus tracks. In 2011, American hip hop artists Kanye West and Jay Z sampled the opening guitar riff from \"K-Scope\" for their song \"No Church in the Wild\" in their first collaborative album Watch the Throne (2011). In 2015, Manzanera covered their track for his album The Sound of Blue.\n\n## Critical reception\nThe Globe and Mail called the album \"more of the subtle rock riches former Roxy Music guitarist Phil Manzanera is noted for,\" but noted that \"new lead vocalist Tim Finn from New Zealand group Split Enz supplies a vocal style too wispy to match the musical elaboration and overall, the record suffers from feeling piecemeal.\"\nDownBeat assigned 4 stars to the album. Reviewer Frank-John Hadley wrote that the album, \"pursues Manzanera’s idiosyncratic musical vision; quirky instrumentals stand alongside derisive songs of societal malaise as mirrors of a technologically advanced world. This time around Manzanera’s penchant for hard-nosed, conventional rock comes to the forefront and interacts well with the pervasive weirdness . . .\"\n\n## Personnel\nMany of the same personnel had appeared as part of the 1977 801 album Listen Now.\n\nPhil Manzanera – Farfisa organ, guitar, keyboards, electric piano, lead vocals, Yamaha CS80 synthesizer\nSimon Phillips – drums, electronic percussion\nPaul Thompson – drums\nBill MacCormick – bass, drums, backing vocals\nSimon Ainley – lead vocals, rhythm guitar\nDave Skinner – Yamaha electric piano, keyboards, lead vocals\nEddie Rayner – keyboards, Moog bass, Yamaha electric piano, upright piano, Yamaha CS80 synthesizer\nTim Finn – lead vocals\nNeil Finn – backing vocals\nMel Collins – saxophone\nLol Creme – Gizmo effects, lead & backing vocals\nKevin Godley – backing vocals and hi-hat on \"Hot Spot\"\nJohn Wetton – bass, lead vocals, percussion, voices\nFrancis Monkman – piano on \"N-Shift\"\nTechnical\nGregg Jackman, Melvyn Abrahams – engineer\nChris Cooper – cover concept",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30286002",
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/wiki/Watch_the_Throne",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Tristessa Orchestra Njervudarov song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Watch the Throne is a collaborative studio album by the American rappers Jay-Z and Kanye West. It was released on August 8, 2011, by Roc-A-Fella Records, Roc Nation, and Def Jam Recordings. Prior to its release, Jay-Z and West had collaborated on various singles, and with the latter as a producer on the former's work. They originally sought to record a five-song collaborative extended play, which evolved into a full-length album. The album features guest appearances from Frank Ocean, The-Dream, Beyoncé and Mr Hudson. It also features vocal contributions from Kid Cudi, Seal, Justin Vernon, Elly Jackson, Connie Mitchell, Charlie Wilson, and Pete Rock, among others. Samples of vocals by soul musicians Otis Redding and Curtis Mayfield are both credited as guest features on the album.\nRecording sessions took place at various locations and began in November 2010, with production led by West and a variety of high-profile producers, including Mike Dean, Swizz Beatz, Pete Rock, RZA, Jeff Bhasker, The Neptunes, and Q-Tip. Expanding on the dense production style of West's fifth studio album, My Beautiful Dark Twisted Fantasy (2010), Watch the Throne incorporates orchestral and progressive rock influences, unconventional samples, and dramatic melodies in its sound. The braggadocious lyrics exhibit themes of excellence, opulence, decadence, fame, materialism, power, and the burdens of success, as well as political and socioeconomic critique. The album also expresses other topics, such as Jay-Z's thoughts on fatherhood, West's reflection on being deemed a social villain, and their success as performers. Many writers interpreted the subject matter to concern the plight of African Americans struggling with financial success in America.\nSeven singles were released for Watch the Throne, including \"H.A.M.\", \"Otis\", \"Lift Off\", \"No Church in the Wild\", and the Billboard Hot 100 top five hit \"Niggas in Paris\", with 3 of the singles receiving music videos. Jay-Z and West embarked on the Watch the Throne Tour for promotion that spanned from October 2011 to June 2012 and became the highest-grossing hip-hop concert tour in history. The album received highly positive reviews from music critics, who mostly praised the rappers' performances and the production. However, some reviewers found the lyrical content uninspiring.\nMany critics and publications named Watch the Throne to their year-end best-of lists, including Rolling Stone and The Washington Post. The album debuted at number one on the US Billboard 200, selling 436,000 copies in the first week, and broke the iTunes Store first-week sales record at the time. It reached the top ten in 11 other countries, including Canada and the United Kingdom. It was also certified quintuple platinum in the United States by the Recording Industry Association of America (RIAA) in November 2020.\nDuring the promotional stages of West's My Beautiful Dark Twisted Fantasy, a remix of the song \"Power\" surfaced featuring Jay-Z. Following this, West announced on Twitter his intention to drop a five-track EP with Jay-Z, titled Watch the Throne. Also according to the rapper, the track \"Monster\" was intended for the EP, though that failed to surface. It was later revealed by West that the project had been expanded into a full-length album in an October 2010 interview for MTV. He said in the interview that they planned to record in the south of France.\n\"It's just protecting the music and the culture. It's people that's in the forefront of the music. Watch the Throne, like protect it. You just watch how popular music shift, and how hip-hop basically replaced rock & roll as the youth music. The same thing can happen to hip-hop. It can be replaced by other forms of music. So it's making sure that we put the effort into making the best product so we can contend with all this other music, with dance music that's dominating the charts right now and indie music that's dominating the festivals.\"\nParts of the album were recorded in New York City's Tribeca Grand Hotel. Recording artist and producer Ryan Leslie also confirmed his involvement in the recording of Watch the Throne. Producer 88-Keys reportedly played 20 of his beats to West and Jay, who only eventually used one on the finished album. The Wu-Tang Clan's RZA, who had worked on West's previous album, is credited as a producer on the track \"New Day\". Watch the Throne was mastered by producer and engineer Mike Dean at the Mercer Hotel.\nJay-Z and West worked with several guest recording artists, including Beyoncé, Frank Ocean, and Mr Hudson. \"No Church in the Wild\", the last song recorded for the album, was conceived by Jay-Z, West, and the song's producer 88-Keys throughout most of June. Producer and recording artist The-Dream sings a verse on the track using AutoTune. The song features R&B singer Frank Ocean, who released his debut mixtape, nostalgia,ULTRA, in early 2011 to critical acclaim. The release of the mixtape interested Jay-Z and West. Jay-Z's wife Be",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

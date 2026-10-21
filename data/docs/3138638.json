@@ -1,0 +1,511 @@
+{
+ "song_id": 3138638,
+ "full_title": "4:44 by JAŸ-Z",
+ "queries": [
+  "4:44 JAŸ-Z song",
+  "Late Nights & Heartbreak Hannah Williams & The Affirmations song",
+  "4:44 album",
+  "No I.D. producer",
+  "Jay-Z sample credits",
+  "Jay-Z copyright disputes"
+ ],
+ "candidates": [
+  {
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/?curid=33015930",
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "4:44 (song)",
+   "url": "https://en.wikipedia.org/?curid=54426450",
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jay-Z 30 Tour",
+   "url": "https://en.wikipedia.org/?curid=83679506",
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kingdom Come (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=6996009",
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Family Feud (song)",
+   "url": "https://en.wikipedia.org/?curid=54426451",
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Rise and Fall of a Midwest Princess",
+   "url": "https://en.wikipedia.org/?curid=74872893",
+   "query": "Late Nights & Heartbreak Hannah Williams & The Affirmations song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Adele",
+   "url": "https://en.wikipedia.org/?curid=13041163",
+   "query": "Late Nights & Heartbreak Hannah Williams & The Affirmations song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Eras Tour",
+   "url": "https://en.wikipedia.org/?curid=72156094",
+   "query": "Late Nights & Heartbreak Hannah Williams & The Affirmations song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4:44 (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=60871987",
+   "query": "4:44 album",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "4-11-44 (album)",
+   "url": "https://en.wikipedia.org/?curid=76023857",
+   "query": "4:44 album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4:44 Tour",
+   "url": "https://en.wikipedia.org/?curid=54516988",
+   "query": "4:44 album",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "No I.D.",
+   "url": "https://en.wikipedia.org/?curid=2398026",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No I.D. production discography",
+   "url": "https://en.wikipedia.org/?curid=24225610",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "From the Private Collection of Saba and No I.D.",
+   "url": "https://en.wikipedia.org/?curid=79425431",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Life Is Good (Nas album)",
+   "url": "https://en.wikipedia.org/?curid=32995829",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Record producer",
+   "url": "https://en.wikipedia.org/?curid=53207",
+   "query": "No I.D. producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Black Album (Jay-Z album)",
+   "url": "https://en.wikipedia.org/?curid=417917",
+   "query": "Jay-Z sample credits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jay-Z",
+   "url": "https://en.wikipedia.org/?curid=162870",
+   "query": "Jay-Z sample credits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Girls, Girls, Girls (Jay-Z song)",
+   "url": "https://en.wikipedia.org/?curid=6519827",
+   "query": "Jay-Z sample credits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Watch the Throne",
+   "url": "https://en.wikipedia.org/?curid=30286002",
+   "query": "Jay-Z sample credits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Magna Carta Holy Grail",
+   "url": "https://en.wikipedia.org/?curid=39696085",
+   "query": "Jay-Z sample credits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Victory Boyd",
+   "url": "https://en.wikipedia.org/?curid=79590285",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roc-A-Fella Records",
+   "url": "https://en.wikipedia.org/?curid=768552",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Use of copyrighted works by the second Trump administration",
+   "url": "https://en.wikipedia.org/?curid=82135112",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jonathan Mannion",
+   "url": "https://en.wikipedia.org/?curid=17066786",
+   "query": "Jay-Z copyright disputes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3138638",
+   "title": "4:44 by JAŸ-Z — Genius 곡 설명",
+   "url": "https://genius.com/Jay-z-4-44-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“4:44” is the title track from Jay Z’s 13th studio album. It is an open love/apology letter to his wife Beyoncé and is the 5th track of 4:44. In the song he discusses being a bad husband and the possibility of cheating on her. It samples Hannah Williams & The Affirmations' “Late Nights & Heartbreak,” another song concerning infidelity, and features vocals by Kim Burrell. The length of the song also, referencing the album and song title, is 4 minutes and 44 seconds.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3077978",
+   "title": "Late Nights & Heartbreak by Hannah Williams & The Affirmations — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Hannah-williams-and-the-affirmations-late-nights-and-heartbreak-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Title and 7th track of the album. The song is about regret over past actions (most likely cheating), while being reminiscent with its old-school soul instrumentation. It started gaining attention after JAY-Z sampled it throughout “4:44”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12251043",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12251043",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As of this song’s release, Jay and Beyoncé’s daughter Blue Ivy is five years old, and their twins are newborns. For now, Jay and Bey can protect them from learning unsavory things about their parents from the outside world. But they won’t be little forever, and Jay dreads the day when one of them goes online and stumbles across an article detailing their father’s infidelity. “Blue’s tooth” is a play on Bluetooth, a wireless technology that allows short-distance data exchange between devices.\n\nJay likens himself to Santa Claus and the tooth fairy because, like these childhood figures, he can do no wrong in his kids' eyes. As they grow older, however, they’ll learn that it was their parents putting presents under their tree, not Santa Claus; it was their parents leaving money under their pillows at night, not the tooth fairy; and, most importantly, their father didn’t always make the best decisions and risked losing them and their mother.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250919",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250919",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Beyoncé held her 21st birthday party at the Cascade Skate Centre in Atlanta on September 4, 2002. Jay telling her not to “embarrass him” might mean he didn’t want her to behave like she was single in public. He’s admitting his approach was crass—especially on her birthday—and praising Beyoncé for understanding that his request actually meant he was serious about pursuing a relationship with her, i.e. “go steady.”\n\n\n\nJay at Beyoncé’s 21st birthday party.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250666",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250666",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2010 or 2011, Beyoncé suffered a miscarriage. She opened up about the tragedy in the 2013 HBO documentary Life is but a Dream:\n\nI flew back to New York to get my check up, and no heartbeat. Literally the week before I went to the doctor, everything was fine, but there was no heartbeat.\n\nhttps://www.youtube.com/watch?v=uJpFDRNGLbc\n\nThis could also be an allusion to the baby that he lost in one of his previous relationships, which he rapped about on his 2000 song “This Can’t Be Life”:\n\nIt gets worse, baby momma water burst\nBaby came out stillborn, still I gotta move on\nThrough my heart still torn, life gone from her womb\nDon’t worry, if it was meant to be, it’ll be soon\n\nAlso, note the play on words with “present” and “accept.” Because Jay wasn’t present—i.e. around when she needed him—her body wouldn’t accept the gift, or “present,” of childbirth.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12254604",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12254604",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Womanizing lyrics in Jay’s discography go all the way back to his 1996 album Reasonable Doubt; on “Cashmere Thoughts,” he rapped:\n\nAnd the only time you love them is when your dick hard\n\nHis 1999 song “Big Pimpin'” is about having sex with women and not being emotionally attached to them, while 2001’s “Song Cry” and 2002’s “Fuck All Nite” depict him having an affair with other women while being in a relationship.\n\nPart of Jay’s major beef with Nas was sleeping with Nas' baby’s mother, Carmen. Jay even mentioned this on his 2001 diss track “Supa Ugly,” which prompted Jay’s mother to actually make him apologize live on Hot 97 radio.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12312976",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12312976",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lines are sampled from Hannah Williams & The Affirmations‘ “Late Nights & Heartbreak,” which is sung from the perspective of a woman who doesn’t treat her lover the way she deserves. That sentiment, of course, echoes the message of “4:44.”\n\nhttps://www.youtube.com/watch?v=FRc13zIr4ME",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12250684",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12250684",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“At Your Best (You Are Love)” is a 1976 song by The Isley Brothers—Jay raps “eyes leave” as a homophone of “Isley.” The second line is a partial interpolation of lines from the song’s second verse:\n\nFor there are times when I fall short of what I say\nWhat I say I’m all about, all about\n\nAaliyah, who had a close relationship with Jay, covered the song in 1994:\n\nhttps://www.youtube.com/watch?v=liwn4QnVtkU",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12265116",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12265116",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JAY-Z and Beyoncé, who have been together some fifteen years, often find themselves under the lens of the world media, and their relationship has regularly been beset by allegations of trouble and infidelity. This famously came to a head in 2016 when Beyoncé released her album Lemonade, which appeared to contain numerous references to her husbands alleged adultery.\n\nHov seems to confirm his infidelity here and numerous other times throughout 4:44. In the spirit of reconciliation, he concedes that it has taken him too long to offer his apologies—after all, the album dropped just over a year after Lemonade.\n\nHis references to Paris and Rome, both European capitals, underline the hectic, jet-setting lifestyle of a power couple made up of two of the planet’s biggest and most successful musical stars. It’s unlikely he is actually asking Beyoncé to join him in Rome, though. Instead, he may be indicating his longing for the strength he feels when he is happy and has his wife by his side; Rome is the historic centre of the Roman Empire, which seemed limitless in its influence at the height of its power.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12251371",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12251371",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Beyoncé sang openly about Jay’s infidelity on her 2016 album Lemonade. Jay’s phone call lyric here seems like a direct response to her lyrics from the first and second verses of “Sorry”:\n\n\nHe trying to roll me up, I ain’t picking up\n\nNow you want to say you’re sorry\nNow you want to call me crying\nNow you gotta see me wilding",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12271171",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12271171",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Even though Beyoncé publicly addressed Blue Ivy’s natural birth back in 2013, there was still media speculation that she used a surrogate. While JAY-Z and Bey didn’t make the details of their twins' birth public, the same kind of rumors circulated throughout the media prior to the birth of their twins about whether Bey was using a surrogate or in-vitro methods, even after her February 7, 2017 Instagram post announcing her pregnancy:\n\n\n\nThe twins' natural birth is a miracle to JAY-Z because of his and Bey’s past struggles with miscarriages, which Bey opened up about in the 2013 HBO documentary Life is but a Dream.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12256648",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12256648",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 1998, before JAY-Z met Beyoncé, he told MTV that he had never experienced true love:\n\nI loved women I was with. I loved thing about ‘em. But I never been in love, really. Love is forever, and I never felt that “forever” type of thing. I never been away from anyone and be like, 'I can’t wait to get back to em.’ … I won’t wanna allow myself, but I know that, so I’m on my way to recovering. Maybe soon. I’m on my way.\n\nMaybe it was these kinds of feelings that fueled lines like “You know I thug ‘em, fuck 'em, love 'em, leave 'em” from his 1999 song “Big Pimpin'.” However, he met Beyoncé just one year later, and married her in 2008.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12762343",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12762343",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay wonders fearfully if he has passed the point of no return in his marriage, and he has lost his wife, Beyoncé for good.\n\nTo quote Mos Def in “Mathematics,”\n\n“Why did one straw break the camel’s back? Here’s the secret…the million other straws underneath it.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12254772",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12254772",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After Jay-Z and Beyoncé got married on April 4, 2008, they went on to become a world-renowned strong power couples. In May 2017, it was revealed that they had officially become a billion-dollar couple, making even more money than they did before their marriage.\n\n\n\nJay and Bey worked together multiple times throughout their careers and at one point there was a rumor of a joint project between the two.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12281038",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12281038",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Cutting off the nose to spite the face” is an idiom describing an overreaction to an existing problem, where the person committing the act is actually making it worse. JAY-Z tried to solve his marital issues with Beyoncé by looking elsewhere for affection but it only ended up causing more grief between them.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12365147",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12365147",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As JAY-Z and Beyoncé’s relationship progressed over time, they grew farther apart. Even though their public image suggested that they had a stable connection, domestically, it was the complete opposite as revealed in Lemonade. This mainly was due to the increase of wealth that Jay had which opposed to his street life. This situation was uncovered in Beyoncé’s second track off of her sixth album, “HOLD UP”.\n\nLet’s imagine for a moment that you never made a name for yourself\nOr mastered wealth, they had you labeled as a king\nNever made it out the cage, still out there movin' in them streets\nNever had the baddest woman in the game up in your sheets\nWould they be down to ride?\n\nHov admits his wrongdoings and suggests that he and Beyoncé should have spent their time vacationing to the beach, like many celebrity couples do, instead of fighting and not internally loving each other. Couples often turn away from each other in bed while fighting, literally turning their backs on each other.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13056694",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13056694",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay gets emotionally distraught rethinking over his guilt with “Becky”, the unknown woman Jay has admitted cheating on with Beyoncé.\n\nHim playing on the word emotionally available emphasizes that he will open himself up again in remorse of his confessions and approval of Bey' accepting him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14001021",
+   "title": "4:44 by JAŸ-Z — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14001021",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jay romanticizes the idea of staying in love with Beyoncé and having wonderful times with her until the day they die together, which then they’ll meet back up in heaven where they will continue to live together forever.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54426450",
+   "title": "4:44 (song)",
+   "url": "https://en.wikipedia.org/wiki/4:44_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"4:44\" is a song by American hip hop artist Jay-Z, released as the lead single from his thirteenth studio album of the same name. It was written by Jay-Z and its producer No I.D. The song contains a sample of \"Late Nights and Heartbreak\", written by Kanan Keeney—who is credited as a songwriter—and performed by Hannah Williams and The Affirmations, along with an uncredited interpolation from \"(At Your Best) You Are Love\" by the Isley Brothers.  The title of the song is the same as the song's length.  4:44 received universal acclaim for Jay-Z’s lyricism about his regret of infidelity to Beyoncé and the sample-based production. Following the release of the album, the song charted in Belgium, Canada, France, the United Kingdom, and the United States. It received nominations for Song of the Year and Best Rap Performance at the 60th Annual Grammy Awards.\n\n## Personnel\nKim Burrell – additional vocals\nJames Fauntleroy – Kim Burrell vocal production\nGimel \"Young Guru\" Keaton – recording\nJimmy Douglass – mixing\nDave Kutch – mastering",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33015930",
+   "title": "4:44",
+   "url": "https://en.wikipedia.org/wiki/4:44",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "4:44 JAŸ-Z song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "4:44 is the thirteenth studio album by American rapper Jay-Z, released on June 30, 2017, through Roc Nation as an exclusive to Sprint and Tidal customers. The album was the first in a planned series of music exclusives from the Sprint–Tidal partnership, which never came to fruition due to Sprint's demise in 2020. On July 2, the album was made available for free digital download on Tidal's site for a limited time. A physical edition was released on July 7, including three additional tracks. On the same day, the album was made available to other streaming platforms, such as Apple Music, Google Play Music and Amazon Music.\nLike Jay-Z's previous album, Magna Carta Holy Grail (2013), 4:44 was not preceded by any singles. The album was recorded from December 2016 to June 2017, and produced by No I.D., with additional contributions by Jay-Z himself. James Blake and Dominic Maker also contributed production to the album's bonus tracks. It features guest appearances from Frank Ocean, Damian Marley, Jay-Z's wife Beyoncé, and his mother, Gloria Carter. It also has additional vocal contributions from his daughter Blue Ivy Carter, James Fauntleroy, Kim Burrell and The-Dream.\nThe album was widely acclaimed by critics, who praised its emotional and personal content. It debuted at number one on the US Billboard 200 with 262,000 album-equivalent units in its first week, making it Jay-Z's 14th album to top the chart. The album spawned two singles: \"4:44\" and \"Bam\", as well as several music videos, directed by a variety of high-profile collaborators. On July 5, the album was certified platinum by the Recording Industry Association of America (RIAA), in recognition of one million copies purchased by Sprint and offered to consumers as free downloads. At the 60th Annual Grammy Awards, the album received a Grammy Award nomination for Album of the Year, while the title track was nominated for Song of the Year and \"The Story of O.J.\" was nominated for Record of the Year.\n\n## Background and recording\nIn June 2017, 4:44 posters in New York City, Los Angeles, and Miami, as well as internet banner ads, teased the release of the album. A one-minute teaser ad was aired during the NBA Finals on June 7 featuring actors Mahershala Ali, Lupita Nyong'o, and Danny Glover, ending with \"4:44 – 6.30.17, Exclusively on Tidal\". On June 18, Father's Day, a clip titled \"Adnis\" was posted on Sprint's YouTube page. Adnis was Jay-Z's father's name. A second teaser trailer was released on June 27 titled \"Kill Jay Z\", which featured a young man with a \"Stay Black\" T-shirt. A third teaser followed on June 28 titled \"ManyFacedGod\", featuring Lupita Nyong'o crying \"hysterically\" on the floor.\nNo I.D. says Jay-Z approached him about working together, and initially declined. He cited feeling \"uninspired\" and \"didn't think [he] had anything at the time\". However, he researched Quincy Jones as inspiration to begin work with Jay-Z. No I.D. states he \"began to play the samples like I would play an instrument.\" To get inspiration for 4:44, No I.D. pointed to albums such as What's Going On by Marvin Gaye, Confessions by Usher, The Blueprint by Jay-Z, Illmatic by Nas, and My Beautiful Dark Twisted Fantasy by Kanye West, saying he \"analyzed the mistakes and tried not to make those mistakes.\" The album was largely recorded in No I.D.'s home studio in Hollywood. Its recording began in late December 2016, according to No I.D. It was finished shortly before the album's release. \"4:44\" was written when Jay-Z woke up one morning at 4:44 am, and recorded at his house using Beyoncé's microphone.\n\n## Composition\n4:44 is a hip-hop and conscious hip-hop album. It contains samples from many genres, like funk, progressive rock, reggae, hip-hop and soul. These include Stevie Wonder's \"Love's in Need of Love Today\", The Clark Sisters's \"Ha Ya (Eternal Life)\", Donny Hathaway's \"Someday We'll All Be Free\", Fugees's \"Fu-Gee-La\", and Nina Simone's \"Four Women\" and \"Baltimore\". While most of the samples span previous decades, the title track to 4:44 is sampled from the 2016 record 'Late Nights and Heartbreaks' from independent British group Hannah Williams and The Affirmations. Complex Networks premiered the official music video to the original record, directed by British Hip-Hop video director Nick Donnelly\nElia Leight of Rolling Stone notes 4:44 is \"sample-heavy at a time when so much of rap has moved away from that sound\". Jay-Z and No I.D. created a playlist based on Jay-Z's taste, and sampled some songs of it in the album. Later, Jay-Z posted the playlist, titled 4:44 Inspired By, on Tidal.\nOn the album, Jay-Z touches on a wide array of topics, such as the ongoing hip hop culture, his family life, his relationships, stereotypes and racism. Many critics have noted that 4:44 is a response to Lemonade, with Jay-Z referencing lines from the album. For example, the \"You better call Becky with the good hair\" line on Beyoncé's \"Sorry\", with Jay-Z retorting, \"Leave me alone, Becky\" in \"Family Feud\". However, No I.D. said that to make the entire album a response to Lemonade was not the intention. Instead, Jay-Z wanted to focus on an album \"where I talk about the things that I've never talked about\".\n\"Kill Jay Z\" is about \"killing\" his ego Jay Z (without hyphen), featured in his previous album Magna Carta Holy Grail. The song references his friendship with Kanye West, as well as an incident in which he shot his brother. He also references his rumored extramarital relationships. \"The Story of O.J.\" references racism, stereotypes and the experience of being a black person in America. \"Smile\" discusses his mother being a lesbian, while featuring a poem from her. \"Caught Their Eyes\" references Prince; before his death, Prince befriended Jay-Z, giving exclusive streaming rights for his catalog to Tidal. \"4:44\", the album's title track, is \"one long, tearful, soul-ripped-open apology\" dedicated to Beyoncé.\n\"Family Feud\" is about a \"separation within the culture\" and \"tensions in the black community and at home\". The track also references his infidelity. The \"reggae-tinged\" song \"Bam\" features Damian Marley's vocals, with a four-piece horn section and guitar. Jay-Z said about the track: \"it's just jammin', it's just like the song. But it's secretly Shawn Carter saying, 'Man, you need a bit of ego.'\" \"Moonlight\" references two films nominated to the 2017 Oscars for Best Picture, Moonlight and La La Land, as a \"commentary on the culture and where we're going\".\n\n## Release and promotion\nJay-Z held listening parties for the album at participating Sprint stores on June 29, 2017. 4:44 was released as an exclusive to Tidal and Sprint subscribers on June 30, the first in a planned series of music exclusives from the Sprint–Tidal partnership. Through an iHeartRadio and Roc Nation partnership, 4:44 was played on a loop on various rap stations until July 1. Jay-Z provided song commentary via iHeartRadio upon the album's release. On July 7, a physical version of the album featuring three additional tracks was released, and the album was made available to other streaming platforms, such as Apple Music, Google Play Music and Amazon Music.\nMusic videos were released for every song on the album except \"Caught Their Eyes\". An animated music video for \"The Story of O.J.\" was uploaded on Tidal soon after the album's release. The video was directed by Mark Romanek and Jay-Z and shows a character named Jaybo, based on The Story of Little Black Sambo. This was followed weekly by \"4:44\" directed by TNEG, \"Bam\" directed by Rohan Blair-Mangat, \"Kill Jay Z\" directed by Gerard Bush and Christopher Renz, \"Adnis\" directed by Romanek, \"Moonlight\" directed by Alan Yang, and \"ManyFacedGod\" directed by Francesco Carrozzini. On November 24, three further videos were released: \"Legacy\" directed by Jeymes Samuel, \"Smile\" directed by Miles Jay and \"Marcy Me\" directed by Ben and Joshua Safdie. On December 29, an all-star video for \"Family Feud\" was released (featuring actors Jessica Chastain, Michael B. Jordan, Janet Mock, and David Oyelowo among many others), directed by Ava DuVernay and scored by Flying Lotus, followed on January 7, 2018, by \"Blue's Freestyle\", directed by Maurice Taylor of Artlife Studios.\n\n## Singles\nThe album's title track, \"4:44\", was released as the lead single to rhythmic contemporary radio on July 11, 2017.\nThe song \"Bam\", was released as the second single to rhythmic contemporary radio on September 26, 2017.\n\n## Tour\nOn July 10, Jay-Z announced the 32-date North American 4:44 Tour beginning on October 27 at the Honda Center in Anaheim, California. The tour concluded on December 21 at The Forum in Inglewood.\n\n## Critical reception\nAccording to the review aggregator Metacritic, 4:44 received \"universal acclaim\" based on a weighted average score of 82 out of 100 from 29 critic scores. Many critics praised its emotional and personal content. Neil McCormick of The Daily Telegraph gave the album a perfect score, stating \"It's a highly personal work bravely opening up the artist's very human flaws as an example to others, locating in his own suffering a path towards forgiveness, redemption and, ultimately, a better world. There is little braver than admitting your mistakes and trying to change your ways. By embracing vulnerability, Jay Z has taken a step towards genuine wisdom.\"\nBrittany Spanos of Rolling Stone called the album \"a stunning, raw and mature apology that's as much an ode to partnership and family as it is an example of how vulnerability can make for truly excellent art.\" Spanos states \"4:44\" is \"the most specific and touching\" song on the album. 4:44 was named \"Best New Music\" by Pitchfork, with reviewer Sheldon Pearce writing, \"The most crafty and evasive MC lays bare his complicated life. This late-career gem is personal and diamond-sharp, confronting the failings and legacy of Shawn Carter and America.\" He also calls the album a \"historical artifact\".\n\n## Commercial performance\n4:44 debuted at number one on the US Billboard 200 with 262,000 album-equivalent units (of which 174,000 copies were pure album sales) in its first week, according to Nielsen Soundscan. This became Jay-Z's 14th number one album. The album was a Tidal exclusive for the first week and the streaming numbers on Tidal were not reported. On July 5, 2017, the album was certified platinum by the Recording Industry Association of America (RIAA) for sales of over a million units. The album was certified only a week after its release. During this period, it was reported that mobile company Sprint, a major share-holder in Tidal, had bought a million copies of 4:44 and provided subscribers free downloads of the album.  In its second week, the album remained at number one on the chart, earning an additional 87,000 units. In its third week, the album dropped to number seven on the chart, earning 45,000 more units. In its fourth week, the album climbed to number five on the chart, earning 33,000 units. By the end of 2017, the album had accumulated 639,000 album-equivalent units in the United States, with 399,000 as pure sales, not including the one million copies given away. In 2017, 4:44 was ranked as the 36th most popular album of the year on the Billboard 200.\n\n## Personnel\nAdapted from digital booklet.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-60871987",
+   "title": "4:44 (disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/4:44_(disambiguation)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "4:44 album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "4:44 is a 2017 album by Jay-Z.\n4:44 may refer to:\n\n## Music\n4:44 Tour, a 2017 live tour in support of the album\n\"4:44\" (song), a song by Jay-Z from the album of the same name\n\"4:44\", a 2019 song by Park Bom\n\n## Other\n4:44 Last Day on Earth, a 2011 film directed by Abel Ferrara",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-54516988",
+   "title": "4:44 Tour",
+   "url": "https://en.wikipedia.org/wiki/4:44_Tour",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "4:44 album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Tour Jay:Z 4:44 or simply 4:44 Tour was a concert tour by American rapper Jay-Z, in support of his thirteenth studio album 4:44 (2017). The tour began  in Anaheim at the Honda Center on October 27, 2017, and concluded on December 21, 2017, in Inglewood at The Forum. Vic Mensa was the opening act for the whole tour.\nJay Z's North American run of his 4:44 Tour grossed $48,698,354 over the course of 32 dates. 426,441 tickets were sold in that span, with about $1.5 million grossed per show.\n\n## Background and development\nOn July 10, 2017, Jay-Z announced 32 tour dates across North America.\n\n## Set list\nThis set list is representative of the show on November 3, 2017 in Phoenix. It does not represent all concerts for the duration of the tour.\n\n## Shows\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,8 @@
+[client]
+# NF2004: 화면에 traceback을 노출하지 않는다
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#f5a524"

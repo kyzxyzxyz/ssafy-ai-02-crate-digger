@@ -1,0 +1,552 @@
+{
+ "song_id": 5772,
+ "full_title": "Ch-Check It Out by Beastie Boys",
+ "queries": [
+  "Ch-Check It Out Beastie Boys song",
+  "Spinning Wheel Peggy Lee song",
+  "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+  "To the 5 Boroughs Beastie Boys album",
+  "Beastie Boys",
+  "Beastie Boys sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "Ch-Check It Out",
+   "url": "https://en.wikipedia.org/?curid=8566172",
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Make Some Noise (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=31579570",
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=55591483",
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Spinning Wheel (song)",
+   "url": "https://en.wikipedia.org/?curid=18169940",
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Peggy Lee singles discography",
+   "url": "https://en.wikipedia.org/?curid=46461651",
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Coffee (Peggy Lee album)",
+   "url": "https://en.wikipedia.org/?curid=2345579",
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Is That All There Is?",
+   "url": "https://en.wikipedia.org/?curid=10938933",
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Peggy Lee Songbook: There'll Be Another Spring",
+   "url": "https://en.wikipedia.org/?curid=7715589",
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "(Sittin' On) The Dock of the Bay",
+   "url": "https://en.wikipedia.org/?curid=47430882",
+   "query": "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Otis Redding",
+   "url": "https://en.wikipedia.org/?curid=32817065",
+   "query": "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Memphis Horns",
+   "url": "https://en.wikipedia.org/?curid=1127214",
+   "query": "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Billboard Hot 100 chart achievements and milestones",
+   "url": "https://en.wikipedia.org/?curid=2654171",
+   "query": "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "To the 5 Boroughs",
+   "url": "https://en.wikipedia.org/?curid=629351",
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=3735",
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Music",
+   "url": "https://en.wikipedia.org/?curid=65216921",
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hello Nasty",
+   "url": "https://en.wikipedia.org/?curid=710794",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys Anthology: The Sounds of Science",
+   "url": "https://en.wikipedia.org/?curid=1475419",
+   "query": "Beastie Boys sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Beastie Boys sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pat Shannahan",
+   "url": "https://en.wikipedia.org/?curid=52454265",
+   "query": "Beastie Boys sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Long Red",
+   "url": "https://en.wikipedia.org/?curid=33748541",
+   "query": "Beastie Boys sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5772",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-ch-check-it-out-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "No, for real, ch-check this out!\n\n“Ch-Check It Out” is the opening track and lead single from the Beastie’s sixth studio album To the 5 Boroughs – their first single in five years. It found international success – reaching #8 in the UK and various other numbers on several pop charts around the world including a #68 peak in the US in May 2004. It also topped the US Alternative Songs Chart and was nominated for Best Rap Performance by a Duo or Group at the 2005 Grammys.\n\nThe Boys famously performed “Ch-Check It Out” on Late Night With David Letterman in 2004 starting at a subway terminal and having a cameraman follow as they walk through the city and onto the set of the show, where Mix Master Mike was operating his turntables.\n\nSamples include:\n\n\n“The O.J. Chronicles” — an episode of \"The Joe Frank Show” by Joe Frank & David Cross\n“(Sittin’ On) The Dock of the Bay” by Peggy Lee\n\n\n\nBeastiemania reports that “Ch-Check It Out” has been performed in 117 known concerts.\n\n\n1st Known Performance: 5.10.2004 — Club Maria, Berlin, Germany\n\n\n\n\nhttps://www.youtube.com/watch?feature=player_embedded&v=7hJCoZIZBsM\nhttp://www.youtube.com/watch?v=-s3v6kpwBAs\n\n\nLast Known Performance: 6.9.2009 — Rams Head, Baltimore, MD, US",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-8057815",
+   "title": "Bleed It by Logic — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Logic-bleed-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Bleed It” takes inspiration from the 80’s style of rap from the Beastie Boys.\n\nThe song paints a picture of Logic’s childhood. His mother was an alcoholic and a very religious figure in Logic’s childhood that was both harmful and destructive.\n\nLogic discusses his relationship with his mother in this H3H3 podcast – https://youtu.be/gbTznzvfZAY?t=345",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d7255ed4-3bdb-4eae-b57a-c99f481e1656",
+   "title": "Ch-Check It Out by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d7255ed4-3bdb-4eae-b57a-c99f481e1656",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ch-Check It Out (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Spinning Wheel - Peggy Lee: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, vocal jazz, pop)\n- 샘플링: (Sittin’ On) The Dock of the Bay - Peggy Lee: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, vocal jazz, pop)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-192394",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/192394",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the movie Cable Guy, the cable guy played by Jim Carrey slam dunks in a basketball game by launching himself off of Jack Black’s character, Rick.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445504",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445504",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Basketball moves. MCA likes his B-ball, and he’s ambidextrous.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1025415",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1025415",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "From “The O.J. Chronicles,” an episode of The Joe Frank Show by Joe Frank and David Cross",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-230360",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/230360",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The king is implying that he has “balls of steel” and does not need protective gear to cover his genitalia during contact sports.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-192396",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/192396",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Likely a reference to the theme song of the 1970s sitcom All In The Family, which is named “Those Were The Days”. Edith Bunker, played by Jean Stapleton, became a grandmother late in the show’s run.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-192385",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/192385",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Like the classic tv shows that are re-run on Nickelodeon’s “Nick at Night” programming block, Mike D bring the classic songs and rhymes you want to hear…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445486",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445486",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "For the radio edit of this song, the line became “Let’s turn, let’s turn this party out.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20065739",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20065739",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Could be a reference to the Beasties' Fight For Your Right to Party music video. In it, MCA makes an explosive entrance to a boring party by blowing the apartment’s door down.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-764212",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/764212",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the many Albert Einstein references in the Beastie Boys song library. This line is a simile that compares Mike D to a scientist in regards to their similar abilities to “apply” their chosen skill. The simile thus connects the logic and rationality often connected with science to hip hop, a point further emphasized by the multisyllabic internal line rhyme between “scientist” and “applyin' this” (as well as the pronunciation of the line also emphasizing the effect). The technical and lyrical skill in the line thus embodies the point being made in the simile, offering proof in the telling.\n\n“Rappin' Duke” was a novelty cowboy-themed hip-hop record in 1984, performed by the Rappin' Duke (a parody of John Wayne, known as The Duke).  Mike D has always been fond of cowboy/westerns, and even created an alter ego, “Country Mike.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445496",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445496",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To the 5 Boroughs, the LP for which “Ch-check it Out” was the lead single, came out in 2004 – 6 years after the previous album, Hello Nasty (1998).  This was he longest period between any two Beastie Boys full-lengths.  Sounds like MCA was getting annoyed with the questions about the long break from the studio…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-317207",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/317207",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Mutual of Omaha is an insurance company\n\n\n\nIn reference to the following line, Mutual Of Omaha sponsored the long-running nature show “Wild Kingdom”, the opening theme to which featured a fan boat in the Florida Everglades.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-230357",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/230357",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Catchphrase of Miss Piggy, of The Muppets fame.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-149965",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/149965",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring back to the “Trekkie” reference above. Klingons were aliens in the Star Trek television series.\n\n\n\nIn the censored version, MCA’s line became “All you Klingons in your grandma’s house”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8436725",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8436725",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Sugarhill Gang’s “Rapper’s Delight” – the first hip-hop hit in history (it was the first to appear on the US Pop Chart back in 1979):\n\nLet’s rock, you don’t stop\nRock the rhythm that’ll make your body rock",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1605275",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1605275",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To shock you with this message, but not intended to offend anyone that hears what they have to say.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445494",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445494",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In audio engineering or record production, having two signals “out of phase” is usually bad. Very bad. But sometimes it can be good.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-445473",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/445473",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Everglades is the moist, shiny tip of the gigantic phallus that is Florida.\n\n\n\nIt is a large swamp, famous for its population of alligators and mosquitos.  Locals  travel the glades on boats with large propellers.  Since they aren’t submerged, they don’t technically sail, but “glide.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-317226",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/317226",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "His flow is smooth like the smoke released from a chimney…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-230356",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/230356",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Chump money”, or “chump change” refers to a small amount of money. “Chump” is also an insult implying that the person is of small intellect.  Here, “chump” is likely a reference to shoplifting.  Don’t take that which doesn’t belong to you…\n\nMCA is using money in a derogatory sense (as in the urban dictionary definition http://www.urbandictionary.com/define.php?term=so+money) to call out people trying too hard to be cool; most likely rappers or MCs who lack talent. MCA had little patience for such wannabes, as his rapping indicates in songs like Professor Booty.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-230355",
+   "title": "Ch-Check It Out by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/230355",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Typical “magic words” spoken to cause something to occur by unnatural and mysterious means.\n\nHere is a watercolor painting inspired by Adam ‘MCA’ Yauch.  In this image, Yauch’s likeness is rendered in color, with visual support and dynamic added with the collage of his strongest rhymes and lyrics. This painting is entitled “Shazam and Abracadabra”, and was painted by Rap Genius editor HaringDMC. http://www.flickr.com/photos/66530616@N08/8631465289/in/photostream",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-8566172",
+   "title": "Ch-Check It Out",
+   "url": "https://en.wikipedia.org/wiki/Ch-Check_It_Out",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Ch-Check It Out Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ch-Check It Out\" is a song by American alternative hip-hop group Beastie Boys, released as the first single off their sixth studio album, To the 5 Boroughs (2004), on May 3, 2004. The song heavily samples \"(Sittin' On) The Dock of the Bay\" by Peggy Lee. Following its appearance on the season one episode \"The Strip\" of the American teen drama television series The O.C. in April 2004, the song was released as a single on May 3, 2004.\nThe song reached number one on the US Billboard Modern Rock Tracks chart and number 68 on the Billboard Hot 100. It also peaked at number eight on the UK Singles Chart and number one on the Canadian Singles Chart. In Australia, the song reached number 46 on the ARIA Singles Chart and was ranked number 28 on Triple J's Hottest 100 of 2004. \"Ch-Check It Out\" was nominated for Best Rap Performance by a Duo or Group at the 47th Annual Grammy Awards. Beastie Boys member MCA directed the song's music video under his pseudonym, Nathaniel Hörnblowér.\n\n## Critical reception\nReviewing \"Ch-Check It Out\" for Billboard, Susanne Ault wrote that \"Ch-Check It Out\" harkens back to the Beastie Boys' past works, calling the track \"a bit retro\" as well as its horns and bassline \"much fun\", comparing the chorus to the group's 1992 single \"So What'cha Want\". She went on to comment, \"Still, with so many hits in their stable, it seems near impossible for the Beastie Boys not to compete with themselves with each successive track.\"\n\n## Music video\nMCA directed the music video for the song under his pseudonym, Nathaniel Hörnblowér. It features the Beastie Boys performing the song while dressed in various costumes. The video was added to the playlists of MTV and MuchMusic on the week ending May 2, 2004, and to Fuse's playlist two weeks later, on May 16.\n\n## Live performances\nThe Beastie Boys performed the song live on The Late Show with David Letterman. This performance was unusual, as it featured the Beastie Boys performing the song while on their way to the studio. They began by emerging from a subway stop and walking through New York City until arriving at the Letterman studio and finishing the track inside. This performance has been regarded as one of the best musical moments on the program, with Paste magazine ranking it number 11 on their list of \"David Letterman's 25 Greatest Music Moments\".\n\n## Credits and personnel\nCredits are adapted from the UK CD1 liner notes.\nStudio\n\nRecorded and mixed at Oscilloscope Laboratories (New York City)\nPersonnel",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47430882",
+   "title": "(Sittin' On) The Dock of the Bay",
+   "url": "https://en.wikipedia.org/wiki/(Sittin%27_On)_The_Dock_of_the_Bay",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "(Sittin’ On) The Dock of the Bay Peggy Lee song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"(Sittin' On) The Dock of the Bay\" is a song co-written by the soul singer Otis Redding and the guitarist Steve Cropper. Redding recorded it twice in 1967, including just three days before his death in a plane crash on December 10, 1967. It was released on Stax Records' Volt label in 1968, becoming the first posthumous number 1 single in the US. It reached number 3 on the UK Singles Chart.\nRedding started writing the lyrics in August 1967 while staying on a rented houseboat in Sausalito, California. He completed the song in Memphis with Cropper, a Stax producer and the guitarist for Booker T. & the M.G.'s. It features whistling and sounds of waves crashing on a shore.\n\n## Origins\nWhile on tour with the Bar-Kays in August 1967, Redding had grown in popularity and was inundated with fans at his hotel in San Francisco. Rock concert impresario Bill Graham offered Redding a respite, staying at his houseboat at Waldo Point Harbor in Sausalito, California. On the houseboat, Redding listened obsessively to the Beatles' recently released Sgt. Pepper's Lonely Hearts Club Band album and found inspiration to develop a new sound for himself. Redding started writing the lines, \"Sittin' in the morning sun, I'll be sittin' when the evening comes\" and the song's first verse, under the abbreviated title \"Dock of the Bay.\"\nRedding had completed his famed performance at the Monterey Pop Festival just weeks earlier. While touring in support of the albums King & Queen (a collaboration with vocalist Carla Thomas) and Live in Europe, he continued writing lines for the song on napkins and hotel paper. That November, Redding joined Cropper at the Stax recording studio in Memphis, Tennessee, where they completed and recorded it.\nIn a September 1990 interview on NPR's Fresh Air, Cropper said:\n\nOtis was one of those [guys] who had 100 ideas. [...] He had been in San Francisco doing The Fillmore. And the story that I got, he was renting a boathouse, or stayed at a boathouse or something, and that's where he got the idea of the ships coming in the bay there. And that's about all he had: \"I watch the ships come in and I watch them roll away again.\" I just took that ... and I finished the lyrics. If you listen to the songs I collaborated on with Otis, most of the lyrics are about him. [...] Otis didn't really write about himself but I did. Songs like \"Mr. Pitiful,\" \"Fa-Fa-Fa-Fa-Fa (Sad Song)\"; they were about Otis and Otis' life. \"Dock of the Bay\" was exactly that: \"I left my home in Georgia, headed for the Frisco Bay\" was all about him going out to San Francisco to perform.\nFrom those sessions emerged Redding's final recorded work, including \"Dock of the Bay,\" which was recorded on November 22, with additional overdubs on December 7. Redding's restrained yet emotive delivery is backed by Cropper's succinct guitar playing. The song is somewhat different in style from most of Redding's recordings. While discussing it with his wife, Redding said that he wanted it to \"be a little different\", to \"change his style\". There were concerns that the song had too much of a pop feel. There were discussions of contracting the Stax gospel act the Staple Singers to record backing vocals, but this was never carried out. Redding considered the song unfinished, and planned to record what he considered a final version, but never got the chance.\nThe song features a whistled melody heard before it fades out; it is unclear who performed it. Some sources claim Sam Taylor, a guitarist/bandleader for Redding during the 1960s, overdubbed Redding's original, weaker whistle. However, Cropper insists that Redding's original whistle was used.\nRedding continued touring after the sessions. Cropper mixed \"Dock of the Bay\" at Stax Studios after Redding's death. He added the sound of seagulls and crashing waves, as Redding had requested, recalling the sounds he had heard staying on the houseboat.\n\n## Personnel\nInformation is taken from the liner notes of The Dock of the Bay.\n\nOtis Redding – vocals\nBooker T. Jones, Isaac Hayes – keyboards\nSteve Cropper – guitar\nDonald Dunn – bass\nAl Jackson Jr. – drums\nWayne Jackson – trumpet\n\n## Critical reception\nPhil Walden and Jim Stewart were among those who had doubts about the song, the sound, and the production. Redding accepted some of the criticisms and fine-tuned the song. He reversed the opening, which was Redding's whistling part, and put it at the end as suggested. \"The Dock of the Bay\" was released early in 1968 and topped the charts in the US and UK. Billboard ranked the record as the number 4 song for 1968.\n\n## Universal success\n\"(Sittin' On) The Dock of the Bay\" was released in January 1968, shortly after Redding's death. R&B stations quickly added the song to their playlists, which had been saturated with Redding's previous hits. The song shot to number 1 on the R&B charts in early 1968 and, starting in March, topped the pop charts for four weeks. The album, which shared the song's title, became his largest-selling to date, peaking at number 4 on the pop album chart. \"Dock of the Bay\" was popular in countries across the world and became Redding's most successful song, selling more than four million copies worldwide.\nIn 1969, it won two Grammy Awards: Best R&B Song and Best Male R&B Vocal Performance. In 1998 the song was inducted into the Grammy Hall of Fame.\n\n## Legacy\nRedding's body of work at the time of his death was immense, including a backlog of archived recordings as well as those created in November and December 1967, just before his death. In mid-1968, Stax Records severed its distribution contract with Atlantic Records, which retained the label's back catalog and the rights to the unreleased Otis Redding masters. Through its Atco subsidiary (Atco had distributed Otis Redding's releases from Stax's Volt label), Atlantic issued three more albums of new Redding material, one live album, and eight singles between 1968 and 1970. Reprise Records issued a live album featuring Redding and Jimi Hendrix at the Monterey Pop Festival. Both studio albums and anthologies sold well in America and abroad. Redding was especially successful in the United Kingdom, where The Dock of the Bay went to number one, becoming the first posthumous album to reach the top spot there.\nIn 1999, BMI named the song as the sixth-most performed song of the twentieth century, with about six million performances. Rolling Stone ranked The Dock of the Bay number 161 on its 500 Greatest Albums of All Time, the third of five Redding albums on the list. \"(Sittin' On) The Dock of the Bay\" was ranked twenty-sixth on Rolling Stone's 500 Greatest Songs of All Time, the second-highest of four Redding songs on the list, after \"Respect\" (in this case the version recorded by Aretha Franklin).\nJim Morrison made reference to \"Dock of the Bay\" in the Doors' song \"Runnin' Blue\", written by Robby Krieger, from their 1969 album The Soft Parade. Morrison sings an a capella intro for the song, singing directly about Otis Redding. \"Poor Otis dead and gone, left me here to sing his song, pretty little girl with a red dress on, poor Otis dead and gone.\" During the verse, the lyrics \"Got to find a dock and a bay\" are heard more than once, as well as several other references to Redding's song.\nIn 2013, Redding's son Otis Redding III performed the song at a ribbon-cutting ceremony for the Brannan Street Wharf on the Embarcadero in San Francisco's South Beach neighborhood. The song's lyrics are emblazoned there on a plaque, leading some to believe Redding wrote the song there (especially as the lyrics reference the \"Frisco Bay\"). It was actually written ten miles farther north, in Sausalito, as Redding watched \"the ships come in\" on Richardson Bay.\nBrian May’s lyrics to \"My Angels Are Calling\" (2026) by Steve Cropper and the Midnight Hour with May and Billy Gibbons, written in memory of Cropper who had died after recording the music, include a reference to this song: \"My angels are calling, they’re calling to take me away. They’re taking me back to my seat on the dock of the bay.\"\n\n## Usage\nThe song was featured in the films Top Gun, The Witches, and Perfect Days.\n\n## Michael Bolton version\nMichael Bolton included the song on his 1987 album The Hunger. His version peaked number 11 on the Billboard Hot 100 and number 12 on the Album Rock Tracks chart. The version also peaked number three in Australia, number five in Norway, and number eight in New Zealand.\nZelma Redding, Otis's widow, said she was so moved by Bolton's performance \"that it brought tears to my eyes. It reminded me so much of my husband that I know if he heard it, he would feel the same.\" In a framed letter that hangs on the wall of Bolton's office, she referred to the record as \"my all-time favorite version of my husband's classic.\"\n\n## Other cover versions\nSeveral other versions of the song have charted on the Billboard Hot 100 in the United States. King Curtis' version charted for five weeks starting in March 1968 and peaked at number 84 (the same month, the original was number 1).\nGlen Campbell released a version of the song on his 1968 album Wichita Lineman.\nSergio Mendes & Brasil '66's version charted for five weeks starting in June 1969, peaking at number 66.\nAlso in 1969 Nino Tempo and April Stevens recorded 'Sea Of Love/(Sittin' On) The Dock Of The Bay' which played upon the similarity of the chords (And the subject matter) of the two songs.\nCanadian singer Michel Pagliaro reached number 70 on the Canadian charts with his version in 1977.\nSammy Hagar released a version of the song as a non-album single in 1979. His version features the song's co-writer, Steve Cropper, on guitar and members of the band Boston—Brad Delp, Sib Hashian and Barry Goudreau—on backup vocals. Music critic Thor Christensen in 1994 listed it as one of the \"five worst song remakes\". It charted for five weeks starting in April 1979, peaking at number 65, and number 66 in Canada.\nThe Reddings, who included two of Otis Redding's sons, released a version which charted for nine weeks starting in June 1982, peaking at number 55.\nThe song is also regularly played by American singer Sara Bareilles. The song appeared in two of her live albums: Between the Lines: Sara Bareilles Live at the Fillmore (released in 2008) and Brave Enough: Live at the Variety Playhouse (released in 2013).\n\n## Bibliography\nBowman, Rob (1997). Soulsville U.S.A.: The Story of Stax Records. New York, NY: Schirmer Trade. ISBN 978-0-8256-7284-2. OCLC 36824884.\nGuralnick, Peter (1999). Sweet Soul Music: Rhythm and Blues and the Southern Dream of Freedom. Back Bay Books. ISBN 978-0-316-33273-6. OCLC 41950519. Retrieved February 25, 2012.\nOtfinoski, Steven (2003). African Americans in the Performing Arts (A to Z of African Americans). New York, NY: Facts on File. ISBN 978-0-8160-4807-6. OCLC 49558659.\nSullivan, Steve (2013). Encyclopedia of Great Popular Song Recordings, Volume 2. Lanham, MD: Lanham: Scarecrow Press, Inc. ISBN 978-0-810-88296-6.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18169940",
+   "title": "Spinning Wheel (song)",
+   "url": "https://en.wikipedia.org/wiki/Spinning_Wheel_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Spinning Wheel Peggy Lee song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Spinning Wheel\" is a song recorded in 1968 by jazz fusion/rock band Blood, Sweat & Tears; it was written by Canadian lead vocalist David Clayton-Thomas and included on its eponymous album, which was released in 1968.\nThe song, released as a single in 1969, peaked at number 2 on the Billboard Hot 100 chart in July that year, remaining in the runner-up position for three weeks.  \"Spinning Wheel\" was kept out of the number-1 position by both \"The Love Theme from Romeo and Juliet\" by Henry Mancini and \"In the Year 2525\" by Zager and Evans. In August that year, the song topped the Billboard Easy Listening chart for two weeks. It was also a crossover hit, reaching No. 45 on the US R&B chart.\n\"Spinning Wheel\" was nominated for three Grammy Awards at the 1970 ceremony, winning in the category Best Instrumental Arrangement. The arranger for the song was the band's saxophonist, Fred Lipsius. It was nominated for Record of the Year and Song of the Year; the album won the Grammy for Album of the Year.\n\n## Composition\nClayton-Thomas was quoted as describing the song as being \"written in an age when psychedelic imagery was all over lyrics ...it was my way of saying, 'Don't get too caught up, because everything comes full circle.'\"\nIn Clayton-Thomas's 2010 autobiography Blood, Sweat and Tears, he wrote that the Joni Mitchell song \"The Circle Game\" inspired some of the lyrics. They lived across the hall from one another in Yorkville, the bohemian rock music epicenter of Toronto similar to Greenwich Village in Manhattan at the same time. He claimed a long-unrequited crush on her. \"In later years, our common love for jazz brought us closer together.… I was so completely smitten by her that I borrowed a phrase from her song 'The Circle Game', the line about 'painted ponies', and used it in my song 'Spinning Wheel'. In 2007 both songs were inducted into the Canadian Songwriters Hall of Fame and I confessed my plagiarism to her. She said she had never even noticed\".\nThe album version ends with the 1815 Austrian tune \"O Du Lieber Augustin\" (\"The More We Get Together\" or \"Did You Ever See a Lassie?\") and drummer Bobby Colomby's comment: \"That wasn't too good\", followed by laughter from the rest of the group. According to producer James William Guercio, this section was inserted at the last minute after the end of the master tape was recorded over accidentally by an engineer at the studio. Most of this section and Lew Soloff's trumpet solo were edited out for the single version; the instrumental break also features an eight-bar piano solo that precedes the trumpet solo on the album version, and that section was overdubbed with guitar on the single version before the last verse. The quadraphonic mix is presented as the song was originally intended, retaining the guitar solo in the instrumental break from the single version, while the finale (which fades out in this version) is presented uncut as originally recorded before the Austrian tune was added and recorded over for the album version. Alan Rubin sat in on trumpet for Chuck Winfield, who was not able to attend the recording session.\n\n## Cover versions\nPeggy Lee's 1969 single release climbed the Easy Listening chart, with a peak of number 24, even before the BST version. She performed the song on The Ed Sullivan Show on April 6, 1969.\nSammy Davis Jr. included it on his 1970 album Something for Everyone.\nShirley Bassey included the song on her 1970 album Something.\nNancy Wilson covered the song in the Hawaii Five-O episode \"Trouble in Mind\", which originally aired September 23, 1970.\nAustrian singer Marianne Mendt released a version of the tune in 1970 as \"A g'scheckert's Hutschpferd\".\nBarbara Eden performed a live version on U.S. television in 1970.\nJazz organist Dr. Lonnie Smith recorded an extended instrumental version for his 1970 album Drives, released through Blue Note Records; this recording was later sampled by hip-hop group A Tribe Called Quest in its song \"Can I Kick It?\".\nAmerican organist Lenny Dee covered \"Spinning Wheel\" on his album of the same name in 1970.\nIn 1970, P. P. Arnold recorded a version produced by Barry Gibb; it remained unreleased for almost five decades until the long-delayed 2017 issuing of her album The Turning Tide.\nJames Brown scored a minor hit in 1971 with an instrumental version of the song, reaching number 90 on the Billboard Hot 100. He also performed it at his shows as early as 1969.\nCanadian a cappella music group Cadence covered this song.\nMaynard Ferguson released a big-band arrangement by Adrian Drover on his 1972 album M.F. Horn Two.\nBenny Goodman's instrumental version was released on a Reader's Digest album in 1973.\nThe Milli Vanilli song \"All or Nothing\", released as a single in 1990, has a similar melody to \"Spinning Wheel\", and was later the subject of a copyright infringement lawsuit filed by David Clayton-Thomas.\nMexican rap pop group Caló made an adaptation of this song on their album 1991 \"Ponte Atento\"\nJason Forrest released an instrumental remix of the song in 2005, with an accompanying video by Joel Trussell.\n\n## In popular culture\nAn instrumental rendition of this song was used as a cue on the first Wheel of Fortune pilot titled Shopper's Bazaar.\nIn Germany, a part of the song was used as opening tune for the political cabaret TV show Neues aus der Anstalt, aired 2007–13.\nThe song is performed by Jeffrey Tambor's character Hank Kingsley in an episode of The Larry Sanders Show (\"Larry's Agent\"), where he  creates a more Latin sound to it, hoping to perform tap-dancing along with the song.\n\"Spinning Wheel\" appears in the films Indian Summer, Where the Truth Lies, Tinker Tailor Soldier Spy, and Elvis & Nixon.\nIn the mid-1980s, a version of the song was used in a British advertisement for Graham & Brown's Superfresco wallpaper.\nIn Stage 5 (S6E14) of the HBO series The Sopranos, Paulie Gualtieri mistakenly quotes the song, saying \"ride the painted pony, let the spinnin' wheel glide\".\nA commercial for Pets.com that aired during Super Bowl XXXIV has the dot-com's sock puppet mascot briefly sing the chorus while riding with a delivery driver.\nThe song was performed on a sketch during the 1969-70 premiere season of the children's show Sesame Street by a trio of Anything Muppets, which included the now-retired Muppet Professor Hastings.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-629351",
+   "title": "To the 5 Boroughs",
+   "url": "https://en.wikipedia.org/wiki/To_the_5_Boroughs",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "To the 5 Boroughs Beastie Boys album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "To the 5 Boroughs is the sixth studio album by the American hip-hop group Beastie Boys, released on June 14, 2004, internationally, and a day later in the United States. It sold 360,000 copies in its first week of release, becoming the group's third consecutive album to debut at number one on the Billboard 200, and has been certified Platinum by the Recording Industry Association of America for sales of over 1,000,000 copies in the U.S. The album is the first major Beastie Boys release since 1998's Hello Nasty, and it reflects on the aftermath of the September 11 attacks on New York City.\nThe album's lead single \"Ch-Check It Out\" debuted on The O.C. in \"The Strip\" from Season 1, airing on April 28, 2004. The album was the cause of some controversy with allegations that it installed spyware when inserted into the CD-ROM of a computer. The band has denied this allegation saying there is no copy protection software on the albums sold in the U.S. and in the U.K. While there is Macrovision CDS-200 copy protection software installed on European copies of the album, this is standard practice for all European releases on EMI/Capitol Records released in Europe and it does not install spyware or any form of permanent software.\nThe album's first single \"Ch-Check It Out\" was released on April 28, 2004. The album's second single \"Triple Trouble\" was released in July 2004. The album's third single \"Right Right Now Now\" was released in 2004. The album's fourth single \"An Open Letter to NYC\" was released in November 2004.\nAccording to the review aggregator Metacritic, To the 5 Boroughs received \"generally favorable reviews\" based on a weighted average score of 71 out of 100 from 25 critic scores. Playlouder said \"To the 5 Boroughs is a triumph.\" Rolling Stone said \"To the 5 Boroughs is an exciting, astonishing balancing act: fast, funny and sobering.\" Jason Thompson of PopMatters called To the 5 Boroughs \"their best album since Paul's Boutique\". Tom Sinclair of Entertainment Weekly wrote, \"The beats are[...] simple and effective, with a welcome lack of bells and whistles that made Hello Nasty so distracting.\" AllMusic said: \"It's rather impressive that they're maturing gracefully turning into expert craftsmen who can deliver a satisfying listen like this\". The NME said: \"Like Missy Elliott, the Beasties are re-examining hip hop—what it was, what it is, what it can be\". The Onion AV Club said: \"With To the 5 Boroughs, Beastie Boys' members discover a musical entryway to an earlier, more innocent era, affording listeners the exuberance of youth along with the hard-won wisdom that can only come with experience.\" E! Online rated the album as a B− saying it was \"fun but hardly fresh\".\nPersonnel taken from To the 5 Boroughs liner notes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

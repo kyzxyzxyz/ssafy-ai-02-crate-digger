@@ -1,0 +1,380 @@
+{
+ "song_id": 479366,
+ "full_title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier",
+ "queries": [
+  "AEAO Dynamic Duo (다이나믹 듀오) song",
+  "Animal AZ song",
+  "Yesterday Starship Orchestra song",
+  "AEAO Dynamic Duo song",
+  "A Giant Step Dynamic Duo album",
+  "DJ Premier"
+ ],
+ "candidates": [
+  {
+   "title": "Dynamic Duo (South Korean duo)",
+   "url": "https://en.wikipedia.org/?curid=7015044",
+   "query": "AEAO Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Aeao",
+   "url": "https://en.wikipedia.org/?curid=81528097",
+   "query": "AEAO Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "S.O.S.A. (Save Our Streets AZ)",
+   "url": "https://en.wikipedia.org/?curid=4920997",
+   "query": "Animal AZ song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of national animals",
+   "url": "https://en.wikipedia.org/?curid=2180476",
+   "query": "Animal AZ song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Aziatic",
+   "url": "https://en.wikipedia.org/?curid=4921798",
+   "query": "Animal AZ song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "AZ discography",
+   "url": "https://en.wikipedia.org/?curid=30638577",
+   "query": "Animal AZ song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Al HaNissim",
+   "url": "https://en.wikipedia.org/?curid=21178636",
+   "query": "Animal AZ song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1976 in music",
+   "url": "https://en.wikipedia.org/?curid=160781",
+   "query": "Yesterday Starship Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs with lyrics by John Bettis",
+   "url": "https://en.wikipedia.org/?curid=33013249",
+   "query": "Yesterday Starship Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Steve Howe discography",
+   "url": "https://en.wikipedia.org/?curid=36375629",
+   "query": "Yesterday Starship Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Close to the Edge Tour",
+   "url": "https://en.wikipedia.org/?curid=36298076",
+   "query": "Yesterday Starship Orchestra song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Premier",
+   "url": "https://en.wikipedia.org/?curid=396695",
+   "query": "AEAO Dynamic Duo song",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  },
+  {
+   "title": "33rd Seoul Music Awards",
+   "url": "https://en.wikipedia.org/?curid=74848397",
+   "query": "AEAO Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2023 MAMA Awards",
+   "url": "https://en.wikipedia.org/?curid=74872177",
+   "query": "AEAO Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Loveless (band)",
+   "url": "https://en.wikipedia.org/?curid=75475876",
+   "query": "A Giant Step Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Where We've Been, Where We Go from Here",
+   "url": "https://en.wikipedia.org/?curid=76335744",
+   "query": "A Giant Step Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Erick Sermon",
+   "url": "https://en.wikipedia.org/?curid=1583994",
+   "query": "A Giant Step Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Light-Years (Nas and DJ Premier album)",
+   "url": "https://en.wikipedia.org/?curid=76674854",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Premier production discography",
+   "url": "https://en.wikipedia.org/?curid=4167805",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  },
+  {
+   "title": "Nas",
+   "url": "https://en.wikipedia.org/?curid=146167",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Four Owls",
+   "url": "https://en.wikipedia.org/?curid=52566810",
+   "query": "DJ Premier",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-479366",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 곡 설명",
+   "url": "https://genius.com/Dynamic-duo-and-dj-premier-aeao-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampling “Animal” by AZ, “AEAO” is an iconic collaboration between Dynamic Duo and legendary rap DJ, DJ Premier. The two met at the annual “K-Pop Night Out at MIDEM 2014,” in Cannes, France, where Premier reached out to the Duo. A short while later, “AEAO” was previewed at a live Seoul showcase by the two acts, along with the rest of A Giant Step.\n\nOver a powerful, signature DJ Premier beat, Choiza and Gaeko  weave a masterful story of feel-good inspiration and a catchy chorus.\n\nNotably, the song features on the soundtrack of the 2016 edition of the NBA2K game series.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-af694259-f23d-4e7c-801d-5a26e327fefa",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/af694259-f23d-4e7c-801d-5a26e327fefa",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 AEAO (Dynamic Duo (다이나믹 듀오))의 샘플링 관계를 확인한 결과.\n- 샘플링: Animal - AZ: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, gangsta rap, pop rap)\n- 샘플링: Yesterday - Starship Orchestra: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436220",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436220",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=Bi7VKKdtU6I",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436227",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436227",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=gTom_1YI2E8",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436223",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436223",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=4X29jjIjqK8",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436219",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436219",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=81T4dyg910Y\n\nhttp://www.youtube.com/watch?v=YEHa36AzA_c",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436226",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436226",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=boXzNKdW4ew\n\nhttp://www.youtube.com/watch?v=dT8U68qo_ls",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436225",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436225",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=jJuw9osJFZw",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3436222",
+   "title": "AEAO by Dynamic Duo (다이나믹 듀오) & DJ Premier — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3436222",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "http://www.youtube.com/watch?v=vpvS76h-yOQ",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-81528097",
+   "title": "Aeao",
+   "url": "https://en.wikipedia.org/wiki/Aeao",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "AEAO Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Aeao\" (stylized in all caps) is a song by South Korean artists Dynamic Duo and American producer DJ Premier. It was released by Amoeba Culture on the former's 2014 album A Giant Step.\nAfter both artists performed at K-Pop Night Out at MIDEM 2014 in Cannes, France, Dynamic Duo and DJ Premier collaborated and created the song. It was released in a live showcase in Seoul on July 16 with a corresponding music video. The song discusses everyday hardships and the struggles of urban life. Critics highlighted the song as having \"insane beats\" and a \"dramatic melody\" while also being catchy. The song became a sleeper hit in 2023 after a surge in usage in short form media, including by other K-pop artists, and was included in the 2023 TikTok South Korean Song of the Summer Top 10. \"Aeao\" was featured in the video game NBA 2K16, and was included in the game series' soundtrack ten years later.\n\n## Background and composition\nIn February 2014, Dynamic Duo performed at the annual K-Pop Night Out at MIDEM 2014 in Cannes, France. DJ Premier also participated in the festival, with his manager contacting Amoeba Culture, the label of Dynamic Duo. After testing ideas, both artists collaborated in June and created the album A Giant Step with two songs. Gaeko, in a statement, reminisces about giving \"all\" of his energy in the song due to it being a \"meaningful moment\" in his career; he was excited to collaborate with DJ Premier since he had long been inspired by him. The sound \"Aeao\" was thought out when Gaeko hummed the guide track but could not find the right lyrics, causing him to pick a word listeners would easily sing along to. The song was released on July 16 as part of the album; on its release day, the album had a live showcase in Seoul which was described as \"explosive\" by Jessica Oak of Billboard. \nThe song discusses everyday hardships and the struggles of urban life. Representative lines include: \"살기보단 생존하기 바쁜 / 정수리는 넓어지고 평수가 작아지는 마음 / 속에 피어나 줬으면 해 한 송이의 평화 / 평화 진흙탕 속에 연화\" (transl. Busy surviving rather than living / the crown of my head grows wider as the space in my heart grows smaller / I hope a single flower of peace will bloom within / a lotus flower rising from the muddy mire of peace.) The song samples a section from Starship Orchestra's \"Yesterday\", released in 1980. DJ Premier's producing was described by Newsis as repetitive while still carrying the narrative, adding that DJ Premier's production aesthetic in the song consisted of heavy basslines and loops.\n\n## Music video\nA day before the release of the song, a teaser was released featuring stop-motion animations of Dynamic Duo and DJ Premier with a miniature DJ set and outfits for the characters. Coinciding with the release of the song, a music video was published. Described by Hypebeast as a \"flashy video\" matching the track's energy, the music video features numerous cuts between Dynamic Duo dancing in front of a large, yellow light, many mannequins placed in a room, and the DJ set of DJ Premier.\n\n## Reception\nKathleen Herrera of The K Meal said the song had \"insane beats\" creating momentum throughout the single and added that it becomes \"better and better\" with the \"sharp\" rapping. Herrera further stated that the music video contained \"expressive dancing\" and \"incredible\" visuals. Yoon So-yeon of Korea JoongAng Daily said that the song's \"dramatic melody\" and an easy to sing hook resulted in its acclaim. Newsis opined the song as \"another modern classic of hip-hop\" with Dynamic Duo's Korean style. Shin Hyun-tae, a committee member of the Korean Music Awards noted that challenge content has become \"meme-ified\", leading to cycles of media use. The refrain of \"Aeao\" is catchy and can appeal to numerous languages. DJ Premier's beat is \"perfectly suited\" for short form content, Shin said.\n\n## Commercial success\nIn 2023, nine years after its release, \"Aeao\" had a surge in popularity, alongside \"Smoke\" (2023), which was released for Street Woman Fighter 2 (2023). Both songs were popular among K-pop artists, who performed dances to the songs on short-form platforms, including V and Jung Kook of BTS, Exo, and Seventeen. This resulted in \"Aeao\" being included in the 2023 TikTok top 10 summer songs from South Korea as well as top 1 in TikTok's weekly popularity chart. The duo expressed gratitude for the song's resurgence, stating, \"The resurgence of \"Aeao\" was equally surprising. It was astonishing to see a song we never anticipated gaining popularity, particularly due to the trend of short-form content.\"  \nThey said in an interview with Channel A that the reason the song went viral was presumably due to the \"easy-to-follow chorus\"; they also said they learned their song went viral after checking its popularity on TikTok, a platform they rarely use. The TikTok popularity as well as the spread of lip-syncing and photo editing content using the song prompted the duo to create their own TikTok account. Videos of the song accumulated approximately 130 million views across Instagram Reels, TikTok, and YouTube Shorts while accumulating over 100 million streams on Spotify across all of the song's versions. \"Aeao\" was announced to be included in the NBA 2K26 basketball game soundtrack after being featured in the franchise's soundtrack in 2015. On November 28, the song started entering the top song charts of Shazam, a music recognition platform, in nine countries in Asia. It gained top 85 in Thailand and top 89 in Korea. \"Aeao\" entered the Apple Music Hip-Hop/Rap song charts in 11 other Asian countries and gained number one in iTunes Thailand.\n\n## Credits and personnel\nCredits adapted from Apple Music (United States).\n\nDynamic Duo – performer\nChoiza – vocals, songwriter\nGaeko – vocals, songwriter\nChris Martin – composer\nJacques Burvick – composer\nDJ Premier – producer",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4920997",
+   "title": "S.O.S.A. (Save Our Streets AZ)",
+   "url": "https://en.wikipedia.org/wiki/S.O.S.A._(Save_Our_Streets_AZ)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Animal AZ song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "S.O.S.A. (Save Our Streets AZ) is a compilation album made to promote AZ's then-upcoming album 9 Lives. It features ten tracks, and has songs that are not found on AZ's other albums along with songs that ended up making it on the 9 Lives album. It was distributed in the streets, as AZ was a free agent at the time and was in the process of finding a new label after Noo Trybe Records let him go.\n\n## Samples\nProblems\n\n\"All This Love\" by Debarge\nLet Us Toast\n\n\"I Forgot to Be Your Lover\" by The Mad Lads\nLove Me in Your Special Way\n\n\"Love Me in a Special Way\" by DeBarge\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-396695",
+   "title": "DJ Premier",
+   "url": "https://en.wikipedia.org/wiki/DJ_Premier",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "AEAO Dynamic Duo song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Christopher Edward Martin (born March 21, 1966), known professionally as DJ Premier (also known as Preemo), is an American record producer and DJ. He formed the hip-hop duo Gang Starr alongside American rapper Guru, with whom he has released seven albums. He formed another hip-hop duo, PRhyme—with American rapper Royce da 5'9\"—in 2014, with whom he has released two albums.\nIn mid-2014, Premier collaborated with Korean hip-hop group Dynamic Duo on two singles \"AEAO\" and \"Animal\", which were both warmly received.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4167805",
+   "title": "DJ Premier production discography",
+   "url": "https://en.wikipedia.org/wiki/DJ_Premier_production_discography",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "DJ Premier",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The following list contains songs produced, co-produced or remixed by hip-hop producer DJ Premier.\n01. \"AEAO\"\n02. \"Animal\"\n14. \"Animals\" (featuring Anderson .Paak) {additional production by BMB Spacekid}",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7015044",
+   "title": "Dynamic Duo (South Korean duo)",
+   "url": "https://en.wikipedia.org/wiki/Dynamic_Duo_(South_Korean_duo)",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "AEAO Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Dynamic Duo (Korean: 다이나믹듀오; often stylized as Dynamicduo) is a South Korean hip hop duo that consists of rappers Choiza and Gaeko. They rose to fame with their 2004 debut album, Taxi Driver, which became the best-selling Korean hip hop album ever. They are signed to Amoeba Culture, a hip hop record label that they founded in 2006.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4921798",
+   "title": "Aziatic",
+   "url": "https://en.wikipedia.org/wiki/Aziatic",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Animal AZ song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Aziatic is the fourth solo studio album by American rapper AZ. It was released on June 11, 2002 via Motown. Recording sessions took place at Sweet Mountain Studios in Englewood and Power Station in New York. Production was handled by Chop D.I.E.S.E.L., Buckwild, Miller Time, Precison, Baby Paul, DR Period, L.E.S., Mike Risko, Portiay and Big Joe, with Damian \"Deo\" Blyden, Kedar Massenburg and AZ serving as executive producers. It features guest appearances from Animal, DJ Rogers Jr., El Shabar, Nas and Trav.\nThe album peaked at number 29 on the Billboard 200 and number 5 on the Top R&B/Hip-Hop Albums in the United States. Its lead single, \"I'm Back\", made it to number 63 on the Hot R&B/Hip-Hop Songs. The song \"The Essence\" off of the album was nominated for a Grammy Award for Best Rap Performance by a Duo or Group at the 45th Annual Grammy Awards, but lost to Outkast's \"The Whole World\".\n\n## Background\nAfter two albums that received vastly differing responses —Pieces of a Man and 9 Lives— AZ's fourth solo full-length is considered the rapper's comeback album, which restored his credibility. The project features AZ's flow and style over melodic, soulful production. It also marks his second and final studio album for Motown Records.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:42+00:00"
+}

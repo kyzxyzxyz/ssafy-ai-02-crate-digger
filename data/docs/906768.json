@@ -1,0 +1,297 @@
+{
+ "song_id": 906768,
+ "full_title": "Since I Left You by The Avalanches",
+ "queries": [
+  "Since I Left You The Avalanches song",
+  "Autumn In New York The Command All-Stars song",
+  "Daddy Rich Rose Royce song",
+  "The Sky’s The Limit The Duprees song",
+  "Since I Left You The Avalanches album",
+  "Robbie Chater"
+ ],
+ "candidates": [
+  {
+   "title": "Since I Left You (song)",
+   "url": "https://en.wikipedia.org/?curid=12915908",
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/?curid=597684",
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "New York City",
+   "url": "https://en.wikipedia.org/?curid=645042",
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of films shown at the New York Film Festival",
+   "url": "https://en.wikipedia.org/?curid=40171096",
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "New Jersey",
+   "url": "https://en.wikipedia.org/?curid=21648",
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ray Charles (conductor)",
+   "url": "https://en.wikipedia.org/?curid=2704543",
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Persuasive Percussion Volume 3",
+   "url": "https://en.wikipedia.org/?curid=66215694",
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Car Wash (film)",
+   "url": "https://en.wikipedia.org/?curid=1196030",
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Carnival (¥$ song)",
+   "url": "https://en.wikipedia.org/?curid=76077263",
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Car Wash (soundtrack)",
+   "url": "https://en.wikipedia.org/?curid=16788592",
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "List of songs recorded by Beyoncé",
+   "url": "https://en.wikipedia.org/?curid=25660116",
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Back Again! (Mr. Cheeks album)",
+   "url": "https://en.wikipedia.org/?curid=28971739",
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Eisley",
+   "url": "https://en.wikipedia.org/?curid=1414694",
+   "query": "The Sky’s The Limit The Duprees song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Keke Palmer",
+   "url": "https://en.wikipedia.org/?curid=4808226",
+   "query": "The Sky’s The Limit The Duprees song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of one-hit wonders in the United States",
+   "url": "https://en.wikipedia.org/?curid=154265",
+   "query": "The Sky’s The Limit The Duprees song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "AVN Awards",
+   "url": "https://en.wikipedia.org/?curid=1856911",
+   "query": "The Sky’s The Limit The Duprees song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 30 for 30 films",
+   "url": "https://en.wikipedia.org/?curid=74360981",
+   "query": "The Sky’s The Limit The Duprees song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frontier Psychiatrist",
+   "url": "https://en.wikipedia.org/?curid=3617548",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "Robbie Chater",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-906768",
+   "title": "Since I Left You by The Avalanches — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-since-i-left-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Since I Left You” is the third single off The Avalanches‘ debut album of the same name.\n\nThe most prominent sample in the song is a vocal rip of “Everyday” by The Main Attraction.\n\nThere are many other samples layered throughout the song, in the form of both orchestrations and doo-wop vocals. These include:\n\n\n\n“Daddy Rich” by Rose Royce\n\n“Anema e Core” by Tony Mottola\n\n“By The Time I Get To Phoenix” by Tony Mottola provides the prominent flute featured in the song.\n\n“The Sky’s The Limit” by The Duprees provides the doo-wop vocals mentioned earlier.\n\n“Take Off Your Make Up” by Lamont Dozier\n\n“Let’s Do The Latin Hustle” by Klaus Wunderlich",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-89e54be1-64b2-45e8-aff3-8f4605e73873",
+   "title": "Since I Left You by The Avalanches — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/89e54be1-64b2-45e8-aff3-8f4605e73873",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Since I Left You (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: Autumn In New York - The Command All-Stars: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Daddy Rich - Rose Royce: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, disco)\n- 샘플링: The Sky’s The Limit - The Duprees: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Anema E Core - Tony Mottola: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz)\n- 샘플링: By the Time I Get to Phoenix - Tony Mottola: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz)\n- 샘플링: Take Off Your Make Up - Lamont Dozier: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: motown, r&b, soul)\n- 샘플링: Let’s Do the Latin Hustle - Klaus Wunderlich: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: easy listening)\n- 샘플링: Everyday - The Main Attraction: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7459703",
+   "title": "Since I Left You by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7459703",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line, heavily featured in the song, is sampled from The Main Attraction’s “Everyday.”\n\nhttps://www.youtube.com/watch?v=P8Nq_8io-Xg\n\nInterestingly enough, the actual line in the original song is “since I met you…”\n\nThe Avalanches changed the title without actually altering the sample, letting our preconceptions correct the mistake for us.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10196987",
+   "title": "Since I Left You by The Avalanches — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10196987",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample is from the 1986 TV movie Club Med. (9:50 in the embedded clip)\n\nhttps://youtu.be/AhP_1uvzkmo?t=9m50s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-12915908",
+   "title": "Since I Left You (song)",
+   "url": "https://en.wikipedia.org/wiki/Since_I_Left_You_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Since I Left You\" is a song by Australian electronic dance music group the Avalanches. It was released as the third single from the group's debut studio album of the same name on 5 February 2001. Produced by group members Robbie Chater and Darren Seltmann, \"Since I Left You\" utilizes numerous samples of other artists' material. The song's chorus is a prominent vocal sample of the Main Attraction's \"Everyday\" (1968).\nThe song was critically acclaimed by listeners and music critics alike, who praised its sample-based production and upbeat atmosphere; several publications named it one of the best singles of 2001. \"Since I Left You\" appeared in the singles charts of Australia and several European countries, never reaching the top ten. A surrealistic music video for the song was directed by Rob Leggatt and Leigh Marling, and depicts two miners who find a mysterious passage into a dance studio. It won the group an MTV Europe Music Award for Best Video.\n\n## Background and composition\nThe Avalanches started working on their debut album in 2000. Production was handled by group members Robbie Chater and Darren Seltmann, who composed the album's songs by sampling music from vinyl records and manipulating them using Yamaha Promix 01 and Akai S2000 samplers. The song \"Since I Left You\" was recorded by the group at Soft Light Bistro. Its final mixing process was carried out at the Sing Sing recording studio by Chater, Seltmann and Tony Espie.\n\nA dance song of four minutes and twenty-two seconds in length, \"Since I Left You\" is primarily sample-based. The track features doo-wop vocal harmonies and employs various pieces of instrumentation, including organs, flutes and acoustic guitars. Its chorus, sampled from \"Everyday\" by the Main Attraction, features a woman singing about leaving her lover. The \"Everyday\" sample was the final element of \"Since I Left You\" to be added by Chater and Seltmann, and the former stated that its addition was a moment when they \"really succeeded in writing a pop song.\" The original song described a woman's happiness after meeting a man, but Chater and Seltmann re-arranged various vocals to make the final sample appear to describe a break-up. Other sample sources include Rose Royce's \"Daddy Rich\", Tony Mottola's \"Anema e core\" and \"By the Time I Get to Phoenix\", the Duprees' \"The Sky's the Limit\", Lamont Dozier's \"Take Off Your Make-Up\" and Klaus Wunderlich's \"Let's Do the Latin Hustle\".\n\n## Release\nA demo version of \"Since I Left You\" was included on a mixtape sold by the Avalanches at their gigs in mid-2000 in an attempt to prevent the spreading of bootlegged copies of an unfinished version of the group's debut album – the tape was re-released with the title Gimix later that year. The finished version of the track was included on their debut album Since I Left You and subsequently released as its third single on 5 February 2001. The CD single contained the non-album track \"Everyday\" and a remix by English electronic musician Andy Votel of a previously released B-side, \"Thank You Caroline\". Remixes of \"Since I Left You\" by alternative music band Stereolab and producers Prince Paul and Cornelius were created for the single's American release.\n\n## Commercial performance\n\"Since I Left You\" entered the Australian national singles chart at number 67 on the week ending 19 February 2001, spending an additional week on the chart before dropping out. The track entered and peaked at number 16 on the UK Singles Chart on the issue dated 7 April 2001, spending a total of seven weeks on the chart. In the Netherlands, it charted for one week at number 97. \"Since I Left You\" debuted at its peak position of 29 in Ireland and remained on the singles chart for five weeks.\n\n## Critical reception\n\"Since I Left You\" received widespread critical acclaim. Sal Cinquemani of Slant Magazine gave the song a positive review, praising it for \"allow[ing] the sampled performances to truly glisten.\" Allmusic's MacKenzie Wilson also spoke favourably of \"Since I Left You\", remarking that it \"leaves listeners spellbound and in a summer dreamscape of lushness and simplicity.\" Matt LeMay of Pitchfork wrote that the \"beauty\" of the song \"lies in the way that the Avalanches turn obvious sonic mismatches into something all their own\". Playlouder named \"Since I Left You\" the twenty-ninth best single of 2001, calling it \"shimmeringly gorgeous\" and \"much greater than the sum of its parts, and the parts were pretty good to start with.\" NME and Rockdelux both included the track in their respective year-end best single lists.\nPitchfork placed \"Since I Left You\" at number 40 on their list of the best singles of the 2000s. The song also ranked number 69 on Stylus Magazine's decade-end list, with writer Ally Brown commenting: \"A decade in, nothing's come close to matching 'Since I Left You''s distillation of pure joy from a hundred different songs.\" Q included \"Since I Left You\" in their lists of the Ultimate Music Collection and the 1,001 Best Songs Ever.\nIn 2025, the song ranked 93 on the Triple J Hottest 100 of Australian Songs.\n\n## Music video\nThe music video for \"Since I Left You\" was directed by Rob Leggatt and Leigh Marling, both members of the Blue Source video direction team. It follows the story of two miners in a black-and-white world who find a passage into a dance studio situated in a colour world. The majority of the video consists of one of the miners dancing with two dancers, with the other not having the courage or skill to join in. The video ends with the dancing miner finding love with one of the dancers, thus leaving his friend, who fades back into black-and-white. The principal miner, 'Arthur' was performed by the Welsh choreographer and cameo actor Steve Elias. The Avalanches had originally envisioned a video concept involving synchronized swimmers on an ocean cruise liner, but their record company rejected it.\nThe clip later won Best Video at the 2001 MTV Europe Music Awards. Pitchfork placed it at number four on their list of the Top 50 Music Videos of the 2000s, with writer Scott Plagenhoef noting that the video \"transform[s] the disparate and the out-of-place into something new and joyful, and it does that with the right blend of heart and surrealism.\"\n\n## Credits and personnel\nCredits for \"Since I Left You\" adapted from CD single and Since I Left You album liner notes.\n\nRecording\nRecorded at Soft Light Bistro.\nFinal mix at Sing Sing.\nPersonnel\nRobbie Chater – arrangement, mixing, production, sampling, songwriting\nTony Diblasi – songwriting\nEdward Drennen – songwriting (\"Let's Do the Latin Hustle\" sample)\nTony Espie – mixing\nGordon McQuilten – piano, percussion, songwriting\nDarren Seltmann – arrangement, mixing, production, sampling, songwriting\nJeanne Salo – songwriting (\"Everyday\" sample)\nJimmy Webb – songwriting (\"By the Time I Get to Phoenix\" sample)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-597684",
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/wiki/Since_I_Left_You",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Since I Left You The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Since I Left You is the debut studio album by Australian electronic music group The Avalanches, released on 27 November 2000 by Modular Recordings. It was produced by group members Robbie Chater and Darren Seltmann (under the pseudonym Bobbydazzler), and samples extensively from various genres. The album was recorded and produced at two separate, near-identical studios by Chater and Seltmann, exchanging audio mixes of records they sampled.\nAfter the album's positive reception in Australia, the duo considered an international release – its date was held back until 2001 in the United Kingdom and North America and appeared in slightly altered forms. The delay and changes occurred so that the group could obtain permission to use the samples or use replacements. Four singles were released from the album: \"Electricity\", \"Frontier Psychiatrist\", \"Since I Left You\", and \"Radio\". The group promoted the album by organising headlining tours in Australia, Europe and the United States.\nSince I Left You was acclaimed by critics. It peaked in the top 30 on the ARIA Albums Chart, number 12 in Norway, number eight on the UK Albums Chart and, in the United States, at number ten on the Top Electronic Albums chart and in the top 40 on the Top Heatseekers chart. At the ARIA Music Awards of 2001, it won in four categories: Breakthrough Artist – Album, Best Dance Release, Producer of the Year for Bobbydazzler, and Breakthrough Artist – Single for \"Frontier Psychiatrist\". Since I Left You became one of the best-reviewed albums of the 2000s, and was listed at number ten in the book 100 Best Australian Albums.\n\n## Production\nThe Avalanches began work on the album in 1999 under the working title Pablo's Cruise, primarily working with a Yamaha Promix 01 and Akai S2000 samplers. Group members Darren Seltmann and Robbie Chater spent hours sampling music from vinyl records to create the songs on the album: Chater has estimated that there are over 3,500 samples that were used overall although some estimate the number to be much lower, roughly 900. After sampling and arranging, the pair would swap their tapes, listen to each other's ideas, and expand on whatever they had heard. Despite working separately, both Chater and Seltmann had nearly identical studio set-ups.\nInitially, Seltmann and Chater were not planning for an international release. They were not concerned with copyright restrictions and so did not keep a list of which tracks were being sampled. According to Chater, they \"were really unorganised and were just sampling on the fly as tracks progressed ... We had no idea the record would get such a wide-scale release so we saw no need to keep track of what we were using – we were definitely guilty of harbouring a 'No-one's going to listen to it anyway' sort of attitude.\" The sources span many different styles of music, sampling artists such as Françoise Hardy, Blowfly, Sérgio Mendes, Raekwon, Wayne and Shuster, and Madonna. Seltmann felt that \"[t]he more rejected and unwanted the record that a sample comes from, the more appealing it is, I guess it's almost a reaction to rare record finding, but occasionally things like 'Holiday' come up\". He described how making sample tapes for each other created some samples which were intended as \"funny samples\" that they had no original intention to get clearance for. In particular, Madonna's song \"Holiday\" was \"one of those where we put something together, ended it with \"Holiday\" and all had a big laugh. It ended up where we couldn't live without it so I guess we just had to make that one work\". Later, Seltmann and Chater had a few problems when trying to clear all the samples. One sample that had to be removed was from Rodgers and Hammerstein in the intro that featured harps and girls singing. After checking clearances, \"[t]he album is slightly different to its original form in that it had a whole new introduction, which apparently was really recognisable, so we had to take that off straight away\". The Avalanches worked with sample-clearance expert Pat Shannahan to clear the thousands of samples in the record. The group played their songs to flatmates to get input on which tracks were worth including on the album. \"Electricity\" was the first song the group felt that worked; it was a last-minute addition to the album as The Avalanches felt the song \"still sounds good\". In February 2000, Seltmann (as Dazzler) and Chater (as Bobby C) finished production on the album under the pseudonym Bobbydazzler, and its official title was revealed as Since I Left You in March 2000.\n\n## Style and themes\nSince I Left You was originally developed to be a concept album. Chater described its initial theme as a love story, \"an international search for love from country to country. The idea of a guy following a girl around the world and always being one port behind. And that was just because we had all these records from all over the world, and we'd like to use all that stuff.\" The idea was ultimately abandoned when the group felt they should not make their themes too obvious. The album's sound was in response to dance music at that time, that Chater felt was \"about big drums, big production: think of a record like the Chemical Brothers' 'Block Rockin' Beats', with those amazing drums, and how huge those records sounded\". The group felt their early music could not compare to that sound and desired a recording with less bass that was influenced by 1960s music such as the Beach Boys and Phil Spector.\n\n## Release\nWhen Since I Left You was being recorded, The Avalanches had trouble choosing songs to be released as singles, finding them not sounding as good outside the context of the album. On 13 September 1999, they issued \"Electricity\" as a four-track 12\" vinyl single in Australia (on Modular Recordings) and as a two-track 7\" vinyl single in the United Kingdom (on Rex Records). Chater felt that Modular was very patient with the group releasing the record. On 21 August 2000, \"Frontier Psychiatrist\" was released as the second single from the album by Modular in Australia in both a four-track and two-track version. The initial release date for Since I Left You was going to be 11 September; however, it was delayed due to issues with sample clearance. On 27 November, the album was issued in Australia with plans to have a worldwide release in early 2001. The later release date outside Australia was due to additional sample clearances needed for international markets. To celebrate the album's release in Melbourne, the group had a boat cruise party through Port Phillip Bay. On 5 February 2001, they released the album's title track as the third single in Australia, and followed on 23 July with \"Radio\".\nIn April, Since I Left You was released in the UK through XL Recordings with the album selling far more copies than the label's original target amount. On 28 April, it entered the UK Album Charts, which peaked at number eight and remained in the chart for 25 weeks. In late March, the single \"Since I Left You\" was issued in the UK and entered the charts at number 16 on 7 April 2001. On 6 November, Since I Left You was released in the United States by Sire Records, and charted on the US Top Electronic Albums, peaking at number ten, and on the Top Heatseekers chart, peaking at number 31. The album artwork features an excerpt of Sinking of USS President Lincoln by Fred Dana Marsh (1920).\n\n## Versions\nSeveral versions of the album were created due to sample clearance difficulties.\nIn 2000, Zomba Records released a promo CD of an earlier version of the album containing all original samples and an extra track after \"Stay Another Season\" titled \"With My Baby\", which also appeared as a B-side on the \"Frontier Psychiatrist\" single in Australia.\nFor the first international release, multiple samples had to be cut from the original Australian release, including dialogue by Robert De Niro from the film Midnight Run, an Ennio Morricone excerpt, and flute sounds from War's \"H2 Overture\". A version of \"Frontier Psychiatrist\" with re-recorded vocal lines instead of samples was also included on this release; the original was restored on later releases. A mixtape named Gimix was sold as tour merch in 2000, designed to combat bootlegged copies of the album which were circulating due to the album's publishing delays. The mixtape contains tracks from Since I Left You, songs sampled on the album, songs with copyright clearance problems, and other favorites of the group.\nIn July 2011, a deluxe reissue of Since I Left You was announced that would include the original album as well as a bonus disc containing b-sides, demo tracks and remixes of songs from the original album by artists including El Guincho, MF Doom, Black Dice, and The Avalanches themselves. In 2016, it was announced that a reissue of Since I Left You would be released on 27 January 2017 in a limited edition of five thousand copies. Fans were allowed to vote on which colour vinyl the album would be pressed on, as well as which record store the album would be sold at. In December 2017, some retailers listed a 33-track deluxe edition of the album online. The deluxe edition features alternate artwork and a collection of new remixes from MF Doom, Deakin, Leon Vynehall, Canyons, Sinkane, Sun Araw, Black Dice, and Edan alongside select previously released remixes, and the original demo of Thank You Caroline. In November 2018, the band promised the deluxe edition was \"nearly ready\". The deluxe edition (now named the 20th Anniversary Edition) finally released on June 4, 2021.\n\n## Tour\nTo promote Since I Left You, The Avalanches organised their first Australian head-lining tour in October 2000, planning to head to all the capital cities. All dates on the tour were sold out. In their Brisbane show, Seltmann broke his leg in an on-stage collision with bass guitarist and singer Tony Di Blasi. From January to February 2001, The Avalanches toured with the Big Day Out festival in Australia, visiting four capital cities. While on tour in Europe, Seltmann broke his other leg, thereafter the rest of the tour's shows were DJ sets. The British dance music magazine Muzik awarded The Avalanches as best live act.\n\n## Critical reception\nSeltmann and Chater did not initially think that Since I Left You would receive much attention. However, the album garnered widespread critical acclaim from the music industry. At Metacritic, which assigns a normalised rating out of 100 to reviews from mainstream critics, it received an average score of 89, based on 21 reviews. It became one of the best reviewed albums of 2000, as well as being the highest rated dance album on that site. The album peaked in the top 30 on the ARIA Albums Chart and number 12 in Norway on the VG-lista Top 40 Albums Chart. At the ARIA Music Awards of 2001, The Avalanches won four awards from nine nominations, including Breakthrough Artist – Album, Best Dance Release and Producer of the Year (for Chater and Seltmann aka Bobbydazzler) for Since I Left You. The fourth award win was for the related single \"Frontier Psychiatrist\" as Breakthrough Artist – Single.\nChristian Ward of NME hailed it as \"a joyous, kaleidoscopic masterpiece of sun-kissed disco-pop\", and Andy Battaglia from The A.V. Club called it \"a psychedelic disco fry-up\", while Andy Kellman of AllMusic called it one of the most intimate and emotional dance records that is not vocal-based. Marc Savlov of The Austin Chronicle found the album as surprising as \"Primal Scream's life-changing Screamadelica was a decade ago. It's downright shocking how fun this is\". Pitchfork's Matt LeMay credited The Avalanches for developing a \"unique context\" for the songs without compromising their original \"distinct flavor\" and said that the album \"sounds like nothing else\" because of how the samples are employed rather than their quality or volume. Q magazine's Gareth Grundy remarked that its clever music is delivered as engagingly as \"more conventional dance sounds\" and that the album \"finally fulfils sampling's original promise\" of producing new, extraordinary sounds from artfully appropriated pieces of existing songs. Amy Bell of Drowned in Sound praised it as one of the year's best albums.\nRobert Christgau of The Village Voice was less enthusiastic and said that The Avalanches deliver \"the long-promised new-songs-from-old-songs trick, in which untrackable samples are stitched together until they mesh into compelling music that never existed before. Unfortunately, the music in question is string-section disco.\" Stylus Magazine's Tyler Martin felt that the tracks lack innovation, nuance, and rhythmic complexity, but that several of them are exceptional. The website later placed the album at number 16 on their list of top 50 albums from 2000 to 2005. In a retrospective review for The New Rolling Stone Album Guide, Michaelangelo Matos praised The Avalanches' balance of \"the familiar and obscure\" through their sampling techniques and their \"playful, airy grooves\", as well as the album's \"surprisingly resonant emotional core\".\n\n## Personnel\nCredits according to album notes and AllMusic.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-66215694",
+   "title": "Persuasive Percussion Volume 3",
+   "url": "https://en.wikipedia.org/wiki/Persuasive_Percussion_Volume_3",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Autumn In New York The Command All-Stars song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Persuasive Percussion Volume 3 is a studio album by The Command All Stars. It was produced by Enoch Light and released in 1960 on Light's Command Records label (catalog no. RS 817-SD). The featured musicians included Tony Mottola (guitar), Doc Severinsen (trumpet), Bobby Byrne (trombone), Bobby Haggart, Phil Bodner (piccolo), and Stan Webb (saxophone). The album cover artwork is by abstract painter Josef Albers.\nPersuasive Percussion Volume 3 debuted on the Billboard magazine pop album chart on May 1, 1961, peaked at the No. 3 spot, and remained on the chart for 51 weeks.\nAllMusic gave the album a rating of two-and-a-half stars. Reviewer Dave Nathan wrote: \"This is one in a series of LP's that Command records issued to show off its considerable recording skills rather than for any lasting musical value.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-16788592",
+   "title": "Car Wash (soundtrack)",
+   "url": "https://en.wikipedia.org/wiki/Car_Wash_(soundtrack)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Daddy Rich Rose Royce song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Car Wash: Original Motion Picture Soundtrack is a soundtrack double album released by the funk band Rose Royce on the MCA label in September 1976. It was produced by Norman Whitfield. It is the soundtrack/film score to the 1976 hit comedy Car Wash that featured Richard Pryor and George Carlin and is also the debut album for Rose Royce.\n\n## History\nAlthough Rose Royce had already recorded most of a non-soundtrack album prior to Car Wash, their producer Norman Whitfield insisted that they record new material for the film's score. Initially, the film's producers approached Whitfield with a basic plot, and Whitfield set about creating the music for a film that, at that point, had not even been written yet.\nThe album was a major success, yielding three Billboard R&B Top Ten singles: \"Car Wash\", \"I Wanna Get Next to You\", and \"I'm Going Down\". The title track was also a number one single on the Billboard pop charts.  The album was digitally remastered and reissued on CD in 1996 by MCA Records.  The Car Wash soundtrack won a 1977 Grammy Award for Best Score Soundtrack Album.\n\n## Personnel\nRose Royce\n\nKenji Brown – guitar\nLequeint \"Duke\" Jobe – bass\nVictor Nix – keyboards\nHenry Garner – drums\nKenny Copeland – trumpet, lead vocals on \"I Wanna Get Next to You\"\nFreddie Dunn – trumpet\nMichael Moore – saxophone\nTerry Santiel – congas\nGwen \"Rose\" Dickey – vocals\nAdditional musicians/personnel\n\nMark Davis, Ben Wilber – keyboards\nMelvin \"Wah-Wah Watson\" Ragin – guitar\nBrian Haner – guitar\nRichard Pryor – dialogue on \"Richard Pryor Dialogue\"\nThe Pointer Sisters – vocals on \"You Gotta Believe\"\nProduction\n\nNorman Whitfield – producer, recording engineer\nBaker Bigsby, Cal Harris, Leanard Jackson – recording engineer\nClay McMurray – recording engineer, album coordinator\nPaul Riser – orchestra direction",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

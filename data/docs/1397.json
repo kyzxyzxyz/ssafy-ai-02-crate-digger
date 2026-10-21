@@ -1,0 +1,495 @@
+{
+ "song_id": 1397,
+ "full_title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2)",
+ "queries": [
+  "Xxplosive Dr. Dre song",
+  "CB#5 Ralph Vargas song",
+  "2001 Dr. Dre album",
+  "Dr. Dre producer",
+  "Mel-Man producer",
+  "Sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "Xxplosive",
+   "url": "https://en.wikipedia.org/?curid=31343612",
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fuck You (Dr. Dre song)",
+   "url": "https://en.wikipedia.org/?curid=2304139",
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dr. Dre discography",
+   "url": "https://en.wikipedia.org/?curid=8259774",
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Forgot About Dre",
+   "url": "https://en.wikipedia.org/?curid=3962844",
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2001 (Dr. Dre album)",
+   "url": "https://en.wikipedia.org/?curid=1966560",
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Permian–Triassic extinction event",
+   "url": "https://en.wikipedia.org/?curid=24749",
+   "query": "CB#5 Ralph Vargas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deaths in June 2025",
+   "url": "https://en.wikipedia.org/?curid=78522292",
+   "query": "CB#5 Ralph Vargas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deaths in April 2026",
+   "url": "https://en.wikipedia.org/?curid=81906136",
+   "query": "CB#5 Ralph Vargas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rosa Parks",
+   "url": "https://en.wikipedia.org/?curid=26458",
+   "query": "CB#5 Ralph Vargas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Primetime Emmy Award for Outstanding Supporting Actor in a Limited or Anthology Series or Movie",
+   "url": "https://en.wikipedia.org/?curid=4055672",
+   "query": "CB#5 Ralph Vargas song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dr. Dre production discography",
+   "url": "https://en.wikipedia.org/?curid=14193166",
+   "query": "2001 Dr. Dre album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Compton (album)",
+   "url": "https://en.wikipedia.org/?curid=47403475",
+   "query": "2001 Dr. Dre album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dr. Dre",
+   "url": "https://en.wikipedia.org/?curid=8083",
+   "query": "Dr. Dre producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fuck wit Dre Day (And Everybody's Celebratin')",
+   "url": "https://en.wikipedia.org/?curid=2927610",
+   "query": "Dr. Dre producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mel-Man",
+   "url": "https://en.wikipedia.org/?curid=62984087",
+   "query": "Mel-Man producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mel Brooks",
+   "url": "https://en.wikipedia.org/?curid=20218",
+   "query": "Mel-Man producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mel Brooks on screen and stage",
+   "url": "https://en.wikipedia.org/?curid=66646505",
+   "query": "Mel-Man producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mel Stuart",
+   "url": "https://en.wikipedia.org/?curid=2111767",
+   "query": "Mel-Man producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mel B",
+   "url": "https://en.wikipedia.org/?curid=262482",
+   "query": "Mel-Man producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1397",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 곡 설명",
+   "url": "https://genius.com/Dr-dre-xxplosive-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A classic of West Coast rap by some of the masters of the art. This track off Dr. Dre’s classic album 2001 features his old pals from Death Row Records Kurupt and Nate Dogg, as well as 2 of his proteges in Hittman and Six-Two.\n\n“Xxplosive” contains a sample from Soul Mann & The Brothers’s song “Bumpy’s Lament”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-201",
+   "title": "Ain’t No Fun (If the Homies Can’t Have None) by Snoop Dogg (Ft. Kurupt, Nate Dogg & Warren G) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Snoop-dogg-aint-no-fun-if-the-homies-cant-have-none-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Sharing is caring” is a motto that Snoop Dogg and his homies lived by when it came to bouncing biatches between each other. “Ain’t No Fun” is one of the more popular songs on the Doggystyle album, which led to it being released as a promo single and receiving radio airplay for its clean version. The song has been sampled and interpolated by a number of artists, including the featured artists rehashing their own lines on other songs.\n\nIn a 2016 interview with TIDAL, Warren G was asked about the “Ain’t No Fun (If the Homies Can’t Have None)” lifestyle:\n\nWe had a lot of women and they was with it, too. Shit. We was having fun — it was protected. They’d have a bunch of their friends and we’d have a bunch of our guys and we’d just … fuck!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-2223881",
+   "title": "Bumpy's Lament by Soul Mann & The Brothers — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Soul-mann-and-the-brothers-bumpys-lament-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the greatest instrumentals you will ever hear, it explains why so many artist sampled it from Dr. Dre to Lil Kim.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-920",
+   "title": "This Can't Be Life by JAŸ-Z & Beanie Sigel (Ft. Scarface) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jay-z-and-beanie-sigel-this-cant-be-life-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “This Can’t Be Life” Jay-Z, Beanie Sigel and Scarface present their most pensive and mournful selves, openly wondering if there’s any point to living through pain. Scarface’s heart-breaking guest verse is often thought of as one of the best of all-time.\n\nThe beat is the first-ever produced by Kanye West for his big brother. It is a West soul-sampling classic, built around Harold Melvin and the Bluenote’s “I Miss You.” The drums are sampled directly from Dr. Dre’s “Xxplosive.”\n\nKanye West discussed the process of creating and pitching this beat in his song “Last Call.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-50785",
+   "title": "Bag Lady by Erykah Badu — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Erykah-badu-bag-lady-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lyrics by Badu, music by Badu and Andre Young. Production by Badu and James Poyser.\n\nIn this song, Badu sings to women who carry around emotional baggage from past relationships in which men did not treat them as they should have. Badu sings from the heart and with a lot of feeling.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3985380",
+   "title": "Dope Niggaz by Lil Wayne (Ft. Snoop Dogg) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lil-wayne-dope-niggaz-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is about how Lil Wayne reacts to people he knows, and what they do. He also features Snoop Dogg, marking their first collaboration since David Banner’s “9mm” AKA “Speaker”. The song also samples the beat from Dr. Dre’s song, “Xxplosive”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-283",
+   "title": "Guess Who's Back by Scarface (Ft. Beanie Sigel & JAŸ-Z) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Scarface-guess-whos-back-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Guess Who’s Back,” JAY-Z, Scarface, and Beanie Sigel talk about creating and distributing dope products. This song was produced by Kanye West in 2002, two years before the release of his debut album, The College Dropout.\n\nScarface spoke about his relationship with the Roc-A-Fella crew in a 2013 interview with Complex:\n\nI spent a lot of time with Kanye when Kanye was doing a lot of beats. Kanye stepped in on that album. It’s funny how that shit works. Me and JAY-Z would talk for hours. That’s my dog. We’re homies. I fuck with ‘em all. Guru, Kanye, JAY-Z, Beanie, everybody over there at Roc-A-Fella was family. The whole New York was like my extended family.\n\nFace also spoke about JAY-Z’s creative process:\n\nFor the longest I thought he had pre-written shit and he would drop that down. But as time went on, I realized he was a freak of nature. He can hear a beat three times, listen to the beat ride once all the way through, and then lay his verse. I’ll be at the board writing my verse and he’ll already be gone. He’ll come in there sit, chat, and laugh, and then the beat will come on and he’ll write that shit in the middle of a conversation. The music will be playing and he’ll zero in and be like, ‘Ooh, ooh,’ and then lay that shit.\n\nKanye mixed the drums from Dr. Dre’s “Xxplosive” with a sample from “Sunrise” by The Originals:\nhttps://www.youtube.com/watch?v=6wGgDgrSrMU",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-5331278",
+   "title": "Lifestyle by DJ Discretion (Ft. Hooligan Hefs & Youngn Lipz) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Dj-discretion-lifestyle-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "‘Lifestyle,’ is DJ Discretions first original work. Featuring Youngn Lipz and Hooligan Hef$.\n\nThe song got both Lipz and Hefs talking about their life from the trap and how it still impacts them today.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-0f05cc8a-ecf3-4286-abcc-5aa73e99b1a2",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/0f05cc8a-ecf3-4286-abcc-5aa73e99b1a2",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Xxplosive (Dr. Dre)의 샘플링 관계를 확인한 결과.\n- 샘플링: CB#5 - Ralph Vargas: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2873683",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2873683",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Fun Fact!\n\nOn the Censored version of this album, this song DOESN’T contain Kurupt’s verse. It was removed as his verse had WAY too many explicit words in it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7264168",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7264168",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "in 2012 Kendrick Lamar told Complex.com that this was his favorite verse on this song and tied with an Eminem verse for favorite on the whole album",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-778959",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/778959",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Nate’s verse on the Snoop Doggy Dogg song “Ain’t No Fun (If the Homies Can’t Have None)” from Snoop’s classic 1993 debut album Doggystyle. The original lines being referenced throughout the rest of Nate’s verse are\n\nWhen I met you last night, baby\nBefore you opened up your gap\nI had respect for you, lady\nBut now I take it all back\nCause you gave me all your pussy\nAnd you even licked my balls\n\nNate’s flow, rhyming style, and rhymes in his verse all seem to be reminiscent of the “Ain’t No Fun” verse",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-63476",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/63476",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line would serve as a concise definition of “bitch nigga” to generations of rappers",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-49697",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/49697",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Looks like Six is a fan of the “pull out method” of birth control (works 68% of the time!)\n\nContrary to popular belief, researchers have found that it is potentially as effective as condoms if done properly.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-512627",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/512627",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Chronic 2001 contained West Coast Hip Hop and G-funk.\nThe West Coast ‘rolling along’ could refer to the disk of this album being played, or as the time goes by at a chilled pace on the Coast – Westcoasting!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-45874",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/45874",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Hitting switches” is activating the hydraulics in one’s car (such as the ‘62 Impala mentioned above), thus causing the car to bounce up and down. See an example on a 1975 Impala here",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-46088",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/46088",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Six only knew her for a few days, but his pimpish ways convinced her to have sex with him and be one of his bitches.\n\n‘Pimping repays’ as:\n- Money invested in bitch to make her look appealing to customers\n- Bitch gets you the money back from her services\n\n= Safe investment",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-47358",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/47358",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The first “Six Deuce”  is a clever nickname for rapper Six-Two, who appears later on this song. The second “six deuce” refers to a 1962 Chevy Impala, pimped out with plush seats.\n\n\n\n A modified 1962 Chevy Impala",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20972306",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20972306",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Kurupt’s verse on Snoop Dogg’s “Ain’t No Fun” where he spits:\n\nI have no love for hoes\nThat’s something that I learned in Tha Pound\nSo how the fuck am I supposed\nTo pay this hoe just to lay this hoe?",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-63661",
+   "title": "Xxplosive by Dr. Dre (Ft. Hittman, Kurupt, Nate Dogg & Six2) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/63661",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to the chorus of Xscape’s 1995 single “Feels So Good”.\n\nhttps://youtu.be/0dWVfUqGfZw?t=50",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-31343612",
+   "title": "Xxplosive",
+   "url": "https://en.wikipedia.org/wiki/Xxplosive",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Xxplosive\" is a song by American rapper-producer Dr. Dre from his second studio album 2001 (1999). It features Kurupt, Nate Dogg, and Six-Two in the verses and Hittman singing the chorus. The song was released as a promo single, backed with \"Fuck You\".\nIn the clean version, Kurupt's verse is skipped due to how many explicit words there are.\n\n## Background\nThe instrumental for \"Xxplosive\" was originally made for rapper King T to be used on his debut Aftermath album The Kingdom Come, which saw its release delayed for several years until King T had left the label. It was also offered to LL Cool J, who recorded vocals for the track but ultimately turned it down, as \"it just didn't quite work, it wasn't right\".\n\n## Attribution controversy\nIn a 2012 interview with AllHipHop, former Dr. Dre collaborator Chris Taylor claimed to have helped create the production for \"Xxplosive\" and that Dr. Dre had not credited him for his contribution. Taylor alleged to have taken legal action after Dr. Dre failed to pay him the basic $1,500 fee for his work on the track; although Taylor still did not receive any official credit, he claimed the dispute forced Dr. Dre to properly credit co-producer Mel-Man for his production work on 2001.\n\n## Legacy\nIn his profile of Dr. Dre for Rolling Stone's 2005 list \"The Immortals: The Greatest Artists of All Time\", Kanye West claimed to have \"got his entire sound\" from \"Xxplosive\", admitting to have directly copied the drums for his production of the Jay-Z song \"This Can't Be Life\". West had previously referenced this on his 2004 song \"Last Call\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1966560",
+   "title": "2001 (Dr. Dre album)",
+   "url": "https://en.wikipedia.org/wiki/2001_(Dr._Dre_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Xxplosive Dr. Dre song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "2001 (also referred to as The Chronic 2001 or The Chronic II) is the second studio album by the American rapper and producer Dr. Dre. It was released on November 16, 1999, by Aftermath Entertainment and Interscope Records as the follow-up to his 1992 debut album, The Chronic. The album was produced mainly by Dr. Dre and Mel-Man, as well as Lord Finesse, and it features eighteen guest contributions. The artists with small appearances include Ms. Roq, Six-Two, Traci Nelson, Tray Deee, Defari, Knoc-turn'al, Time Bomb, King T, MC Ren, Kokane, Devin the Dude, and pornstar Jake Steed, while the ones with several appearances include Hittman, Snoop Dogg, Kurupt, Xzibit, Eminem, and Nate Dogg.\n2001 exhibits an expansion on Dre's debut G-funk sound and contains gangsta rap themes such as violence, crime, promiscuity, sex, drug use, and street gangs. The album debuted at number 2 on the U.S. Billboard 200 chart, selling 516,000 copies in its first week. It produced three singles that attained chart success and has been certified 6× Platinum by the Recording Industry Association of America (RIAA); as of August 2015 the album has sold 7,800,000 copies in the United States. 2001 was acclaimed by critics, many of whom praised the production and music, although some found the lyrics objectionable.\nAfter the release of Death Row's Chronic 2000, Interscope announced that Dr. Dre's album would now be named Chronic 2001: No Seeds through teaser posters displaying a \"Summer '99\" release date. Amongst the roster of guests listed on the posters were rappers Sticky Fingaz and RBX, who neither were featured on the finished album. Years later, in an interview with Sticky Fingaz, he stated the song featuring himself and RBX was the Eminem song \"Remember Me?\", which, at Eminem's request, was put aside for his then-upcoming album, The Marshall Mathers LP. Shortly after, Interscope began the main promotional campaign displaying a new release date, \"October 26th 1999\", and a new logo that drops the subtitle No Seeds. At this point, Priority decided not to honor the original agreement and threatened to sue Dr. Dre if the Chronic trademark were to be used in any capacity. Dre eventually decided to release the album as simply 2001 in November. Despite this, a marijuana leaf was added to the album cover next to 2001, a subtle nod to its original name.\nSome of the lyrics on the album used by Dre have been noted to be penned by several ghostwriters including Eminem, Jay-Z, and Hittman. Royce da 5'9\" was rumored to be a ghostwriter on the album and though he was noted for writing the last track, \"The Message\", he is not credited by his legal name or alias in the liner notes. A track he recorded on the album, originally named \"The Way I Be Pimpin'\", was later retouched as \"Xxplosive\". \"The Way I Be Pimpin'\" has Dr. Dre rapping penned verses by Royce and features Royce's vocals on the chorus. Royce wrote several tracks such as \"The Throne Is Mine\" and \"Stay in Your Place\" which were later cut from the album. The tracks have been leaked later on several mixtapes, including Pretox.\non several of 2001's tracks, including the hit single \"Still D.R.E.\". Storch would later go on to become a successful producer in his own right and has been credited as a co-producer with Dr. Dre on some of his productions since.\nThree singles were released from the album: \"Still D.R.E.\", \"Forgot About Dre\" and \"The Next Episode\". Other tracks \"Fuck You\", \"Let's Get High\", \"What's the Difference\" and \"Xxplosive\" were not officially released as singles but received some radio airplay which resulted in them charting in the Hot R&B/Hip-Hop Singles & Tracks. \"Still D.R.E.\" was released as the lead single in October 1999. It peaked at number 93 on the Billboard Hot 100, number 32 on the Hot R&B/Hip-Hop Singles & Tracks and reached number 11 on the Hot Rap Singles. It reached number six on the UK single charts in March 2000. The song was nominated at the 2000 Grammy Awards for Best Rap Performance by a Duo or Group, but lost to The Roots and Erykah Badu's \"You Got Me\".\n\"Forgot About Dre\" was released as the second single in 2000 and like the previous single, it was a hit on multiple charts. It reached number 25 on the Billboard Hot 100, number 14 on the Hot R&B/Hip-Hop Singles & Tracks and number 3 on the Rhythmic Top 40. It reached number seven on the UK single charts in June 2000. The accompanying music video won the MTV Video Music Award for Best Rap Video in 2000. The song won Dr. Dre and Eminem Best Rap Performance by a Duo or Group at the 2001 Grammy Awards.\n\"The Next Episode\" was released as the third and final single in 2000. It peaked at number 23 on the Billboard Hot 100, number 11 on the Hot R&B/Hip-Hop Singles & Tracks and number 2 on the Rhythmic Top 40. It peaked at number three on UK single charts in February 2001. It was nominated at the 2001 Grammy Awards for Best Rap Performance by a Duo or Group, but the award went to another single from the same album to Dr",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

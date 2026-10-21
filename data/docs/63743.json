@@ -1,0 +1,418 @@
+{
+ "song_id": 63743,
+ "full_title": "Thuggin' by Freddie Gibbs & Madlib",
+ "queries": [
+  "Thuggin’ Freddie Gibbs song",
+  "Way Star Rubba song",
+  "Thuggin' Freddie Gibbs & Madlib song",
+  "Piñata Freddie Gibbs & Madlib album",
+  "Madlib",
+  "Thuggin' Freddie Gibbs & Madlib sample"
+ ],
+ "candidates": [
+  {
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/?curid=49893925",
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs",
+   "url": "https://en.wikipedia.org/?curid=24765473",
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Piñata (Freddie Gibbs and Madlib album)",
+   "url": "https://en.wikipedia.org/?curid=40927786",
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Thuggin' (EP)",
+   "url": "https://en.wikipedia.org/?curid=33845780",
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Jeezy",
+   "url": "https://en.wikipedia.org/?curid=2275438",
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Juicy J",
+   "url": "https://en.wikipedia.org/?curid=341121",
+   "query": "Way Star Rubba song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rubber Soul",
+   "url": "https://en.wikipedia.org/?curid=74961",
+   "query": "Way Star Rubba song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Invincible (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1023623",
+   "query": "Way Star Rubba song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Elephant Eyes",
+   "url": "https://en.wikipedia.org/?curid=47248621",
+   "query": "Way Star Rubba song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Keep On Movin' (Soul II Soul song)",
+   "url": "https://en.wikipedia.org/?curid=11056357",
+   "query": "Way Star Rubba song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib",
+   "url": "https://en.wikipedia.org/?curid=1629703",
+   "query": "Thuggin' Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs discography",
+   "url": "https://en.wikipedia.org/?curid=45474081",
+   "query": "Thuggin' Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib discography",
+   "url": "https://en.wikipedia.org/?curid=10569769",
+   "query": "Piñata Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib Medicine Show",
+   "url": "https://en.wikipedia.org/?curid=27131840",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madvillainy 2: The Madlib Remix",
+   "url": "https://en.wikipedia.org/?curid=18395955",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deeper (EP)",
+   "url": "https://en.wikipedia.org/?curid=40865574",
+   "query": "Thuggin' Freddie Gibbs & Madlib sample",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-63743",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 곡 설명",
+   "url": "https://genius.com/Freddie-gibbs-and-madlib-thuggin-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A single from Madgibbs' (Freddie Gibbs and Madlib) collaboration project, Thuggin' EP, along with the duo’s 2014 LP, Piñata.\n\nA standout track on the LP, Gibbs raps about his gangsta side and street life.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-111",
+   "title": "Thuggish Ruggish Bone by Bone Thugs-N-Harmony (Ft. Shatasha Williams) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Bone-thugs-n-harmony-thuggish-ruggish-bone-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the Bone Thugs “feel good” song. The themes are premised on the facts that Bone Thugs are:\n\n1) Thuggish (Q.E.D.)\n\nand\n\n2) Ruggish (Bone Thugs coinage; an adjective to describe a “rogue”)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-a2c5da06-6024-4b45-bee1-18ed5c368624",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/a2c5da06-6024-4b45-bee1-18ed5c368624",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Thuggin’ (Freddie Gibbs)의 샘플링 관계를 확인한 결과.\n- 샘플링: Way Star - Rubba: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547385",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547385",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referencing Gabrielle Giffords, a politician that was nearly killed during a shooting spree by a lone gunman in a Tucson, Arizona parking lot.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10281995",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10281995",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Vocal sample from the 1972 Paramount film trailer of “The Legend of Nigger Charlie” starring Fred Williamson and directed by Martin Goldman.  Some of the dialogue even appears on the promo poster:\n\n\n\nHere’s the sample of the trailer on youtube:\nhttps://www.youtube.com/watch?v=yy0DqQ4NqTA&feature=youtu.be&t=18",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547419",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547419",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Literally: His uncle was dating a woman who got him addicted to crack cocaine. As the addiction took over he became a fiend, eventually robbing people to pay for more crack. His Uncle died when the man he was trying to rob shot and killed him.\n\nThis may be the same uncle Freddie Gibbs mentions in “Stay Down”\n\nGranny just passed, my uncle out here smoking glass\n\nAt the level of metaphor, this is typical of Gibbs — understated but enormously effective. First, to call the crack pipe “the glass dick” (Gibbs is hardly the first to use this formulation) communicates contempt for the weakness of those who use crack, even as Gibbs brags in the same song about cooking and selling it (indeed, the original name of the album was Cocaine Piñata). Those who sell are predators; those who use are prey, and deserving of scorn.\n\nSecond, note that the line is meant to be emasculating — his uncle, lacking a will of his own, was given a crack habit by his paramour. His emasculation — taking his cues from a woman — is signaled by the fact that he is sucking on a (metaphorical) dick.\n\nFinally, Gibb’s precise wording seems intended to recall the Sir Mix-a-Lot classic Put ‘Em on the Glass, about women flashing men on the highway. Here, though, the woman is not putting her breasts on display, but her man on drugs.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2967469",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2967469",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "59Fifty is referring to his New Era hat. Vice Lords turn their hat left to show gang affiliation.\n\n“Right mind” is some juxtaposition: his 59Fifty to his left, but he’s still in his right mind. Furthermore, 5150 and 5950 are codes for mental instability; he’s on his 5950 shit in that he’s insane and doesn’t give a fuck, but he still feels he’s in his right mind, doing well for himself.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547407",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547407",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A quote by pastor Calvin Butts that also appeared in the beginning of the Bone Thugs-n-Harmony music video for “Thuggish Ruggish Bone”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17208244",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17208244",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There was an infamous statistic from the 80s that the life expectancy of young black men in the ghetto was 25, especially if they were involved in drug dealing and gang activity. Many of the others that remained alive could expect to spend most of their lives in prison.\n\nThis estimate is famously referenced in Kanye West’s “We Don’t Care”\n\nWe wasn’t supposed to make it past 25\nJoke’s on you, we still alive\n\nFreddie was well past 25 when the song was written, and was still out in the streets. Even when his generation goes away, the next one will be out there doing the same thing forever.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3228070",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3228070",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track samples “Way Star” by Rubba. The sampled sound is a mixture of a piano and an acoustic instrument playing (possibly an electric guitar or a sitar). You can hear the sampled sounds at 0:18, 0:43, 1:21 (and throughout) seconds into Thuggin and at 1:08 in Way Star.\n\nhttp://www.youtube.com/watch?v=06wSBQmbV-w",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-566208",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/566208",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is an allusion to the popular viral video, #ShawtBusShawty, which parodies the rapping styles of OJ Da Juiceman, Soulja Boy, Gucci Mane, and Waka Flocka Flame. Gibbs may be thugging like them, but his lyrics aren’t as weak.\n\nHe also took shots at Flocka’s style in “187 Proof”:\n\nFlow stupid like I rode the bus to school with Waka Flocka",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547519",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547519",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "If everybody in his crew is slangin crack, he’s going to be doing the same. He’s just a product of his environment.\n\nThe quote in the previous line shows opposition to gangsters, but not to rappers. This line is saying that that quote “can’t be legit” if everyone in the rapper’s click or group sold drugs. Rapping, for them, is not an alternative to being a thug, but a result, which is why you can’t be against one and not the other.\n\nAlso B-Legit is a member of The Click with E-40, Suga T and D Shot.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17208218",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17208218",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When they don’t have cash, crackheads will sell the balance on their EBT card in order to pay their dealer.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1933381",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1933381",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ironic considering there was a police officer who showed up for the BFK video shoot and was later reprimanded, but he has always had a frank disaproval towards the law, even having his crowds at live shows do the call and response of “fuck the po-lice”. Not suprising for a member of P.O.C. (Pulled Over By Cops).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-547337",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/547337",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Minstrel shows were performances that were often performed by white people in blackface to portray black people as lazy and stupid. The connection to present-day rap is, of course, impossible to imagine..",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17208160",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17208160",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Red and black are two of the Vice Lord colors. Jordan 3s don’t come with red laces, so Freddie has made the extra effort to represent his gang with his sneakers.\n\nIn the video for Thuggin he’s wearing “Black Cement” Jordan 3s, minus the extra red.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2972325",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2972325",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gibbs has been on many different labels, and hasn’t had the best time with them (Shown by his diss to his former label, Young Jeezy’s Corporate Thugz Entertainment. Especially shown by his comments on Jeezy in Real.\n\nYou wanna be Jay-Z? Nigga you just a fucking puppet\n\nEven though they hate how they can’t sign him, they still can’t stop listening to his music.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-28856729",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/28856729",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample is taken from the 1976 Blaxploitation film Black Sisters Revenge (released theatrically as Emma Mae), continuing the theme of Madlib’s Blaxploitation samples throughout Piñata:\n\nhttps://www.youtube.com/watch?v=qevFQjZnJKY",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-28856715",
+   "title": "Thuggin' by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/28856715",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The instrumental towards the end of the Outro is sampled from Debbie Taylor’s “Never Gonna Let Him Know”:\n\nhttps://www.youtube.com/watch?v=eZyRUVjN0FQ",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33845780",
+   "title": "Thuggin' (EP)",
+   "url": "https://en.wikipedia.org/wiki/Thuggin%27_(EP)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Thuggin' is the first EP by hip-hop duo MadGibbs, which consists of Indiana rapper Freddie Gibbs and California hip-hop musician Madlib. It was released on November 21, 2011, through Madlib Invazion. The EP served as a preview for their 2014 full-length debut, Piñata.\n\n## Background\nOn November 18, 2011, at the Madlib Medicine Show live event at Mighty in San Francisco, California, the producer brought out Freddie Gibbs and announced their debut collaborative EP titled Thuggin'. The project has been concealed for at least six months until it was made available for sale at the event.\nGibbs also debuted the title track and \"Deep\" off his collaborative set with Madlib. Following the surprise performance, five hundred copies of the limited-edition EP were sold out at the venue.  According to Gibbs' manager Archie Bonkers, the EP was exclusively on sale at Madlib's shows, but was made available for retail purchase on November 21, 2011, through Madlib's Madlib Invazion imprint. The EP contains two main vocal tracks, instrumentals and two bonus beats. On January 16, 2012, the single's video, directed by Jonah Schwartz, premiered online.\nSpeaking with Jay-Z's Life + Times, Freddie Gibbs decoded a few lines from \"Thuggin'\", explaining how he extracted from personal experiences in Gary, Indiana for the track: \"The song is 'Thuggin'. First line, I say, 'We're not against rap, but we're against those thugs.' Speaking about how society wasn't against rap music but against the thug element of it. I felt like that's what I represent,\" he said. \"What I'm rapping is what I'm living. I'm using rap as a vehicle to get me away from that type of living.\"\n\"You may get to that level, selling drugs and engaging in certain activities in the street,\" he continued. \"You might end up selling drugs to one of your family members, hell, you might end up shooting one of your family members. The drug and the crime shit really deteriorated our community - my community, at least. And then I say something about my uncle was addicted to drugs in the verse. That's real shit. That's a true example of a king to a fiend, someone who was a prominent and hard-working guy in the community that went from not having work and being addicted to crack cocaine.\"\n\n## Critical response\nThuggin' was met with generally positive reviews from music critics. JC Poppe of DJBooth wrote of the title track, \"Gibbs continues to deliver charismatic personality filled verses that include jewels like 'why the Feds worried 'bout me clockin on this corner / when there's politicians out here getting popped in Arizona.' To those that lost their mind over Watch The Throne's 'Otis', 'Thuggin' is truly the simple sample chop based song to get excited over.\" Nathan S. of Refined Hype wrote, \"Of course I'll take a \"187\" Gibbs gangster banger any day, but hearing the man flow over some more ambient Madlib production on \"Thuggin\" is a dope reminder of just how good of an emcee the man really is. He can flow over anything without losing any of his gangsterness, and it says just as much about Madlib that he's willing to work with anyone from MF Doom to Gibbs.\"\nRyan J. of The Smoking Section wrote, \"The Thuggin' EP and its Gibbs-assisted tracks, 'Thuggin' and 'Deep', provide further evidence that Gibbs isn't just special, but he's also doing something right. Rap isn't some sequestered genre built upon scratches and soul samples like it once was. It's constantly evolving, blurring its already muddled gray area with each passing artist leak. Gibbs understands how to evolve with the times, even if his rhymes and rhyme patterns sound vaguely similar. Plus, as Hip-Hop critic Tom Breihan once said about Gibbs' rapping, 'he just doesn't fuck up, ever.'\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40927786",
+   "title": "Piñata (Freddie Gibbs and Madlib album)",
+   "url": "https://en.wikipedia.org/wiki/Pi%C3%B1ata_(Freddie_Gibbs_and_Madlib_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Thuggin’ Freddie Gibbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Piñata is the first collaborative studio album by American rapper Freddie Gibbs and record producer Madlib, also known as MadGibbs. It was released on March 18, 2014, by Madlib Invazion. Entirely produced by Madlib, the 17-track LP features contributions from Raekwon, Earl Sweatshirt, Danny Brown, Domo Genesis, Scarface, BJ the Chicago Kid, Ab-Soul, Casey Veggies, Meechy Darko and Mac Miller, among others. The album was recorded by Josh \"The Goon\" Fadem and Glenn \"G-Wiz\" Browder between January 2011 and October 2013. It was mixed and mastered by Dave Cooley for Elysian Masters, except for \"Shame\" and \"Terrorist\", mixed by Kelly Hibbert.\nPiñata was preceded by three EPs including Thuggin' (2011), Shame (2012) and Deeper (2013). The album received widespread acclaim from critics and debuted at number 39 on the US Billboard 200, with first-week sales of 9,000 copies in the United States.\nIn a press release, Freddie Gibbs described Piñata as \"a gangster Blaxploitation film on wax. I will show you my flaws, I'll show you what I've done wrong and what I've fucked up at... I don't regret shit, but I'll show you the things I'm not proud of. I'm about to show niggas how to rap again. As long as I keep satisfying them, everybody else is going to fall in line\". Additionally, Madlib, added \"My stuff, it ain't fully quantized… it has more of a human feel, so it might slow down or speed up. So you have to be the type of rapper, like [MF Doom] or Freddie, who can catch that, or else you'll be sounding crazy\".\nPiñata was met with widespread critical acclaim. At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream publications, the album received an average score of 82, based on 19 reviews. Aggregator AnyDecentMusic? gave it 7.7 out of 10, based on their assessment of the critical consensus.\nBrian Josephs of Consequence said, \"Piñata comes with just enough to reduce the daunting 17-track length to a non-factor, although it drags a bit with overt nostalgia toward the fourth quarter. But sometimes nostalgia is good, especially when it's interpreted with the right amount of imagination\". Nate Patrin of Pitchfork said, \"It doesn't matter if Gibbs and Madlib were once considered artists playing to different audiences -- united in their uncompromising, independent-as-fuck visions, they put together something hardcore hip-hop heads on both sides should feel\". Simon Vozick-Levinson of Rolling Stone said, \"At its best, Piñata recalls the dark-alley vibes of Raekwon's classic, RZA-produced 1995 debut, Only Built 4 Cuban Linx... It's no coincidence that one of the strongest tracks features an excellently grim guest verse from Rae himself\".\nJoe Sweeney of Slant Magazine said, \"Piñata does suffer from a bloated middle, with a few too many beats derived from '70s slow jams (imagine Shaft with less Richard Roundtree gunplay and more Richard Roundtree 'gunplay'). But by the time the title track hits its groove to close things out, it's clear that all the foreplay was worth it\". Paul MacInnes of The Guardian said, \"It doesn't always seem a perfect fit – Gibbs' rough edges scrap up against Madlib's strings, and sometimes Piñata sounds like a low-key affair. It also feels a little dated, because Madlib has been practicing this kind of project for a decade – alongside similarly independent-minded artists like J Dilla and Doom. A-list guest appearances from Raekwon, Scarface and Earl Sweatshirt enliven the recipe, however\". David Jeffries of AllMusic said, \"Startling numbers like the block-rockin' then dissolving \"Real\" crop up throughout the album and make this project even more than a sum of its parts, and with the track list flowing smoothly as attractive guests (Danny Brown, Raekwon, Scarface, Mac Miller, and the list goes diversely and gloriously on) come and go, Piñata winds up excellent overall. Extra points are added for being a peerless success while still giving fans of Mobb Deep, Slum Village, Young Buck, Odd Future, and David Banner enough familiar touchstones for easy access\".\nJay Balfour of HipHopDX said, \"As Gangster Rap, Piñata is free of conceptual pretense; it's a slice more than a thesis. It's also a new benchmark for Gibbs and may end up as a career calling card. If nothing else, it quickly sounds like one of the year's best\". Ben Cardew of NME said, \"At its best – as on the heart-rending 'Deeper' – Piñata sounds like a close cousin to Raekwon's classic Only Built 4 Cuban Linx (indeed Raekwon guests on Piñata track 'Bomb'). And that is a compliment indeed. The only complaint, surely, is that the duo dropped the original title: Cocaine Piñata\". Kevin Jones of Exclaim! said, \"While the beats and rhymes – helped along to varying degrees by guests Domo, Earl Sweatshirt, Ab-Soul and Danny Brown, among others – are as tight and efficient as you might expect, the record's many time-honoured hood tropes and (admittedly restrained) Blaxploitation elements simply fail to inspire through certain segments\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

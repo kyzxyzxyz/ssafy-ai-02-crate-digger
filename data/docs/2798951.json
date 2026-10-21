@@ -1,0 +1,343 @@
+{
+ "song_id": 2798951,
+ "full_title": "The Noisy Eater by The Avalanches (Ft. Biz Markie)",
+ "queries": [
+  "The Noisy Eater The Avalanches song",
+  "I’m That Type of Nigga The Pharcyde song",
+  "Wildflower The Avalanches album",
+  "The Avalanches",
+  "The Avalanches production",
+  "The Avalanches sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/?curid=50700730",
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Pat Shannahan",
+   "url": "https://en.wikipedia.org/?curid=52454265",
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Biz Markie",
+   "url": "https://en.wikipedia.org/?curid=212133",
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of video games released in 2019",
+   "url": "https://en.wikipedia.org/?curid=82548199",
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Download Festival",
+   "url": "https://en.wikipedia.org/?curid=793724",
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Pharcyde",
+   "url": "https://en.wikipedia.org/?curid=212122",
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Bizarre Ride II the Pharcyde",
+   "url": "https://en.wikipedia.org/?curid=303911",
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Buc Fifty",
+   "url": "https://en.wikipedia.org/?curid=83438756",
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sing a Simple Song",
+   "url": "https://en.wikipedia.org/?curid=2171507",
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches",
+   "url": "https://en.wikipedia.org/?curid=556552",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Avalanches discography",
+   "url": "https://en.wikipedia.org/?curid=34953880",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wildflower (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=2342740",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Will Always Love You",
+   "url": "https://en.wikipedia.org/?curid=63171301",
+   "query": "Wildflower The Avalanches album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche",
+   "url": "https://en.wikipedia.org/?curid=73321",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche control",
+   "url": "https://en.wikipedia.org/?curid=13433338",
+   "query": "The Avalanches",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Electricity (The Avalanches song)",
+   "url": "https://en.wikipedia.org/?curid=34960980",
+   "query": "The Avalanches production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Since I Left You",
+   "url": "https://en.wikipedia.org/?curid=597684",
+   "query": "The Avalanches production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2798951",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 곡 설명",
+   "url": "https://genius.com/The-avalanches-the-noisy-eater-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This collaboration with hip-hop veteran Biz Markie of “Just A Friend” fame is a leftover from The Avalanche’s work on the soundtrack to a Japanese cel animation film.\n\nThe group told Zane Lowe that the “hip-hop version of Yellow Submarine” fell through due to lack of funding but “The Noisy Eater” was recorded during that period.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-56218",
+   "title": "Come Together by The Beatles — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-beatles-come-together-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Come Together” is the opening track to Abbey Road, written by John Lennon and to be used as a campaign song for famed LSD enthusiast Timothy Leary, who was running for Governor of California at the time.\n\nIt’s been suggested that each verse talks about one of the members of The Beatles or a self-portrait of Lennon himself. However, by his own admission, Lennon often simply filled his lyrics with non-sequiturs:\n\nThe thing was created in the studio. It’s gobbledygook; Come Together was an expression that Leary had come up with for his attempt at being president or whatever he wanted to be, and he asked me to write a campaign song. I tried and tried, but I couldn’t come up with one. But I came up with this, Come Together, which would’ve been no good to him – you couldn’t have a campaign song like that, right?\n\n– John Lennon (from All We Are Saying by David Sheff)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-453",
+   "title": "Rapper's Delight by Sugarhill Gang — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Sugarhill-gang-rappers-delight-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Rapper’s Delight” has gone down in history as the first commercially successful hip-hop single, and one of the longest at nearly 15 minutes. It is, and will continue to be, one of the most influential songs in hip-hop. Its beat, which samples the bass from Chic’s “Good Times,” has been sampled countless times, and many of the song’s phrases have become ingrained in hip-hop culture.\n\n“Rapper’s Delight” would have been the first rap record to be certified gold (more than 500,000 copies sold), but label head Joe Robinson wouldn’t pay for an RIAA membership; instead he made his own plaques and gave them to artists. Dan Charnas quotes him in his book, The Big Payback:\n\nWhy should I pay two percent of my gross profits just to send an accountant to look at my books?\n\nThough not the first rap gold record, it is reported to be the best-selling 12-inch single of all-time by hip-hop journalist Jeff Chang in his book Can’t Stop Won’t Stop. It was also the first rap song to appear on Billboard’s Hot 100, debuting in late 1979.\n\nNevertheless, the song may have never been if it hadn’t been for Grandmaster Caz, who wrote many of Big Bank Hank’s rhymes but didn’t get a dime (or any type of credit) for the song’s success at the time. He told the story behind “Rapper’s Delight” during his Vlad TV interview.\n\nhttps://www.youtube.com/watch?v=3FBXRUWraKo\n\nCaz also says that the first time that he listened to “Rapper’s Delight”, he fell asleep. He thought that it was too long and didn’t expect it to do very well. By the time that he realised, it was too late. For anyone with an equally short attention span, there is a medium version (7:07, six verses) and a short version (3:55, three verses).",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-c819dc9e-593e-4422-adb3-7468e230efd3",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/c819dc9e-593e-4422-adb3-7468e230efd3",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 The Noisy Eater (The Avalanches)의 샘플링 관계를 확인한 결과.\n- 샘플링: I’m That Type of Nigga - The Pharcyde: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, alternative hip hop, west coast hip hop)\n- 샘플링: The Noisy Eater - Jerry Lewis: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10079976",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10079976",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lines are sampled from “Come Together” by The Beatles. The original vocals from John Lennon have been re-recorded by a children’s choir.\n\nIn turn, Lennon “borrowed” the first line from “You Can’t Catch Me” by Chuck Berry. This song was written in 1956, sixty years before the release of “The Noisy Eater”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10032281",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10032281",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a reference to a line from hip-hop classic “Rapper’s Delight”, in which the narrator has a traumatic experience with soggy macaroni, mushy peas, and chicken that tastes like wood.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10077573",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10077573",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This sample comes from the beginning of the Beatles' “Come Together”, as performed by the Kew High School choir.\n\nThis was the most difficult sample to clear on the album as Paul McCartney and Yoko Ono usually refuse to allow the Beatles to be sampled. The group got the clearance after sending a “heartfelt” letter that stressed the sample would be respectful rather than gratuitous.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10087963",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10087963",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released from the confines of the cereal breakfast, Biz is free to choose his lunch-time meal without needing to pander to culinary tropes. “Super Salmon” may be a nickname for his favourite fish dish, or it may refer to genetically modified salmon, which have been tampered with to induce rapid and larger than normal growth.\n\n\n\nIt’s been approved by the FDA, so Biz is free to gorge himself!",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10010525",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10010525",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The worst part of eating cereal is being stuck with a bowl full of milk after you’ve hungrily gobbled the dry ingredients to soothe your aching and hungry stomach.\n\nContributing to Biz’s noisy eating is the popular breakfast food Cap'n Crunch, which “stays crunchy, even in milk!”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10007115",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10007115",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A sample of Jerry Lewis‘ “The Noisy Eater.”\n\nhttps://www.youtube.com/watch?v=eGQ1ewBibUo",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10084151",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10084151",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biz’s cereal adventure is provoking a severe crunch, and it’s waking up the entire household. They’re not alone in being unhappy with the volume of his chew, a word exists for people who can’t stand noisy eating: Misophonia.\n\nMisophonia literally means ‘hatred of sound’. Sufferers have an adverse reaction to specific noises or sounds, known as ‘triggers’.\nThese can be things like eating noises.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10084130",
+   "title": "The Noisy Eater by The Avalanches (Ft. Biz Markie) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10084130",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biz is no stranger to the cereal aisle, having remixed  his classic “Just a Friend” in 2015 for a Lucky Charms contest.\n\n\n\nIt’s by no means his first cereal reference, shouting the breakfast food out on both “Bad Day” and “Get Down.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-50700730",
+   "title": "Wildflower (The Avalanches album)",
+   "url": "https://en.wikipedia.org/wiki/Wildflower_(The_Avalanches_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Noisy Eater The Avalanches song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Wildflower is the second studio album by Australian electronic music group the Avalanches. It was first released on 1 July 2016 on Apple Music and widely on 8 July 2016 by Modular Recordings in Australia, by XL Recordings in the United Kingdom, and by Astralwerks in the United States. It was the first album released by the band in 16 years, following their 2000 debut Since I Left You. It features multiple guest collaborators providing vocals and live instrumentation across its twenty-one tracks, including Danny Brown, MF Doom, David Berman, Toro y Moi, Warren Ellis, Jonathan Donahue, Kevin Parker, Biz Markie, and Father John Misty, amongst others. Much like its predecessor, the album features extensive sampling, especially from 1960s psychedelic music, and relates to the era through themes of counterculture and anti-establishment. Member Robbie Chater described the album's structure as a road trip from a hyperrealistic urban environment to somewhere remote and far away while on LSD.\nWildflower was stuck in development hell for many years. Following the release of Since I Left You, the Avalanches toured and continued to produce music, and worked on a wide variety of projects for over a decade, producing new tracks while also collaborating with multiple artists. The album was described in 2005 as \"ambient world music\", and by early 2007, the group were considering over forty tracks for an album which had become mostly hip hop-oriented. Production was restarted in 2011, led by Robbie Chater with assistance from Tony Di Blasi, but soon stalled due to the former being ill for three years. The group members had also become more involved in separate projects, which pulled them away from the album. Some of their most time-consuming work included the score to King Kong, and an animated musical film described as a \"hip hop version of Yellow Submarine\" which lost funding and was never completed. Wildflower features several remnants from these projects, and was compiled in a fashion similar to producing a mixtape.\nTeasing of the album began in April 2016, and it was formally announced in June alongside the release of its first single, an extended mix of \"Frankie Sinatra\" (2016). Upon its release, Wildflower received widespread acclaim from critics, who praised its production, although some compared it less favourably to Since I Left You. The album was a commercial success, reaching number one in the band's native Australia and the top ten in the United Kingdom.\nBetween 2010 and 2012, Ariel Pink, Jennifer Herrema and Danny Brown revealed that they had worked with the Avalanches on new music, the latter mentioning a track named \"Frank Sinatra\". In December 2011, the band's Twitter page released lyrics to a new song, \"The Stepkids\".  In 2012, the group released a track entitled \"A Cowboy Overflow of the Heart\" featuring musician David Berman, reading a poem he composed over music by the group. A year later, the Avalanches also released a remix of Hunters & Collectors' first single \"Talking to a Stranger\" (1982). During this era, they also devoted a large amount of time working on the score to King Kong, a 2013 theater production which took two years to produce. In the end, only a 25-second track by the group was used in the final production. Later, they worked on a psychedelic animation project that was going to be a \"hip hop version of Yellow Submarine\". It was to be a feature-length animated movie released under the Avalanches' name along with an album. The animation was being produced in a classic cel animation style by an artist in South Korea, drawing influences from 1960s Japanese pop art. It was being funded privately but the money fell through two years into production and the project was never finished. The Wildflower track \"The Noisy Eater\" features some remains of the project. Through the projects and collaborations over the years, the group had collected enough music which could be combined into a new album, marking a similar process to how Since I Left You was built.\nWildflower was produced over the course of 16 years. The track \"Saturday Night Inside Out\" was originally from a mixtape in 2000 and was the first song Chater made after Since I Left You. Production for the album was not completed until March 2016. The Avalanches became more serious about building a second album around 2011–13 and booked studio time to commit themselves to the project. Until about 2014, Chater was using a Power Macintosh G3 beige with System 7 for Studio Vision, a sequencing program that ended support in 1997. The group had to max out credit cards to help finance production.\nThe band worked with multiple guest vocalists and musicians, many of which were not included on the album's final cut. In working with vocalists, the Avalanches wanted to create vocals that meshed seamlessly with the music as if they could be samples. Jonathan Donahue of Mercury Rev provided vocals and musical saw instrumentation on multiple tracks. In additi",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-212122",
+   "title": "The Pharcyde",
+   "url": "https://en.wikipedia.org/wiki/The_Pharcyde",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I’m That Type of Nigga The Pharcyde song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Pharcyde is an American hip-hop group, formed in South Central Los Angeles in 1991. The original four members of the group are Imani (Emandu Wilcox), Slimkid3 (Trevant Hardson), Bootie Brown (Romye Robinson), and Fatlip (Derrick Stewart). DJ Mark Luv was the group's first disc jockey (DJ), followed by producer J-Swift and then J Dilla.\nThe group's debut album Bizarre Ride II the Pharcyde (1992), featuring the crossover hit single \"Passin' Me By\", was highly acclaimed and has gone on to be cited as one of the greatest albums in alternative hip-hop. In 1995 the group released second studio album Labcabincalifornia to further commercial success, featuring successful singles \"Drop\" and \"Runnin'\". Labcabincalifornia received mixed critical reception upon its initial release, but has since achieved retrospective critical acclaim. After Fatlip exited the group in 1997, the remaining members released the Pharcyde's follow-up album, Plain Rap (2000). Following the release of Plain Rap, Slimkid3 also departed the group. Imani and Brootie Brown continued on and released Humboldt Beginnings in 2004. The group never again regained its former commercial or critical success.\nIn 2008, all four members of the group temporarily reunited for performances at that year's Rock the Bells festival. After the 2008 reunion, legal disputes over The Pharcyde name led to various combinations of the four members touring under various names for the next several years. The group reformed as a trio in the 2020s and returned to touring and releasing new music, with Bootie Brown declining to participate.\n\n## 1989–1990: early years\nPharcyde group members Slimkid3 from Inglewood, Bootie Brown from Altadena, and Imani from Compton met as dancers in high school in 1989. Dancing was their main ambition as late as 1990, as Imani, Slimkid3 and Romye were in a dance group called \"242\" alongside their friend Robert Vincent, who later left the group to pursue a career of his own. The dance group was featured in music videos for Michael Jackson's \"Remember the Time\", Herb Alpert, Tone Loc, and appeared as \"Fly Guys\" in the TV show In Living Color. Imani and Slimkid3 were childhood friends, who were also good friends with Bootie Brown. Brown knew Fatlip, which was his introduction into the group. Around this time, Imani and Slimkid3 were in a group called \"Two for Two\", later in a group called \"As Is\" and then a group called the \"Play Brothers\", while Bootie Brown was a backup dancer for Fatlip, with Fatlip being the last member to join the group. Bootie Brown recalls that their earlier dancing careers influenced their rapping – \"sometimes the way I rap is almost like the way I used to dance\". The group met Reggie Andrews, a local high-school music teacher who worked with the Dazz Band and Rick James, and who was a major musical influence on their debut album. The group also met producer J-Swift around this time at SCU (South Central Unit), as he was Reggie Andrews's \"star pupil\" according to the book Check the Technique. Before group settled on the name \"The Pharcyde\", they were almost called \"The Rappers\" and \"True Jiggaboo\", with the latter serving as inspiration for their interlude \"It's Jiggaboo Time\".\n\n## 1991–1994: Bizarre Ride II the Pharcyde\nThe Pharcyde recorded their first demo in 1991, which contained the songs \"Passin' Me By\", \"Ya Mama\", and \"Officer\", and hired a manager, Paul Stewart, who had worked for Cypress Hill, De La Soul, and House of Pain. Mike Ross of Delicious Vinyl heard the demo and the group was signed to the label in the summer of 1991. They were first featured on the British jazz and punk band's Brand New Heavies's album Heavy Rhyme Experience, Vol. 1, on the song \"Soul Flower\", released by Delicious Vinyl in August 1992. That became their first ever released song.\nThe group, along with producer J-Swift, recorded their first album Bizarre Ride II the Pharcyde, which was released in November 1992. The album was certified Gold by the RIAA in 1996. The album was highly acclaimed, and became one of the most praised and influential alternative hip-hop albums of the 1990s. Their second single \"Passin' Me By\" became a Billboard hit, peaking at No. 52 on the Hot 100. The song was later featured in the hit movie Big Daddy and is often critically acclaimed for being one of the best hip-hop songs of all time. The album featured a couple of guest MCs, including Buckwheat (formerly of the hip-hop group The Wascals) on the tracks \"On The DL\" and \"I'm That Type of Nigga\". The album consisted a new updated version of \"Soul Flower\". Problems between the group and producer J-Swift began during the recording of the debut, with infighting and \"personality conflicts\". That led to J-Swift being dropped as their producer before the album even came out. The album appeared on the best hip-hop albums lists of outlets Rolling Stone, Billboard, and Hip Hop Golden Age.\nAbout the group's sense of humor, Imani was quoted in a 1993 interview saying, \"We find humor in things other people don't. Everyday situations. People might look at things around here and say, like, 'Damn!' We say, 'Hah, hah, hah.' We just chill out.\" Before the success of Bizarre Ride, the group moved to Inglewood, California, where they shared a home dubbed the Pharcyde Manor. Lew of Dirt magazine reports of the Manor, \"...you can tell their laid-back style meeting rapid-fire rhyme delivery is a product of the virtual telepathic rapport that only comes from eating, sleeping and breathing under the same roof.\" The group is widely known for not using profanity and swearing in their works. Bootie Brown explained that Delicious Vinyl pushed them into not using it for radio play aspects, but that the members tried to push it as far as they could go. The four members are known for their different kinds of flows and styles. Fatlip is known for having an unusually deep voice while Bootie Brown is known for having a very light and high voice.\nThe group released the song \"Pork\" as a B-side release on a \"Passin' Me By\" single in March 1993. After the Bizarre Ride album was released, the group began touring with A Tribe Called Quest and De La Soul, culminating with an appearance at the Lollapalooza show in 1994. In 1994, Pharcyde appeared on the Red Hot Organization's compilation album, Stolen Moments: Red Hot + Cool. The album, meant to raise awareness and funds in support of the AIDS epidemic in relation to the African American community, was heralded as \"Album of the Year\" by Time. They were also featured on the song \"Phat-T\" on the On Anotha Level album by Anotha Level in April 1994. In November 1994, the Pharcyde appeared with their new song \"The Rubbers Song\" on the album Stolen Moments: Red Hot + Cool. As well in December 1994, the group did a soundtrack to the film Street Fighter, with the song \"Pandemonium\".\nIn a contemporary 2020 review for Pitchfork, Ross Scarano wrote [link added]:\n\nAt a time when Los Angeles hip-hop was typified by gangsta rap as heard on Straight Outta Compton and The Chronic, Bizarre Ride is fearlessly quotidian and relatively low-stakes. Even \"Officer,\" their irreverent homage to Public Enemy's \"Black Steel in the Hour of Chaos,\" turns the real peril of operating a motor vehicle as a Black male into a comic escapade.\nand went on to conclude [link added]:\n\n... on Bizarre Ride, humor was a way of processing anxiety and pain; a tool to show self-deprecation isn't always the inverse of self-aggrandizement. Like their hero Pryor, it was a way to make themselves the larger-than-life center of attention, to give their struggles and fears their due.\n\n## 1995–1997: Labcabincalifornia\nBy 1995, the group's producer was the critically acclaimed J Dilla (a.k.a. Jay Dee). In November 1995, the Pharcyde released their second album, Labcabincalifornia. The album was originally going to be called Revelations. Prior to the that, in August 1995, the group released the first single for the album, \"Drop\" which peaked at number 93 on the Billboard Top 200 and at number 5 for the US Hot Rap Songs. The second single for the album, \"Runnin'\" released in October 1995, peaked at number 55 on the Billboard Hot 100. The album received mixed to positive reviews upon release, perhaps due to a different musical direction from the light-hearted playfulness of their debut. The album included another big crossover hit, \"Runnin'\", peaking at No. 35 on the Billboard Hot 100. This single was later featured in the movie 8 Mile, as well as the More Music from 8 Mile soundtrack. Labcabincalifornia featured production from Jay Dee, who handled the majority of the production. Member Slimkid3 has stated that the group met Jay Dee by way of Q-Tip of A Tribe Called Quest, who handed them the tape that contained some of the production that would end up on the LP. This album generated lower sales, not reaching gold status. The group also released a deluxe version of the album which featured additional songs \"Just Don't Matter\" and \"Emerald Butterfly\". A third additional song for the deluxe version, \"Heart & Soul\" only appeared on the Australian version of the album. A music video for the critically acclaimed J Dilla beat song, \"Drop\" was directed by Spike Jonze. The music video, which was filmed in backwards has gotten a lot of praise and has been called the best music video of all time. Rolling Stone called the music video the 14th best rap music video of all time. Slimkid3 said in a 2020 interview they respected Dilla a lot and said that he was a \"calm, cool, collected guy\". In the same interview, Tre said that they didn't want to change anything Dilla created, even though Dilla said that they should do it however they wanted and called the Pharcyde his favourite band. During the recording of  \"Runnin'\", Fatlip erased Dilla's unpredictable kick drum track and replaced it with a kick set to a standard time grid while the others were out of the studio. On their return Tre confronted Fatlip about the change leading to a fist fight. J Dilla re-recorded his version of the kick drum which ended up on the album. Both \"Runnin'\" and \"Drop\" are often regarded as hip-hop classics today, and some of Dilla's best ever work. The album is today considered a cult classic.\nIn November 1996, the group appeared with the song \"Gotcha Lookin\" on the album NFL Jams, which was featured with wide receiver Raghib \"Rocket\" Ismail.\nProblems grew between Fatlip and the other members, especially Slimkid3, after this album resulting in his leaving the group in 1997. His leaving the group also had something to do with his frequent drug use and erratic behaviour, alongside the fact that he wanted to spend time in the studio over performing. In the documentary Cydeways: The Best of the Pharcyde, while the group is performing in shows they still offer their support to Fatlip, telling the crowd that if they support Fatlip on his solo career, then they support the Pharcyde and vice versa.\n\n## 1997–2000: Plain Rap and Testing the Waters\nThe group was largely missing from the hip-hop scene between 1997 and 1999. The group was going to drop an EP titled \"Karma\" around the time after Fatlip's departure, which was scrapped due to Delicious Vinyl not having the funds available to distribute it. According to an interview with Imani the album was already recorded when it was scrapped, and according to Bootie Brown's Reddit ask-me-anything thread in 2020 he said that the song \"Shame\", which was performed in a concert in Switzerland in 2011 was \"possibly\" an unreleased song from the EP. In March 1997, the group appeared with a song in the film \"The 6th Man\" called \"Tasty\" and in July 1997, the group appeared with their original song \"Keep On\" on the Good Burger film soundtrack. In August 1997, the group appeared with the song \"Funny Style Pt. 1\" on the album Beats & Lyrics. They were also featured on the song \"Westcyde 242\" on The Lawhouse Experience, Volume One collaborative album in August 1997.  In November 1997, the group appeared on a Marshall Arts B-side remix of the Sublime song \"Doin' Time\" which was released as a single. In September 1998 they released the song \"Manifest\" on the Beats & Lyrics 2 collaborative album. They were also featured on the song \"Bloody Murder (Diamond D Mix)\" in 1999 alongside Channel Live, Chuck D, Wise Intelligent, Tragedy Khadafi, Zack de La Rocha and D.B.X. As well in 1999, the Pharcyde were featured on a single with their new song \"Technical Difficulties\". In November 1999, the Pharcyde were featured on two songs on the V & Legacy album 2000 MG with the songs \"Captain Caveman\" and \"Time – Remix\".\nThe three remaining members returned in March 2000 with an EP titled Chapter One: Testing the Waters, which consisted of six new songs. An unreleased song from that time, \"Nasty Habits\", featured by Ralph Tresvant and Bobby Brown of Boston R&B group New Edition, didn't release until it appeared on a DJ Spinna mixtape in 2015. The Pharcyde also released the song \"Jealousy\" on the album Delicious Vinyl Presents Prime Cuts, Volume 1 in February 2000, a month before Testing the Waters came out.\nThe group released their third full studio album later in 2000 titled Plain Rap. The album received lukewarm reception, although it was praised by some critics and fans. J Dilla had left the group by that time due to being busy on multiple project and instead of having a single sole producer, all three Pharcyde members took turns in being credited for producing the songs alongside J-Swift, who produced Bizarre Ride and Showbiz. They also released a single for the album, \"Trust (Remix)\" which was a diss track on Fatlip, dissing his solo career, who had released the popular single and EP \"What's Up, Fatlip\" earlier that year in 2000. In the animated music video for the song, Fatlip is presented as a clown and Slimkid3 is in the video, seen riding away on a phoenix, a reference to his first EP, although Imani claimed that he asked them not to appear. The album consisted of 13 songs, two of which were only available on the European version of the album. Two music videos were released for the album, \"Trust (Remix)\" and one for the song \"Frontline\". Imani explained in an interview that the making of the album was hard and that they did not want to release the album, after Tre left the group but that Delicious Vinyl pressured them into it.\nBefore the album was even fully recorded and before Plain Rap was even released in November 2000, member Slimkid3, left the group to pursue a solo career. At the time, Tre had been vacillating between staying in the group or pursuing his solo career for a few years, even though the Pharcyde's contract with Delicious Vinyl did allow the leeway to do solo projects while still being a part of the group. This did come as a surprise as the song \"Trust (Remix)\" on the Plain Rap album dissed Fatlip harshly for leaving the group and it was said that \"the Pharcyde was 2000 and beyond\". About Tre's breakup with the grou",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

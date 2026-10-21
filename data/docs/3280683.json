@@ -1,0 +1,250 @@
+{
+ "song_id": 3280683,
+ "full_title": "난 사람이 제일 무서워 (People Scare Me) by EPIK HIGH (에픽하이)",
+ "queries": [
+  "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+  "Love’s Society Natural Four song",
+  "Lesson 2 (The Sunset) EPIK HIGH (에픽하이) song",
+  "People Scare Me Epik High song",
+  "Lesson 2 (The Sunset) Epik High song",
+  "WE'VE DONE SOMETHING WONDERFUL album"
+ ],
+ "candidates": [
+  {
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/?curid=2510753",
+   "query": "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Epik High discography",
+   "url": "https://en.wikipedia.org/?curid=17201619",
+   "query": "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We've Done Something Wonderful",
+   "url": "https://en.wikipedia.org/?curid=55689395",
+   "query": "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Natural Information Society",
+   "url": "https://en.wikipedia.org/?curid=55955900",
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Four-leaf clover",
+   "url": "https://en.wikipedia.org/?curid=636635",
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Natural Magick",
+   "url": "https://en.wikipedia.org/?curid=80640018",
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nobody Is Listening",
+   "url": "https://en.wikipedia.org/?curid=66313193",
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Fantastic Four: First Steps",
+   "url": "https://en.wikipedia.org/?curid=61443907",
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2007 albums",
+   "url": "https://en.wikipedia.org/?curid=14919682",
+   "query": "Lesson 2 (The Sunset) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tila Tequila",
+   "url": "https://en.wikipedia.org/?curid=737688",
+   "query": "People Scare Me Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2023 albums",
+   "url": "https://en.wikipedia.org/?curid=71572939",
+   "query": "People Scare Me Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "High Society (Epik High album)",
+   "url": "https://en.wikipedia.org/?curid=10268284",
+   "query": "Lesson 2 (The Sunset) Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of The Return of Superman episodes",
+   "url": "https://en.wikipedia.org/?curid=50285268",
+   "query": "Lesson 2 (The Sunset) Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2023 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=72242026",
+   "query": "Lesson 2 (The Sunset) Epik High song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wonderful Wonderful (The Killers album)",
+   "url": "https://en.wikipedia.org/?curid=54306850",
+   "query": "WE'VE DONE SOMETHING WONDERFUL album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Broken Frame",
+   "url": "https://en.wikipedia.org/?curid=1211024",
+   "query": "WE'VE DONE SOMETHING WONDERFUL album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "쿠시 (가수)",
+   "url": "https://ko.wikipedia.org/?curid=1618433",
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "에픽하이의 음반 목록",
+   "url": "https://ko.wikipedia.org/?curid=415827",
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "안영미 (희극인)",
+   "url": "https://ko.wikipedia.org/?curid=252906",
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "WE'VE DONE SOMETHING WONDERFUL",
+   "url": "https://ko.wikipedia.org/?curid=1847991",
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "이현도",
+   "url": "https://ko.wikipedia.org/?curid=65560",
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2817193",
+   "title": "Lesson 2 (The Sunset) by EPIK HIGH (에픽하이) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Epik-high-lesson-2-the-sunset-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The second installment of Epik High’s “Lesson” series that they intersperse throughout their albums. Lesson 2 is a rebellious anthem that criticizes and puts into question various societal fabrications.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2510753",
+   "title": "Epik High",
+   "url": "https://en.wikipedia.org/wiki/Epik_High",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Epik High (Korean: 에픽하이) is a South Korean hip-hop trio formed in 2002, composed of rapper, record producer, and songwriter Tablo, rapper and lyricist Mithra Jin, and DJ and beatmaker DJ Tukutz. Based in Korea, the trio first met in 2002 before signing with Woollim Entertainment and released their first two studio albums, Map of the Human Soul (2003) and High Society (2004). The trio rose to fame with the release of their follow-up studio albums, Swan Songs (2005), Remapping the Human Soul (2007), and Pieces, Part One (2008), spawning the hit singles \"Fly\", \"Paris\", \"Fan\", \"Love Love Love\", \"One\" and \"Umbrella\" (of which Tukutz played no part in). Although the majority of these albums were censored by the Ministry of Culture and Tourism due to strong language and themes of crimes, war, religion, and education, Epik High established themselves as one of the leading hip-hop artists in the country, gaining a cult following and critical acclaim.\nThe content of Epik High's discography is largely social commentary, often utilizing direct or thinly veiled references to current events or personal experiences. For example, \"난 사람이 제일 무서워 (People Scare Me)\", the first track from the 2017 album We've Done Something Wonderful, referred to the then-ongoing 2017–2018 North Korea crisis while \"K-Drama\" from the 2024 mixtape Pump satirized the cliched \"happily-ever-after\" endings frequently seen in Korean dramas. Other songs such as \"FAQ\" from the critically acclaimed Remapping the Human Soul and \"Born Hater\", the lead single of Shoebox, addressed the criticism and hateful online comments written about them by directly quoting the statements. As some of their hits frequently featured strong language or profanity in both English and Korean, the original recordings are banned from variety programs or music programs by terrestrial television networks and only the \"clean version\" is allowed to be performed.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-55689395",
+   "title": "We've Done Something Wonderful",
+   "url": "https://en.wikipedia.org/wiki/We%27ve_Done_Something_Wonderful",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "난 사람이 제일 무서워 (People Scare Me) EPIK HIGH (에픽하이) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "We've Done Something Wonderful (stylized in all caps) is the ninth studio album by the hip hop group Epik High. The album was released on October 23, 2017, by YG Entertainment. It would be their final release under YG before their departure from the label on October 2, 2018. \"Home Is Far Away\" featuring Oh Hyuk and \"Love [Story]\" featuring IU served as singles from the album.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-ko-1847991",
+   "title": "WE'VE DONE SOMETHING WONDERFUL",
+   "url": "https://ko.wikipedia.org/wiki/WE%27VE_DONE_SOMETHING_WONDERFUL",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "에픽하이 난 사람이 제일 무서워",
+   "lang": "ko",
+   "license": "CC BY-SA 4.0",
+   "text": "WE'VE DONE SOMETHING WONDERFUL은 대한민국의 힙합 그룹 에픽하이의 정규 9집 음반으로, 2017년 10월 23일 디지털 음원이 발매되었다. CD 1장, 부클릿, 랜덤 포토스티커 1장, 음반 이름 스티커 1장, 포스터 1장, 콘서트 엽서로 구성되어있다. 또한, 100장 한정의 친필 사인과 인증서가 담긴 한정반 WONDERFUL이 존재한다.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-55955900",
+   "title": "Natural Information Society",
+   "url": "https://en.wikipedia.org/wiki/Natural_Information_Society",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Love’s Society Natural Four song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Natural Information Society is an American music ensemble described as “ecstatic minimalism”. The group formed in 2010 and is led by multi-instrumentalist and composer Joshua Abrams. NPR called the group a \"staple\" of the underground music scene in Chicago. Their performances often include the paintings of Lisa Alvarado.\nAccording to Musicworks, Natural Information Society's performances place \"a singular emphasis on the human and the humane in music in the midst of a galloping digitized industry\". The Guardian gave the group's album Simultonality four out of five stars, The New York Times described it as \"at once tensile and hypnotic\", while Rolling Stone named it to their list of the \"20 Best Avant Albums of 2017\". Pitchfork named their double album Magnetoception number 2 on their \"Best Experimental Albums of 2015\". The Stranger newspaper called the group's release Automaginary one of the \"Top 10 Records of 2015\" and it was also named by Spin as one of its \"20 Best Avant Albums of 2015\". The New York Times described their first album, Natural Information, as \"one of the rough gems of the post-everything musical era”.\nNatural Information Society's albums have been released by Eremite Records and a collaboration album with Bitchin Bajas was released by Drag City.\n\n## Discography\nNatural Information (Eremite, 2010)\nRepresencing (Eremite, 2012)\nMagnetoception (Eremite, 2015)\nAutomaginary (Drag City, 2015), with Bitchin Bajas\nSimultonality (Eremite, 2017)\nMandatory Reality (Eremite, 2019)\nDescension (Out of Our Constrictions) (Eremite, 2021), with Evan Parker\nSince Time Is Gravity (Eremite, 2023), with Ari Brown\nTotality (Drag City, 2025), with Bitchin Bajas\nPerseverance Flow EP (New Soil; Eremite, 2025)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

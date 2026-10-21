@@ -1,0 +1,560 @@
+{
+ "song_id": 10341021,
+ "full_title": "euphoria by Kendrick Lamar",
+ "queries": [
+  "euphoria Kendrick Lamar song",
+  "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+  "Wish A Mutha Would Frayser Boy song",
+  "Cardo Got Wings",
+  "Sounwave",
+  "Kendrick Lamar discography"
+ ],
+ "candidates": [
+  {
+   "title": "Euphoria (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=76776007",
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "List of songs recorded by Kendrick Lamar",
+   "url": "https://en.wikipedia.org/?curid=55559142",
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "6:16 in LA",
+   "url": "https://en.wikipedia.org/?curid=76806525",
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Not Like Us",
+   "url": "https://en.wikipedia.org/?curid=76820668",
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hold Me (Teddy Pendergrass and Whitney Houston song)",
+   "url": "https://en.wikipedia.org/?curid=28288383",
+   "query": "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Teddy Pendergrass discography",
+   "url": "https://en.wikipedia.org/?curid=12705648",
+   "query": "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Whitney Houston",
+   "url": "https://en.wikipedia.org/?curid=34071",
+   "query": "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "It's Time for Love",
+   "url": "https://en.wikipedia.org/?curid=20507500",
+   "query": "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jai Ho (song)",
+   "url": "https://en.wikipedia.org/?curid=21230343",
+   "query": "Wish A Mutha Would Frayser Boy song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cardo (music producer)",
+   "url": "https://en.wikipedia.org/?curid=51229976",
+   "query": "Cardo Got Wings",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Leon Thomas",
+   "url": "https://en.wikipedia.org/?curid=11193784",
+   "query": "Cardo Got Wings",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scott Bridgeway",
+   "url": "https://en.wikipedia.org/?curid=81541389",
+   "query": "Cardo Got Wings",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ovrkast.",
+   "url": "https://en.wikipedia.org/?curid=77778341",
+   "query": "Cardo Got Wings",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Fresh (American DJ)",
+   "url": "https://en.wikipedia.org/?curid=42516012",
+   "query": "Cardo Got Wings",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sounwave",
+   "url": "https://en.wikipedia.org/?curid=40416123",
+   "query": "Sounwave",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Element (song)",
+   "url": "https://en.wikipedia.org/?curid=53747575",
+   "query": "Sounwave",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "XXX (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747592",
+   "query": "Sounwave",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Dahi",
+   "url": "https://en.wikipedia.org/?curid=47862830",
+   "query": "Sounwave",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "To Pimp a Butterfly",
+   "url": "https://en.wikipedia.org/?curid=45600219",
+   "query": "Sounwave",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar discography",
+   "url": "https://en.wikipedia.org/?curid=32310764",
+   "query": "Kendrick Lamar discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar albums discography",
+   "url": "https://en.wikipedia.org/?curid=56649885",
+   "query": "Kendrick Lamar discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar singles discography",
+   "url": "https://en.wikipedia.org/?curid=77278601",
+   "query": "Kendrick Lamar discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar",
+   "url": "https://en.wikipedia.org/?curid=29909823",
+   "query": "Kendrick Lamar discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-10341021",
+   "title": "euphoria by Kendrick Lamar — Genius 곡 설명",
+   "url": "https://genius.com/Kendrick-lamar-euphoria-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“euphoria” serves as Kendrick’s highly anticipated response to Drake’s April 2024 diss tracks, “Push Ups” and “Taylor Made Freestyle,” which came after Kendrick targeted Drake and J. Cole on Future and Metro Boomin’s March 2024 single, “Like That.”\n\nHis first solo release since his 2022 album Mr. Morale & The Big Steppers, this surprise dropped via YouTube on April 30, 2024 at 8:24 am Pacific Standard Time as a subtle nod to fellow Los Angeles legend and former Laker, the late Kobe Bryant—8 and 24 were Kobe’s jersey numbers. “euphoria” became available via streaming services a few hours later.\n\nThe song has three distinct parts, playing off his bar on the previously mentioned “Like That”:\n\nFuck sneak dissin’, first-person shooter, I hope they came with three switches\n\nKendrick’s tone becomes more hostile with every switch, and the instrumentation similarly becomes more eerie and aggressive. He attacks Drake on numerous fronts, including his behavior, psychology, life choices, public perception, and appropriation of and disconnect from an authentic Black cultural experience.\n\nThe single’s artwork is a screenshot of the definition of “euphoria” with two example sentences, originating from the online dictionary Merriam-Webster; euphoria became the most searched word on Merriam-Webster when the song dropped. The second example sentence is:\n\nThey had almost a week to recover from the euphoria of Tuesday’s series-winning victory.\n\nWith the single released on a Tuesday, Kendrick is inferring this track is a victory in their feud. It’s also speculated that the song’s title references HBO’s Euphoria, the popular teen drama that Drake executive produces. Incidentally, the show has been repeatedly criticized for sexualizing teenage girls, coinciding with the many rumors of Drake’s odd relationships with girls; Kendrick’s subsequent diss tracks “meet the grahams” and “Not Like Us” focused heavily on such allegations.\n\nNotably, “euphoria” temporarily crashed the Genius website when it dropped as fans rushed to decipher the lyrics.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3032843",
+   "title": "The Heart Part 4 by Kendrick Lamar — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kendrick-lamar-the-heart-part-4-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “The Heart Part 4,” Kendrick Lamar floats across four distinct beat changes, describing his industrious lifestyle while challenging his contemporaries. He finishes the song with the line “Y’all got ‘til April the 7th to get y’all shit together,” which is when TDE released the pre-order for his new album on iTunes. The song is Kendrick’s first single of 2017, which he initially teased in a now-deleted Instagram post the day before its release.\n\nThe sounds in the background at the beginning are present on DAMN.’s seventh track, titled “PRIDE.” The first beat switch at the 1:20 minute-mark is taken from track twelve, titled “FEAR.,” while the second transition at 1:38 is from track four, titled “ELEMENT.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1083",
+   "title": "Get Em High by Kanye West (Ft. Common & Talib Kweli) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-get-em-high-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A crowd-pleaser and smoking anthem, Kanye, Talib, and Common take turns flexing their skills.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-10301035",
+   "title": "Taylor Made Freestyle by Drake — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-taylor-made-freestyle-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Taylor Made Freestyle” is the second diss track from Toronto rapper Drake in his beef with Compton rapper & pgLang co-founder Kendrick Lamar, largely ignited through the latter’s verse on Future & Metro Boomin’s March 2024 song “Like That.”\n\nDuring the song, Drake prominently uses vocals modulated through the use of artificial intelligence (AI) software to emulate the voices of legendary West Coast rappers 2Pac and Snoop Dogg; given that the former has been mentioned numerous times by Lamar to be his greatest inspiration & role model, and that the latter has expressed praise for Lamar while having frequently collaborated with him in the past (e.g. “Institutionalized” & “Drones”), utilizing their ubiquitous voices while rapping in an insulting & critical manner towards Lamar serves as a unique means for Drake to further convey his disrespect & contempt for him. The use of an artificially generated 2Pac was likely inspired by Lamar’s “Mortal Man,” the closing track to his 2015 album To Pimp a Butterfly, where Lamar interviews the deceased legend by splicing together portions of dialogue from a 1994 interview.\n\nThe song was previewed in full exclusively through Drake’s social media on April 19, 2024, after he had officially dropped his first diss track “Push Ups” earlier in the day. Later on, it was taken down after 2Pac’s estate threatened legal action for using an AI imitation of the late rapper without consent.\n\n“Taylor Made” is a play on tailor-made, which typically refers to custom clothing tailored to fit perfectly, and Taylor Swift, the renowned singer-songwriter. In his freestyle, Drake praises Taylor Swift, whom he previously attributed a portion of Lamar’s mainstream success in the diss track “Push Ups,” after his featured verse on Swift’s 2015 song “Bad Blood” provided Lamar his first Billboard number-one hit. The freestyle implies that Lamar is delaying his response to the “Push Ups” due to Swift releasing her album The Tortured Poets Department. Drake is suggesting Lamar lacks control over his own career, with lines like, “But now we gotta wait a fuckin’ week ‘cause Taylor Swift is your new Top, and if you ‘bout to drop, she gotta approve”—comparing Swift to label CEO Anthony “Top Dawg” Tiffith, whom Drake regarded in “Push Ups” as dominating Lamar through onerous music contracts & dictating his release schedule—“This girl really ‘bout to make you act like you not in a feud; she tailor-made your schedule, you out of the loop.” The title of the freestyle serves to reinforce this narrative.\n\nAdditionally, Lamar originally used the phrase “Taylor Made” on his 2012 album good kid, m.A.A.d city in reference to & admiration of Jayceon Taylor (The Game) rising out of Compton in the song “Black Boy Fly;” Drake has a feature verse on this album, in the song “Poetic Justice,” and also included a shout out to The Game in his follow up 2024 diss track, “Family Matters.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-7a0aad60-6778-4409-91ac-1d38ff1e1ffa",
+   "title": "euphoria by Kendrick Lamar — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/7a0aad60-6778-4409-91ac-1d38ff1e1ffa",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 euphoria (Kendrick Lamar)의 샘플링 관계를 확인한 결과.\n- 샘플링: You’re My Latest, My Greatest Inspiration - Teddy Pendergrass: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, r&b, quiet storm)\n- 샘플링: Wish A Mutha Would - Frayser Boy: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595769",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595769",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The reverse of this sample reads:\n\nEverything they say about me is true\n\nThe original audio is from the 1978 film The Wiz, a remake of 1939’s The Wizard of Oz. The full line from the movie is spoken by Richard Pryor as The Wizard:\n\nI’m sorry! Everything they say about me is true! I’m a phony. I got no powers, I got no right to pretend to be the Wiz.\n\n\n\nRichard Pryor as the Wizard in \"The Wiz\" (1978)\n\n\n\n\nKendrick has used reversed audio in his music before, as heard in the outro of his May 2017 track “DUCKWORTH.” and during the bridge on “FEAR.” The reversed audio there ties all the tracks on Lamar’s album DAMN. together, while the audio here hides a veiled jab at Drake, calling him a phony just like the character in the movie proclaims himself to be.\n\nInterestingly, Michael Jackson plays the scarecrow in The Wiz—a character synonymous with inauthenticity, as he is a literal straw-man. This could tie into the fact that Kendrick compared himself to Prince while comparing Drake to Michael Jackson on March 2024’s “Like That” by Future and Metro Boomin:\n\nAnd your best work is a light pack\nNigga, Prince outlived Mike Jack\n\nNotably, Drake also performed in a youth-theatre production of The Wizard of Oz as a child.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595765",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595765",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "It’s commonly agreed upon that nonblack people shouldn’t say “nigga” because of its historically racist connotations. In saying that Drake shouldn’t say the word, Lamar is poking fun at Drake’s racial ambiguity.\n\nDrake’s biracial identity and suburban upbringing have been points of contention throughout his career, prompting many to controversially label him as a culture vulture in hip-hop. Some African Americans outright reject him from the Black community due to that and his mother being a White Jewish woman. Drake talked about the latter issue on “Wick Man” from his 2023 project For All The Dogs Scary Hours Edition:\n\nBlack America love to remind me what my mama look like\nAs if I’d ever fuckin' forget\nI’m never enough\n\n\n\nDrake and his mother, Sandi Graham.\n\nKendrick himself simply dislikes the way Drake says the word, finding it “cringeworthy.” The taunting at the end of the song interpolates “Get ‘Em High” by Kanye West from his February 2004 project The College Dropout:\n\nWe don’t wanna hear that weak shit no more\n\nThis also echoes how Pusha T jabbed at Drake’s racial insecurities on his 2018 diss, “The Story of Adidon”:\n\nConfused, always felt you weren’t Black enough\nAfraid to grow it ‘cause your 'fro wouldn’t nap enough\n\nMore recently, Rick Ross mocked Drake’s race on his April 2024 diss track “Champagne Moments,” where he repeatedly called him “White boy.” The original cover art of the diss features a random Caucasian man who heavily resembles Drake:\n\n\n\nConsidering the theme of Kendrick likening himself to music legend Prince in the beef, it should be noted that the abrupt “stop” at the song’s end is similar to how Prince ended his 1989 track “Batdance:”\n\nhttps://youtu.be/HvIplYYFh6M?si=Bm3G77sj-v_-8Vw9&t=240",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31596285",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31596285",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick refers back to the prior lines mentioning Pusha T—real name Terrence Thornton—continuing to mention the fact that Drake got beat by Pusha T during their rap beef.\n\nTerence Crawford is a professionally undisputed and undefeated boxer.\n\n\n\nKendrick is comparing himself to Pusha, stating that Pusha is a tough challenge but he is tougher. Whooping feet is LA slang for beating someone up so bad they end up out of their shoes.\n\nIt should be noted that Terence Crawford is undefeated in his boxing career, but doesn’t fight too frequently (similarly to how Kendrick doesn’t frequently drop music).\n\nComedically, Terence Crawford would be later mislabeled as Kendrick Lamar on the official broadcast for UFC 306.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595942",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595942",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There were rumors abound in the 1990s and 2000s that Tommy Hilfiger was racist and didn’t approve of the hip-hop industry embracing his brand. This led to many hip-hop artists abandoning Hilfiger in favor of other brands like FUBU (“For Us, By Us”)—a company specifically owned and produced by Black designers, hence the moniker.\n\nKendrick alleges that Drake has never been a part of the “Us,” but rather, embodies the mainstream. In other words, Drake is an imposter looking for acceptance from the hip-hop community.\n\nThis line also coincides with the refrain found throughout “euphoria”:\n\nI hate the way that you walk, the way that you talk, I hate the way that you dress",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595737",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595737",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Succeeding the lyric “I can double down on that line,\" which alluded to Drake’s alleged predatory behavior, “master manipulator” infers he’s not only a manipulator of truths and narratives but also of the innocent.\n\n“Habitual liar, too” is a possible oronym for “a bitch, you a liar, too.” Kendrick omits the d sound of ‘and’; this is interesting because the use of the non-definite article “an” before a word starting with a pronounced aspirate “h-” is more common in British and Canadian English than in American English. This could be Kendrick mocking Drake for being Canadian, which he honed in on later in this song and throughout the beef.\n\nWhen Kendrick dropped his 2017 single “The Heart Part 4,\" he directed his scorn at an unnamed target that many speculated to be Drake. Kendrick confirms this speculation was accurate by interpolating the song’s chorus, “Don’t tell a lie on me/I won’t tell the truth ‘bout you.” In retrospect, the track was somewhat prophetic.\n\nKendrick achieves many things by interpolating this chorus. For example, it infers that everything he says within this and subsequent diss tracks is factual. He reinforces his earlier claim that Drake is predictable, having foreseen Drake’s approach seven years beforehand. It also infers that Drake has much to hide, while Kendrick does not. Kendrick’s then-previous album, Mr. Morale & The Big Steppers, was a personal, confessional album that exposed his human imperfection. In doing so, Kendrick incidentally made himself a less exposed target by invoking the “stealing thunder” psychological technique.\n\nNotably, Drake proceeded to allege Kendrick was a domestic abuser on May 2024’s “Family Matters,” which prompted Kendrick to drop “meet the grahams” and “Not Like Us” immediately afterward. These diss tracks attacked Drake’s character and lack of integrity while simultaneously accusing him and his affiliates of scandalous behavior and illegal activity, including-but-not-limited-to child abuse. For the visuals of the latter track, Kendrick appeared dancing gleefully alongside his immediate family—including the woman Drake alleged that he beat—effectively invalidating the claim.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595864",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595864",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a response to assertions made by Drake on April 2024’s “Push Ups”—many believed that Drake was suggesting Kendrick’s wife, Whitney Alford, was unfaithful to him:\n\nI be with some bodyguards like Whitney\n\nKendrick implies that Drake drew these types of conclusions after listening to his fifth studio album, May 2022’s Mr. Morale & The Big Steppers, on which he addresses many issues within his personal life, including infidelity.\n\nKendrick also seems to be utilizing double entendre, where he can sense the “tales” as in stories, or “tails” as in shorthand for women that Drake has been sleeping with. This can be seen as another subtle allusion to allegations made against Drake that he groomed underage girls. The first meaning also relates back to the bar prior, highlighting one of the main themes found throughout “euphoria”—Drake’s predictability.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595798",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595798",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2023, Drake purchased 2Pac’s custom diamond and ruby ring via auction for $1,016,000 USD. Kendrick would be willing to pay twice that amount just to keep Drake from sullying Pac’s legacy.\n\n\n\nDrake posing with the ring that once belonged to Tupac Shakur.\n\n\n\n\nAdding to this, on Drake’s second diss track aimed at Kendrick—April 2024’s “Taylor Made Freestyle”—Drake’s team of producers used artificial intelligence modulators to emulate verses by both 2Pac and Snoop Dogg, taunting Kendrick in an attempt to goad him into an early reply to “Push Ups”—Drake’s initial diss, which officially released to streaming platforms on April 19, 2024, following leaks which occurred on April 13.\n\nThe use of Pac’s voice from beyond the grave is especially bothersome to Kendrick as the late rapper has consistently been cited as one of his biggest idols and inspirations from musical and social justice standpoints. Kendrick’s reverence for Pac was explicitly illustrated on his 2015 track “Mortal Man,” where he simulated a conversation between the two about issues facing Black America by repurposing a previously unreleased 1994 interview.\n\n“Taylor Made Freestyle” was immediately embroiled in controversy, as Pac’s estate responded quickly with a litigation threat:\n\nNot only is the record a flagrant violation of Tupac’s publicity and the estate’s legal rights, it is also a blatant abuse of the legacy of one of the greatest hip-hop artists of all time […] The Estate would never have given its approval for this use […] The unauthorized, equally dismaying use of Tupac’s voice against Kendrick Lamar, a good friend to the Estate who has given nothing but respect to Tupac and his legacy publicly and privately, compounds the insult.\n\nTwo days after the statement from Pac’s estate, Drake deleted the song from social media.\n\nIt is worth noting that Kendrick seemingly pronounces “Canadian” similar to “comedian,” perhaps painting Drizzy as a joker for his unserious take on the rap game.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595746",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595746",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick refers to the infamous beef between Pusha T and Drake. After years of subliminal jabs and an actual diss track in the form of May 2018’s “Duppy Freestyle” by Drake, Pusha would respond four days later with “The Story of Adidon” where he famously exposed Drake for secretly having a child with a pornstar:\n\nYou are hiding a child, let that boy come home\nDeadbeat mothafucka playin' border patrol, ooh\nAdonis is your son\nAnd he deserves more than an Adidas press run; that’s real\nLove that baby, respect that girl\nForget she’s a pornstar, let her be your world\n\nIn a December 2019 Rap Radar interview, Drake conceded that he lost the feud:\n\nI tip my hat to the chess move. It was a genius play in the game of chess and definitely warranted my first ‘loss’ in the competitive sport of rapping.\n\n“Pushin' P” is a phrase popularized by Gunna with his song of the same name. Drake used the phrase himself on November 2022’s “Rich Flex”:\n\nI’m steady pushin' P, you niggas pushing PTSD\n\n“P” is also a nickname for legendary producer Pharrell Williams. Considering the previous line about “popping shit at Pharrel,” this line works as a double entendre; Lamar is telling Drake to stop “pushing” or dissing Pharrell and take on an actual rapper.\n\nLamar and Pusha notably collaborated on “Nosestalgia,” the tenth track on Pusha’s October 2013 project, My Name Is My Name. The two rappers have respect for one another, so this line should not be misconstrued as a diss—quite the contrary—Kendrick goes on to shout him out again by name in the next bar.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31597640",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31597640",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The majority of Kendrick’s discography has been devoted to activism and creating change. Kendrick draws a distinction between his and Drake’s music by highlighting the frequent criticisms of Drake’s music being “meaningless” or “repetitive”.\n\n‘Pacify’ is also a likely double entendre, referencing the image of a baby pacifier. This is a direct diss at Drake’s target listening audience being immature – a popular meme in the hip-hop world.\n\n\n\nLastly, the image of a baby pacifier is also a possible link to Drake’s questionable history with minors. However, Kendrick chooses to spare him this further embarrassment on a fairly controversial topic.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31596539",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31596539",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Per Drake’s request, Kendrick uses a unique entendre with numerous meanings in this line.\n\nFirst, this is a direct reference to the last few lines of “Push Ups,” where Drake raps:\n\nThis ain’t even everything I know, don’t wake the demon up\n\nThe immediate meaning is that “everyone wants to be a badass until they get killed,” with a “throwaway” refering to a cheap gun that is meant to be thrown away after committing a crime. To be “chipped” means killed, K-dot also uses “chip” in his incredible “XXX” on DAMN.\n\nAdditionally, by the use of “hellcat” in the first bar, Kendrick may also be referencing the Dodge Demon, the more powerful and drag-racing oriented variant of the Dodge Hellcat. Hellcats are stereotyped as cars often bought by people who have just come into money & want a fast, flashy car. By pairing this with the line “made his homeboys,” Kendrick is implying that Drake paid collaborators (or ghostwriters) enough to buy a Hellcat, which would excite them enough for them to forget that they are losing their own career aspirations (selling their soul) in the process of making songs (throwaways) for Drake.\n\nKendrick also compares Drake and his affiliates “selling their souls” for money and fame to the phenomenon of young Americans joining the military.\n\nIt is a running joke that many young Americans are drawn to the U.S. military for the money and credit needed to buy muscle cars like Dodge Hellcats. For various reasons, many Black movies set in California, such as Boyz n the Hood, and many Black figures, such as Muhammad Ali, have compared joining the U.S. military to selling one’s soul.\n\nFurthermore, Future’s middle name is “Demun.” Here, Kendrick is implying that Drake wanted to be Future until he got hurt (chipped) by one of Future’s old mistresses (throwaway). This is one of the main reasons that sparked the Drake/Future beef, and was even somewhat revealed on Drake’s For All The Dogs track “What Would Pluto Do,” unbeknownst to the rap world at that time. This is also a reference to Future’s song “Throw Away.”\n\nKendrick is also saying that Drake is a demon until he was “chipped” by one of Kendrick’s throwaway verses, or a verse that Kendrick really didn’t care much about; perhaps his verse on “Like That.”\n\nFinally, Drake also had a song called “Demons” on his 2020 ‘throwaway’ mixtape Dark Lane Demo Tapes.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595966",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595966",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick is referring to a Draco pistol, pronouncing it to sound like “Drake” as he is firing shots at him, and will have to aim downwards, as Drake is below him.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595842",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595842",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick responds to Drake’s April 2024 diss track, “Taylor Made Freestyle,” on which he used A.I. to create verses from both 2Pac and Snoop Dogg.\n\nKendrick mocks Drake’s use of this technology in his diss track, going on to ask if he is battling either ghosts or robots. Kendrick’s implying that, when rap-battling Drake, he’s either coming up against artificial intelligence or Drake’s alleged ghostwriters, not Drake himself.\n\nKendrick then appears to rap “Joel (Hale) Osteen”—likely because he is focusing on the rhyme scheme of Osteen/“off him.” However, he is actually referring to both Joel Osteen and Haley Joel Osment. This may be deliberate: confusing Joel Osteen and Haley Joel Osment to play on the idea that he does not know who he is battling.\n\nJoel Osteen is a famous pastor from Houston, Texas. Joel has famously been impersonated multiple times, including by AI, and he has also been accused of using a ghostwriter.\n\nHaley Joel Osment is an American actor who starred in the 2001 film A.I. and 1999’s The Sixth Sense. In the latter film, Osment’s character famously noted that he could “see dead people.” So, like Osment’s character, Kendrick is battling ghosts.\n\n\n\nA “sixth sense” is also commonly used to describe people who have a strong intution. Kendrick is not only referencing Osment’s film, but saying he has the instinct to “off” or eliminate Drake.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595735",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595735",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2019, YNW Melly was charged with the double murder of two fellow rappers closely affiliated with his music collective, Young Nigga World. Kendrick implies that he’s capable of the same if he believes his contemporaries—namely Drake and J. Cole—are untrustworthy; although, it’s important to note that Melly’s case was ultimately deemed a mistrial in July 2023.\n\nhttps://youtu.be/WK9GbAycOLc\n\nYNW Melly reacted to this line shortly after “euphoria” was released in a comment to TMZ:\n\nKendrick Lamar is one of my favorite rappers so I feel honored and appalled… I’m a household name—just for the wrong s**t!!!\n\nMelly is also famous for the track “Murder On My Mind,” which peaked at Number 14 on the Billboard Hot 100.\n\nFinally, the competing feelings of friendship and animosity reflected in this line mirror the conflicting expressions of love and violence seen in Lamar’s August 2013 featured appearance on “Control” by Big Sean:\n\nI got love for you all, but I’m tryna murder you niggas\nTryna make sure your core fans never heard of you niggas\nThey don’t wanna hear not one more noun or verb from you niggas\nWhat is competition? I’m tryna raise the bar high",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595815",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595815",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick alleges that Drake tried to strike down Future and Metro Boomin’s March 2024 single, “Like That,\" which featured Kendrick directing a guest verse at Drake and J. Cole.\n\nIn the music industry, a cease and desist letter is a legal document sent to an individual or entity to discontinue illegal activity, such as unauthorized use of copyrighted material. If the recipient fails to comply, the sender may pursue further legal action to enforce their rights and prevent further infringement. Rick Ross accused Drake of using a similar tactic against French Montana on his April 2024 diss track “Champagne Moments.”\n\nShortly after “euphoria” dropped, screenshots of an alleged internal email surfaced on the KTT2 forums indicating that Republic Records revoked the radio rights to “Like That”, seemingly on Drake’s behalf. Metro Boomin confirmed the email’s authenticity via Twitter on May 5.\n\nhttps://twitter.com/MetroBoomin/status/1787031399188594968\n\nIronically, Drake was forced to comply with a cease and desist issued by Tupac Shakur’s estate, following his controversial use of AI-generated 2Pac vocals on his Kendrick-directed April 2024 diss track, “Taylor Made Freestyle.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595775",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595775",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick interpolates rapper DMX’s viral rant on The Breakfast Club that he went on after being asked, “Do you like Drake?\"\n\nhttps://youtu.be/At90QJTB8sc?t=807\n\nKendrick flips a line off of Michael Jackson’s 1987 song “The Way You Make Me Feel”:\n\nI like the groove of your walk, your talk, your dress\n\nKendrick does so to perpetuate the ongoing analogy suggesting that Kendrick is to Prince as Drake is to Michael Jackson, played into by both sides as well as the hip-hop community. Earlier on this track, Kendrick compares Drake to MJ, however, that time he declares himself Joe Jackson, Michael’s father (thus calling Drake his son).\n\nIn addition, Drake was featured on Migos‘ 2018 hit song “Walk It Talk It”. Kenny may be referencing that track and its chorus:\n\nWalk it like I talk it (Walk it)\nWalk it like I talk it\nWalk it, walk it like I talk it (Woo)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595873",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595873",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a response to Drake mentioning Whitney Alford, Kendrick’s long-term partner and fiancée, on “Push Ups”.\n\nKendrick’s use of the slang term “crodie” has numerous layers.\n\nThe term is a Crip derivation of the term “brodie,” popularized by Toronto rapper Pressa. It has reportedly since been widely used in Drake’s hometown of Toronto and he has used it on numerous songs, including 2019’s “War” and 2023’s “Calling For You”. However, he used it most frequently and notably on the 2022 track “Circo Loco”, which heavily samples and interpolates Daft Punk—the group that Kendrick mentioned by name earlier on this track. Kendrick also used the term six times; Drake calls Toronto “The Six”.\n\nKendrick grew up in Compton, California, the city where the Crips were founded and are strongest. His use of the word is perhaps an attempt to reclaim it, given how the Crips and gang culture has impacted his life more than Drake’s, whose usage of the term could be construed as disrespectful, disingenuous, or—something he’s often accused of—cultural appropriation.\n\nDrake also named his cat Crodie, and given a colloquial term for a cat is pussy cat, Kendrick is using Crodie’s name as a substitute for the insult “pussy”.\n\nNotably, Kendrick parodies the Toronto accent for this quatrain.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595874",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595874",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This may be a callback to a line from March 2024’s “Like That” by Future and Metro Boomin, where Kendrick compared Drake to Michael Jackson while comparing himself to Prince—an artist who notoriously had an ongoing rivalry with Jackson throughout their storied careers:\n\nAnd your best work is a light pack\nNigga, Prince outlived Mike Jack\n\nInterestingly, “Ben” is the title of an August 1972 song about a pet rat, written for the film of the same name and performed by Michael Jackson—who also had a pet rat as a child—while Joe Jackson is the name of MJ’s father; this could imply that Kendrick is “sonning” Drake or that there is a rat involved in this beef. This interpretation would coincide with elements from the eventual May 2024 release of “6:16 in LA”  and “meet the grahams”; perhaps most notably, the original cover art, which purportedly featured belongings from Drake’s father’s suitcase indicating that Kendrick did indeed receive inside information.\n\nFurthermore, “Benjamin” and “Jackson” could refer to founding father Benjamin Franklin and president Andrew Jackson, whose faces appear on the 100-dollar bill and 20-dollar bill, respectively. This interpretation might suggest that, with Kendrick’s net worth, he can afford presidential portraits like the ones that hang in the White House, occupied at the time of the track’s release by Joe Biden.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31598454",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31598454",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Structurally, “euphoria” is broken up into distinct parts—separated by tone, delivery, and, perhaps most notably, beats. Kendrick may be playing off of his own line from his fiery feature on Future & Metro Boomin’s 2024 hit “Like That”:\n\nFuck sneak dissin’, first-person shooter, I hope they came with three switches\n\nKendrick indeed came with three beat switches. The second beat comes in after:\n\nBut don’t tell no lie ‘bout me, and I won’t tell truths ‘bout you\n\nThe third drops after:\n\nHeadshot for the year, you better walk around like Daft Punk\n\nKendrick’s tone becomes noticeably more hostile with every switch as the instrumentals become more eerie & aggressive.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595755",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595755",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a direct response to this line off Drake’s “Push Ups”:\n\nWhat the fuck is this, a twenty-v-one, nigga?\n\nThis line was Drake acknowledging how lopsided his beef with Kendrick Lamar became, as the decade-long conflict grew to involve Metro Boomin, Future, A$AP Rocky, and The Weeknd, all big names who took shots at Drake with Lamar on Future & Metro’s 2024 WE DON’T TRUST YOU duology. Shots also came from Rick Ross, addressed later in the song.\n\nHowever, Kendrick insists that it is actually a one-v-twenty against Kendrick if he includes all the ghostwriters Drake uses, mocking Drake’s pen game and pedigree as an emcee.\n\nCriticisms of Drake using ghostwriters manifested in 2015, when a few reference tracks from a ghostwriter, Quentin Miller, recorded for Drake on songs like “10 Bands” and his verse on Meek Mill’s “R.I.C.O.” were leaked by Funk Flex during an ongoing beef between Drake and Meek. It has been an ongoing criticism of him ever since.\n\nKendrick previously criticised rappers who used ghostwriters in 2015’s “King Kunta”:\n\nI can dig rappin’, but a rapper with a ghostwriter?\nWhat the fuck happened? (Oh no!)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31595978",
+   "title": "euphoria by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31595978",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake has worked with Sexyy Red multiple times; perhaps most notably on his October 2023 album, For All The Dogs, with the song “Rich Baby Daddy”—which also features SZA from Top Dawg Entertainment, Kendrick’s former label.\n\n\n\nDrake sitting next to Sexyy Red and kissing her. \n\n\nNearly a full month after “euphoria” came out, Sexyy Red featured Drake on her May 2024 release, “U My Everything,” which garnered mixed reviews.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-76776007",
+   "title": "Euphoria (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/wiki/Euphoria_(Kendrick_Lamar_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "euphoria Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Euphoria\" (stylized in all lowercase) is a diss track by the American rapper Kendrick Lamar released amidst his highly publicized feud with the Canadian rapper Drake. It was unexpectedly released on April 30, 2024, through Interscope Records, as a response to Drake's \"Push Ups\" and \"Taylor Made Freestyle\". It was initially a YouTube exclusive before being released to streaming platforms hours later.\n\"Euphoria\" was produced by Cardo, Johnny Juliano, Kyuro, Sounwave, and Yung Exclusive. It credits Kenneth Gamble as a composer due to the introduction containing a sample of Teddy Pendergrass's 1981 song \"You're My Latest, My Greatest Inspiration\". The title is an apparent reference to the American teen drama series Euphoria, on which Drake serves as an executive producer. Lyrically, Lamar expresses his hatred for Drake, describing him as a scam artist and mocking his alleged insecurities regarding his race.\n\"Euphoria\" was Lamar's first release following his departure from Top Dawg Entertainment and Aftermath Entertainment. It received positive reviews from critics, who praised its humorous yet hateful tone and Lamar's performance. It also performed commercially well, peaking at number three on the Billboard Hot 100 and Hot R&B/Hip-Hop Songs charts, and appearing in charts from various countries. Lamar followed \"Euphoria\" with \"6:16 in LA\" on May 3, the same day Drake released his response, \"Family Matters\", in which the former responded with \"Meet the Grahams\" within less than an hour. Lamar later performed \"Euphoria\" at The Pop Out: Ken & Friends (2024), the Super Bowl LIX halftime show (2025), and the Grand National Tour (2025).\n\n## Background\nOn March 22, 2024, Kendrick Lamar made a surprise appearance on Future and Metro Boomin's collaborative studio album We Don't Trust You on the single \"Like That\". His featured verse was a diss aimed at Drake and J. Cole in response to their single \"First Person Shooter\". Cole rebutted \"Like That\" first with the polarizing \"7 Minute Drill\", which he later retracted and removed from streaming services.\nDrake offered two responses to \"Like That\". His first, \"Push Ups\", was premiered by media personality DJ Akademiks after a low quality demo version that sampled \"Get Money\" by Junior M.A.F.I.A. was leaked. Throughout the song, Drake mocks Lamar's short stature and musical authenticity, all the while generating rumors of him being extorted by his former label, Top Dawg Entertainment (TDE).\nThe second response, \"Taylor Made Freestyle\", was released on Drake's social media accounts immediately after \"Push Ups\" was released to streaming platforms. The song used AI-generated vocals of Tupac Shakur and Snoop Dogg, two of Lamar's musical idols, to entice him to release his own response. He also questioned his friendship with singer-songwriter Taylor Swift, whom the freestyle is named after. Shakur's estate sent Drake a cease and desist letter accusing him of violating the rapper's personality rights and abusing his legacy. They further claimed that the AI-generated vocals being used against Lamar, a \"good friend\" of the estate who respected Shakur publicly and privately, compounded the disrespect. Drake was ordered to remove the song from his social media accounts or face litigation; he obliged to the former demand.\n\n## Composition\n\"Euphoria\" is a trap song. It begins with an interpolation which was revealed to be a reversed audio clip of Lamar reading a line from The Wiz, a 1978 remake of The Wizard of Oz starring Michael Jackson (who Drake has often compared himself to), in which Richard Pryor, who plays the titular Wiz, states \"Everything they say about me is true. I'm a phony.\" After this, \"Euphoria\" starts out \"softly\" with Lamar waiting until the final line of the first verse to directly address Drake. The song's intro builds around a sample of Teddy Pendergrass's song \"You're My Latest, My Greatest Inspiration\". Lamar talks about a \"paranoid\", \"pathetic\", and \"spiraling\" master manipulator \"fabricating stories on the family front\". The beat then picks up as the delivery gets \"sharper\", while the rapper makes references to Drake's name (\"Draco Pistol\"), as well as the previous diss track \"Taylor Made Freestyle\".\nLamar later mentions Drake and J. Cole by name, criticizes Drake's parenting, and references \"The Story of Adidon\", a 2018 diss track by Pusha T aimed against Drake in the context of fatherhood. In other instances, he accuses Drake of being a \"scam artist\" and namedrops artists such as YNW Melly, Gunna, Daft Punk, P. Diddy, Pharrell Williams, Lil Yachty, and Sexyy Red. Lamar also accuses Drake of sending a cease and desist letter to prevent the release of \"Like That\": \"Try cease and desist on the 'Like That' record / Ho, what? You ain't like that record?\" Towards the ending, Kendrick mocks Drake's accent, using the word \"crodie\" to insult him. Further references in the song include Drake's Meek Mill diss track \"Back to Back\" (2015).\nThroughout \"Euphoria\", Lamar mocks Drake, who is biracial, for his alleged insecurities regarding his race, rapping: \"I even hate when you say the word nigga, but that's just me, I guess / Some shit just cringeworthy, it ain't even gotta be deep, I guess.\" \"Euphoria\" ends with an interpolation of a line from Kanye West's 2004 song \"Get 'Em High\", which Lamar uses to argue that other rappers dislike Drake's use of nigga. Complex considered Lamar's use of \"Get 'Em High\" to convey this message noteworthy, as West also has a longstanding feud with Drake and had shown support for Lamar in a remix of \"Like That\" he produced with Metro Boomin and Future.\n\n## Release and promotion\n\"Euphoria\" was first released to YouTube on April 30, 2024, with no prior announcement. It was published on the platform at approximately 8:24 a.m. PT, which many alluded was a nod to the basketball player Kobe Bryant; he was a shooting guard for the Los Angeles Lakers under the jersey numbers 8 and 24. Hours after its YouTube launch, \"Euphoria\" was made available on music streaming services through Interscope Records. Brian Zisook, a co-founder of Audiomack, noted that the song is Lamar's first release under a new direct licensing agreement with Interscope following his departure from TDE and Aftermath Entertainment. His own creative communications company, PGLang, is involved in the deal; despite reports claiming it was not.\nIts cover art is a screenshot of the Merriam-Webster online dictionary. One of the reference sentences from the dictionary is a quote from journalist Clifton Brown, which reads “They had almost a week to recover from the euphoria of Tuesday’s series-winning victory…” seemingly referencing the fact that the song was released on a Tuesday. The quote comes from a New York Times article from May 1990. Kendrick is seemingly claiming though the cover that this song will win the battle between him and Drake. Journalists believe that its title is also a reference to the American television series of the same name. Drake is one of the series' executive producers, which has been a subject of controversy for its use of mature content, including sexual material, amongst its teenage characters.\n\n## Critical reception\nThe song received generally positive reviews. Per a Complex assessment, which graded the song's lyrics, presentation, quality and overall effectiveness, \"Euphoria\" received a score of 42 out of 50 (84%). Its examiner, Peter A. Berry, concluded that the song is a \"bit too sprawling\" for its own good, and the production is \"kinda mid,\" but it ultimately offers a \"potent mix of skill, viciousness, and humor that would be hard for anyone to overcome.\"\nVivian Medithi of The Fader described \"Euphoria\" as a standout rap song and a \"dynamic study in hating.\" Rolling Stone's Andre Gee was impressed at how Lamar sounded like a \"seasoned vet\" despite the song being his first official diss record. He noted that, while many of Lamar's criticisms had been expressed before, \"the way he lobs his insults makes it a haymaker,\" concluding that the track was an \"eruption of disdain\" for Drake. Angel Diaz, writing for Billboard, called the song \"six minutes and 23 seconds of pure, unadulterated hate.\" Diaz felt that Lamar's response was \"well worth the wait,\" praising its dense lyricism and opining that Drake's diss tracks up to that point had not \"hit as hard\" as \"Like That\" and \"Euphoria\".\nIn less favorable reviews, Pitchfork's Alphonse Pierre felt that \"Euphoria\" lacked a \"knockout blow\" that could have pushed Lamar's feud with Drake past \"fleeting spectacle\". Pierre felt that the track was substandard to other disses like Nas' \"Ether\", especially on the matter of what Pierre perceived as \"gay jokes\" in \"Euphoria\". Pierre also commented negatively on the song's production, believing that the track has \"the worst beat switch-ups you'll hear all year.\" Ben Beaumont-Thomas for The Guardian similarly wrote that for someone whose artistry \"rests on his self-presentation as flawed but enlightened,\" Beaumont-Thomas criticized the production, describing the beat as \"blah even if Lamar does ride it with skill and animation.\"\n\n## Commercial performance\n\"Euphoria\" reached number one on the US Spotify charts, as well as number one on the US Apple Music and global music charts. It debuted at number eleven on the Billboard Hot 100, before reaching a new peak at number three the following week on the chart. In addition to the Hot 100, the single peaked at number three on the Hot R&B/Hip-Hop Songs chart, as well as number 39 on the Rhythmic Airplay chart. The single would also peak at number four on the Global 200.\nInternationally, \"Euphoria\" peaked at number eleven on the UK Singles chart, finding greater success with peaking at number two on its Hip-Hop/R&B Singles chart. In Australia, the single peaked at number eight on its single chart, also peaking at number two on its Hip-Hop/R&B chart. In terms of other countries, \"Euphoria\" peaked at number two in South Africa, number three in the Middle East/North Africa and United Arab Emirates, number four in Iceland and Saudi Arabia, and number five in Canada, Latvia, and New Zealand. Furthermore, the single appeared in the charts of Austria, the Czech Republic, Denmark, Finland, France, Germany, Greece, India, Ireland, Israel, Lithuania, Luxembourg, the Netherlands, Nigeria, Norway, Poland, Portugal, Singapore, Slovakia, Sweden, and Switzerland.\nIn the year-end charts of 2024, \"Euphoria\" ranked at number 22 on the Hot R&B/Hip-Hop Singles chart, number 66 on the Hot 100, number 81 in Canada, and number 185 on the Global 200. The single went on to be certified Silver by the British Phonographic Industry (BPI) for selling 200,000 units. In addition to the United Kingdom, it was certified Platinum in Australia, Brazil, and New Zealand, for selling 70,000, 40,000, and 30,000 units, respectively.\n\n## Response and impact\nFollowing the release of \"Euphoria\", Drake responded to the diss track by sharing a clip from romantic comedy 10 Things I Hate About You on Instagram, showing Julia Stiles' character reading the titular poem, comparing the similarities between the poem and Lamar's lyrics. On May 3, 2024, Lamar released \"6:16 in LA\" exclusively on Instagram, which took aim at Drake's label OVO Sound and insinuated its members as moles, threatening to expose his darkest secrets if he does not withdraw from the feud.On the same day, Drake responded to \"Euphoria\" with \"Family Matters\", which features a three-beat structure similar to Lamar's diss track. Drake opens \"Family Matters\" with nigga, which Lamar rapped that he disliked Drake using, accused Lamar as a deadbeat parent and domestic abuser, and insists rumors that one of Lamar's children was fathered by his business partner Dave Free. Within less than an hour, Lamar released \"Meet the Grahams\", accusing Drake of multiple wrongdoings such as parental negligence, sexual exploitation, sexual grooming, sex trafficking, and another incident of child abandonment, formed as a letter in which Lamar addresses multiple members of Drake's family. The following day, Lamar released the more \"club-friendly\" track \"Not Like Us\", in which he alleges Drake's sexual behavior with minors, challenges his cultural identity, and accuses him of exploiting Black artists.\n\"Euphoria\" sparked an impact on spaces outside of music. New Ho King, a Chinese restaurant located in Toronto's Chinatown neighborhood, was flooded with five-star reviews on Google Maps after it was mentioned in the track. In response to the reference, New Ho King added a \"Kendrick Lamar Special\" to their menu. Joe Biden's 2024 presidential campaign team used \"Euphoria\" in a video against his opponent, Donald Trump, overlaying edited lyrics criticizing Trump's behavior: \"I hate the way that you walk over women's rights, the way that you talk about immigrants. I hate the way that you dress, I hate the way that you sneak diss on Truth Social.\" American wrestler CM Punk referenced \"Euphoria\" to Drew McIntyre on a Monday Night Raw episode, saying \"You hate the way I walk, you hate the way I talk, the way I dress.\"\n\n## Live performances\nLamar first performed \"Euphoria\" at the one-off concert The Pop Out: Ken & Friends at the Kia Forum in Inglewood on June 19, 2024, which featured updated lyrics aimed at Drake's possession of Shakur's crown ring. The concert held 16,000 attendees and was live streamed on Amazon Prime Video, later breaking the record for the most minutes watched of any Amazon Music video production across Prime Video and Twitch. On February 7, 2025, \"Euphoria\" was performed on the Super Bowl LIX halftime show, and was later included on the set list of Lamar's Grand National Tour (2025), co-headlined with SZA.\n\n## Personnel\nCredits are adapted from Tidal.\n\nMusicians\nKendrick Lamar – vocals, writing\nDaveon \"Yung Exclusive\" Jackson – writing, production\nJohnny Juliano – writing, production\nRonald \"Cardo\" LaTour Jr. – writing, production\nMaxwell \"Kyuro\" Madejczyk – writing, production\nMark \"Sounwave\" Spears – writing, production\nPaul \"DJ Paul\" Beauregard – writing\nKenneth Gamble – writing, sampling\nJordan \"Juicy J\" Houston  – writing\nLeon Huff – writing, sampling\nTechnical\nMatthew Bernard – additional keyboards\nRay Charles Brown Jr. – recording engineer\nNicolas De Porcel – mastering engineer\nJonathan Turner – mixing engineer",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-28288383",
+   "title": "Hold Me (Teddy Pendergrass and Whitney Houston song)",
+   "url": "https://en.wikipedia.org/wiki/Hold_Me_(Teddy_Pendergrass_and_Whitney_Houston_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "You’re My Latest, My Greatest Inspiration Teddy Pendergrass song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Hold Me\" is a ballad duet performed by American singers Teddy Pendergrass and Whitney Houston. The song was originally recorded solo by Diana Ross for her 1982 album Silk Electric under the title \"In Your Arms\", with slightly different lyrics. The Pendergrass and Houston version appears on Pendergrass's eighth studio album Love Language (1984) and Houston's self-titled debut album (1985). It was written by Linda Creed and Michael Masser and production overseen by Masser.\n\"Hold Me\" was the first single release of Houston's career and Pendergrass' first single since his near-fatal 1982 car accident. It was released as the first single off Pendergrass' Love Language album and eventually became a top 50 US and UK success while also becoming a top ten hit on the US R&B and AC charts, giving Houston her first taste of success prior to the release of her self-titled debut album. The song also found international success in some European countries outside the UK. It's most notable for contributing to Houston being rejected for a Grammy Award nomination in the Best New Artist category.\n\n## Background and recording\nBy 1982, Teddy Pendergrass was a well-established R&B and soul artist with six RIAA-certified albums, including six consecutive gold records, of which four of those albums also went platinum while at Philadelphia International Records between 1977 and 1981. On March 18, 1982, however, Pendergrass's career was abruptly halted after the singer was involved in a car crash while driving home that night from a party and his Rolls-Royce Silver Spirit hit a guard rail, crossed onto the oncoming lane and hit two trees. The impact of the accident left him with a spinal cord injury making him a tetraplegic, paralyzed from the chest down and unable to walk again. Pendergrass would end up using a wheelchair for the rest of his life.\nAs a result of the tragic incident, his label Philadelphia International chose to release two albums to complete his contract, releasing This One's for You and Heaven Only Knows, both albums bombed upon release with no hit single. Pendergrass was then dropped from Philadelphia International in early 1983. During his time of recovery, Pendergrass underwent physical therapy and after realizing he could still sing, Pendergrass left the hospital and sought on seeking a new recording deal. However, Pendergrass discovered that many labels were reluctant to sign him due to his disability. By that late spring, however, Asylum Records offered him a contract to which he signed. Asylum, at the time, was being distributed by Elektra Records. Producer Michael Masser was then hired to produce the majority of Pendergrass's new album.\nAround the same time, a 19-year-old aspiring singer from New Jersey named Whitney Houston had recently signed to Arista Records. Houston had spent the previous five years of her early career as a session background vocalist and fashion model. Prior to signing, Houston had made some noise with her participation on the respective albums, One Down by Material and Paul Jabara & Friends by Paul Jabara in 1982 and 1983 respectively, recording one song from each album, \"Memories\" and \"Eternal Love\", both songs earning her praise in the music press. During her early months as an Arista artist, Houston and label head Clive Davis set up showcases for producers to offer songs to Houston's debut album; however few came. By that summer, however, offers finally came in the form of Kashif and Jermaine Jackson. Around this period, Davis contacted Masser to view Houston's New York shows due to her performances of Masser's \"The Greatest Love of All\"; Masser obliged. After seeing her perform the song, the songwriter praised her vocal ability and offered to have Houston become the featured duet partner in a song he was working on with Pendergrass to which Davis agreed on the condition he contributed songs to Houston's debut; Masser agreed.\nPrior to their recording, the song had been recorded under the title \"In Your Arms\" by singer Diana Ross on her 1982 album, Silk Electric, with Ross producing the session, rather than Masser. In the year prior to the recording, Masser had produced the hit duet \"Tonight, I Celebrate My Love\" recorded by Roberta Flack and Peabo Bryson and wanted to replicate that success with an unknown artist rather than an established one, which befuddled Pendergrass's Asylum Records executives who had noted of the R&B artist's previous success with singer Stephanie Mills on their duets though they eventually allowed it.\n\"Hold Me\" was co-written by lyricist Linda Creed, who had previously written hits for the likes of The Stylistics and The Spinners among other acts in the 1970s. At the time, Creed was struggling with breast cancer, which she would later succumb from its complications in April 1986. Masser opted to record Pendergrass and Houston separately, first recording Pendergrass's vocals in his hometown of Philadelphia and then flying Houston out for a session in Los Angeles.\n\n## Commercial reception\nThe song was officially released on May 24, 1984. On June 2, 1984, it debuted on Billboard's Black Singles chart at number 69. It would eventually rise to its peak position of number five on the chart on July 21, 1984 in its eighth week of release. It would spend four weeks in the top ten and 16 weeks in total on the chart, becoming Pendergrass' eighth top ten single (and seventh top five) single on the chart as well as his biggest hit since 1981's \"You're My Latest, Greatest Inspiration\" reached the top 5 in January 1982, while it became Houston's first of 26 top ten entries on the chart, as well as the first of 46 career chart entries.\nOn June 9, 1984, the song entered the Billboard Hot 100 at number 89. Eight weeks later, it reached its peak of number 46 on July 28, 1984. Though a more modest success, it would eventually spend 18 cumulative weeks on that chart, becoming Pendergrass' longest-charting single to date. It was the singer's sixth highest peak on the chart and was his seventh and last single to peak inside the top fifty while becoming the first of what would be 40 career chart entries for Houston.\nOn the magazine's adult contemporary charts, it was even more successful. After entering that chart on June 30, 1984 at number 30, it would reach its peak position of number 6 on August 18, 1984. It would spend 17 weeks on that chart. It would be Pendergrass' first of four entries on the AC chart and his most successful while it would be the first of 26 top ten hits for Houston. On the Cashbox charts, it peaked at numbers 47 and 7 on its pop and black singles charts respectively.\nGlobally, it would go on to be Pendergrass' most successful release. In the United Kingdom, it reached number 44 on the UK singles chart following the release of Houston's acclaimed self-titled debut album in February 1986, becoming Houston's and Pendergrass' fourth entry each, spending seven weeks on the chart in total. In Ireland, it peaked at number 25 and also peaked in the top 30 in the Flemish region of Belgium and the Netherlands, peaking at numbers 22 and 24 in the country's Dutch Top 40 and Dutch Single Top 100 charts respectively.\nThe ballad single contributed to Love Language becoming Pendergrass' seventh gold album in the United States and his first to be awarded such since It's Time for Love in 1981. In his unauthorized biography of Houston, American author James Robert Parish credited the song for \"creating an identity for Whitney by matching her with established soul crooners\".\n\n## Critical reception\nRon Wynn of AllMusic highlighted this song when reviewing Pendergrass's album in 1984 and called it a good duet.\n\n## Grammy controversy\nWith the song being released in 1984, Houston was told she was ineligible for the nomination of Grammy Award for Best New Artist at the 28th Grammy Awards in 1986, the year after her own debut album was released. \nThe decision prompted an angry letter from Clive Davis that was later posted on Billboard. Davis referred to the disqualification as \"a conspicuous injustice\" and compared the situation to artists such as Luther Vandross, Cyndi Lauper and Carly Simon, artists who had already received credits on other albums or been previously well known as a member of other acts prior to their nominations for the Best New Artist award.\nThe Recording Academy defended their decision, claiming the label had submitted \"Hold Me\" for consideration for the 27th Grammy Awards in 1985. \nDespite this, the decision to not nominate Houston for Best New Artist remained controversial with Richard Marx and Geoff Mayfield later complaining of the decision, with Marx comparing it to them refusing to nominate him for the 30th Annual Grammy Awards after Jody Watley, formerly of the pop and soul group Shalamar, won the award that year, despite her group having earn Grammy nominations. \nMayfield also complained in 2000 about the Grammy refusal to nominate Houston while nominating and voting for Watley's win three years later.\n\n## Live performances\n\"Hold Me\" was rarely performed onstage by either singer. Due to Pendergrass' condition as well as Houston's busy recording schedule, no music video was ever produced and there were no televised performances. During her first world tour, the Greatest Love World Tour, the song was performed with Houston's half-brother Gary Garland.\nIn May 1987, a year after Linda Creed's death from breast cancer, Houston and Pendergrass would perform the song together at the Linda Creed Memorial Scholarship Fund in Philadelphia. It would be the only live performance of the song by Houston and Pendergrass together.\n\n## Personnel\nVocals: Teddy Pendergrass and Whitney Houston\nDrums: Carlos Vega\nBass: Nathan East\nKeyboards: Randy Kerber\nGuitars: Paul Jackson\n\n## Bibliography\nParish, James Robert (2003). Whitney Houston: The Unauthorized Biography. Aurum Press. ISBN 1-85410-921-9.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

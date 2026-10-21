@@ -1,0 +1,605 @@
+{
+ "song_id": 2413549,
+ "full_title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream)",
+ "queries": [
+  "Ultralight Beam Kanye West song",
+  "Natalie praying and she’s only 4 years old! Natalie is Great song",
+  "The Life of Pablo Kanye West album",
+  "Kanye West producer",
+  "Swizz Beatz producer",
+  "Chance the Rapper producer"
+ ],
+ "candidates": [
+  {
+   "title": "Ultralight Beam",
+   "url": "https://en.wikipedia.org/?curid=49432397",
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fade (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=48652631",
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Waves (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=49218333",
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Life of Pablo",
+   "url": "https://en.wikipedia.org/?curid=46598617",
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "The Barbarian's Bride",
+   "url": "https://en.wikipedia.org/?curid=76915412",
+   "query": "Natalie praying and she’s only 4 years old! Natalie is Great song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alanis Morissette",
+   "url": "https://en.wikipedia.org/?curid=60328",
+   "query": "Natalie praying and she’s only 4 years old! Natalie is Great song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chris Martin",
+   "url": "https://en.wikipedia.org/?curid=405704",
+   "query": "Natalie praying and she’s only 4 years old! Natalie is Great song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+   "url": "https://en.wikipedia.org/?curid=65944845",
+   "query": "Natalie praying and she’s only 4 years old! Natalie is Great song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Idaten Deities Know Only Peace",
+   "url": "https://en.wikipedia.org/?curid=64816735",
+   "query": "Natalie praying and she’s only 4 years old! Natalie is Great song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Saint Pablo",
+   "url": "https://en.wikipedia.org/?curid=50818411",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Love Kanye",
+   "url": "https://en.wikipedia.org/?curid=49432411",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wolves (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=45390115",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "The Life of Pablo Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "WW3 (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=79925672",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Kanye West producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swizz Beatz",
+   "url": "https://en.wikipedia.org/?curid=1934516",
+   "query": "Swizz Beatz producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swizz Beatz production discography",
+   "url": "https://en.wikipedia.org/?curid=19949628",
+   "query": "Swizz Beatz producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swizz Beatz discography",
+   "url": "https://en.wikipedia.org/?curid=8591624",
+   "query": "Swizz Beatz producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Poison (Swizz Beatz album)",
+   "url": "https://en.wikipedia.org/?curid=57913537",
+   "query": "Swizz Beatz producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swizz Beatz Presents G.H.E.T.T.O. Stories",
+   "url": "https://en.wikipedia.org/?curid=3880225",
+   "query": "Swizz Beatz producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chance the Rapper",
+   "url": "https://en.wikipedia.org/?curid=38736534",
+   "query": "Chance the Rapper producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Acid Rap",
+   "url": "https://en.wikipedia.org/?curid=9906658",
+   "query": "Chance the Rapper producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Big Day (album)",
+   "url": "https://en.wikipedia.org/?curid=61299584",
+   "query": "Chance the Rapper producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chance the Rapper discography",
+   "url": "https://en.wikipedia.org/?curid=44176504",
+   "query": "Chance the Rapper producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Star Line (album)",
+   "url": "https://en.wikipedia.org/?curid=80044652",
+   "query": "Chance the Rapper producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2413549",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-ultralight-beam-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ultralight Beam” is about Kanye’s faith in God.  This track establishes strong parallels for The Life of Pablo with the life of Saint Paul the Apostle. Paul (Saul at the time) was blinded by a light beam from Heaven as he was journeying to Damascus to persecute Christians. He remained sightless for three days before regaining his sight and dedicating his life to serving the Lord. He has been credited with writing 13 of the 27 books of the New Testament and is considered one of the most influential figures in the early church. His writings dictated much of Christian theology and doctrine post-Resurrection.\n\nThe track features pentecostal-type chants and prayers, as well as heavy Gospel influences, including a prominent feature by preacher and Gospel artist Pastor Kirk Franklin. Kanye proclaimed this album as a Gospel album a month before its release:\n\nhttps://twitter.com/kanyewest/status/692435575836676097\n\nPastor Kirk Franklin described Kanye as “his brother” and preached that although Kanye has made mistakes, everyone is equal in the eyes of God. This is similar to the teachings of Paul.\n\nAn extended version of the prayer in the outro was released on March 27th, 2016 titled “Ultralight Prayer”.\n\nKanye’s use of a church choir is reminiscent of earlier songs such as The College Dropout’s “Two Words” and “Never Let Me Down.”\n\nLights are a recurring motif in Kanye’s songs, both in titles and running throughout the lyrics. The ways that light can expose, reveal, blind, disorient, focus attention (or detract from something else) is most obvious in “All of the Lights” but can be found in every album.\n\nThis song was nominated for “Best Rap Song” and “Best Rap/Sung Performance at the 2017 Grammys.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-52019",
+   "title": "Otis by JAŸ-Z & Kanye West (Ft. Otis Redding) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Jay-z-and-kanye-west-otis-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The second single from Watch the Throne, “Otis” has Yeezus flipping a portion of a classic Otis Redding track into an entire instrumental. He formed the track after his mentor No I.D. presented him with a producing challenge.\n\nWest incorporates a slowed-down refrain from Redding’s infamous “Try a Little Tenderness”  at the beginning of the track, then chops and reworks the piano sample before ushering in the heavy bass line and drums. The production received critical praise for its similarity to his Blueprint and College Dropout-era of soul-sampling production.\n\n“Otis” debuted at #47 on the Billboard “Hot 100” chart after a partial week of sales and airplay. It would peak at #12 on the chart; and as of September 2014 it has been certified 2x Platinum by the RIAA for over two million single sales.\n\nOn July 7, 2011, “Otis” was one of the tracks previewed by Jay at a private album listening session at the Mercer Hotel – the location of the track’s recording in June 2011. The track was publicly premiered by Funkmaster Flex on his Hot 97 radio show on July 20, and was released onto the Internet the day afterward to critical and public acclaim.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3399",
+   "title": "Late by Kanye West — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-late-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Late” is a bonus hidden track off of Kanye’s sophomore record, Late Registration. The track is not only Late in name, but also in placement on the album. “Late” comes after both the closing track “Gone” and the bonus track “Diamonds From Sierra Leone” (The original mix without Jay-Z); as a hidden track, it was only to be heard on the CD version of the album by letting it play for a few extra seconds of silence after “Diamonds”. “Late” ends up being the last track on streaming services being the 21st song on the album although (depending on what cd/vinyl you got) it could appear as the 22nd song off the album.\n\nThe song essentially displays how Kanye is “Late” to everything whether it be college or his album dropping.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2848241",
+   "title": "L'espoir meurt en dernier by Georgio — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Georgio-lespoir-meurt-en-dernier-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Troisième extrait clipé de son second album Héra.\n\nDans ce titre on peut entendre, en fond, la fin de l'outro de “Ultralight Beam” de Kanye West.\n\nFaith, more, safe, war",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3114846",
+   "title": "40 Years of Hip-Hop by The Hood Internet — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-hood-internet-40-years-of-hip-hop-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“40 Years of Hip Hop” is a rhyming mashup of classic songs from Hip Hop’s first 40 years. It features some pioneering tracks from back in the day and newer material that is popular with the modern listener. Every Hip Hop fan will recognize some of these songs, but hopefully you’ll learn some new ones also.\n\nHere is a Spotify playlist with almost all of the songs:\nhttps://open.spotify.com/user/21mabsvdo6qgdvtuxunfsupcq/playlist/1E8Gbc2PDibFdxt6nQJfJT?si=A3_yJr6JRcaUQObw6it53A",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2450558",
+   "title": "The Life of Peder, Pt. 1 by Lido — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lido-the-life-of-peder-pt-1-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Producer Lido creates a hell of a mix out of spare parts from Kanye West’s The Life of Pablo. Listen here.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-c91bb1e9-0770-47c6-aff0-7a848b745320",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/c91bb1e9-0770-47c6-aff0-7a848b745320",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ultralight Beam (Kanye West)의 샘플링 관계를 확인한 결과.\n- 샘플링: Natalie praying and she’s only 4 years old! - Natalie is Great: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8678093",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 아티스트 검증 주석 (Chance the Rapper)",
+   "url": "https://genius.com/8678093",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Chance the Rapper (Genius 검증 아티스트, 본인 설명)\nThe Tubman line refers to my own leadership of all other artists towards independence and freedom.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8678208",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 아티스트 검증 주석 (Chance the Rapper)",
+   "url": "https://genius.com/8678208",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Chance the Rapper (Genius 검증 아티스트, 본인 설명)\nThis song was gonna be the outro and there it kinda made more sense. But its a reference to God’s covenant with us after flooding the world.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662966",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662966",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance references Kanye’s famous line from “Otis” by saying his line in a similar fashion:\n\nI made Jesus Walks, I’m never going to hell\n\nKanye’s “Jesus Walks” and Chance’s “Sunday Candy” are two songs that they dedicated to God—the first intended to take Kanye away from his sins and get Christianity on the radio, and the latter to show Chance’s love to both his grandma and God—and therefore, they both feel entitled to go straight up to heaven when they die.\n\nChance first met Kanye in the Made in America Festival of 2014. Chance knows that working with his idol makes him unstoppable.\n\nhttps://www.instagram.com/p/saauF6HDsQ/?utm_source=ig_embed",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8679829",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8679829",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ultralight beam” may refer to the conversion of St. Paul on the road to Damascus, as told in Acts 9:3:\n\nAnd as he journeyed, he came near Damascus: and suddenly there shined round about him a light from heaven.\n\nOriginally known as Saul of Tarsus, Paul persecuted early followers of Jesus until he was converted by God. God appeared to Saul as a “beam of light” and blinded him for 3 days. After he was converted, Saul changed his name to Paul and became one of the most important figures in early Christianity.\n\nKanye clarified on Twitter that the title The Life of Pablo referred to Paul and described him as “the most powerful messenger of the first century.”\n\nA fresco painting by Michelangelo titled The Conversion of Saul is housed in the Cappella Paolina, Vatican City and depicts a “beam of light” coming down on Paul. Michelangelo is one of Kanye’s many inspirations.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663355",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663355",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance grew in Chicago’s south side neighborhood of West Chatham, on 79th street. He puts this line at the end to show everyone how far he has gone since he began making music. He went from being Lil Chano from 79th, to share a song with his idol and fellow Chicagoan, Kanye West. He sure has done a good ass job.\n\nOne day after the album dropped, Chance changed his Twitter display name to Lil Chano From 79th.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662935",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662935",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On the 13th of November 2015, coordinated terrorist attacks claimed the lives of 130 innocent people in Paris. The world mourned, and the phrase “Pray For Paris” became synonymous with the event.\n\nThe terrorists attacked restaurants, a football match, and an Eagles of Death Metal concert on a Friday night. This meant that a large portion of the victims were young adults, whose parents were left to grieve.\n\n\n\nKanye has attended (and hosted) numerous Paris Fashion Week shows, recorded the majority of his 2013 album Yeezus in the city, and even named his hit song “Niggas In Paris” after the French capital.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663047",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663047",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye’s relationship with God is complex. His religious affiliations have been the subject of discourse since he dropped “Jesus Walks” in 2004. At the time, he told the New York Times:\n\nReligion just means that you do something over and over. I will say that I’m spiritual. I have accepted Jesus as my Savior. And I will say that I fall short every day.\n\nIn 2009, Kanye told Vibe Magazine:\n\nI just think God has put me in a really good space. And I think he has a mission for me. There’s gonna be ups and downs. But it’s something that he wants me to deliver to the world.\n\nIn 2013, the year Yeezus dropped (the year he declared he was a God), and the year he became a dad, he took a firmer stance on religion, saying:\n\nI’m a Christian and I just wanted to always let people know that’s what’s on my mind.\n\n\n\nProducer Derek Watkins—who helped edit and arrange this track—better known as Fonzworth Bentley described the writing process in an interview with FADER, stating that “we on an ultralight beam” was a freestyled phrase:\n\nIn his freestyle he said, “This is an ultralight beam.” He sings that and was singing the melody. Then Chance catches the vibe. A lot of what ended up in his verse was from this freestyle—as far as his patterns and some of the words.\n\nBentley also mentioned that Poo Bear, who writes for Justin Bieber, made an appearance in the studio session. Apparently, Bieber jumped on the phone to say:\n\nTell Yeezy whatever he needs I got it.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662959",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662959",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“See her” sounds like “Sia\"—a reference to songwriter and singer Sia Furler, who’s known for staying out of sight during her performances and videos—she’s performed facing away from the audience, hidden under a wig, or with an actor standing in for her. She’s told interviewers that it’s a way to have control over her image, and maintain some privacy.\n\n\n\nSia’s Genius profile pic. You can’t see her.\n\nChance The Rapper welcomed his first child to the world, Kinsley Bennett, on September 21st, 2015. He released a heartfelt statement on Instagram about being a proud father, and how he wished for privacy. So, like Sia, his daughter will be out of your sight.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664097",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664097",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye samples Natalie is Great’s Instagram post for the intro. The sample appears throughout the song.\n\nhttps://www.instagram.com/p/BA873ucli1E/\n\nIn an interview with Complex Magazine, Natalie’s family spoke about how the sample came to be:\n\nThe video came about one day when my family members were about to travel to Atlanta and asked me to say a quick prayer for them as they normally would before they departed.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662960",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662960",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This refers to Genesis 19, better known as the story of Sodom and Gomorrah. The Lord destroyed the two debaucherous cities. Faithful Lot was able to flee with his family, but his wife looked over her shoulder and was turned to a pillar of salt.\n\nChance’s ex is similarly “salty” because she missed out on being with a successful musician and loving father.\n\n\n\nDue to his religious background, Chance makes a lot of Biblical references. For example, on his XXL Freshman freestyle, he references Isaiah 54:17:\n\nNo weapon formed against me shall prosper\nMy sword look just like Michael’s\nHe lent it to me, this a house of God\nI’m just leasing, he rent it to me\n\nTo him, to God, to his new path in life, whatever. Sodom and Gomorrah could represent his time spent partying during the so-called “Acid Rap Era,” and while he moved on and moved forward, his ex couldn’t leave that life.\n\nWhether she has any regrets about the situation isn’t relevant. He’s laughing because he knows he chose the right path. That girl is salt whether she knows it or not. And that’s funny.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664130",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664130",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye calls out to God to rid him of the negative energy preventing him from reaching his full potential.\n\nThis could resemble Kanye’s inner-child calling out to a higher power. Kanye’s devotion to Christianity and Jesus Christ is mentioned throughout his discography, such as on songs like “Jesus Walks” and “Made In America.”\n\nThe sampled audio is sourced from an Instagram video posted by @sheisnatalie, in which 4 year-old Natalie is heard praying, while her mother responds to her.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662928",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/8662928",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance alludes to the ‘90s sitcom Martin. In the show, Gina was Martin’s love interest. Whenever she’d hassle him, he’d reply with “Damn Gina.” The other character on the show, Pam, was always snubbed and ignored by Martin.\n\n\n\nChance ignores the demons that try to derail him from his relationship with God and he likes to be around his baby momma, even if sometimes she makes him mad.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8662822",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8662822",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance’s affinity for the children’s television show Arthur has long been known; he covered its theme song with the Social Experiment. Now he’s using the show as a reference point for how he’s always been himself.\n\nThe character Arthur is an aardvark, which are often misidentified as anteaters. From Arthur’s initial book appearance in 1976, to his TV debut in 1996, to the present day, Arthur has evolved to look less and less like an actual aardvark.\n\n\n\nChance’s use of “anteater” could be intentional to portray his naïveté at that age, now knowing the difference between aardvarks and anteaters but choosing to use the colloquialism of his younger self. Arthur is still Arthur regardless of what he looks like or how he’s identified. Chance is still lil Chano from 79th even when they hit him with the woo wap, the bam.\n\nAnd it’s not just Chance who watched Arthur as a kid. Arthur memes took Black Twitter by storm last year, in trend with the rest of memedom, when the Arthur Fist meme was all the rage.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663344",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663344",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Saint Michael the Archangel was the leader of the Army of God who defeated Satan and banished him from Heaven (Rev. 12:7-9). He is often shown standing over Satan in his moment of triumph—Chance even carries a St. Michael prayer card:\n\nhttps://www.instagram.com/p/BBybUxHnDq0/\n\nHere, Chance envisions himself standing on Satan’s neck as Michael did. But Chance does so with such force that he initiates continental drift, splitting the 300 million-year-old supercontinent Pangaea into separate continents as they exist today. As he explained in this now-deleted tweet:\n\n\n\nChance has previously referenced St. Michael in his music and may even see himself in the saint. On Rapsody’s “Lonely Thoughts” he rapped:\n\nMy demons get charred, mangled, Chancelor the Archangel",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8664196",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8664196",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Holy War” is viewed as a conflict between religions; however, among people of faith it’s more commonly used to describe the struggle between one’s faith in God and the temptation of this world.\n\nWhen The-Dream talks about being safe, he doesn’t mean being protected against his enemies, he means to be protected against himself. He wants to stop the inner bickering between what’s right and what’s wrong and try to not be controlled by his egotistical self.\n\nIn short, he is looking to find his inner peace.\n\nAs the intro of “Jesus Walks” says:\n\nWe at war\nWe at war with terrorism, racism\nBut most of all we at war with ourselves\n\nBetween lines “Somewhere I can feel safe” and “And end my holy war” you can hear a sample from Counter-Strike, precisely the line ““throwin' flashbang!””. It’s pretty quiet in song, but it’s definitely sampled.\n\n“But I’m Looking for more” refers to the inherently insubstantial nature of religious faith. Faith is not rooted in facts or reasoning, but only in spiritual feeling.\n\nKanye had previously established a metaphor of Faith as an “Ultra-light beam\". Here he further develops that metaphor. The ultralight beam, is insubstantial – it’s light can be seen and it’s warmth can be felt but it has no physical substance.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663893",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663893",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kirk Franklin is one of the most critically-acclaimed gospel artists of all time and is also a minister so it was fitting for him to lead a prayer.\n\nThe prayer (and this song) is mainly for anyone who feels or believes that God will not accept them due to their flaws, failures, and mistakes. Similar to Kanye’s cry on “Jesus Walks”, many people say,“I wanna talk to God but I’m afraid cause we ain’t spoke in so long.” Kirk is saying that no matter where you are or what walk of life you have, just know that God will take you as you are.\n\nKirk spoke with DJ Booth about collaborating with Kanye West:\n\n“Music for me should be more like a mission. I don’t work with an artist to try to blow up, but to see if the music can be medicine, if it can be therapeutic and serve a bigger purpose. Christian music, gospel music, sometimes you’ll fall asleep at church but music wakes you up, the song can speak to you in a way that’s puts a fire in you. So if I’m working with a mainstream artist I’m trying to find a bigger purpose. As a Christian I’m trying to shine the brighter light.\"\n\nAn extended version of this prayer was released on March 27, 2016 (Easter Sunday 2016), as its own track on Kanye’s Soundcloud.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663646",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663646",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When non-believers throw dirt on God’s name and existence, Chance will defend Him. This goes for anyone else he is loyal to, whether it is Kanye, his daughter, or other friends.\n\nChance’s loyalty in defending those he loves is so strong that he will actually feel the pain that is directed at those that he feels connected to.\n\nChance has been known to mention religious themes in his music, such as “Everybody’s Something”:\n\nAnd why’s God’s phone die every time that I call on Him?\nIf his son had a Twitter wonder if I would follow him\n\nThese lines are reminiscent of Psalm 91:4:\n\nHe shall cover you with His feathers, And under His wings you shall take refuge; His truth shall be your shield and buckler.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8663292",
+   "title": "Ultralight Beam by Kanye West (Ft. Chance the Rapper, Kelly Price, Kirk Franklin & The-Dream) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8663292",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chance was born and raised in Chatham, a neighborhood located on the South Side of Chicago.\n\nIt’s shocking to imagine that a country with a GDP per capita of about $1,700 could be safer than a major American city. In 2012, Chicago’s murder rate was 152 per million people, compared to 107 in Zambia.\n\nThe Back-to-Africa movement has existed in America since the 19th century, and was rekindled during the 1920’s by Marcus Garvey’s Pan-Africanism movement.  It encouraged those of African descent to return to the homelands of their ancestors in order to prosper away from the clutches of white supremacy.\n\n\n\nIn addition to this, Chance could be alluding to the fact that Zambia possesses one of the wonders of the world (the Victoria Falls) and there lies beauty in the African-American places of origin.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49432397",
+   "title": "Ultralight Beam",
+   "url": "https://en.wikipedia.org/wiki/Ultralight_Beam",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ultralight Beam\" is a song by American recording artist Kanye West from his seventh studio album The Life of Pablo (2016). The song features vocals by R&B singers The-Dream and Kelly Price, rapper Chance the Rapper, gospel singer Kirk Franklin and a ten-piece choir, with additional vocals by Natalie Green and Samoria Green. It was first performed live on Saturday Night Live in February 2016.\nThe song, heavily influenced by soul and gospel music, is about West's faith in God. As described by producer Derek Watkins, Its recording process took place over multiple jam sessions, where some of West's regular collaborators, including Mike Dean, were involved. Other participants included Watkins, producer Swizz Beatz and singer Justin Bieber, whose contributions were omitted from the final recording. In an interview, Watkins describes the \"ultralight beam\" as \"the connection that goes straight to heaven.\" The song's opening is taken from a video uploaded to the social media site Instagram of a four-year-old girl named Natalie Green talking about God.\nSince being released, \"Ultralight Beam\" has received universal acclaim from music critics, who complimented its message and performances. Chance the Rapper was singled out with praise for his performance. It charted in the United States, the United Kingdom, New Zealand, Ireland, and Canada in 2016. The song was nominated for the Grammy Award for Best Rap/Sung Performance and Best Rap Song at the 59th Annual Grammy Awards in 2017. The song appeared on year-end lists for 2016 by multiple publications, including Complex and Consequence of Sound. In 2019, Pitchfork and Rolling Stone both listed it among the best songs of the 2010s.\nThe song has since been performed by both West and Chance the Rapper in concert. It has left a significant legacy despite never being released as a single. The song has been covered by other artists including Harry Styles, Stormzy, Austin Gleason and Local Natives. A reinterpretation of the song, produced by West, was released by the Sunday Service Choir in 2019.\n\n## Background and recording\nAccording to writer and producer Derek Watkins, better known as Fonzworth Bentley, the song originated after he arrived at an L.A. studio and heard Mike Dean playing the song's chords. The drums were programmed by Swizz Beatz several days later. Watkins and Plain Pat retrieved some tambourines and held an impromptu jam session with Kanye West and Chance the Rapper. The tambourines from this session are on the song's final mix. The group was joined by Justin Bieber and his collaborator Poo Bear. A freestyle was initiated by West. The song's melody and the lyrics \"this is an ultralight beam\" were sung by West and Chance the Rapper during this freestyle. According to Watkins, many of West's patterns and words during the freestyle ended up in his final verse. The two were joined by Bieber, who sang a cappella. Bieber's participation was first revealed by Chance the Rapper, and later confirmed by Fonzworth Bentley in an interview with The Fader. However, he does not appear on the final version of the song.\nWatkins began editing the freestyle at West's request. As he was editing, he \"heard\" Kelly Price and Kirk Franklin in a choir and knew they had to be on the track. Watkins told West and contacted Price and Franklin. He told Price about the concept of the \"ultralight beam.\" Price said Watkins sent her the track and told her to \"write what you feel.\" She felt the connection between the contributors was \"spiritual.\" Watkins called Franklin and had him fly to L.A. to record his verse. When he was in the studio with the choir, Franklin taught every member their parts in seven minutes. After the choir had performed, Franklin and Price recorded their parts. Chance the Rapper knew the lyrics to his verse. He put headphones on and penned it out. According to Watkins, the song was not officially complete until The Life of Pablo's release. The song, like its parent album, was viewed as \"a working document.\" He stated, \"you don't hear the final version of it until it is available for purchase.\"\nIn an interview, producers Samo Sound Boy and DJ Dodger Stadium (DJDS) said they both contributed to songs on The Life of Pablo, including \"Ultralight Beam\", a month before the album's release. On the final release, Same Sound Boy is credited as a writer and DJ Dodger Stadium is credited as both a writer and producer.\n\n## Composition and lyrics\n\"Ultralight Beam\" is a hip hop song with elements of soul and gospel music. The song has one official sample credit, a video uploaded to the social media site Instagram by user @sheisnatalie of a four-year-old girl named Natalie Green talking about God. In the video, she says, \"We don't want no devils in the house, God!\", followed by: \"We want the Lord, and that's it!\" The clip is used as the song's intro. The girl's adoptive parents sued West on February 8, 2019, claiming in court documents that although the sample was cleared by her biological mother, she was not authorized to give permission for its use.\nAfter the Instagram sample, West sings his verse, with assistance from The-Dream. Kelly Price provides the third verse and Chance the Rapper raps the fourth verse. The song ends with West, the choir, and gospel singer Kirk Franklin. In his verse West talks about his relationship with and his faith in God. In her verse, Price asks her own questions about God, but ultimately knows when her faith is tested she can look towards \"the light\" and everything will be alright. In his verse, the longest on the song, Chance the Rapper speaks about his relationship with God, his daughter, and his life growing up in Chicago. He also comments on Spike Lee's film Chi-Raq (2015), whose premise he has openly spoken out against. Explaining the lyrics: \"You can feel the lyrics, the spirit coming in braille/Tubman of the underground, come and follow the trail,\" Chance the Rapper wrote: \"The Tubman line refers to my own leadership of all other artists towards independence and freedom.\"\nWatkins, Price, and Chance the Rapper have spoken out about the song's meaning. In an interview with The Fader, Derek Watkins describes the \"ultralight beam\" as \"the connection that goes straight to heaven.\" Watkins continued, \"This is the thing that people say is intangible, that people try to wrap their heads around. A lot of different people articulate it in different ways, but it just made sense in the way that Kanye said it.\" Chance the Rapper has said that \"'Ultralight Beam' is about West's faith in God. Whenever he's down or feels he can't fight anymore, he searches for the light and knows, in God's hands, everything will be alright.\" Price has praised the track, calling it \"a street parable.\" Price continued, \"I can listen to it and hear messages of hurt, shame, anger, and fear, and then I can turn around and see hope, faith, redemption, compassion, rejuvenation, forgiveness, and getting up from a fall.\"\n\n## Release and promotion\n\"Ultralight Beam\" was released on February 14, 2016, as the first track on West's seventh studio album The Life of Pablo. The day before, West performed the song on Saturday Night Live with Chance the Rapper, Kirk Franklin, The-Dream, Kelly Price and a gospel choir. The performance received positive reviews from critics, with many commenting on Chance the Rapper's verse. Matt Wilstein of The Daily Beast said that he \"ended up stealing the show with his fire verse.\" Jon Caramanica of The New York Times described the performance as \"stirring\" and \"of uncommon intensity and vision.\" Price, in particular, has praised the performance because of her \"spiritual connection\" to the song. Two days before the album's release, a handwritten track list had been tweeted by West. It showed the song was called \"Ultra Light Beams\" rather than \"Ultralight Beam\" as it was titled on the official release. Chance the Rapper revealed the song was originally slated to be the closing track to The Life of Pablo rather than the album's opener.\nOn Easter 2016, West shared the SoundCloud link to an alternative version of the song, titled \"Ultralight Prayer\", via Twitter and wished everyone a happy Easter in his tweet. Chance the Rapper is not present on the two-minute long alternate gospel version, as sung by Franklin. When West traveled to Iceland with The Kardashians in April 2016, it had been rumored he was either filming a music video for \"Ultralight Beam\" or another album track, \"Highlights\". His wife Kim Kardashian and her sister Khloé Kardashian confirmed West filmed a video for \"Highlights\". Kim released Ultra Light Beam Highlighters for KKW Beauty in November 2017, as an \"unexpected tribute\" to her husband's song of the same name. This marked the first time West was part of KKW Beauty. It was not the first connection between his music and Kim's brand. She featured prominently on some of the merchandise for West's Saint Pablo Tour. The name choice was praised by fans across Twitter.\n\n## Critical reception\nThe song has received universal acclaim from music critics. David Jeffries of AllMusic called the song a \"masterpiece.\" Jeffries felt \"[it] represents the angelic side, offering a complicated emotional ride with the Gospel of Kirk Franklin fueling the song's jaw-dropping climax.\" Slate's Forrest Wickman described the track as signaling listeners that \"[The Life of Pablo] will be the anti-Yeezus.\" Ray Rahman from Entertainment Weekly praised the performances and viewed the song as a \"powerful\" and \"electric opening track.\" Writing for The Guardian, Alexis Petridis looked at the song as not feeling \"episodic so much as fractured.\"\nMany critics have commented upon Chance the Rapper's verse and performance on the track. Wickman called him \"a clear highlight\". Brian Josephs of Spin wrote that, \"Chance's performance on \"Ultralight Beam\" was arguably his strongest\" performance of 2016, on top of his own critically acclaimed mixtape Coloring Book. Complex called Chance the Rapper's verse one of the best rap verses of 2016 describing it as \"dexterous and forceful\" noting it is \"more than a star turn, it's the kind of performance legacies are built on.\" Ryan Dombal of Pitchfork also praised Chance's the Rapper verse, writing, \"In one virtuosic verse, Chance raps his redemption, how he was saved by God, by Kanye, by his baby daughter. He's giddy, young. 'Ugh, I'm just having fun with it,' he glows as a swell of brass joins his exaltation. Then those same horns dissipate, leaving Kanye alone with his cavernous choir once again.\" Okayplayer listed Chance the Rapper's verse among the 25 best rap verses of the 2010s, with the verse being ranked at number 16. Entertainment Weekly ranked the verse at number six on their list of the top ten rap verses of the decade.\n\n## Live performances\nWest performed \"Ultralight Beam\" with Chance the Rapper, Kirk Franklin, The-Dream, Kelly Price and a gospel choir live on Saturday Night Live along with The Life of Pablo track \"Highlights\" the day before the album's release. Immediately after the performance, West made the announcement that The Life of Pablo had been released telling viewers: \"Kanye West dot com right now, Tidal streaming right now.\" \"Ultralight Beam\" was on the setlist West shared for the kickoff show on his Saint Pablo Tour in Indianapolis on August 25, 2016, but he did not perform the song there as planned. On September 5, 2016, West performed the track as a closer for the tour's Madison Square Garden show.  GQ's Jake Wolf felt, \"It served less as musical entertainment and more as a collective exhalation for everyone making their way towards the exit.\" Rapper G-Eazy and DJ Carnage moshed with a fan to the song when West performed it live on October 29, 2016, in Las Vegas on the Saint Pablo Tour. In September 2019, Chance the Rapper performed his verse at a \"Sunday Service\" of West's in Chicago. Chance the Rapper would also perform his verse as part of a medley on his 2020 NBA All-Star Game halftime performance.\n\n## Commercial performance\n\"Ultralight Beam\" charted in a number of countries and performed similarly to the album track \"Waves\" commercially. The song peaked at number 63 on the UK Singles Chart, making it the highest charting non-single from The Life of Pablo in the United Kingdom; the song remained on the chart for two weeks. As of October 24, 2019, the song ranks as West's 36th most successful track of all time on the UK Singles Chart. The song entered at number 67 on the US Billboard Hot 100 with 7.8 million streams—the highest charting non-single from the album in the United States—and spent two weeks on the chart before dropping off it. On the US Billboard Hot R&B/Hip-Hop Songs chart, \"Ultralight Beam\" debuted at number 22 in the same week as it debuted on the Billboard Hot 100. In its second week on the chart, the song fell 11 places to number 33. It fell a further eight places to number 41 in its third and final week on the chart. In Canada, the song debuted at number 88 on the Canadian Hot 100, where it remained for one week before dropping off the chart. Along with \"Waves\" and \"FML\", it became one of only three non-single releases from the album to chart in Canada. The song charted in Ireland, debuting at number 78 on the Ireland Singles Top 100 chart where it remained for two weeks. This made it the highest charting non-single release from The Life of Pablo in the country. Like \"Waves\" it was the second non-single release from the album to chart in Ireland. The following week, the song dropped to number 82 and then off the chart.\nIn March 2018, the song was certified Platinum in the United States by the Recording Industry Association of America (RIAA). It stands with \"Waves\" as one of the two non-single releases from The Life of Pablo to achieve the certification in the US. The track was certified Gold in the UK by the British Phonographic Industry (BPI) on February 7, 2025.\n\n## Legacy\nPost-release, the song's legacy has grown, even though West never released it as a single. On March 10, 2016, West tweeted out: \"A lot of people tell me 'Ultralight Beam' is my greatest artwork to date only rival being 'Jesus Walks'.\" West's then-wife Kim listed the track among her 28 favorite songs by her (now) ex-husband in August 2016. When Premier Gospel looked into The Life of Pablo possibly being the gospel album of 2016. The site's Jamie Cutteridge voiced the belief that if the album's \"Ultralight Beam\", \"Jesus Walks\" or \"Low Lights\" had been released by anyone other than West, \"we'd be hailing them as the new hero of gospel music.\" According to Lawrence Ware of The Root, \"Ultralight Beam\" has become \"the official song of Christians who love Jesus but curse a little.\" He believes this because of the track's callback to old gospel traditions. He also cites the lyric \"This is a God dream\", and Kirk Franklin's appearance as enhancing the song's gospel roots. Ware felt: \"[The song] took me and many other black millennials into the presence of God like few songs can. It is self-assured yet humble, genre-bending while respecting and participating in black folk traditions. If that doesn't describe the current generation of black folks, then I don't know what does.\" In June 2018, Complex looked back on \"Ultralight Beam\" as a track that \"sounded exactly like what [West] promised\" when he made the claim that The Life of Pablo would be a gospel album. On the track \"Kids See Ghosts\" by the group Kids See Ghosts, which consists of Kanye West and Kid Cudi, West drops a reference to the song with the line: \"Ultralight building in the building by amateur.\"\n\n## Lawsuit\nIn February 2019, West was sued by Natalie Green's legal guardians over the sample he used to open the track The child's adoptive parents, Andrew and Shirley Green in a joint lawsuit with Andreia Green who appeared with Natalie in the sample's source video, claimed that West had sought approval from Green's biological mother, Alice Johnson, and not them. According to the Green family, Johnson was not authorized to clear the sample, as they adopted her in December 2012, nor did she receive written license or payment for the use of Natalie's voice on the song. The parents sought profits made from \"Ultralight Beam\" and \"additional damages.\"\nIn December 2019, West and his team filed a motion for judgement, arguing that due to the sample not having been registered with the United States Copyright Office by the Green family at the time of the song's release, statutory damages or attorney fees could not be claimed by the family.\nIn January 2020, West's motion was denied in respect to Andrew and Shirley's claims on behalf of Natalie, who had been registered since April 2016 with the United States Copyright Office as the sole owner of the sample's source. West's motion was granted by the court in respect to Andreia Green's claims, which at the time of the lawsuit could be based only on an in-progress application to be registered as an owner of the copyright alongside Natalie. West subsequently filed a motion to reconsider which was denied. In October 2020 the case reached an undisclosed settlement out of court.\n\n## Cover versions and usage in media\nAmerican indie rock band Local Natives covered the song in late 2016 as part of Spotify's \"Singles\" program.  The band announced the cover on Twitter, saying that they \"need the prayer of peace & serenity now more than ever.\" The band later performed the cover live as part of their June 2017 set at Primavera Sound in Barcelona. In early 2017, English hip hop artist Stormzy covered the song during an appearance on BBC Radio 1's Live Lounge, and subsequently performed the cover during his headlining set at the 2019 Glastonbury Festival. In May 2017, Harry Styles covered the song during a surprise concert in London, in celebration of the release of his self-titled debut album. Daniel Kreps of Rolling Stone said Styles stripped the song of its gospel elements, instead giving it a \"moody Purple Rain makeover\" that made his rendition stand out on its own.\nChance the Rapper performed a cover of the song live in June 2017 on the Be Encouraged Tour, alongside covers of West's \"Waves\" and \"Father Stretch My Hands, Pt. 1\". American artist and filmmaker Arthur Jafa used \"Ultralight Beam\" as the soundtrack for his 2016 seven and a half-minute video artwork Love Is The Message, The Message Is Death. Austin Gleason uploaded a cover version of the song in May 2017 to his SoundCloud. It was released for digital download as a single in November 2018. In 2019, New Zealand artist Stan Walker covered the song on his EP Faith Hope Love.\n\n## Sunday Service Choir version\nAmerican gospel group Sunday Service Choir recorded a cover of the song in late 2019. Composed by West and Nikki Grier, it was released as the eighth track on their debut studio album Jesus Is Born. Prior to release, the song had been featured at Sunday Service sessions throughout 2019. The song is a gospel track that has the same meaning as the original version of \"Ultralight Beam\", while staying true to the chorus. Both Chance the Rapper and West's verses are replaced with flourishes from the choir's director Jason White.\n\n## Reception\nThe Sunday Service Choir version of \"Ultralight Beam\" received widespread acclaim from music critics, with many comparing it to the original version. The song was viewed by Laviea Thomas of ClashMusic as a \"distinctive\" rendition of the original. In The Guardian, Dean Van Nguyen listed the song among the most interesting parts of the album for West's fans and described it as \"whittled down to the choir section that helped power the original.\" Ryan B. Patrick from Exclaim cited the song as a \"new take\" of the original and viewed it as one of the parts of Jesus Is Born to vibe off of. Rhian Daly of NME cited the song as one of the parts that draw fans of West into the album and looked at the song as what \"stays faithful to the original\" outside of Chance the Rapper's appearance. Bianca Gracie of Billboard described the song as making the original \"even more captivating.\" Writing for AllMusic, Neil Z. Young commented that the song is a fresh take on the latter.\n\"Ultralight Beam\" experienced a lesser reception commercially. Following the release of Jesus Is Born, the track entered at number 25 on the US Billboard Gospel Songs chart. The next week, it rose 14 places to peak at number 11 on the chart.\n\n## Credits and personnel\nCredits adapted from Tidal.\n\nJason White – arranger\nPhil Cornish – arranger\nKanye West – composer\nNikki Grier – composer\n\n## Credits and personnel\nCredits adapted from West's official website.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-46598617",
+   "title": "The Life of Pablo",
+   "url": "https://en.wikipedia.org/wiki/The_Life_of_Pablo",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Life of Pablo is the seventh studio album by the American rapper Kanye West. It was released on February 14, 2016, through GOOD Music and Def Jam Recordings. West recorded it between 2013 and 2016, and led its production with the executive producers Rick Rubin and Noah Goldstein. Guest appearances include The-Dream, Kelly Price, Chance the Rapper, Kirk Franklin, Kid Cudi, Desiigner, Rihanna, Young Thug, Chris Brown, the Weeknd, Ty Dolla Sign, Vic Mensa, Sia, Frank Ocean, Kendrick Lamar, Post Malone, and Sampha.\nWest summarized The Life of Pablo as his interpretation of the Gospel, and music journalists have described its sound as blending hip-hop with gospel music. Critics described its soundscape as intentionally messy and fragmented, combining the sampling, Auto-Tune, avant-pop, and industrial rap of West's previous works in an experimental fashion. It often shifts between subjects abruptly, as West exhibits braggadocio and paranoia. Themes include his Christian faith, family issues, and celebrity status. West changed the title frequently throughout the recording process, and the final one refers to three individuals: the drug dealer Pablo Escobar, the artist Pablo Picasso, and Paul the Apostle.\nWest played an early version of The Life of Pablo at Madison Square Garden on February 11, 2016, before the initial release on Tidal. West continued to work on it post-release; an updated version was released on other streaming services and for download on April 1. It was supported by six singles, including the Billboard Hot 100 hits \"Famous\", \"Father Stretch My Hands\", and \"Fade\", and West's Saint Pablo Tour throughout 2016. The Life of Pablo received positive reviews, with particular attention paid to the fragmented, unfinished nature of the composition and release. Multiple publications named it one of 2016's best albums, with Paste ranking among the \"300 Greatest Albums of All Time\".\nThe Life of Pablo received five nominations at the 2017 Grammy Awards, including Best Rap Album, though numerous publications deemed its lack of an Album of the Year nomination a snub. Following Tidal's initial disclosure of its streaming data and its release to competing streaming services, The Life of Pablo debuted at number one on the US Billboard 200, becoming the first album to do so primarily through streaming. It also debuted at number one in Norway, and in the top ten in Canada, Denmark, Finland, Ireland, the Netherlands, and Sweden. It was certified triple platinum by the Recording Industry Association of America in 2022.\nOn February 9, 2016, several days ahead of its release, West changed the title to The Life of Pablo. On February 11, West premiered an early version of the album at Madison Square Garden during the presentation of his Yeezy Season 3 clothing line. Following the preview, West announced he would modify the track list again before its public release. He delayed the release further to finalize the recording of the track \"Waves\" at the behest of co-writer Chance the Rapper.\nThe Life of Pablo was recorded between 2013 and 2016, though recording for the track \"No More Parties in LA\" started in 2010, during the sessions for My Beautiful Dark Twisted Fantasy. Ty Dolla Sign reported that writing and recording for the album took place in Mexico in September 2014; he recalled McCartney and Rihanna were present. American rappers Pusha T and Consequence confirmed that they had ended their feud to work with West on music to be released by him.\nIn April 2014, during an interview with Self-Titled, English electronic music producer Evian Christ explained that despite West not always being musically clear, he just seemed \"interested in pushing aesthetic boundaries as far into the Avant as possible\". He will say \"This is not experimental enough. This is too poppy. Make something else.\" This can confuse other musicians. Christ said that West is \"a dream to work with\", adding that when it comes to creative freedom, West is on his own level in terms of the freedom. He explained \"he wants you to work to a blueprint, the blueprint is: 'Don't make a rap beat. Anything but a rap beat'\". In February 2015, while West was continuing work on The Life of Pablo, he confirmed the album was around 80% complete.\nIn March 2015, during an interview with MTV, promoting his third studio album Dark Sky Paradise (2015), Big Sean spoke about the multiple recording locations involved in The Life of Pablo including Mexico and Hawaii. In an October 2015 interview with The Fader, Post Malone, who is featured on the track \"Fade\" with Ty Dolla Sign, discussed his experiences with West describing him as \"just a normal guy, like me, and super cool\".\nOn January 27, 2016, West revealed the update of the final track listing for The Life of Pablo on his official Twitter account. The updated track listing included a number of unannounced potential collaborators: Earl Sweatshirt, The-Dream, Tyler, the Creator, The World Famous Tony Williams, Diddy, Danny!,",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-78710051",
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Kanye_West_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Ultralight Beam Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout the course of his career, American rapper Kanye West has been recognized for his frequent use of sampling, or the practice of taking of parts from other songs to incorporate into his own. Following the release of The Life of Pablo in 2016, Vice Media wrote: \"West's knack for picking samples, both obscure and unexpected, (and the right producers to turn them into chart-topping hits) remains unparalleled.\"\n## \"Ultralight Beam\"\nIn February 2019, the adoptive parents of a girl named Natalie Green sued West for illegally using a clip of Green's voice at the start of the song \"Ultralight Beam\". They had adopted Green in 2012, four years before the video recording in question which West later sampled. West's lawyers stated that they had sought permission from Green's birth mother, Alice Johnson, who filmed the video recording, but Johnson was no longer Green's legal parent by then, making her unable to clear the sample, according to Green's adoptive parents. Furthermore, Green's adoptive parents stated that Johnson never formally agreed to the \"Ultralight Beam\" sample via paperwork anyway. The case was filed in the United States District Court for the District of South Carolina; Green's adoptive parents sought profits and various damages.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

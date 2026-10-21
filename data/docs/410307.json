@@ -1,0 +1,263 @@
+{
+ "song_id": 410307,
+ "full_title": "Song for Shelter by Fatboy Slim (Ft. Roger Sanchez)",
+ "queries": [
+  "Song for Shelter Fatboy Slim song",
+  "Boogie Woogie Waltz Weather Report song",
+  "I Get Deep Roland Clark song",
+  "Halfway Between the Gutter and the Stars album",
+  "Fatboy Slim",
+  "Music sampling controversies"
+ ],
+ "candidates": [
+  {
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/?curid=12903134",
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=11090484",
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sweetnighter",
+   "url": "https://en.wikipedia.org/?curid=310454",
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Winifred Atwell",
+   "url": "https://en.wikipedia.org/?curid=624603",
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Katsuhiro Otomo",
+   "url": "https://en.wikipedia.org/?curid=17442",
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Cowboy Bebop episodes",
+   "url": "https://en.wikipedia.org/?curid=5342730",
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about New York City",
+   "url": "https://en.wikipedia.org/?curid=1248038",
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roland Clark (DJ)",
+   "url": "https://en.wikipedia.org/?curid=2726584",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/?curid=571634",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Linda Perry",
+   "url": "https://en.wikipedia.org/?curid=6746576",
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunset (Bird of Prey)",
+   "url": "https://en.wikipedia.org/?curid=10470143",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Music sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lists of legal issues",
+   "url": "https://en.wikipedia.org/?curid=56717671",
+   "query": "Music sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Music sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=84550949",
+   "query": "Music sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Grand Upright Music, Ltd. v. Warner Bros. Records Inc.",
+   "url": "https://en.wikipedia.org/?curid=632141",
+   "query": "Music sampling controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "musicbrainz-aaae88d9-8e8d-40e4-b30f-040c188a6b72",
+   "title": "Song for Shelter by Fatboy Slim (Ft. Roger Sanchez) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/aaae88d9-8e8d-40e4-b30f-040c188a6b72",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Song for Shelter (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Boogie Woogie Waltz - Weather Report: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz fusion, jazz, jazz rock)\n- 샘플링: I Get Deep - Roland Clark: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: house)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3107232",
+   "title": "Song for Shelter by Fatboy Slim (Ft. Roger Sanchez) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3107232",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Most likely refers to the Shelter London, given the reference to an “EL” (Elevated train), and since Fatboy Slim is British.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-12903134",
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/wiki/Song_for_Shelter/Ya_Mama",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Song for Shelter Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Song for Shelter\"/\"Ya Mama\" is a double A-side single by British big beat musician Fatboy Slim, released in September 2001. Both songs are on his 2000 album Halfway Between the Gutter and the Stars. \"Ya Mama\" is on the Charlie's Angels soundtrack and film and in a trailer for Spy Kids. The single peaked at No. 30 on the UK singles chart. Both songs were omitted from his 2006 greatest hits compilation Why Try Harder.\nThe CD2 single is led by the Chemical Brothers' remix of \"Song for Shelter\".\n\n## \"Song for Shelter\"\n\"Song for Shelter\" is the first song on the single and the final and longest song on the album Halfway Between the Gutter and the Stars, lasting over 11 minutes, with the last two and a half minutes being the hidden track, \"Talkin' bout My Baby (Reprise)\". \"Song for Shelter\" features Roger Sanchez and Roland Clark. A remix for the song by The Chemical Brothers was made and released as a separate single.\nThe song's vocals are sampled from Roland Clark's song \"I Get Deep\". \"Star 69\" from the same album also prominently contains elements of Clark's song. The song was featured over the credits on several episodes of Green Wing.\nWhen reviewing follow-up album Palookaville, Stylus Magazine said the song was \"undoubtedly\" Fatboy Slim's \"finest moment to date\", noting \"the ten-minute house anthem “Song for Shelter”, whose redemptive power was so awesome that it almost saved Larry Clark’s inconceivably atrocious film Bully simply by gracing the last scene.\"\n\n## \"Ya Mama\"\n\"Ya Mama\", often mistitled \"Push the Tempo\", is the second song in the single and is featured on the soundtrack of Charlie's Angels.\nThe song contains various samples; the guitar riffs are sampled from \"The Kettle\" by Colosseum from their 1969 album Valentyne Suite. The \"Push the tempo\" vocals are taken from \"Let the Rhythm Pump\" by Doug Lazy. The \"Shake what ya mama gave ya\" vocals are sampled from \"Shake Whatcha Mama Gave Ya\" by Stik E & The Hoodz produced by platinum producer Frankie Cutlass.\nSometimes, the single is known as \"Ya Mama/Song for Shelter\" instead of the titles appearing the other way around. This title is given to several import editions.\n\n## Music video\nThe music video of \"Ya Mama\" was produced by Traktor, a collective also known for producing Basement Jaxx's \"Where's Your Head At?\" video and Madonna's music video for \"Die Another Day\". The song's music video is centered on a tape of the song which makes its listeners unwillingly enter into chaotic uncontrolled arm movements, trembling, dancing, to their own amazement as well as the other persons'. Tom and Jerry shorts Baby Puss and Jerry and Jumbo, predominantly the audio of the girl from the former, can be heard in the background inbetween breaks in the song, airing on Cartoon Network.\nIt was filmed in Carriacou, Grenada, where a complete town market was built and destroyed.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-310454",
+   "title": "Sweetnighter",
+   "url": "https://en.wikipedia.org/wiki/Sweetnighter",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Boogie Woogie Waltz Weather Report song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Sweetnighter is the third studio album by American jazz fusion band Weather Report, released by Columbia Records in 1973.\n\n## Writing and recording\nThe group had recorded the songs in a five-day stretch during February of the same year. It was to be the last album to feature founding member Miroslav Vitouš as the primary bassist.\nZawinul began to assert greater control of the band, steering it away from the collective improvisation that marked its live performances toward more structured compositions emphasizing funk and groove. This was exemplified by the album's two dominant tracks, \"Boogie Woogie Waltz\" and \"125th Street Congress,\" as well as the closer, \"Non-Stop Home.\" Other tracks were reminiscent of Weather Report's previous albums. Sweetnighter is considered to be the most stylistically transitional release by the band as it bridged the gap between the more open, improvisational earlier style to a more compositionally structured format.  Also, the more prominent use of electric bass is evident here. Zawinul had taken the decision to add some funky beats in the band's sounds, so he recruited drummer Herschel Dwellingham and percussionist Muruga Booker to play on the album. Andrew White was hired to play the English horn, but also handled the bass for three tracks.\nSweetnighter was recorded at a Connecticut recording studio in less than a week, and was released in April 1973.\n\n## Critical reception\nReviewing in Christgau's Record Guide: Rock Albums of the Seventies (1981), Robert Christgau wrote: \"Ask yourself: What kind of a jazz (or rock) (or jazz-rock) group would conceive its sonar identity around electric keyboards and soprano sax? A pretty dinky (not dunky) one, right? So while I'm pleased that they're going for a drum groove a little solider than anything Dom Um Romao can move and shake, I'm not surprised that they get it only—just barely, in fact—on '125th Street congress.' And that 'Boogie Woogie Waltz' is fatally cute, ace improvisations and all.\"\n\n## Legacy\n\"Boogie Woogie Waltz\" was frequently in the band's live sets through the 1970s, and a live version from 1978 appeared on the album 8:30. Also in 1978, Vitouš recorded a new version of \"Will\" with Terje Rypdal and Jack DeJohnette on their collective album for ECM.\n\n## Personnel\nWeather Report\n\nJoe Zawinul – piano (tracks 2 & 6), electric piano (1–5), synthesizer (1–2, 6)\nWayne Shorter – saxophones\nMiroslav Vitouš – acoustic bass (1, 2), electric bass (3, 5)\nAndrew White – electric bass (1, 2, 4, 6), English horn (3, 5)\nHerschel Dwellingham – drums (1–2, 4, 6)\nEric Gravatt – drums (2 & 4)\nMuruga Booker – Moroccan clay drums (1–2), roller toy (3), Israeli jar drums (4)\nDom Um Romão – percussion, wooden flute\nProduction\n\nShoviza Productions – producer\nPhil Giambalvo – engineer\nJohn Berg – cover design\nDick Hess – cover art",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2726584",
+   "title": "Roland Clark (DJ)",
+   "url": "https://en.wikipedia.org/wiki/Roland_Clark_(DJ)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Roland Clark is an American house music DJ, producer, songwriter and vocalist.\n\n## Biography\nIn the past, Roland Clark used the aliases Jesus Jackson, Digital Pimps, Dark Clark, South Street Player, and is also a founding member of the dance music project Urban Soul. He learned how to write songs from his childhood mentor Calvin Gaines.\nIn 1987, he released his first track, “Why!” (Atlantic 86653)\nOne of the many projects he has been involved in is \"Flowerz\" by Armand van Helden, from the album 2 Future 4 U from 1998, as well as delivering his writing and vocal talents to the likes of Todd Terry, Duke Dumont and Katy Perry.\nHe was featured on two Fatboy Slim songs, \"Star 69\" and \"Song for Shelter\", both of which sample part of Clark's song \"I Get Deep\" and feature on Fatboy Slim's 2000 album Halfway Between the Gutter and the Stars.\nIn 2017, \"I Get Deep\" was once again sampled in \"Swish Swish\" by Katy Perry.\nHis 2006 song \"Running on Sunshine\", which he performed using the Jesus Jackson alias and co-recorded with Fatboy Slim, has appeared in various ABC programming such as Grey's Anatomy and Men in Trees.\nClark is currently a resident of Atlanta, Georgia. Roland has since started a record label Delete Records, which is distributed by Label Worx Distribution.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571634",
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/wiki/Halfway_Between_the_Gutter_and_the_Stars",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "I Get Deep Roland Clark song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Halfway Between the Gutter and the Stars is the third studio album by English electronic music producer Fatboy Slim. It was first released on 6 November 2000 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album features contributions from Macy Gray, Ashley Slater, Bootsy Collins, Roland Clark, and Roger Sanchez, and its title, referenced in the song \"Weapon of Choice\", is an allusion to the Oscar Wilde quote \"We are all in the gutter, but some of us are looking at the stars.\"\nAn edited version also exists, which removes \"Star 69\" (due to the song's recurring use of the word \"fuck\", which is the sole reason for obtaining a Parental Advisory label), and removes the song's reprise used in \"Song for Shelter\". The artwork is also cropped to cut off right before the leg gap, (presumably for the subject likely being nude) and has a mark saying \"Kiddies' Clean Version\", similar in design to the Parental Advisory label on normal copies.\nHalfway Between the Gutter and the Stars received generally positive reviews. Robert Christgau of The Village Voice wrote \"this is where Norman Cook achieves the nonstop stupidity breakbeats alone could never bring him\", calling it \"All shallow, all pure as a result—pure escape, pure delight, and, as the cavalcade of gospel postures at the end makes clear, pure spiritual yearning. Transcendence, we all want it.\" The A.V. Club called it \"a big load of disposable fun and funk that's fluffier than cotton candy and just as weighty\".\nPitchfork wrote, \"After enjoying a few years of relative popularity, it seems big-beat's appeal and relevance are waning. [...] After listening to Slim's latest, Halfway Between the Gutter and the Stars, it seems we've reached come-down time. And surprise! It's no fun at all ... The problem lies more with the everchanging landscape of electronic music and the dying big-beat genre than it does with his technical skill.\" Entertainment Weekly called it \"Melodically repetitive, the songs only intermittently approach the energizing highs of earlier Fatboy cuts.\" Spin called it a \"post-masterpiece puzzler where the kicks just keep getting harder to find, spread-eagle between pop limitations and artistic aspirations.\" In 2006, Tim O'Neil of PopMatters said the album was \"extremely underrated\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

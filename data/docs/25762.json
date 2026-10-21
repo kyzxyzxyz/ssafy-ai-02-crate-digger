@@ -1,0 +1,461 @@
+{
+ "song_id": 25762,
+ "full_title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard)",
+ "queries": [
+  "Keep the Receipt Kanye West song",
+  "Bells Billy Preston song",
+  "Akademiks JeaniusLevelMusik Vol. 2",
+  "Kanye West",
+  "Kanye West production discography",
+  "Music copyright infringement"
+ ],
+ "candidates": [
+  {
+   "title": "The College Dropout",
+   "url": "https://en.wikipedia.org/?curid=1261188",
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Kon the Louis Vuitton Don",
+   "url": "https://en.wikipedia.org/?curid=82474479",
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ol' Dirty Bastard discography",
+   "url": "https://en.wikipedia.org/?curid=13279473",
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "MC Hammer",
+   "url": "https://en.wikipedia.org/?curid=168552",
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in the United Kingdom",
+   "url": "https://en.wikipedia.org/?curid=79325952",
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Billy Preston (album)",
+   "url": "https://en.wikipedia.org/?curid=4229035",
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "That's the Way God Planned It",
+   "url": "https://en.wikipedia.org/?curid=3921220",
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "That's the Way God Planned It (song)",
+   "url": "https://en.wikipedia.org/?curid=40861353",
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "William Taylor (folk song)",
+   "url": "https://en.wikipedia.org/?curid=53446129",
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimmy Preston",
+   "url": "https://en.wikipedia.org/?curid=7153494",
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Akademiks JeaniusLevelMusik Vol. 2",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stand Up (Ludacris song)",
+   "url": "https://en.wikipedia.org/?curid=2554741",
+   "query": "Akademiks JeaniusLevelMusik Vol. 2",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bully (album)",
+   "url": "https://en.wikipedia.org/?curid=78202554",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West discography",
+   "url": "https://en.wikipedia.org/?curid=56570342",
+   "query": "Kanye West production discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Legal aspects of file sharing",
+   "url": "https://en.wikipedia.org/?curid=11852565",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Download",
+   "url": "https://en.wikipedia.org/?curid=349732",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-25762",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-keep-the-receipt-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the first and last collaboration between Kanye West and Wu-Tang’s member Ol' Dirty Bastard.",
+   "collected_at": "2026-10-21T07:06:09+00:00"
+  },
+  {
+   "doc_id": "genius-song-24517",
+   "title": "Show You How by JAŸ-Z — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Jay-z-show-you-how-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The essence of The Blueprint. Over some thumping Just Blaze production, Jay gives us an explicit insight in to exactly how to ball as hard as he does.\n\nThis track was a precursor to “Change Clothes”, and really kicked off his “no jersey’s” attitude that came to define his more mature, grown persona.",
+   "collected_at": "2026-10-21T07:06:14+00:00"
+  },
+  {
+   "doc_id": "genius-song-3085",
+   "title": "Can’t Do Nuttin’ For Ya, Man! by Public Enemy — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Public-enemy-cant-do-nuttin-for-ya-man-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Flavor Flav ignores the plight of a friend in his own inimitable style (and finds time to play the dozens) on this light-hearted number off of Fear of a Black Planet",
+   "collected_at": "2026-10-21T07:06:15+00:00"
+  },
+  {
+   "doc_id": "genius-ann-473502",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/473502",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Pro Tools is one of the best digital audio workstation platforms.\n\nConversely, Kanye had much cruder means of making beats. In fact, producer Mannie Fresh has reminisced on seeing Kanye with no equipment and deciding to lend him some production equipment in the early 2000s.\n\n\n\nGLC commented on this line for Complex:\n\nWe was recording on a Roland VS 1680 in his bedroom.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504776",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504776",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Label founded by Dre\n\n\n\nKnown for artists such as Eminem, 50 Cent, and Kendrick Lamar.\n\nRappers that used to be on it include Game, Eve, Busta Rhymes, Raekwon, Rakim, Joell Ortiz….and a shitload of others.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504866",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504866",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sammy Sosa and Andre Dawson were Chicago baseball players who were both great hitters. Similarly, Kanye is from Chicago and also has a lot of hits.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504846",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504846",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dirt McGirt aka Russell Tyrone Jones aka Big Baby Jesus aka ODB aka Ol' Dirty Bastard\n\n\n\nR.I.P",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26292281",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26292281",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After producing 5 beats on The Blueprint in 2001, Kanye met with nearly every label across the board and shopped his demo tape, playing early versions of songs to the executives like “Jesus Walks,” “All Falls Down,” “Homecoming,” “Family Business,” and “Hey Mama.”\n\nKanye was so confident in his vision that he would sometimes even hop on top of tables in the middle of his interviews and perform songs like “Jesus Walks” word for word.\n\nHowever, no one was sold on Kanye’s ability as a rapper due to his background as a producer and his non-traditional image, so every label turned him down!\nHe raps about these nonbelievers on many songs prior to the release of The College Dropout, like on “Gossip Files” (also known as “Dreamkillers”) where he says:\n\nHe gotta kill at least one person at least\nOr we’ll evict you from the rap game, cancel your lease\n\nIn this line, Kanye makes a promise to all these label executives that they’ll see him at the award shows one day.\n\nRoughly two years later after the release of this song, Kanye would win best rap album of the year at the Grammy’s for The College Dropout, and best rap song of the year for “Jesus Walks.”",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504762",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504762",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Gee Roberson and Kyambo “Hip Hop” Joshua are the heads of Hip Hop Since 1978 (HHS78), the management and production company that originally signed Kanye West in 1998 and negotiated his signing to Roc-A-Fella Records. Kanye recounts some of this story in the outro of “Last Call”, where its also revealed that this beat was chosen for Beanie Sigel by Hip Hop.\n\nHip Hop (left), Gee (right)\n\n\n\nThe beat will cost you $40,000 *unless you’re “fam,” like Kanye’s fellow Roc-A-Fella rappers Jay Z or Cam'ron. (Or a sexy female rapper, since they only pay half price, as Kanye explains in “Half Price”.)",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504838",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504838",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Label founded by Birdman and Slim\n\n\n\nIn ‘95 Lil Wayne and B.G were signed…the good ol’ days when Wayne didn’t use hashtag rap on every goddamn line.\n\nCurrently Nicki Minaj, Drake, Mack Maine, and Jae Millz are some of the rappers signed.\nThey’ve even signed well-known older acts such as Busta Rhymes and Mystikal.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504833",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504833",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Founded by Darrin and Joaquin Dean. (Uncles of Swizz Beats!)\n\n\n\nSome of the rappers that we all know were a part of Ruff Ryders Entertainment: DMX, Eve, Jadakiss, and Styles P",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-6358828",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/6358828",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye uses “spit on you” as a metaphor to describe how he’ll treat his haters – he’ll be very hurtful towards them verbally, lyrically and physically. Yeezy allegedly assaulted an 18 year old for calling Kim a n—-r lover.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-531986",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/531986",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The St. Lunatics are a hip hop group from St. Louis, Missouri who formed in 1995. The group consists of rappers Nelly, Ali, Murphy Lee, Kyjuan and City Spud. A Former member named Slo'Down left the group after a dispute with the rest of the members.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504859",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504859",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to Dan Marino, retired quarterback for Miami Dolphins.\nKanye’s the backbone (most important part) to making hits like Marino was the backbone to the Dolphins.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504802",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504802",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Diddy’s label\n\n\n\n(some) Current rappers include French Montana, Machine Gun Kelly, and Red Cafe.\n\nFormer rapper signed includes the one and only Biggie Smalls",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504790",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504790",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jermaine Dupri’s record label.\n\n\n\nSome of the current artists include T.Waters, Dope Boyz Muzic, and Fame\n\nYeah I’ve never heard of them either…\n\nAnd some of the former artists include Bow Wow, Dem Franchise Boyz, 3LW, and Xscape",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "genius-ann-504817",
+   "title": "Keep the Receipt by Kanye West (Ft. Ol' Dirty Bastard) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/504817",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This label existed in the mid 90’s. (This is just the Wu-Tang logo it wasn’t the logo for the label I assume.)\n\n\n\nThe only known acts were Shyheim, Wu-Syndicate, Killarmy, and Sunz of Man.\n\nThe current situation of the label is unknown.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1261188",
+   "title": "The College Dropout",
+   "url": "https://en.wikipedia.org/wiki/The_College_Dropout",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The College Dropout is the debut studio album by the American rapper Kanye West. It was released on February 10, 2004, by Roc-A-Fella Records and Def Jam Recordings. In the years leading up to its release, West had received praise for his production work for rappers such as Jay-Z and Talib Kweli, but he faced difficulty being accepted as an artist in his own right by figures in the music industry. Intent on pursuing a solo career, he signed a record deal with Roc-A-Fella and recorded the album over a period of four years, beginning in 1999.\nWest brought a Louis Vuitton backpack filled with old disks and demos to the studio, producing tracks in less than fifteen minutes at a time. He recorded the remainder of the album in Los Angeles while recovering from the car accident. Once he had completed the album, it was leaked months before its release date. However, West decided to use the opportunity to review the album, and The College Dropout was significantly remixed, remastered, and revised before being released. As a result, certain tracks originally destined for the album were subsequently retracted, among them \"Keep the Receipt\" with Ol' Dirty Bastard and \"The Good, the Bad, and the Ugly\" with Consequence. West meticulously refined the production, adding string arrangements, gospel choirs, improved drum programming and new verses. On his personal blog in 2009, West stated he was most inspired by The Miseducation of Lauryn Hill and listened to the album every day while working on The College Dropout.",
+   "collected_at": "2026-10-21T07:06:17+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4229035",
+   "title": "Billy Preston (album)",
+   "url": "https://en.wikipedia.org/wiki/Billy_Preston_(album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Bells Billy Preston song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Billy Preston (sometimes referred to Do What You Want) is the eleventh studio album by American soul musician Billy Preston, released in 1976 on A&M Records. It includes the singles \"I've Got the Spirit\" and \"Girl\", both of which were top 50 hits on Billboard's Soul Singles chart in the US. Preston recorded the album in Malibu, California in March 1976, shortly before joining the Rolling Stones on their two-month European tour.\nThe song \"Do What You Want\" is a remake of the 1969 original from Preston's debut album for Apple Records, That's the Way God Planned It. Two other tracks, \"Let the Music Play\" and \"When You Are Mine\", are re-recordings of songs that appeared on Preston's 1970 album Encouraging Words. In a 1974 interview for the NME, Preston said that he and George Harrison, his former producer, were \"both convinced that some of those Apple cuts were among the best I've ever done and could still have a chance of being hits. They missed out first time around largely because of the internal dissension at Apple.\"\n\n## Personnel\nBilly Preston - Hammond organ, piano, organ, Hohner Clavinet, synthesizers, Hohner Pianet, vocals\nJeff Beck - lead guitar on \"Bad Case of Ego\"\nSteve Beckmeier - guitars\nOllie E. Brown: Drums\nKeni Burke - bass guitar\nMerry Clayton - backing vocals\nOlivia Foster - backing vocals\nGeorge Johnson - bass on \"Simplify Your Life\"\nTony Maiden - rhythm guitar on \"Bad Case of Ego\"\nStephanie Spruill - percussion, backing vocals\nAlvin Taylor - drums\nTower of Power Horn Section:\nGreg Adams - flugelhorn, trumpet\nEmilio Castillo - tenor saxophone\nMic Gillette - flugelhorn, trumpet, piccolo\nSteve Kupka - baritone saxophone\nLenny Pickett - tenor saxophone\nMalcolm Cecil - synthesizer programming\nTechnical\nNorman Seeff - photography\n\n\n== References ==",
+   "collected_at": "2026-10-21T07:06:18+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13279473",
+   "title": "Ol' Dirty Bastard discography",
+   "url": "https://en.wikipedia.org/wiki/Ol%27_Dirty_Bastard_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Keep the Receipt Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Below shows the discography for the American rapper and Wu-Tang Clan member, Ol' Dirty Bastard.\n2004 \"Keep the Receipt\" (as Dirt McGirt from the Kanye West mixtape Kon the Louis Vuitton Don )",
+   "collected_at": "2026-10-21T07:06:19+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T07:06:19+00:00"
+}

@@ -1,0 +1,321 @@
+{
+ "song_id": 1229607,
+ "full_title": "Don't Let the Man Get You Down by Fatboy Slim",
+ "queries": [
+  "Don’t Let the Man Get You Down Fatboy Slim song",
+  "Signs Five Man Electrical Band song",
+  "Something Joe Cocker song",
+  "You’re a Natural High Hot Chocolate song",
+  "Palookaville Fatboy Slim album",
+  "Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Signs (Five Man Electrical Band song)",
+   "url": "https://en.wikipedia.org/?curid=6238610",
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rita Ora",
+   "url": "https://en.wikipedia.org/?curid=27125578",
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Five Man Electrical Band",
+   "url": "https://en.wikipedia.org/?curid=1222976",
+   "query": "Signs Five Man Electrical Band song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Five Man Acoustical Jam",
+   "url": "https://en.wikipedia.org/?curid=5064311",
+   "query": "Signs Five Man Electrical Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Signs",
+   "url": "https://en.wikipedia.org/?curid=2943415",
+   "query": "Signs Five Man Electrical Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tesla (band)",
+   "url": "https://en.wikipedia.org/?curid=735377",
+   "query": "Signs Five Man Electrical Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Joe Cocker!",
+   "url": "https://en.wikipedia.org/?curid=5875981",
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Joe Cocker (album)",
+   "url": "https://en.wikipedia.org/?curid=16857527",
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Joe Cocker",
+   "url": "https://en.wikipedia.org/?curid=88371",
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "With a Little Help from My Friends (Joe Cocker album)",
+   "url": "https://en.wikipedia.org/?curid=3336655",
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Moon Is a Harsh Mistress (song)",
+   "url": "https://en.wikipedia.org/?curid=34323439",
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cicero Park",
+   "url": "https://en.wikipedia.org/?curid=46664136",
+   "query": "You’re a Natural High Hot Chocolate song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sheena Easton",
+   "url": "https://en.wikipedia.org/?curid=511271",
+   "query": "You’re a Natural High Hot Chocolate song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ben Affleck",
+   "url": "https://en.wikipedia.org/?curid=159599",
+   "query": "You’re a Natural High Hot Chocolate song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sinéad O'Connor",
+   "url": "https://en.wikipedia.org/?curid=144848",
+   "query": "You’re a Natural High Hot Chocolate song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "OK Computer",
+   "url": "https://en.wikipedia.org/?curid=84636",
+   "query": "You’re a Natural High Hot Chocolate song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Palookaville (album)",
+   "url": "https://en.wikipedia.org/?curid=30874926",
+   "query": "Palookaville Fatboy Slim album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Palookaville",
+   "url": "https://en.wikipedia.org/?curid=1141992",
+   "query": "Palookaville Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of awards and nominations received by Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=56480134",
+   "query": "Palookaville Fatboy Slim album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-650568",
+   "title": "Signs by Five Man Electrical Band — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Five-man-electrical-band-signs-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The biggest hit (and the only remarkable one outside their native Canada) of this enduring band formerly (pre 1969) known as The Staccatos.\nReached no.3 in the Billboard charts.\n\nThis was a classic hippie rebellious song, clearly pointing out many of the basic tenets of the movement the protesting society’s ills.\n\n\n\nFrom their 1970 album Good-byes and Butterflies",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1416019",
+   "title": "Something by Joe Cocker — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Joe-cocker-something-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Written by George Harrison",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-745a6a2b-a9bc-4da9-948f-38b6b2bfce1c",
+   "title": "Don't Let the Man Get You Down by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/745a6a2b-a9bc-4da9-948f-38b6b2bfce1c",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Don’t Let the Man Get You Down (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Signs - Five Man Electrical Band: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, hard rock, pop rock)\n- 샘플링: Something - Joe Cocker: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, pop, blues)\n- 샘플링: You’re a Natural High - Hot Chocolate: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: soul, funk, pop)\n- 샘플링: Asshtonpark - James Gang: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: rock, hard rock, blues rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-28699809",
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/wiki/Fatboy_Slim_discography",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The discography of Fatboy Slim, an alias of Norman Cook, an English DJ, big beat musician, and record producer, consists of four studio albums, three live albums, one soundtrack album, two compilation albums, three remix albums, six mix albums, three video albums, five extended plays, 28 singles (including one as a featured artist) and 31 music videos.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6238610",
+   "title": "Signs (Five Man Electrical Band song)",
+   "url": "https://en.wikipedia.org/wiki/Signs_(Five_Man_Electrical_Band_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Don’t Let the Man Get You Down Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Signs\" is the best known song by the Canadian rock group Five Man Electrical Band. It was written by the band's frontman, Les Emmerson, as he was travelling Route 66 while returning to Los Angeles from Canada and noticed all of the big signs and billboards obscuring his view of the natural scenery. The song popularized the relatively unknown band, who recorded it for their true first album, Good-byes and Butterflies, in 1970. Their actual first LP Five Man Electrical Band had begun as a Staccatos album with Brian Rading, the band's bassist suggesting the band's new name from the song title.\n\"Signs\" was originally a 1970 B-side to the relatively unsuccessful single \"Hello Melinda Goodbye\" (#55 Canada), first put out on MGM Records. Re-released on Lionel Records in 1971 as the A-side, \"Signs\" reached No. 4 in Canada and No. 3 on the US Billboard Hot 100 chart. Billboard ranked it as the No. 24 song for 1971.  It became a gold record. In Canada, RPM Magazine ranked it at No. 55, with Absolutely Right ranked No. 49.\nSome radio edits have omitted the instrumental introduction and shortened the instrumental coda for airplay, due to time constraints.\nThe song was sampled in 2004 by British DJ Fatboy Slim for the track Don’t Let The Man Get You Down.\n\n## Composition\nThe song was written by Les Emmerson when he was road-tripping on Route 66 in California, and noticed the beautiful scenery was obscured by many billboards.\nThe song's narrator describes four instances of encountering signs that anger or concern him, as follows:\n\nA notice that \"long-haired freaky people need not apply\" for a job opening. He stuffs his hair into his hat in order to get an interview, then contemptuously reveals it once he has been offered the job.\nA sign outside a house warning that trespassers will be shot on sight. He climbs onto the perimeter fence and berates the owners for keeping people out and fencing in the land's natural beauty.\nBeing told to leave a restaurant because he does not meet its dress code or have a membership card, both of which are displayed on a sign.\nA sign inviting people to worship at a church. When an offering is taken up at the end of the service, he makes a sign telling God that he is doing well, as he has no money to contribute.\n\n## Tesla version\n\"Signs\" was covered and recorded live by Tesla for their Five Man Acoustical Jam album in 1990, peaking at number 8 on the Pop charts. The album version of the cover had some minor changes to the lyrics: the line \"blockin' out the scenery\" was changed to \"fuckin' up the scenery,\" and \"made up my own little sign\" was changed to \"made up my own fuckin' sign,\" whilst the single version retained the original lyrics for radio airplay. A studio version recorded in 2007, which appeared on the EP A Peace of Time, using the original lyrics.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1222976",
+   "title": "Five Man Electrical Band",
+   "url": "https://en.wikipedia.org/wiki/Five_Man_Electrical_Band",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Signs Five Man Electrical Band song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Five Man Electrical Band (known as The Staccatos from 1963 to 1968) is a Canadian rock band from Ottawa, Ontario. They had many hits in Canada, including the top 10 entries \"Half Past Midnight\" (1967) (as The Staccatos), \"Absolutely Right\" (1971) and \"I'm a Stranger Here\" (1972). Internationally, they are best known for their 1971 hit single \"Signs\".\n\n## Initial success as The Staccatos (1963–1968)\nThe band The Staccatos was formed in Ottawa in 1963. It initially included singer Dean Hagopian, guitarist Vern Craig, bass player Brian Rading, and singer/drummer Rick Bell (born Rick Belanger). Hagopian left after about a year and was replaced by vocalist and guitarist Les Emmerson, who would become the band's prime songwriter, while Bell and Emmerson split lead vocal duties.\nThe Staccatos made their debut as a recording act in 1965, with their early singles being written by Craig and Emmerson. After releasing a non-charting single on a small independent label, the group signed to Capitol Records of Canada, and their second single, \"Small Town Girl\", made it into the Canadian top 20.  Several follow-ups also cracked the top 40, and The Staccatos were rising stars in their native country.  Their debut album, Initially, came out in 1966 and featured their hits to that point as well as several new recordings.\nIn the summer of 1966, Mike Bell (Rick's brother) joined the group as a second drummer and third vocalist. Shortly thereafter, the group had their biggest hit to date with \"Half Past Midnight\", which rose to No. 8 on the Canadian charts. It was the second Staccatos single written solely by Emmerson, who by this point was writing most of the band's original material. Also in 1968, The Staccatos issued a joint album, A Wild Pair, with The Guess Who, each band taking up one side of the LP.\nThe Staccatos follow-ups to \"Half Past Midnight\" did not meet with as much success in Canada. In the US, the situation was worse – the band's singles (released by Capitol and Tower) failed to chart at all.\nLooking for a new direction, at the end of 1968, Ted Gerow was added to the line-up on keyboards, and shortly thereafter, Vern Craig left.\nAround the same time, while recording their second full album, the band was prompted to change their name by producer Nick Venet's comment that the name The Staccatos sounded \"dated\". After discussing various possibilities, bassist Rading seized upon a song Emmerson had written called \"Five Man Electrical Band\", claiming it's exactly what the group was. The band's name was duly changed: Five Man Electrical Band released their self-titled album in early 1969.\n\n## Rebirth as Five Man Electrical Band (1969–1975)\nThe group's new single \"It Never Rains On Maple Lane\" with B side \"Private Train\" was a mild success in Canada; the A-side appeared at No. 67 on the charts, but after two weeks on the charts the single was flipped over and B-side \"Private Train\" made it into the top 40, peaking at No. 37. The album, meanwhile, contained a mixture of new material and older recordings originally released under the Staccatos name (including \"Half Past Midnight\") and was similarly successful in Canada. But when follow-up singles failed to chart, the band ended their relationship with Capitol, at the end of 1969, and moved back to Ottawa from Los Angeles.\nThey eventually decided to try it again back in L.A. and hooked up with Dallas Smith and his company Renaissance Productions, who was  partnered with Canopy, a production company co-owned by writer Jimmy Webb. The band then set about recording some demos, though nothing was released right away.\nBy November 1969, Canopy had signed a deal with MGM Records, whose parent company, Metro-Goldwyn-Mayer, placed one of the songs recorded, \"Moonshine (Friend Of Mine)\", in a movie, The Moonshine War, that featured Alan Alda.\nMGM then released the group's 1970 album Good-byes and Butterflies, which created a minor controversy with a front cover picture that featured a marijuana plant; the album was withdrawn and subsequently reissued with a new cover.\nNext came the single \"Hello Melinda, Goodbye\" with  \"Signs\" on the B side. But after the single failed, MGM dumped the band, who once again returned to Ottawa.\nBy this time, Dallas Smith had met Clive Fox, who had a connection to Lionel, LLC, makers of model railroading equipment, who was forming a record label in conjunction with them, Lionel Records (later called Lion Records). In February 1971, MGM assigned all rights to the group over to the Lionel Entertainment Corporation. And in May 1971, Lionel re-released the album Good-byes and Butterflies and the song \"Signs\", now on the A side.\nDisc jockeys and the public immediately took to \"Signs\"; it reached No. 4 in Canada, No. 3 on the U.S. Billboard Hot 100, and went to No. 1 in Australia for nearly two months. It sold over one million copies and was awarded a gold disc by the R.I.A.A. in August 1971.\nIn the next few years a number of charting singles were released: \"Absolutely Right\" (No.3 in Canada, 26 in the U.S.), \"Money Back Guarantee\" (No. 17 in Canada, 72 in the U.S.), \"Werewolf\" (No. 28 in Canada, 64 in the U.S.) and a few others, all written by Emmerson. Outside of Canada the band continued with a steady flow of concert dates.\nIn January 1972, the band issued Coming Of Age, their third album as Five Man Electrical Band. But Emmerson, who was more interested in recording in the studio than in playing live, also established a parallel solo career in 1972.\nMike Bell, now going by his birth name of Michael Belanger, left the group partway through the recording of their 1973 album Sweet Paradise and bassist Brian Rading left just as the album was being finished. Bassist Joe LaManno and drummer John Raines were brought in to finish up the record, which produced several hit singles, including \"I'm A Stranger Here\", their highest-ever charting hit in Canada (at No. 2, but it only managed No. 76 in the U.S.). Emmerson, Gerow and Rick Belanger attempted to keep things going with new players for a time, producing singles in 1974 and 1975, with minimal chart success outside of Canada.\nRick Belanger left the group in 1974, leaving Emmerson and Gerow as the only remaining permanent members of the ostensibly \"Five Man\" band. Shortly thereafter, when 1975's \"Johnny Get A Gun\" peaked at a lowly No. 69 in Canada, Emmerson and Gerow decided to disband the Five Man Electrical Band.\n\n## Reunions\nDuring the mid-1970s, Emmerson continued to work as a solo artist and he and Brian Rading were part of a new group called Emmerson Electrical Band during the late 1970s. He also worked with an outfit called The Cooper Brothers in the 1970s and early 1980s.\nIn 1986, the Five Man Electrical Band reunited with all five original members: Les Emmerson, Brian Rading, Ted Gerow and Rick and Mike Belanger (joined by Vern Craig on the Staccatos numbers) for the Children's Wish Foundation of Canada charity fundraiser at the Ottawa Civic Centre. The Cooper Brothers and another band called Bolt Upright were also on the bill. This was supposed to have been a one time only deal, but the reformed band continued on, playing a series of concert and festival appearances each year after that. \nOver the next thirty plus years, the band continued to make annual appearances, mostly in their native Canada. Rick Belanger left after playing the Canada Day 1997 Celebration in Ottawa on July 1 of that year. Steve Hollingworth (drums, percussion, vocals) replaced him in 1998. Wes Reed (percussion) joined up in 2001 and second guitarist Ross McRae was added in 2002 (succeeded by Brian Sim in 2007). Brian Rading retired in 2004, making way for Rick Smithers, while Mike Belanger departed in 2013, leaving Les Emmerson and Ted Gerow as the lone original members.\nEmmerson also retained the rights to the band's recordings, and licensed several best-of compilations on CD.\nTesla scored a hit with a cover of the song \"Signs\" on their album Five Man Acoustical Jam in 1990, and in 2005, Fatboy Slim released a single called \"Don't Let the Man Get You Down\", based mostly on a looped sample from \"Signs\", specifically the opening line, \"And the sign said long-haired freaky people need not apply.\"\nThe group released an updated version of \"Signs\" in 2014, titled \"Signs 4 Change\", to highlight the ecological problem of climate change. This version was produced by Eddie Kramer and included guest appearances, including Lawrence Gowan of Styx.\nBrian Rading, bassist and founding member, died of cancer, age 69, on 8 June 2016 at his home in Hull, Quebec.\nLes Emmerson died at his home in Ottawa at age 77 on 10 December 2021 of COVID-19 after suffering from several other health issues that weakened his resistance to the virus, according to his family.\nAfter Emmerson's death, the group continued on with Mike Crepin (vocals, guitar), but following Gerow's retirement in 2022, the band (who recruited keyboardist Allen Wilmore and continued on) now had no original players.\n\n## Current members\nSteve Hollingworth – drums, percussion, vocals (1998–present)\nWes Reed – percussion (2001–present)\nRick Smithers – bass guitar (2004–present)\nBrian Sim - guitars (2007–present)\nMike Crepin - guitars, vocals (2021–present)\nAllen Wilmore - keyboards (2022–present)\n\n## Former memberss\nTed Gerow – keyboards, backing vocals (1969–1975, 1986–2022)\nLes Emmerson – lead vocals, guitars, synthesizers (1969–1975, 1986–2021; his death)\nMike 'Bell' Belanger – drums, percussion, vocals (1969–1973, 1986–2013)\nBrian Rading – bass guitar, backing vocals (1969–1973, 1986–2004; died 2016)\nRick Belanger – percussion, drums, vocals (1969–1974, 1986–1997)\nRoss McRae - guitars (2002–2007)\n\n## Touring musicians\nVern Craig – guitars, vocals (1986)\n\n## as The Staccatos\n1966 – Initially\n1968 – A Wild Pair (split album: one side by The Guess Who, the other by The Staccatos)\n\n## as Five Man Electrical Band\n1969 – Five Man Electrical Band (includes several tracks originally issued on 7\" singles as by The Staccatos in 1967/68)\n1970 – Good-byes and Butterflies (#52 Canada) (#148 US Billboard)\n1972 – Coming of Age (#49 Canada) (#199 US Billboard)\n1973 – Sweet Paradise (#66 Canada)\n\n## Compilation albums\n1975 – The Power of the Five Man Electrical Band: Their Greatest Hits!\n1995 – Absolutely Right: The Best of Five Man Electrical Band\n2008 – Half Past Midnight: The Staccatos and Beyond (CD release of 1969 Capitol LP, Five Man Electrical Band, plus numerous Staccatos singles.)\n2009 – The Staccatos / Five Man Electrical Band: First Sparks (The Anthology 1965–1969) (2-CD release of all the Staccatos singles, and all the Five Man Electrical Band Capitol singles, all tracks from the first two Capitol albums; the pre-Capitol Allied Records single; five tracks from the A Wild Pair album; and three songs never previously released.)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5875981",
+   "title": "Joe Cocker!",
+   "url": "https://en.wikipedia.org/wiki/Joe_Cocker!",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Something Joe Cocker song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Joe Cocker! is the second studio album by English singer Joe Cocker, released in November 1969. Following the template of his first LP, the album features numerous covers of songs originally performed by Bob Dylan (\"Dear Landlord\"), the Beatles (\"She Came in Through the Bathroom Window\" and \"Something\" – both released almost simultaneously with original versions; \"Let It Be\" was also recorded and released as a B-side), Leonard Cohen (\"Bird on the Wire\"), and future touring partner Leon Russell (\"Delta Lady\" and “Hello Little Friend”). Cocker also co-wrote one song, \"That's Your Business Now\", with Chris Stainton, who was a frequent songwriting partner.\nCocker is backed by the Grease Band, two of whom, Chris Stainton and Henry McCullough, appeared on his first album. The Grease Band backed the singer at the Woodstock Festival in August 1969. However, Cocker would part ways with the group following the release of this record, citing a reluctance to tour; when they needed to meet live commitments in America, Cocker decided to organise a new band (the Mad Dogs and Englishmen) with the help of keyboardist Leon Russell, heralding a new musical direction for the singer on his subsequent studio releases.\nThe album charted in the UK in May 1972 at number 29 when it was re-released as a double pack with Cocker's first LP With a Little Help from My Friends. On its release, the album also charted at number 11 on the Billboard 200 in America, propelled by Cocker's well-received appearance with the Grease Band at Woodstock earlier in the year.\n\"Delta Lady\" was released as a single and reached No. 10 in the UK singles chart.\n\n## Personnel\nJoe Cocker – vocals\nChris Stainton – piano, organ, guitar, arrangements\nLeon Russell – piano, organ, guitar, arrangements\nHenry McCullough, Clarence White – guitar\nSneaky Pete Kleinow – pedal steel guitar\nAlan Spenner – bass guitar\nBruce Rowland, Paul Humphrey (miscredited as \"Paul Humphries\") – drums\nMilt Holland – percussion\nMerry Clayton, Bonnie Bramlett, Rita Coolidge, Patrice Holloway, Sherlie Matthews – backing vocals\nJimmy Page – pedal steel guitar - She Came In Through The Bathroom Window\n\n## Production notes\nRecorded at A&M Studios, Hollywood, CA, and Sunset Sound Studios, Hollywood, CA, 1969\nProduced by Denny Cordell and Leon Russell\nEngineered by Henry Lewy, Brian Ingoldsby\nRemixed and remastered by Glyn Johns",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30874926",
+   "title": "Palookaville (album)",
+   "url": "https://en.wikipedia.org/wiki/Palookaville_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Palookaville Fatboy Slim album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Palookaville is the fourth and final studio album by English electronic music producer Fatboy Slim. It was first released on 4 October 2004 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album was nominated for the 2006 Grammy Award for Best Electronic/Dance Album.\nAs of 2025, Palookaville is the last studio album Cook has released under the Fatboy Slim name. When asked in 2019 if he had any plans to make a new album under the alias, he responded \"probably not\", while further stating \"If I ever got around to making another Fatboy Slim album it'll probably be in a time when albums are completely redundant as a format\".\nPalookaville was met with \"mixed or average\" reviews from critics. At Metacritic, which assigns a weighted average rating out of 100 to reviews from mainstream publications, this release received an average score of 53 based on 24 reviews.\nIn a review for AllMusic, critic reviewer David Jeffries wrote: \"Palookaville could stand one more trimming pass, but it gives Cook's canon the needed depth. Now there's a Fatboy Slim record for that rainy day and one the long-haired freaky people can enjoy.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

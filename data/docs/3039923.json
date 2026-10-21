@@ -1,0 +1,521 @@
+{
+ "song_id": 3039923,
+ "full_title": "HUMBLE. by Kendrick Lamar",
+ "queries": [
+  "HUMBLE. Kendrick Lamar song",
+  "Pulsar City Alarm Adams & Fleisner song",
+  "DAMN. Kendrick Lamar album",
+  "Mike WiLL Made-It",
+  "Pluss producer",
+  "HUMBLE. Kendrick Lamar copyright"
+ ],
+ "candidates": [
+  {
+   "title": "Humble (song)",
+   "url": "https://en.wikipedia.org/?curid=53646795",
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Element (song)",
+   "url": "https://en.wikipedia.org/?curid=53747575",
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=43916211",
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alright (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=46751381",
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Damn (album)",
+   "url": "https://en.wikipedia.org/?curid=53711218",
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "XXX (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747592",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pride (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747581",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blood (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747558",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar albums discography",
+   "url": "https://en.wikipedia.org/?curid=56649885",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It",
+   "url": "https://en.wikipedia.org/?curid=37114091",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "23 (Mike Will Made It song)",
+   "url": "https://en.wikipedia.org/?curid=40592151",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It production discography",
+   "url": "https://en.wikipedia.org/?curid=38044404",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chief Keef discography",
+   "url": "https://en.wikipedia.org/?curid=39984320",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Almighty So 2",
+   "url": "https://en.wikipedia.org/?curid=76855633",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pluss",
+   "url": "https://en.wikipedia.org/?curid=73074833",
+   "query": "Pluss producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Good to Know",
+   "url": "https://en.wikipedia.org/?curid=63177646",
+   "query": "Pluss producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Omya",
+   "url": "https://en.wikipedia.org/?curid=8578884",
+   "query": "Pluss producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All Things Work Together",
+   "url": "https://en.wikipedia.org/?curid=55326399",
+   "query": "Pluss producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Down Bad (Dreamville song)",
+   "url": "https://en.wikipedia.org/?curid=61046035",
+   "query": "Pluss producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Not Like Us",
+   "url": "https://en.wikipedia.org/?curid=76820668",
+   "query": "HUMBLE. Kendrick Lamar copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "HUMBLE. Kendrick Lamar copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "HUMBLE. Kendrick Lamar copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "HUMBLE. Kendrick Lamar copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pharrell Williams",
+   "url": "https://en.wikipedia.org/?curid=735009",
+   "query": "HUMBLE. Kendrick Lamar copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3039923",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 곡 설명",
+   "url": "https://genius.com/Kendrick-lamar-humble-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On the ironically braggadocious track “HUMBLE.” Kendrick Lamar challenges his competition. It was released a week after the first promotional single, “The Heart Part 4,” with a music video directed by Dave Meyers and The Little Homies. It features religious imagery mixed with urban life, such as Kendrick in priest’s robes and a moving re-enactment of Leonardo Da Vinci’s painting The Last Supper—juxtaposing this with the concept of humility in the chorus.\n\nOn a religious note, the song could also be a reference to James Chapter 4, verse 7:\n\nSo humble yourselves before God. Resist the devil, and he will flee from you.\n\nThe beat features a deep piano riff and a banging 808 bass line. This style of production is a departure from the sound of Kendrick’s previous jazz-influenced project, To Pimp a Butterfly. It seems to reference the character Deebo’s theme song from the popular comedy movie Friday (1995). Kendrick is also shown riding through the neighborhood on a bicycle in the music video, similar to Deebo in Friday.\n\nThe song debuted at No. 2 on the Billboard Hot 100 on April 22, 2017, making it not only the highest charting song for Kendrick, but also one of the highest debuting hip-hop singles since “Love the Way You Lie” by Eminem. The song later hit No. 1 on the chart on June 5, 2017, making it Lamar’s first solo No. 1 song and second No. 1 song overall on the charts.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-8125373",
+   "title": "Naomi by Bonson (Ft. Dwa Sławy) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Bonson-naomi-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Singiel posiada także alternatywną wersję okładki, udostępnioną przez Bonsona w poście na jego fanpage na platformie Facebook.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-398bf241-7d57-4993-860b-1f9ef496c97f",
+   "title": "HUMBLE. by Kendrick Lamar — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/398bf241-7d57-4993-860b-1f9ef496c97f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 HUMBLE. (Kendrick Lamar)의 샘플링 관계를 확인한 결과.\n- 샘플링: Pulsar City Alarm - Adams & Fleisner: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592646",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592646",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Jeremiah 13:18 says, “Say unto the king and to the queen, Humble yourselves, sit down…”\n\nIn an interview with Rolling Stone, Kendrick was asked if he’s talking to himself in the chorus, to which he responded:\n\nDefinitely. It’s the ego. When you look at the song titles on this album, these are all my emotions and all my self-expressions of who I am. That’s why I did a song like that, where I just don’t give a fuck, or I’m telling the listener, “You can’t fuck with me.” But ultimately, I’m looking in the mirror.\n\nMedia outlets, fans, and social commentators have speculated that this chorus is directed at Big Sean, who mentioned that he was abandoning his humble attitude on “No Favors,” and frequently uses the ad-libs “hol' up” and “lil' bitch,” but Kendrick is likely addressing all of his competition, not just Sean. In fact, Kendrick has a 2011 song titled, “Hol' Up,” so this lyric is a common theme throughout his music.\n\nGod told Kendrick to humble himself to become great on his 2015 track, “How Much A Dollar Cost”:\n\nHave you ever opened up Exodus 14?\nA humble man is all that we ever need\n\nKendrick’s friend, Show Gudda, who can be seen in the “HUMBLE.” music video borrowing Grey Poupon, told HipHopDX that Kendrick has always been a humble person:\n\nhttps://youtu.be/MBulNWwRl6k?t=2m4s",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592544",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592544",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick challenges the media to portray women in their natural state.\n\n“Photoshop” is a digital image-editing software made by Adobe. It is often used to retouch its subjects, and to make people appear “hotter” by making them more “doll-like”. Stretch marks are scars that occur when a person rapidly gains weight or height.  Kendrick wants his women to be natural and not try to use apps like Photoshop to try and make themselves “hotter”.\n\nComedian Richard Pryor, who Kendrick also mentioned on “King Kunta,” had an afro, which is a naturally-occurring hairstyle. Due to social expectations of beauty, black people (especially women) will sometimes go to great lengths to straighten their naturally kinky hair; Kendrick is not only asking for natural beauty but also affirming black beauty.\n\nWhen Kendrick delivers this line in the music video, he raps at a model who crosses a split-screen showing the difference between her manicured self and her natural look. When Kendrick crosses the line, his appearance doesn’t change at all, showing how he is always “real.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592667",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick’s “strokes” may refer to a number of things, including a punch or hit from his left hand that affects all of his opponents in the music industry, or the “strokes” he puts in while having sex—a “spiral” could refer to another rapper’s career failing, or a woman reaching climax. Being a great rapper and lover are the two intertwining narratives of this verse, which Kendrick hints at in the final lyric:\n\nIt’s levels to it, you and I know, bitch, be humble\n\nIn the official music video, Kendrick swings a golf club when he delivers this line, which is a play on “stroke.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11593050",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11593050",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the “HUMBLE.” music video, Kendrick raps a different intro:\n\nWicked or weakness?\nYou gotta see this\nWay (Yeah, yeah)\n\nKendrick evokes religious imagery—he calls out for everyone to gather around him, much like a preacher does, and he even dresses like a pope in the music video.\n\n\n\nThe theme “wicked or weakness” is first heard on the intro track, “BLOOD.,” where Kendrick implores his listeners to determine whether his actions or the actions of his opponents are a sign of wickedness or weakness:\n\nIs it wickedness?\nIs it weakness?\n\nThe line “Nobody pray for me”—featured in the intro of the streaming version of “HUMBLE.”—is likely a proclamation, rather than a command. On “ELEMENT.,” Kendrick says:\n\nBitch, all my grandmas dead\nSo ain’t nobody prayin' for me\n\nThe theme of Kendrick praying for other people is present throughout the album, including on tracks such as “FEEL.” and “XXX.” The latter contrasts with the opening to “HUMBLE.” when Kendrick talks about another person who asks him for help:\n\nHe said, ‘K-Dot can you pray for me?\nIt’s been a fucked up day for me\nI know that you anointed, show me how to overcome’",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592574",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592574",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Big Boy asked Kendrick about this lyric and Kendrick confirmed that “crime allowances” is correct.\n\nK.Dot reminisces about the low-cost food he ate growing up in a poverty-stricken neighborhood.\n\n\n\nThis lyric could also be a callback to Nas' 2012 track, “No Introduction”:\n\nI remember early mornings syrup sandwiches\n\nAlthough not in a gang, he grew up around gang members; several of his close friends were Piru Bloods—his uncles were also involved with the Compton Crips. This association led him to engage in illegal activities, such as the home robbery he described on 2012’s “The Art of Peer Pressure.”\n\n“Crime allowances” could be drug money his uncles gave him, or the money he got from “finessing,” or outmaneuvering others by selling them counterfeits, which are usually fake Nike Air Jordan shoes.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11593217",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11593217",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hip-hop has a long standing relationship with drug use that has become fixated on prescription medications, namely codeine, Xanax and Percocet. However, K.Dot doesn’t rely on any substances to make meaningful music.\n\nKendrick has long promoted sobriety—on 2010’s “H.O.C.,” he rapped:\n\nI go in studio sessions and feel like a nerd\n‘Cause I’m the only nigga there not smoking no herb\nYou telling me the kush make you think on level four?\nI’m on five, you saying that I can level more?\n\nThe line “It won’t be the alcohol” likely means that Kendrick doesn’t need alcohol to “kill” someone, whether he means it literally or metaphorically.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592560",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592560",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Grey Poupon is a brand of gourmet mustard that originated in Dijon, France. It also has a storied history in hip-hop, and is most commonly associated with wealthy white men.\n\nIn the music video, Kendrick passes a jar of the mustard through the window of an early 1960s Chevy Impala to his friend, Show Gudda, which is a reference to the original Grey Poupon advertisements:\n\nhttps://www.instagram.com/genius/p/BSR-Ky0BYsD/\n\nEvian is a brand of natural mineral water, sourced near Évian-les-Bains in the South East of France.\n\nTED is an acronym for technology, entertainment and design. It’s a non-profit organization which gathers many high profile intellects at conferences called “TED Talks” to share their ideas on a variety of topics. This could be a specific reference to Malcolm Gladwell’s talk, Choice, Happiness and Spaghetti sauce, in which he mentions Grey Poupon.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592958",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592958",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Parmesan is an Italian cheese, and “cheese” itself is  also slang for money. D'USSÉ is a high-end French cognac backed by Jay Z.\n\nWhereas Kool-Aid is a low-cost drink mix. But the mix is mentioned in the phrase “drinking the Kool-Aid” which is used when someone blindly adopts a detrimental lifestyle, belief system, or behavior due to peer pressure or a singular influence. The phrase refers to the Jonestown Massacre, where 909 members of a cult drank cyanide poison mixed with a fruit flavored powder, similar to Kool-Aid. For Kendrick, “Drinking the Kool-Aid” has led him to indulge in the materialistic world of hip-hop—rife with money, sex, and alcohol—against his better judgement.\n\nInstead of self-criticism, it could also be Kendrick’s condemnation of critics, or analysts, who think he’s abandoning his roots when he’s flaunting his wealth and “drinking the Kool-Aid” of fame.\n\nThis bombastic assertion that an expensive cognac taste the same as a 99 cent pack of Kool-Aid serves to baffle the analytical types like those in the Genius community. In his song “FEAR.” he says at age 27 he feared being judged, but now he subverts this fear by making unconventional claims and daring critics to judge him.\n\nSince a lot of the lyrics take the same tone as stereotypical brag rap, this could also refer to a financial analyst, instead of or as well as critics. Because he’s so wealthy, high end alcohol might as well be as cheap as low end mixed drinks, compared to his financial statements. This would line up with the mention of his accountant in the previous line.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592545",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592545",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“AC” stands for “air conditioning.” Kendrick utilizes the play on words, “AC-ayy,” to allude to the Affordable Care Act (ACA), which segues into his Obama mention.\n\n\n\nKendrick claims that while other artists and celebrities have met Obama, he’s genuinely close with the former President. This seems plausible, especially since Obama has been open about how much of a Kendrick fan he is. Obama named “How Much A Dollar Cost” his favorite song of 2015, he openly said that Kendrick would beat Drake in a rap battle, he invited Kendrick to a meeting at the Oval office, and even had him perform at the White House on July 4, 2016.\n\nComing full circle, Obama included Humble on his favourite songs of 2017 list.\n\nThese lyrics follow a rhyme style and pattern that has been the topic of much controversy; it was used by Lil Uzi Vert in his song “Super Saiyan Trunks,” and was later used by XXXTentacion in “Look At Me,” and then infamously by Drake in “KMT.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592578",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592578",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A Soprano is a female with the highest possible vocal range of any singer. “Soprano C” is one of the highest notes any singer can hit. Keeping with the sexual theme of the verse, the “high note” is a woman’s climax or orgasm.\n\nA C-Note is slang for $100—the highest value of denomination currently in production in the United States. This is also a play on the popular phrase, “Keep it 100,” which means to “keep it real.”\n\n\n\nCoincidentally, Kendrick has two songs on his critically acclaimed 2015 album,To Pimp a Butterfly, titled “u” and “i.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592548",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592548",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Man-man” is one of the nicknames Kendrick’s parents gave him because he was mature at a young age.\n\nK. Dot is referencing Amateur Night at the Apollo Theater. It started in 1934, showcasing amateur entertainers including singers, rappers and comedians. If the amateur act was performing poorly and getting booed, then the ‘Sandman’ would come out and escort him or her offstage. Amateur Night was first broadcast on television in 1987 as Showtime At The Apollo.\n\nThe original Sandman was known as ‘the executioner’ and was portrayed by Howard Sims, a tap dancer who sprinkled sand on the ground to alter the sounds of his dance steps. He was employed at the Apollo Theater and used various methods to remove bad acts from the stage—sometimes he’d chase them off with a broom or use a large hook to pull them away.\n\nhttps://youtu.be/A1XqCS6KTGc?t=34s\n\nInterestingly, Kendrick is known for bringing fans on stage to perform with him. He has done his own Sandman impression before.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592561",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592561",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick uses Tetris as an analogy for different sexual positions. Tetris is a video game that involves arranging random sequences of different Tetriminos, or “blocks,” with the aim of creating a horizontal line without gaps. When such a line is created, it disappears, or “breaks down,” and any blocks above the deleted line will fall.\n\n\n\n“Extras” refers to the different things the woman lets Kendrick do during sex. When he gets this special treatment, he doesn’t want any other guys getting the same.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592609",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592609",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick has dropped two arguably classic albums—good kid, m.A.A.d city and To Pimp A Butterfly—and managed to push the artistic envelope further than his contemporaries, cementing his spot as one of the most popular artists of his generation.\n\nThis line is reminiscent of a lyric from “The Heart Part 4” no less than a week prior to the release of this song:\n\nYelling, ‘One, two, three, four, five\nI am the greatest rapper alive!’\nSo damn great, motherfucker, I’ve died",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592781",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592781",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick plays on “BM” to mean “baby mother” and German car manufacturer BMW. “Mercedes” refers to Mercedes-Benz, another German luxury car manufacturer, and a popular female name derived from the Spanish, “Merced.” He used a similar BMW/BM line on 2010’s “Look Out For Detox”:\n\nI’m being myself, my BFF is a BM-dub\nWith your BM in it and your stash box glove\n\nThis line also draws similarities to Pimp C’s line on “Big Pimpin'”:\n\nIf I wasn’t rappin', baby, I would still be ridin' Mercedes",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592897",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592897",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Per diem is Latin for “per day” or “for each day.” It’s money given to artists who are on tour.\n\nKendrick uses the term to flex his wealth—his income is so large that his competitors' daily budget would only cover his beverage expenses.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592775",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592775",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A paystub is a document given to an employee that shows the amount of money they earned and the amount that was removed for taxes. They are monetarily worthless, and buying the world is impossible, but Kendrick makes these assertions in keeping with the bombastic claim of the previous line.\n\nOn Mike Will’s 2014 track, “Buy The World,” Kendrick says:\n\nMy MO is zero, see commas, I promise\n\nIn 2016, Kendrick was ranked ninth on the Forbes The World’s Highest-Paid Hip-Hop Acts 2016 list, with an estimated net worth of $18.5 million. On “The Heart Part 4,” he mentions his total career earnings of over $30 million.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11776682",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11776682",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick conflates “bloods” with “buds” so that both words are heard. He mentioned his “taste bloods” previously in the God Is Gangsta extended music video—there is a frame that displays the words:\n\n\n\n“Taste blood” is an idiom used to indicate something exciting—oral sex, in Kendrick’s case. He may also be alluding to the Blood gang.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11592558",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11592558",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here, Kendrick juxtaposes his humility with his success. K. Dot continues his previous bar about natural women, admitting he would still put the moves on the “girl next door” but he does it in expensive Ralph Lauren Polo socks.\n\nAlthough his pockets have grown, Kendrick’s attraction to the naturally beautiful, down-to-earth women he grew up around hasn’t changed a bit—which he’s proven by getting engaged to his childhood sweetheart, Whitney Alford.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18522490",
+   "title": "HUMBLE. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18522490",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Dick riding” is when someone (often a fan of an artist) is obsequious and overpraises them, often with the intention of getting attention for it. It is very similar to brown-nosing.\n\nIn this line, Kendrick is expressing his irritation that the same people who front or hate on him, will also ride his dick and praise him.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53646795",
+   "title": "Humble (song)",
+   "url": "https://en.wikipedia.org/wiki/Humble_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Humble\" (stylized as \"HUMBLE.\") is a song by American rapper Kendrick Lamar. It was released on March 30, 2017, along with its music video, by Top Dawg Entertainment, Aftermath Entertainment and Interscope Records. The song was written by Lamar and producers Mike WiLL Made-It and Pluss. The lyrics are a call to humility. It was provided to rhythmic contemporary radio as the lead single from Lamar's fourth studio album, Damn.\n\"Humble\" was Lamar's second number-one single on the US Billboard Hot 100, after \"Bad Blood\", and his first as a lead artist. The song received four nominations at the 60th Annual Grammy Awards: Record of the Year, Best Rap Performance, Best Rap Song, and Best Music Video, winning the last three categories. It was the top rap song in the U.S. for 2017, taking the top spot on the Billboard Year-End Hot Rap Songs of 2017.\n\n## Recording\n\"Humble\" was the first song to be recorded for Damn. The beat for \"Humble\" was developed by Mike Will Made It, with the intention of recording the song with Gucci Mane. However, the song was later shown to Lamar. After recording, it was initially agreed upon that it would be released on Mike Will Made's debut album Ransom 2, but others convinced Lamar to keep it for his upcoming album.\n\n## Critical reception\nOn the day of its release Pitchfork named it Best New Track, noting that, \" 'Humble' is a hard-nosed G check of his lessers, that pivots into imperfect critiques of beauty standards\". NPR's Andrew Flanagan thought, \"the song, less exploration of contrition on the part of Lamar than an instruction to his peers, picks up a thread NPR Music first examined following that album teaser: how the 'best rapper alive' might explore the theme of God, religion and personal growth.\" For Alex Young of Consequence of Sound, \"it's got all the ingredients of a proper lead single: a Mike WiLL Made It-produced beat built on piano and 808 bass, a chorus you can spit along to ('Sit down/ Be humble'), and shoutouts to Grey Poupon and the former president.\" Writing for The Guardian, Harriet Gibson explained how the song is, \"sparse and rigid, beginning with the crunching swipes of an electric guitar, and is led by beats and sinister stabs of piano. It is a showcase for his authoritative lyricism and preacher-like message, while the instrumentation is far from the complex jazz and funk sounds of To Pimp a Butterfly ... In fact, 'Humble' has more in common with grime's minimalism than it does the vintage stylings of his recent output.\"\nEntertainment Weekly labelled it the best song of the year. Rolling Stone considered it the third-best, and  Billboard the sixth. and in 2021, Rolling Stone ranked the song number eight on their list of the 50 greatest Kendrick Lamar songs.\n\n## Chart performance\n\"Humble\" debuted at number two and later peaked at number one on the US Billboard Hot 100, becoming Lamar's first number one and highest-charting single as a lead artist, surpassing \"Swimming Pools (Drank)\", which peaked at number 17 in 2012. It became his second number one single overall after \"Bad Blood\", by Taylor Swift featuring Lamar. It was also his fourth top 10 single, and marked the highest debut for a hip hop song since \"Love the Way You Lie\" by Eminem featuring Rihanna. Selling well over 111,000 copies in its first week, \"Humble\" became Kendrick Lamar's second number one on the Digital Songs chart, following \"Bad Blood\". The song was at number 1 on the Hot 100 for one week but was replaced by Bruno Mars's \"That's What I Like\" on May 1, 2017. The song spent its first 15 weeks in the top 10 of the Hot 100, before dropping to number 11 on the week dated August 5, 2017. \"Humble\" is the only rap song in 2017 to sell over 1,000,000 digital copies and it is certified 10× platinum in the United States.\nThe song also peaked at number one in New Zealand, number two in Australia (where it was later voted into first place in the Triple J Hottest 100, 2017) and Canada, and reached the top 10 in Ireland and the UK.\n\n## Music video\nDirected by Dave Meyers and The Little Homies and released on March 30, 2017, on Kendrick Lamar's Vevo account, the song's accompanying music video starts with Lamar dressed like the pope in a cope, before then showing Lamar in all black lying on a table of money, \"ignorantly\" shooting loads of bills from a cash cannon. It also features a reenactment of Leonardo da Vinci's 15th-century painting, The Last Supper, with Lamar sitting in Jesus' chair as his disciples \"unappreciatively\" gorge on wine and bread. He is also seen teeing off on top of a car, passing mustard between cars mimicking a Grey Poupon commercial and at one point the top of his head is in flames. Fellow Top Dawg Entertainment rapper Jay Rock and producer Sounwave appear in the video alongside other TDE members.\nThe music video also changed the intro lines from \"Nobody pray for me/It been that day for me\" to \"Wicked or weakness/You gotta see this\".\nReviewing the music video, Billboard editor Brad Wete thought it \"is a poignant exercise in irony and is also filled with messaging that could be perceived as anti-conformist.\" He concluded saying \"His raps are filterless; he tells it like it is. So it's no surprise that this dynamic video is essentially what Lamar is as an artist: balanced with a clear message.\" Althea Legaspi of Rolling Stone described it as \"richly symbolic.\" For Harriet Gibson of The Guardian, \"the brilliantly cinematic video, with its fish-eye lens and cartoonish stylising, recalls classic Hype Williams, and leads the viewer through these passages of assignation, fleshing out Lamar's ideas. It breathes life into a song that would hardly be considered his greatest creation, but neatly lays out a mood of intent.\" Matt Miller of Esquire opined about the rapper's videography: \"in recent years, Kendrick Lamar has revived the music video as a powerful form of social commentary.\"\nNominated for eight categories at the 2017 MTV Video Music Awards, \"Humble\" won six, including Video of the Year.\n\n## Usage in media\nESPN and ABC used the song, along with \"DNA\" and \"Loyalty\", as their lead song for their NBA Playoff coverage in 2017.\nThe 21st season premiere of South Park, \"White People Renovating Houses\", featured a character performing the song in a country-style parody. The song is also heard in other television shows such as Skam and Black-ish.\n\"Humble\" is featured and remixed in YouTube Rewind: The Shape of 2017. \"Humble\" is also featured on NBA 2K18’s in-game soundtrack.\nThe song was sampled by Eminem for the track \"Greatest\" on his 2018 album Kamikaze.\nA remix of the song is also featured in the teaser trailer for Shazam!.\nThe song was featured during a scene in the movie Dumb Money.\nThe song was featured on Hollywood Rip Ride Rockit, a former steel roller coaster located at Universal Studios Florida in Orlando, Florida, United States.\nThe song was featured in the Super Bowl LVI halftime show trailer, but was not performed during its halftime show.\nThe song was further performed as Lamar would headline the Super Bowl LIX halftime show on February 9, 2025.\n\n## Remixes\nMany remixes have been made, including by singer Ne-Yo, released on May 3, 2017, and by electronic dance music producer Skrillex, released on September 22, 2017.\n\n## Live performances\nLamar performed \"Humble\" live as a closer at the Coachella Valley Music and Arts Festival on April 23, 2017. Lamar has also performed \"Humble\" on The Damn Tour. Lamar performed the song during his 2017 MTV Video Music Awards. Lamar also performed the song as part of his special performance at halftime of the 2018 College Football Playoff National Championship Game and at the Super Bowl LIX halftime show.\n\n## Credits and personnel\nCredits adapted from the official Damn digital booklet.\n\nKendrick Lamar – songwriter\nMike Will Made It – songwriter, producer\nMatt Schaeffer – guitar\nDerek Ali – mixing\nTyler Page – mix assistant\nCyrus Taghipour – mix assistant\nDerrick McCall – assistant",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53711218",
+   "title": "Damn (album)",
+   "url": "https://en.wikipedia.org/wiki/Damn_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "HUMBLE. Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Damn (stylized as DAMN.) is the fourth studio album by the American rapper Kendrick Lamar, released on April 14, 2017, by Top Dawg Entertainment, Aftermath Entertainment, and Interscope Records. Lamar assembled numerous artists and producers to create the album, including executive producer and Top Dawg Entertainment label head Anthony \"Top Dawg\" Tiffith, Sounwave, DJ Dahi, Mike Will Made It, and Ricci Riera, as well as further production contributions from James Blake, Steve Lacy, BadBadNotGood, Greg Kurstin, the Alchemist, and 9th Wonder, among others. It features guest appearances from Rihanna, Zacari, and U2.\nOn April 11, 2017, Lamar revealed the cover artwork for Damn. The album cover was designed by Vlad Sepetov, who created the album covers for two of Lamar's projects – To Pimp a Butterfly and Untitled Unmastered. Sepetov described Damn's cover as \"loud and abrasive\" and \"not uber political like To Pimp a Butterfly but it has energy\". Sepetov went on to say the decision to put the Parental Advisory sticker in its unconventional position (near the center-right of the frame) was so it could be a part of the design instead of an \"afterthought\". Billboard listed the cover as one of the best of 2017, dubbing it \"both meme-able and memorable\".\nIn a radio interview on June 29, 2017, Lamar revealed the original title for the album was going to be What Happens on Earth Stays on Earth, but eventually settled on Damn. He stated the working title \"didn't read right\". Lamar went on to say about its final title, \"There was so many different ways you could put it in my head. Damned if I do, damned if I don't. The loudness of the record. When I think about 'DNA', when I think of \"Humble\", when I think these records, it just felt like that.\"\nOn March 23, 2017, Lamar released a promotional single, \"The Heart Part 4\", which contained lyrics hinting at a possible April 7 release date for his fourth studio album. On April 7, 2017, the album was made available for pre-order and confirmed to be released on April 14. On April 11, Lamar revealed the track listing for Damn.\nAndy Kellman of AllMusic stated that \"it contains some of Lamar's best writing and performances, revealing his evolving complexity and versatility as a soul-baring lyricist and dynamic rapper\". Christopher R. Weingarten, an author for Rolling Stone, said, \"Much like the recent A Tribe Called Quest record, Damn. is a brilliant combination of the timeless and the modern, the old school and the next-level. The most gifted rapper of a generation stomps into the Nineties and continues to blaze a trail forward\". In his review, Greg Kot of the Chicago Tribune states, \"Damn. strips down the rhythms to their essence, flavored with the occasional cameo (notably Rihanna and U2). Lamar's voice does most of the heavy lifting, playing multiple roles and characters. His supple singing complements a variety of rap tones and textures\". Jon Caramanica of The New York Times gave the album a positive review, calling it \"Tart and punchy. ... Sometimes boisterous, sometimes swampy, rarely fanciful album—it's Mr. Lamar's version of the creeping paranoia that has become de rigueur for midcareer Drake. And yet this is likely Mr. Lamar's most jubilant album, the one in which his rhymes are the least tangled.\" Eric Renner Brown of Entertainment Weekly said, \"After delving into the personal on 2012's Good Kid, M.A.A.D City and going broader on Butterfly, Lamar has found a middle ground on Damn. that yields some of his most emotionally resonant music yet\".\nAlexis Petridis of The Guardian wrote: \"If it seems a more straightforward listen than To Pimp a Butterfly, there's a cheering sense that this doesn't equate to a lessening of musical ambition. There's none of that album's wilfully jarring quality – its sudden, anxious musical lurches and abrupt, short-circuiting leaps between genres – but the tracks on Damn still feel episodic and expansive. Whether Damn will have the same epochal impact as To Pimp a Butterfly remains to be seen, but either way it sounds like the work of a supremely confident artist at the top of his game.\" Neil McCormick of The Daily Telegraph stated that Damn \"is the work of a future all-time great in full command of his powers\". Leonie Cooper of NME said, \"Damn. is by far his shortest release to date – but the ideas, thoughts and feelings it contains are massive, weighty things, from sexual tension to deep, dark depression\". In Pitchfork's review of Damn, Matthew Trammell writes Damn \"is a widescreen masterpiece of rap, full of expensive beats, furious rhymes, and peerless storytelling about Kendrick's destiny in America\". Writing for The A.V. Club, Evan Rytlewski concluded, \"Lamar trusts every idea to stand on its own. When you're making art this substantial, vital, and virtuosic, there's no need to wrap a tidy bow around it.\" In a mixed review, A. Harmony of Exclaim! wrote that Damn \"is the first time in Lamar's career that he hasn't broken new ground, explore",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

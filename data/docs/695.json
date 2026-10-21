@@ -1,0 +1,597 @@
+{
+ "song_id": 695,
+ "full_title": "Suicidal Thoughts by The Notorious B.I.G.",
+ "queries": [
+  "Suicidal Thoughts The Notorious B.I.G. song",
+  "Outside Love Brethren (Blues Rock Band) song",
+  "Lonely Fire Miles Davis song",
+  "Outside Love Brethren song",
+  "Ready to Die The Notorious B.I.G. album",
+  "Lord Finesse"
+ ],
+ "candidates": [
+  {
+   "title": "Ready to Die",
+   "url": "https://en.wikipedia.org/?curid=47768999",
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=142510",
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Notorious B.I.G. discography",
+   "url": "https://en.wikipedia.org/?curid=8246717",
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by the Notorious B.I.G.",
+   "url": "https://en.wikipedia.org/?curid=43231504",
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Notorious (2009 film)",
+   "url": "https://en.wikipedia.org/?curid=47769531",
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Kings of Nuthin'",
+   "url": "https://en.wikipedia.org/?curid=79583649",
+   "query": "Outside Love Brethren (Blues Rock Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Garth Hudson",
+   "url": "https://en.wikipedia.org/?curid=903638",
+   "query": "Outside Love Brethren (Blues Rock Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Solomon Burke",
+   "url": "https://en.wikipedia.org/?curid=164477",
+   "query": "Outside Love Brethren (Blues Rock Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Garson",
+   "url": "https://en.wikipedia.org/?curid=20786807",
+   "query": "Outside Love Brethren (Blues Rock Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Covenant Awards",
+   "url": "https://en.wikipedia.org/?curid=8100768",
+   "query": "Outside Love Brethren (Blues Rock Band) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Big Fun (Miles Davis album)",
+   "url": "https://en.wikipedia.org/?curid=1712955",
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Got to Get You into My Life",
+   "url": "https://en.wikipedia.org/?curid=30866030",
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sgt. Pepper's Lonely Hearts Club Band",
+   "url": "https://en.wikipedia.org/?curid=65450",
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Earth, Wind & Fire",
+   "url": "https://en.wikipedia.org/?curid=165915",
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sammy Davis Jr.",
+   "url": "https://en.wikipedia.org/?curid=194551",
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Agape feast",
+   "url": "https://en.wikipedia.org/?curid=184838",
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2005 New Zealand general election",
+   "url": "https://en.wikipedia.org/?curid=934445",
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Love Divine, All Loves Excelling",
+   "url": "https://en.wikipedia.org/?curid=449274",
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Peace churches",
+   "url": "https://en.wikipedia.org/?curid=650490",
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Electric Relaxation",
+   "url": "https://en.wikipedia.org/?curid=4811160",
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Juicy (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/?curid=47768992",
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "One More Chance (The Notorious B.I.G. song)",
+   "url": "https://en.wikipedia.org/?curid=2025382",
+   "query": "Ready to Die The Notorious B.I.G. album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lord Finesse",
+   "url": "https://en.wikipedia.org/?curid=2413934",
+   "query": "Lord Finesse",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Awakening (Lord Finesse album)",
+   "url": "https://en.wikipedia.org/?curid=6322570",
+   "query": "Lord Finesse",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "D.I.T.C.",
+   "url": "https://en.wikipedia.org/?curid=2010078",
+   "query": "Lord Finesse",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Showbiz and A.G.",
+   "url": "https://en.wikipedia.org/?curid=4440473",
+   "query": "Lord Finesse",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lifestylez ov da Poor & Dangerous",
+   "url": "https://en.wikipedia.org/?curid=1882609",
+   "query": "Lord Finesse",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-695",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 곡 설명",
+   "url": "https://genius.com/The-notorious-big-suicidal-thoughts-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this final track off of The Notorious B.I.G.’s classic debut album, Ready to Die, Biggie calls up Puff Daddy in the middle of the night to explain that he’s about to commit suicide. In one, long verse, he describes how he feels unloved and expresses guilt for all the crimes he’s committed, while Puff tries to talk him out of killing himself in the song’s ad-libs.\n\nThe telephone effect used on Puffy’s vocals, as well as other sound effects—e.g. gunshots and Big’s body falling to the floor—make the track both cinematic and haunting. Despite Puff’s pleas, Big pulls the trigger at the end of the track. Biggie’s fictional death directly ties into his follow-up album, March 1997’s Life After Death.\n\nThis conceptual track became even more significant after The Notorious B.I.G. was murdered in a drive-by shooting on March 9, 1997.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-89733",
+   "title": "Hold Ya Head by The Notorious B.I.G. (Ft. Bob Marley) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-notorious-big-hold-ya-head-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the second single (together with Spit Your Game) from Duets: The Final Chapter, a remix album released in 2005\n\n\n\nThe original song is Suicidal Thoughts, from Ready to Die, and the Bob Marley hook was sampled from Johnny Was by Bob Marley",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-8238980",
+   "title": "Eulogy by $uicideboy$ — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Uicideboy-eulogy-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Eulogy” serves as the 9th track of this album.\n\nScrim and Ruby lay out all their issues in their life, with Scrim talking about his rough relationship with his family, and Ruby opening up about the effects of  his chronic drug use along the years and his state of mind.\n\nIf we notice the title of the song and the chorus the cousins sing, this track is made like it’s a final message to be played at their funeral after the duo end up dead, most likely by a self-inflicted gunshot.\n\nIn 2012, Scrim released an eerily similar song as the outro of his first solo mixtape Narcotics Anonymous, entitled Outro [Suicidal Thoughts]. The track is a heavy interpolation of the song sampled in Eulogy, Suicidal Thoughts by The Notorious B.I.G..",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-35644",
+   "title": "Life After Death Intro by The Notorious B.I.G. — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-notorious-big-life-after-death-intro-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The intro to the classic Life After Death double-disc album by The Notorious B.I.G. picks up where “Suicidal Thoughts” left off with Diddy mourning the ‘'death’‘ of Biggie. This is ironic since B.I.G. died just two weeks before this album dropped.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-126f140b-5392-44f1-ba84-e3a963d0e132",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/126f140b-5392-44f1-ba84-e3a963d0e132",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Suicidal Thoughts (The Notorious B.I.G.)의 샘플링 관계를 확인한 결과.\n- 샘플링: Outside Love - Brethren (Blues Rock Band): Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Lonely Fire - Miles Davis: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: jazz, jazz fusion, modal jazz)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1286353",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1286353",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After Biggie shoots himself in the song, you hear a loud thud. In an interview with XXL Magazine, the song’s engineer,  “Prince” Charles Alexander, explains how they got the effect.\n\nPuffy and I told Biggie to go in there—and to his credit, he’s a trooper, he was really a great guy—we turned off the lights and we played the music and we said, ‘Biggie, when the gun shoots, just fall. Just fall as hard you can.’ Man, that gun went off and we heard the biggest fucking thud you ever want to hear in your life. We started rolling. We thought it was hilarious.\"\n\nIt is worth noting Ready To Die starts with The Notorious B.I.G. being born, and ends with him dying.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1187178",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1187178",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Puff’s intro sets up the entire song. He’s woken up (presumably in the early morning hours) by B.I.G’s suicidal phone call. Diddy acts as the voice of reason.\n\nThe vocal effect used on Puff’s voice sounds as if it’s been ran through a telephone, while Big’s vocals sound crisp and clear as if you were in the room with him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2835890",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2835890",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie was raised by a single mother and found trouble early in life. Born in Brooklyn, NY and raised by a single working mother (Voletta Wallace), he begun his criminal activities at the age of 12.\n\nHe rapped about selling drugs, shoplifting, armed robberies, gun possession and other crimes that he presumably carried out. At age 17, Biggie dropped out of highschool to focus 100% on drug trafficking.\n\nLooking back at his early days, Biggie understands and regrets all this pain he caused his mother to go through. He wishes their relationship can be restored and that she’ll forgive him for his shortcomings.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-23867",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/23867",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie opens the song with a grim thought. Not only is he pondering suicide, when he looks back on his life he feels that he has done too much sinning to spend the afterlife in Heaven.\n\nThe Catholic church considers suicide a sin. B.I.G. was raised catholic and briefly attended Bishop Loughlin Memorial High School in Brooklyn, so he has a very clear understanding of sin and the moral/religious parameters of heaven and hell.\n\nThe “goodie-goodies” dressed in all white represent something angelic, while Biggie’s preferred black Timberland boots and black hooded sweatshirts stand in direct contrast.\n\nIn order to get into heaven one is supposed to avoid things like drugs, premarital sex, drugs and murder— all common themes in Big’s music. When you think about it that way, it does sound like he’d have a hard time fitting in.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-407104",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/407104",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "When he ascends to heaven, God will have “paradise” prepared for him, but it will not be as Biggie really imagines it to be: with drugs and jet lag, prostitution, guns and gambling.\n\n\n\nFulton Street is where Biggie experiences all these things (which for him would be paradise) so he could be using comparison as a device in this verse.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1658938",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1658938",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This same ad-lib serves as the intro to The Notorious B.I.G’s follow-up LP Life After Death.\n\nSadly, Biggie was murdered 16 days before his second album was released on March 25, 1997. This gave the entire Ready To Die/Life After Death storyline new meaning.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7622036",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7622036",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie’s sick of arguing with himself, and decides……",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-824287",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/824287",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here Puff realizes that Biggie is actually considering suicide.\n\nAlso, note how to beat starts to intensify and build up once he says “The stress is building up”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10543305",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10543305",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The eeriest part of the song; after Biggie shoots himself, the sound of a heartbeat slowing, and a voice recording playing combines for a sinister ending to a classic album.\n\nR.I.P. Christopher Wallace",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32076",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32076",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Both sisters are pregnant with Biggie’s kids (later in the song he states they’re both aware of this)\n\nSince his baby mother’s sister is two month’s pregnant, it means Biggie cheated on his girl with her sister while his girl was six months pregnant.\n\nIn an interview with XXL, Biggie’s baby mother Jan claimed they had an “inside joke” about her sister. She said, “It was a joke between us. Because my sister walked in on us having sex at least three times, and we used to kid that she was getting in on the act.”\n\nOn “Fuck You Tonight” Biggie rapped about having sex with two sisters.\n\nNot the Marriott, we be lucky if we find a spot\nNext to your sister, damn I really missed the\nWay she used to rub my back, when I hit that\nWay she used to giggle when your ass would wiggle",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-23871",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/23871",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie suspects that the mourners at his funeral won’t be sincerely sad about his death (and some undoubtedly will be secretly rejoicing).\n\nOn the contrary, throngs of people crowded the street in Brooklyn when his funeral procession drove through his Bed-Stuy neighborhood after his 1997 shooting death.\n\nSince his death, Biggie has stood as one of the most celebrated rappers and has inspired a number of dedication songs like Puff Daddy’s “I’ll Be Missing You”, The LOX’s “We’ll Always Love Big Poppa” and Jadakiss' “Letter to B.I.G.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-65629",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/65629",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In “Everyday Struggle,” Biggie also personifies death when he spits:\n\nSometimes I hear Death knockin' at my front door\n\nThe notion that death is calling him or knocking at his front door is a constant theme throughout the Ready To Die album. It’s a lonely feeling that Biggie doesn’t believe his friend Puff would understand.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-23869",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/23869",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the 1991 film ‘New Jack City’ (1991), Chris Rock plays Pookie, a crack addict, who battles with addiction.\n\nAfter becoming clean, Pookie goes undercover with the police to help take down drug kingpin Nino Brown. He then relapses and has his cover blown.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3183382",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3183382",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "According to statistics on LostAllHope.com 1.8% of all adults who commit suicide slit their wrists or do some form of cutting.\n\n50.9% of all adults who commit suicide use a firearm.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2674521",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2674521",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A “buddha head” is a someone who smokes a lot of weed (since it makes you all chilled out like Buddha)\n\nHowever Biggie is using the term in a self-loathing manner (as per the theme of the track)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-26691",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/26691",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Beat Street is a 1980’s film about hip hop in New York and kids break dancing. Ramo (short for Ramon) was one of the lead characters who died at the end of the movie when he rolled onto an electrified railroad track.  Thanks for the spoiler, Biggie!\n\nhttp://youtu.be/iknvb3-3VbU?t=30s",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32069",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32069",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In an interview with XXL, Biggie’s baby mother Jan claimed that lines are actually an “inside joke.” She said, “It was a joke between us. Because my sister walked in on us having sex at least three times, and we used to kid that she was getting in on the act.”\n\nThe mother of his child isn’t upset that he’s dead since she knew he was cheating on her with her sister.  Biggie raps about having sex with sisters on “Friend of Mine” when he stated:\n\nShe’s saying I dissed her ‘cause I’m fucking her sister\nA message to the fellas, that really gets them pissed, uh",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32078",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32078",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Puffy offers moral support for his friend, and is trying to make Biggie feel better, telling B.I.G. he shouldn’t beat himself up about getting two sisters pregnant.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-287788",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/287788",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Chico Del Vec, a member of Biggie’s group Junior M.A.F.I.A.\n\nHe appeared on “Realms of Junior M.A.F.I.A.\" and “Murder Onze” from the group’s 1995 debut album Conspiracy.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10226111",
+   "title": "Suicidal Thoughts by The Notorious B.I.G. — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10226111",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Biggie suggests that he was breast-feed as a child, he would suck on his mother’s chest when he was hungry.\n\nThis is just one of the many ways that Ms. Wallace provided for her son.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47768999",
+   "title": "Ready to Die",
+   "url": "https://en.wikipedia.org/wiki/Ready_to_Die",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Suicidal Thoughts The Notorious B.I.G. song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Ready to Die is the debut studio album by the American rapper The Notorious B.I.G., released on September 13, 1994, by Bad Boy Records and distributed by Arista Records. The album features productions by Bad Boy founder Sean Combs, Easy Mo Bee, Chucky Thompson, DJ Premier and Lord Finesse, among others. It was recorded from 1993 to 1994 at The Hit Factory and D&D Studios in New York City. The partly autobiographical album tells the story of the rapper's experiences as a young criminal, and was the only album he released during his lifetime, as he was murdered sixteen days before the release of his second album Life After Death in 1997. The album features a guest appearance from Wu-Tang Clan member Method Man.\nReady to Die peaked at number 15 on the Billboard 200 and was subject to critical acclaim and soon a commercial success. Three singles were released: \"Juicy\", \"Big Poppa\", \"One More Chance\" and a promotional track of Biggie: \"Warning\". \"Juicy\", the lead single, peaked at number 27 on the Billboard Hot 100, number 14 on Hot R&B/Hip-Hop Singles & Tracks and reached number 3 on the Hot Rap Singles. \"Big Poppa\" was a hit on multiple charts, peaking at number six on the Billboard Hot 100 and also being nominated for a Grammy Award for Best Rap Solo Performance at the 1996 Grammy Awards. The Notorious B.I.G.'s lyrics were generally praised by critics, particularly for his story-telling ability.\nIn April 2018, Ready to Die was certified six-times platinum in the US. It was significant for revitalizing the East Coast hip-hop scene, amid West Coast hip-hop's commercial dominance. It has been ranked by many critics as one of the greatest hip-hop albums, as well as one of the greatest albums of all time. In 2020, it was ranked 22nd on Rolling Stone's updated list of the 500 Greatest Albums of All Time and was ranked 1st on their list of the greatest hip-hop albums. In 2024, it was added to the National Recording Registry by the Library of Congress as \"culturally, historically, and/or aesthetically significant\".\nThe album was recorded in New York City (mainly at the Hit Factory) in two stages during 1993 and 1994. In 1992, Biggie was signed to the Uptown Records label by A&R Sean \"Puffy\" Combs. Biggie started recording his debut album in 1993 in New York, after making numerous guest appearances among his label-mates' singles around that time. The first tracks recorded include the darker, less radio-friendly content (including \"Ready to Die\", \"Gimme the Loot\" and \"Things Done Changed\"). In these sessions, XXL describe an \"inexperienced, higher-pitched\" Biggie sounding \"hungry and paranoid\".\nRegarding the title, Wallace said: \"When I say I'm Ready to Die, people may be, like, 'Oh, he's on some killing himself shit.' That's not what I meant. I meant that I was willing to go all out a hundred percent as far as the music was concerned. When I was hustlin', I was doing that shit every day—waking up, putting drugs in my pocket, and not even thinking about the police, stickup men, or my competition. I was riskin' my life, so that meant I was ready to die.\"\nOn March 24, 2006, Bridgeport Music and Westbound Records won a federal lawsuit against Bad Boy Records for copyright infringement, with a jury deciding that Combs and Bad Boy had illegally used samples for the production of the songs \"Ready to Die\", \"Machine Gun Funk\", and \"Gimme the Loot\". The jury awarded $4.2 million in punitive and direct damages to the two plaintiffs, and federal judge Todd Campbell enacted an immediate sales ban on the album and tracks in question. On appeal, the Sixth Circuit found the damages unconstitutionally high and in violation of due process and remanded the case, at which point Campbell reduced them by $2.8 million; however, the verdict was upheld. All versions of the album released since the lawsuit are without the disputed samples.\nReady to Die was mainly produced by Easy Mo Bee and the Hitmen. Cheo H. Coker of Rolling Stone depicted the beats as \"heavy bottomed and slick, but B.I.G.'s rhymes are the showstoppers. The tracks only enhance them, whether it's the live bass driving a menacing undercurrent or [the] use of bluesy guitar and wah-wah feedback\" and that the production is used to \"push the rapper to new heights.\" The production is mainly sample-based with the samples varying from the percussion of funk tracks to the vocals of hip-hop songs. Steve Huey presented some criticism over the beats, stating that the \"deliberate beats do get a little samey, but it hardly matters: this is Biggie's show\".\nThe lyrics on Ready to Die tend to deal with violence, drug dealing, women, alcohol and marijuana use, and other elements of Notorious B.I.G.'s environment. He rapped about these topics in \"clear, sparse terms, allowing the lyrics to hit the first time you hear them\". The album contains a loose concept starting out with an intro that details his birth, his early childhood, his adolescence and his life at the point of the release. Songs ra",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1712955",
+   "title": "Big Fun (Miles Davis album)",
+   "url": "https://en.wikipedia.org/wiki/Big_Fun_(Miles_Davis_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Lonely Fire Miles Davis song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Big Fun is an album by American jazz trumpeter Miles Davis. It was released by Columbia Records on April 19, 1974, and compiled recordings Davis had made in sessions between 1969 and 1972. It was advertised as a new album with \"four new Miles Davis compositions\"  One of three Davis albums released in 1974 and largely ignored, it was reissued on August 1, 2000, by Columbia and Legacy Records with additional material, which led to a critical reevaluation.\n\n## Background and recording\nBig Fun presents music from three phases of Miles Davis's early-seventies \"electric\" period. The album is named for a composition Davis recorded in 1973, but it was not released until 2007 on the box set The Complete On the Corner Sessions.\nSides one and four (\"Great Expectations/Orange Lady\" and \"Lonely Fire\") were recorded three months after the Bitches Brew sessions and incorporate sitar, tampura, tabla, and other Indian instruments. They also mark the first time since the beginning of Miles Davis's electric period that he played his trumpet with the Harmon mute which had been one of his hallmarks, making it sound much like the sitar. This contributed to creating a very clear and lean sound, highlighting both the high and low registers, as opposed to the busier sound of Bitches Brew which placed more emphasis on the middle and low registers.\n\"Ife\"—named after James Mtume's daughter—was recorded after the 1972 On the Corner sessions, and the framework is similar to tracks from that record. It has a drum and electric bass groove (which in fact at one point breaks down due to mistiming) and a plethora of musicians improvising individually and in combinations over variations on the bassline.\n\n## Recording\nRecorded on March 3, 1970, \"Go Ahead John\" is an outtake from Davis's Jack Johnson sessions. The recording is a riff and groove-based, with a relatively sparser line-up of Steve Grossman on soprano saxophone, Dave Holland on bass, Jack DeJohnette on drums, and John McLaughlin on guitar with wah-wah pedal. It was one of the rare occasions in which Davis recorded without a musical keyboard. It was recorded in five sections, ranging from three to 13 minutes, which producer Teo Macero subsequently assembled in post-production four years later for Big Fun. DeJohnette provides a funky, complex groove, Holland plays bass with one constant note repeated, and McLaughlin plays in a staccato style with blues and funk elements. According to one music writer, the track's bass parts has \"a trancelike drone that maintains\" the predominantly Eastern vibe of the album.\nDeJohnette's drums were manipulated by Macero, who used an automatic switcher to have them rattle back and forth between the left and right speakers on the recording. In his book Running the Voodoo Down: The Electric Music of Miles Davis, Davis-biographer Phil Freeman describes this technique as \"100 percent Macero\" and writes of its significance to the track as a whole, stating:\n\nThis doesn't create the effect of two drummers. It's just disorienting, throwing the ear off balance in a way that forces the listener to pay close attention. The drums cease to perform their traditional function. Jack DeJohnette's beats, funky and propulsive on the session tapes, are so chopped up that their timekeeping utility is virtually nil. Macero has diced the rhythm so adroitly that we are not even permitted to hear an entire drum hit or hi-hat crash. All that remains are clicks and whooshes, barely identifiable as drums and, again, practically useless as rhythmic indicators. Thus, the pace is maintained by Dave Holland's one-note throb and the occasional descending blues progression he plays. The feeling one gets from \"Go Ahead John\" becomes one of floating in space.\nDavis's trumpet and McLaughlin's guitar parts were heavily overdubbed for the recording. The overdubbing effect was created by superimposing part of Davis's trumpet solo onto other parts of it, through something Teo Macero calls a \"recording loop\". Macero later said of this production technique, \"You hear the two parts and it's only two parts, but the two parts become four and they become eight parts. This was done over in the editing room and it just adds something to the music [...] I called [Davis] in and I said, 'Come in, I think we've got something you'll like. We'll try it on and if you like it you've got it.' He came in and flipped out. He said it was one of the greatest things he ever heard\".\n\n## Composition\nTitled as an exhortation by Davis to McLaughlin, \"Go Ahead John\" features a basic blues motif, centered around E and B♭, as well as modulations introduced by Davis into the D♭ scale. The recording begins with McLaughlin's funky wah-wah lines, backing Grossman's sharp, restrained playing, with Davis's first trumpet solo entering at four minutes with scattered ideas. In his book Milestones: The Music and Times of Miles Davis, Jack Chambers writes that the recording's first 11 minutes and its closing four-and-a-half minutes \"resemble Willie Nelson [from Jack Johnson] as a head arrangement built on a riff, with the riff sustained this time by McLaughlin's steady wah-wah in the background. Approximately six minutes into it, McLaughlin's guitar solo succeeds Davis's first solo, as the band vamps. Music journalist Todd S. Jenkins writes of this passage in the recording, \"Thanks to the then-new wonders of noise gate technology, Jack DeJohnette’s drums and cymbals flit back and forth rapidly from left to right in the mix. With each switch, the guitar’s volume blasts in and out, over and over again, during McLaughlin’s relentlessly acidic solo\". Following the passage, an unrelated theme opens with two minutes of a slow blues segment by Davis that is spliced into the recording, accompanied solely by occasional notes from Holland; According to Jack Chambers, Davis's blues solo \"becomes a duet with himself by overdubbing, and then builds into a quintet performance lasting ten more minutes\". Phil Freeman wrote of this \"doubling effect\", stating \"Miles's two solos fit together perfectly, creating a feel similar to that of New Orleans jazz, with two trumpets weaving intricate, complementary lines around each other\".\nIn Milestones: The Music and Times of Miles Davis, Chambers writes of Davis's segment and the complex production of \"Go Ahead John\", \"In spite of the gimmickry, the blues segment manages to state some old verities in a new context, and state them powerfully. Most jazz listeners can hope that someday Go Ahead John will be unscrambled and re-presented to them as, among other things, an unhurried blues by Davis accompanied only by Holland\". DownBeat critic John Ephland interprets the recording to be \"Miles' most obvious allusion to the Godfather of Soul, James Brown\", adding that \"Conjuring up images of Brown's 'I Can't Stand Myself' and 'I Got the Feelin',' from '67 and '68, respectively, 'Go Ahead John' shuffles, swirls, gets down and runs rampant, with some very creative editing, courtesy of producer Teo Macero\". AllMusic editor Thom Jurek writes of the recording, \"There is no piano. What's most interesting about this date is how it prefigures what would become 'Right Off' from Jack Johnson. It doesn't have the same fire, nor does it manage to sustain itself for the duration, but there are some truly wonderful sections in the piece\". In Running the Voodoo Down: The Electric Music of Miles Davis, Phil Freeman calls the recording \"one of the best things Miles and Macero created during the 1970s\", writing that \"It's a singular achievement in production, one that presents Miles in a different light than anything else in his catalog\".\n\n## Release and reception\nReleased on April 19, 1974, by Columbia Records, Big Fun debuted at number 193 on the U.S. Billboard Top LPs chart and sold 50,000 copies in its first week. It ultimately reached number 179 on the chart and number six on Billboard's Top Jazz LPs chart. According to Todd S. Jenkins of All About Jazz, \"The long, ever-droning, darkly exotic electric music, and in fact the very idea of just four songs taking up four full sides of an album, was not too appealing to critics or the general market at a time when short, sharp disco tunes were beginning to chart like wildfire. So Big Fun received generally weak reviews\".\nIn a positive review, Billboard stated \"Much of the existentialism in musical forms that has characterized Miles Davis' recent offerings are embodied in this new album, but Davis has the creativity of mind and expertise of profession to break away from the conventional and still remain an exciting, interesting, innovative and acceptable artist. This album is in that genre\". Bob Palmer of Rolling Stone commented that \"essentially Big Fun is the most consistently appealing, varied and adventurous Miles Davis album since Live/Evil, commands attention as such, and will doubtless give Davis's many imitators something to think about\".\n\n## Legacy and reappraisal\nIn Christgau's Record Guide: Rock Albums of the Seventies (1981), Robert Christgau believed three of the album's \"side-long\" compositions \"wind down prematurely\", but \"for the most part this is uncommonly beautiful stuff, and it gets better\". He singled out \"Lonely Fire\" as a highlight, writing that \"after meandering at the beginning [it] develops into lyrical mood music reminiscent in spirit and fundamental intent of Sketches of Spain\". The Rolling Stone Album Guide (2004) said the album \"defies easy categorization, although its dark, moody tracks boast a strong undercurrent of Indian classical rhythms in addition to the expected swathes of rock and funk\".\nAlternative Press called the album \"essential....colorful and exotic\" and wrote that it represents \"the high water mark of his experiments in the fusion of rock, funk, electronica and jazz\". The Penguin Guide to Jazz described it as \"an entertaining simulation of a top-drawer R&B band, just about pushed into the jazz zone\", with the key elements of Davis's \"electronic\" sound. Stylus Magazine's Edwin C. Faust commented that \"a world without this music would be a considerably emptier place\" and cited it as Davis's \"greatest achievement\" with regard to an album's \"overall effect\". Faust felt that critics who originally found it \"scattered\" and \"unfocused\" might not have if they had had \"the knowledge of recording dates and band line-ups\", while elaborating on its significance to Davis's catalogue:\n\n\"Big Fun has a very consistent vibe throughout. In contrast to its title, the album is moody and hauntingly lyrical—not entirely unlike In a Silent Way. Imagine the foreboding nature of Bitches Brew, with the primitive and funky undercurrent of On the Corner, but also with the majestic melodies of In a Silent Way cresting the surface. Plus, Big Fun is tied together by a stronger Eastern vibe than any of Davis’s other albums ... Big Fun is the work of a true musical craftsman and an even truer artist.\"\nDownBeat critic John Ephland commented that \"there is indeed a sense of adventure, of taking chances with so much talent, and with such skeletal designs\", adding that \"Big Fun reinforces the notion that Miles' primary contributions to music have come via orchestrating, organizing, enabling. How this music was put together proves to be as interesting as any solo or ensemble work [...] Incidentally, the digital sound quality is consistently high throughout\". AllMusic editor Thomas Jurek found \"some outstanding playing and composing here\", but criticized \"the numerous lineups and uneven flow of the tracks\", writing that \"despite the presence of classic tracks like Joe Zawinul's 'Great Expectations', Big Fun feels like the compendium of sources it is\".\n\n## Additional personnel\n2-LP original\nTeo Macero – original record producer\nSeth Rothstein – project director\nFrank Laico, Stan Tonkel – original audio engineer\nRuss Payne, Stan Weiss, John Guerriere – original mix engineer\nSteve Berkowitz – A&R for Legacy\nPatti Matheny, Darren Salmieri – A&R coordination\nCorky McCoy – original cover art\n2-CD reissue\nBob Belden – reissue producer\nSeth Foster – reissue digital remastering at Sony Music Studios, NYC\nBennie Maupin – reissue main liner notes\nSwing Journal Co., Ltd. Japan – reissue backcover photography\nUve Kuusik – reissue liner notes photography\nHoward Fritzson – reissue art direction\nRandall Martin – reissue design\nRachel Dicono – packaging manager\nJohn Jackson – production assistance\n\n## Bibliography\nAlkyer, Frank; John Ephland (2007). The Miles Davis Reader. Hal Leonard Corporation. ISBN 978-1-4234-3076-6.\nChambers, Jack (1998). Milestones: The Music and Times of Miles Davis. Da Capo Press. ISBN 0-306-80849-8.\nFreeman, Phil (2005). Running the Voodoo Down: The Electric Music of Miles Davis. Hal Leonard Corporation. ISBN 0-87930-828-1.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-650490",
+   "title": "Peace churches",
+   "url": "https://en.wikipedia.org/wiki/Peace_churches",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Outside Love Brethren song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Peace churches are Christian churches, groups or communities advocating Christian pacifism or Biblical nonresistance. The term historic peace churches refers specifically only to three church groups among pacifist churches:\n\nChurch of the Brethren, including all daughter churches such as the Old German Baptist Brethren, Old Brethren and Dunkard Brethren;\nOther Anabaptists, including Mennonites, Amish, and Hutterites;\nReligious Society of Friends (Quakers)\nIn addition to the Schwarzenau Brethren and Mennonites, other Anabaptist Christian fellowships, such as the Hutterian Brethren, River Brethren, Apostolic Christian Church and Bruderhof teach the doctrine of nonresistance as well.\nThis phrase has been used since the first conference of the peace churches in Kansas in 1935.\nThe definition of \"peace churches\" is sometimes expanded to include Christadelphians (from 1863), Jehovah's Witnesses and others who did not participate in the conference of the \"historic peace churches\" in Kansas in 1935.\nThe peace churches agree that Jesus advocated nonviolence. Whether physical force can ever be justified in defending oneself is controversial. Most believers adhere strictly to a moral attitude of nonresistance in the face of violence. These churches generally concur that violence on behalf of nations and their governments is contrary to Christian morality, but agree that the teachings of Jesus were to explain the principles of the Kingdom of God rather than and contrasted with the ways of any earthly government.\n\n## History\nAmong all Christian denominations, there have always been groups of members who advocate nonviolence, but certain churches have consistently supported it since their foundation. Besides the three historic peace churches, they include denominations of the Anabaptist tradition (Dunkard Brethren, Bruderhof Communities, Amish, Old Order Mennonites, Conservative Mennonites, Holdeman Mennonites, Hutterites, Old German Baptist Brethren, Old Order River Brethren, the Brethren in Christ, the Apostolic Christian Church and others in the Anabaptist tradition); Doukhobors, Molokans, Dukh-i-zhizniki, Schwenkfelders, Moravians, the Shakers, a number of denominations in the Holiness Methodist tradition, and even some groups within the Pentecostal movement. The largest Finished Work Pentecostal denomination, the Assemblies of God, abandoned pacifism around the time of the Second World War. These groups have disagreed, both internally and with each other, about the propriety of non-combatant military roles, such as unarmed medical personnel, or performing non-battlefield services that assist nations in wartime, such as manufacturing munitions. One position might argue that Jesus would never object to helping people who are suffering, while another might object that doing so contributes indirectly to violence by freeing other people to engage in it. Most peace churches support alternative service options such as service to refugees or in hospitals, as long as they are not associated with the military.\nIn America the first conference of historic peace churches was held in 1935 in Kansas. Five years later in Canada, the Conference of Historic Peace Churches was formed in Ontario in 1940, headed by Harold Sherk to represent Mennonite, Brethren, and Quaker churches as they sought exemption from military service.\nAt one time, active membership in and acceptance of the beliefs of one of the peace churches was required for obtaining conscientious objector status in the United States, and hence exemption from military conscription, or for those already in the military, honorable discharge. But after a series of court rulings, this requirement was dropped. In the United States, one may now claim conscientious objector status based on a personal belief system that need not be Christian, nor even based on religion.\nPeace churches, especially those with sufficient financial and organizational resources, have attempted to heal the ravages of war without favoritism. This has often aroused controversy, as when the Quakers sent large shipments of food and medicine to North Vietnam during the Vietnam War, and to U.S.-embargoed Cuba. Richard Nixon, the 37th President of the United States, was a birthright member of the Religious Society of Friends (Quakers) and was never formally disowned by any meeting. The American Friends Service Committee and the Mennonite Central Committee are two charitable denominational agencies set up to provide such healing.\nIn the 1980s, the Quakers, Brethren, and Mennonites came together to create Christian Peacemaker Teams, an international organization that works to reduce violence and systematic injustice in regions of conflict. This was motivated by the desire for Christians to take peacemaking as seriously as soldiers and governments take war-making.\n\n## Christadelphians, 1863\nThe Christadelphians are one of only a small number of churches whose identity as a denomination is directly linked to the issue of Christian pacifism. Although the grouping which later took the name \"Christadelphian\" had largely separated from the Campbellite movement in Scotland and America after 1848, it was conscription in the American Civil War which caused their local church in Ogle County, Illinois, to register as conscientious objectors in 1863 under the name \"Christadelphians.\" When the First World War was imminent Christadelphians in the British Empire took the same stance, though frequently faced military tribunals. During the Second World War Christadelphians were exempted and performed civil work – though some of the small number of Christadelphians in Germany were imprisoned and one executed. The position was maintained through the Korean War, Vietnam War and today.\n\n## Doukhobors\nThe Doukhobors are a Spiritual Christian denomination that advocate pacifism. On 29 June 1895, the Doukhobors, in what is known as the \"Burning of the Arms\", \"piled up their swords, guns, and other weapons and burned them in large bonfires while they sang psalms\".\n\n## Holiness Pacifists\nThe Emmanuel Association, Reformed Free Methodist Church, Immanuel Missionary Church, Church of God (Guthrie, Oklahoma), First Bible Holiness Church and Christ's Sanctified Holy Church are denominations in the holiness movement known for their opposition to war today; they are known as \"Holiness Pacifists\". The Emmanuel Association, for example, teaches:\n\nWe feel bound explicitly to avow our unshaken persuasion that War is utterly incompatible with the plain precepts of our divine Lord and Law-giver, and with the whole spirit of the Gospel; and that no plea of necessity or policy, however urgent or peculiar, can avail to release either individuals or nations for the paramount allegiance which they owe to Him who hath said, \"Love your enemies.\" Therefore, we cannot participate in war (Rom. 12:19), war activities, or compulsory training.\n\n## Seventh-day Adventist Church, 1867\nAdventists had sought and obtained exemption as conscientious objectors in 1864, and the Seventh-day Adventist Church from 1914 has a long history of noncombatancy service within and outside the military. In practice today, as a pastor from the Seventh-day Adventist church comments in an online magazine run by members of the Seventh-Day Adventist church: \"Today in a volunteer army a lot of Adventist young men and women join the military in combat positions, and there are many Adventist pastors electing for military chaplaincy positions, supporting combatants and non-combatants alike. On Veteran’s Day, American churches across the country take time to give honor and respect to those who “served their country,” without any attempt to differentiate how they served, whether as bomber pilots, Navy Seals, or Operation Whitecoat guinea pigs. I have yet to see a service honoring those who ran away to Canada to avoid participation in the senseless carnage of Vietnam in their Biblical pacifism.\"\n\n## Churches of God (7th day)\nThe different groups evolving under the name Church of God (7th day) stand opposed to carnal warfare, based on Matthew 26:52; Revelation 13:10; Romans 12:19–21. They believe the weapons of their warfare to not be carnal but spiritual (II Corinthians 10:3–5; Ephesians 6:11–18).\n\n## Molokans\nThe Molokans are a Spiritual Christian denomination that advocate pacifism. They have historically been persecuted for failing to bear arms.\n\n## Community of Christ\nAlthough non-credal and not explicitly pacifist, the Community of Christ (formerly known as the Reorganized Church of Jesus Christ of Latter Day Saints) is emerging as an international peace church through such ministries as the Community of Christ International Peace Award, the Daily Prayer for Peace, and resources to support conscientious objection to war. However, in the United States and worldwide, many church members are active in military service and the church provides active duty chaplaincy for outreach and ministry to military personnel.\n\n## Churches of Christ\nOnce containing a relatively large nonviolence faction, Churches of Christ are now more conflicted. Contemporary Churches of Christ, especially those that hold with the teachings of David Lipscomb, tend toward pacifist views. This means that they believe that the use of coercion and/or force may be acceptable for purposes of personal self-defense but that resorting to warfare is not an option open to Christians.\n\n## Fellowship of Reconciliation\nAs noted above, there are peace groups within most mainstream Christian denominations.  The Fellowship of Reconciliation was set up as an organization to bring together people in these groups and members of the historic peace churches.  In some countries, e.g. the United States, it has broadened its scope to include members of other religions or none, and people whose position is not strictly for nonviolence.  However, in other countries (e.g., the United Kingdom) it remains essentially an organization of Christian nonviolence.\n\n## Jehovah's Witnesses\nMembers of the Jehovah's Witnesses go to prison for conscientiously objecting to military service.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,339 @@
+{
+ "song_id": 4655066,
+ "full_title": "Fake Names by Freddie Gibbs & Madlib",
+ "queries": [
+  "Fake Names Freddie Gibbs song",
+  "Cry of a Dreamer The Sylvers song",
+  "Fake Names Freddie Gibbs & Madlib song",
+  "Bandana Freddie Gibbs & Madlib album",
+  "Madlib",
+  "Sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "Alfredo 2",
+   "url": "https://en.wikipedia.org/?curid=80458509",
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sidney Miller (musician)",
+   "url": "https://en.wikipedia.org/?curid=32621425",
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bandana (album)",
+   "url": "https://en.wikipedia.org/?curid=51853528",
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Four-letter word",
+   "url": "https://en.wikipedia.org/?curid=142283",
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Some Sexy Songs 4 U",
+   "url": "https://en.wikipedia.org/?curid=77544217",
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Sylvers",
+   "url": "https://en.wikipedia.org/?curid=1463918",
+   "query": "Cry of a Dreamer The Sylvers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Leon Sylvers III production discography",
+   "url": "https://en.wikipedia.org/?curid=31398657",
+   "query": "Cry of a Dreamer The Sylvers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Sylvers II",
+   "url": "https://en.wikipedia.org/?curid=31338020",
+   "query": "Cry of a Dreamer The Sylvers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of one-hit wonders in the United States",
+   "url": "https://en.wikipedia.org/?curid=154265",
+   "query": "Cry of a Dreamer The Sylvers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Yasiin Bey",
+   "url": "https://en.wikipedia.org/?curid=142540",
+   "query": "Fake Names Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=81842250",
+   "query": "Fake Names Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sir Michael Rocks",
+   "url": "https://en.wikipedia.org/?curid=40097473",
+   "query": "Fake Names Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2014 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=41083813",
+   "query": "Fake Names Freddie Gibbs & Madlib song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib",
+   "url": "https://en.wikipedia.org/?curid=1629703",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": true,
+   "relation": "producer"
+  },
+  {
+   "title": "Freddie Gibbs discography",
+   "url": "https://en.wikipedia.org/?curid=45474081",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madlib discography",
+   "url": "https://en.wikipedia.org/?curid=10569769",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/?curid=49893925",
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Madlib Medicine Show",
+   "url": "https://en.wikipedia.org/?curid=27131840",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Madvillainy 2: The Madlib Remix",
+   "url": "https://en.wikipedia.org/?curid=18395955",
+   "query": "Madlib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-4655066",
+   "title": "Fake Names by Freddie Gibbs & Madlib — Genius 곡 설명",
+   "url": "https://genius.com/Freddie-gibbs-and-madlib-fake-names-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Over Madlib’s hard production, Freddie lays a verse and hook about the insanity and struggles of the street lifestyle – particularly the scarring reality of murder and death.\n\nThe beat then swiftly changes to a smooth instrumental which samples The Sylvers “Cry of a Dreamer.” After the beat change we hear Freddie talking about the same lifestyle, but from a different perspective – boastfully bragging about his pimping and drug dealing.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-932",
+   "title": "Put It On by Big L (Ft. Kid Capri) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Big-l-put-it-on-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Put It On” was released as the lead single from Big L’s debut album Lifestylez Ov Da Poor and Dangerous. The song features DJ Kid Capri on the chorus in a hypeman role as Big L displays his lyrical skills over the Buckwild track.\n\nIn an interview with HipHopDX, producer Lord Finesse said the following about the track:\n\n\n[Columbia Records] wanted something with a hook that would be kinda catchy, and something they could get radio play with. Like, everything [L] did was dark, and it was gangsta, and it was…what was the [popular style at the time]? Horror-core. So they needed something bright, something friendly. And ‘Put It On’ just matched everything perfect.\n\n‘Put it on,’ the slang…was like… ‘do your thing.’ ‘Put it on Big L, put it on…’ [meaning] you gotta do your thing, you gotta represent.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-0fa5637f-1d9d-4e02-a481-24dd33842a51",
+   "title": "Fake Names by Freddie Gibbs & Madlib — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/0fa5637f-1d9d-4e02-a481-24dd33842a51",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Fake Names (Freddie Gibbs)의 샘플링 관계를 확인한 결과.\n- 샘플링: Cry of a Dreamer - The Sylvers: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17496597",
+   "title": "Fake Names by Freddie Gibbs & Madlib — Genius 아티스트 검증 주석 (Freddie Gibbs)",
+   "url": "https://genius.com/17496597",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Freddie Gibbs (Genius 검증 아티스트, 본인 설명)\nIn reference to long time manager & business partner Lambo’s son Lucien.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-17484635",
+   "title": "Fake Names by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/17484635",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The lines are an interpolation of legendary rapper Big L’s 1994 single, “Put It On”, as well as the album containing it, Lifestylez Ov Da Poor & Dangerous.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31073065",
+   "title": "Fake Names by Freddie Gibbs & Madlib — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31073065",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Likely an interpolation of this classic line from JAY-Z track “Imaginary Players”:\n\n“Yo, yo dog, what’s the difference between a 4.0 and a 4.6?”\nLike 30 to 40 grand, cocksucker, beat it! Haha",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-51853528",
+   "title": "Bandana (album)",
+   "url": "https://en.wikipedia.org/wiki/Bandana_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Fake Names Freddie Gibbs song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Bandana is the second collaborative studio album by American rapper Freddie Gibbs and record producer Madlib. It was released on June 28, 2019, by ESGN, Keep Cool Records, Madlib Invazion, and RCA Records. Entirely produced by Madlib, it is the follow-up to their critically acclaimed 2014 album Piñata, and their sixth overall project as a duo. The album features guest appearances from Pusha T, Killer Mike, Anderson .Paak, Yasiin Bey, and Black Thought.\nDuring Madlib's talk with Red Bull Music Academy on May 7, 2016, he announced that he and Freddie Gibbs will be releasing a second collaborative studio album called Bandana. On May 11, 2019, Freddie Gibbs and Madlib announced that Bandana will be the second installment of a planned trilogy, following Piñata, and that the third project will be called Montana.\nThe day after the album's release, Madlib tweeted that he made all the beats for Bandana on his iPad.\nGibbs and Madlib released the lead single \"Flat Tummy Tea\" on February 20, 2019. A titular non-album single, \"Bandana\" featuring the dancehall artist Assassin, was released on March 5, 2019.\nOn May 28, 2019, the official album cover was revealed, featuring Madlib's animated alter-ego Quasimoto wearing a bandana around his neck and sitting on a zebra as they watch buildings in Hollywood being set on fire. On May 30, the second single \"Crime Pays\" was released along with the album's release date being confirmed for June 28.\nBandana was met with widespread critical acclaim. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 88, based on 23 reviews. Aggregator AnyDecentMusic? gave it 8.1 out of 10, based on their assessment of the critical consensus.\nAccompanied by a perfect score, Dean Van Nguyen of The Guardian described the album as \"unvarnished and utterly dazzling hip-hop\", highlighting Gibbs's performance and the production and direction of Madlib. Thomas Hobbs of NME labelled Bandana the \"best rap album of 2019\", praising Gibbs's improved lyricism compared to Piñata and Madlib's inventive use of samples: \"On Bandana, Gibbs hits another level as a lyricist. He still makes an art out of violent imagery (on the potent \"Flat Tummy Tea\" he threatens to stab \"white Jesus\" with a sword), but now has developed much more of a philosophical edge, too. Gibbs' bars, with which he triumphantly talks about going from food stamps to making millions, are inspiring and have a real resilience about them.\" Hobbs concluded: \"The chemistry between Madlib and Gibbs is perfect and there's a timelessness to these songs that will make you think of raw black cinematic worlds such as Super Fly or Truck Turner. Gibbs is basically Isaac Hayes if he could spit a hot 16, his union with Madlib proves opposites really do attract.\" Christopher Thiessen of Consequence saying \"From beginning to end, Bandana is a perfectly-paced album. Madlib never lingers on a single musical idea as he chops samples and switches beats, often midway through songs. Meanwhile, Gibbs, an expert in flows and rhythms, glues each song together with his undaunted, straightforward performances, which offer an illusion of effortlessness\".\nKyle Mullin of Exclaim! concluded that Bandana \"stands on its own as one of the very best rap albums of 2019, or any other year in recent memory\", praising the album's guest appearances and production. Jack Bray of The Line of Best Fit stated: \"It is an exceptional modern hip-hop album unafraid of exploring the darker sides of the modern rap persona, all whilst creating a rich, textured sonic environment within which it can be best ingested.\" Clayton Purdom of The A.V. Club said, \"The first record was a grower, gradually establishing itself as one of the great producer-emcee efforts of the young millennium, but Bandana seems designed to dazzle, to assert a joint legacy\". Pitchfork's critic Stephen Kearse said, \"For Bandana, the pair taps into that heritage and allow themselves to be shaped by its highs and lows, its heroes and villains. Finding themselves within that slipstream of black thought and life, they plot their course on their terms. Bandana is tradition and transgression: one rapper, one producer, no limitations\".\nBandana debuted on number 21 on the US Billboard 200 and number 13 on the Top R&B/Hip-Hop Albums chart, with 18,000 album-equivalent units in its first week.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1463918",
+   "title": "The Sylvers",
+   "url": "https://en.wikipedia.org/wiki/The_Sylvers",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Cry of a Dreamer The Sylvers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Sylvers were an American R&B family vocal group from Watts, a neighborhood in Los Angeles. They recorded the singles \"Fool's Paradise\", \"Boogie Fever\", and \"Hot Line\" during the 1970s. Prior to becoming the Sylvers, the four eldest members (Olympia, Leon, Charmaine, and James) recorded as the Little Angels, appearing on shows including You Bet Your Life and Make Room for Daddy. They opened for acts like Johnny Mathis and Ray Charles. During that time, they released two singles: \"Santa Claus Parade\" b/w \"I'll Be a Little Angel\" on Warwick Records and \"Says You\" b/w \"Olympia\" on Capitol Records.\n\n## Members\nThe Sylvers family consisted of ten siblings, nine of whom performed in the band at different times:\n\nOlympia Ann \"Olan\" Sylvers (born October 13, 1951) — vocals\nLeon Frank Sylvers III (born March 7, 1953) — bass, vocals\nCharmaine Elaine Sylvers (born March 9, 1954) — vocals\nJames Jonathan Sylvers (born June 8, 1955) — keyboards, vocals\nEdmund Theodore Sylvers (January 25, 1957 — March 11, 2004) — vocals, percussion\nJoseph Richard \"Ricky\" Sylvers (born October 13, 1958) guitar, vocals\nAngelia Marie \"Angie\" Sylvers (born April 11, 1960) — vocals\nPatricia Lynn \"Pat\" Sylvers (born March 25, 1961) — additional keyboards, vocals\nFoster Emerson Sylvers (February 25, 1962 — May 30, 2026) — additional bass, vocals\nChristopher Joseph Sylvers (1966–1985), the youngest of the Sylvers siblings, never performed with the group.\n\n## Career\nShirley Mae Wyble and Leon Frank \"Sonny\" Sylvers married after meeting at Xavier University of Louisiana in New Orleans. They had ten children. They taught their children to play music, sing and dance. Olympia \"Olan\", Leon, and Charmaine performed as the Little Angels, choosing mainly Caribbean Calypso–styled soul music. The Sylvers appeared in several variety shows, charity shows, community events, and other public venues. One of the earliest events promoting the group was when the whole family appeared on the quiz game show \"You Bet Your Life\" with Groucho Marx. Soon after, Jonathan \"James\" joined the group, and the four of them continued to perform, gaining slight success. Appearing in several television shows, and media appearances. In the mid-1960s, they released recordings on Capitol Records.\nIn the late 1960s, they added Edmund and Joseph Richard \"Ricky\" to the group. After signing a recording contract with MGM, the sextet changed their name from the Little Angels to the Sylvers and released three albums on the MGM/Pride label, titled simply The Sylvers, The Sylvers 2, and The Sylvers 3. Released between 1972 and 1974, these LPs offered soulful numbers written by Leon and produced by Jerry Butler (of the Impressions) and Keg Johnson. Four singles from the self-titled albums entered the Billboard R&B charts. The song \"Fool's Paradise\" reached No. 14 on the R&B charts in the autumn of 1972. The single featured Charmaine, Edmund, and Ricky as lead singers, backed by the harmonies of Olympia, Leon, and James.\n\"Wish That I Could Talk to You\" was the next single. During early 1973, it became the siblings' first top 10 song. The track features Leon, Edmund, and Ricky on lead. The two-sided hit \"Stay Away From Me\" (No. 33) and \"I'll Never Be Ashamed\", as well as \"Through the Love in My Heart\" (No. 50), followed; and album track \"Cry of a Dreamer\" received significant airplay at R&B radio outlets. In early 1973, Leon wrote an uptempo proto-disco song called \"Misdemeanor\" for the group's second album. However, the lead vocal, sung by Edmund, was later reassigned to younger brother Foster, who was not an official member of the Sylvers at this time. The song also featured younger Sylvers Angie and Pat, received airplay on R&B radio stations, and later became popular in the late 1980s and 1990s when it was sampled by rapper/producer Dr. Dre for a song by the D.O.C. entitled \"It's Funky Enough\".\nAfter the success of \"Misdemeanor\", Foster, Angie, and Pat quickly joined their older brothers and sisters to the official Sylvers group, (upping the total members to nine), and signed an exclusive contract with Capitol Records, the same label they recorded for as the Little Angels. The label teamed the family with R&B producer Freddie Perren ( the Jackson 5). Perren, with co-writer Keni St. Lewis, produced the two-million seller \"Boogie Fever\" which topped the R&B and Billboard Hot 100 charts, along with the RPM national singles chart.\n\n## Solo careers\nAs the world's appetite for dance music waned in the early 1980s, so did the Sylvers' popularity. In 1981, five members of the group, now without Edmund, recorded a new album Concept for Solar Records, with Leon producing and playing bass but not performing vocally. The first single from that effort, \"Come Back Lover, Come Back\" (featuring a now grown-up Foster on lead) was a minor hit, reaching No. 63 in Billboard. \"Take It to the Top\" failed to chart, but both singles appear on the Solar Records retrospective box set.\nIn 1984, after a three-year hiatus, the siblings (now six strong, with Charmaine returning) regrouped with new management (Weisner–DeMann) and a new label (Geffen Records). The result was an unsuccessful album entitled Bizarre. The disc was not heavily promoted, but spawned two minor hits: \"In One Love and Out the Other\" (No. 42) and \"Falling For Your Love\" (No. 76). The Sylvers' youngest sibling, Christopher, died of hepatitis on June 18, 1985, at age 18. He was never part of the performing family. After the disappointing sales performance of the Geffen LP, the brothers and sisters officially disbanded in 1985. They would continue to do studio work, playing and singing background vocals for artists including Janet Jackson. Edmund recorded a solo album for Arista in 1985, but it was never released in the United States, although a single from the set, \"I Love the Streets\", was released in Japan in 1989. Foster started his own group, Hy-Tech, in 1989, but two CDs went relatively unnoticed, as did a solo MP3 CD in 1998 called \"Foster Vs. Foster\".\nLead singer Edmund, who played Marlon Jackson's voice on the 1971–1973 ABC-TV Saturday morning cartoon series The Jackson 5ive, died of lung cancer in Richmond, Virginia, on March 11, 2004, at age 47. In 2007, Pat shared lead on the Larry O. Williams gospel duet, \"Thank You\". In the December 10, 2007 issue of Jet magazine the Sylvers were featured in the \"Where Are They Now?\" segment. In early 2008, a few siblings did an interview with Damien Maurice on his show Just Chillin' with KPOO-FM in San Francisco. Both a Jet article and the radio interview hinted at the possibility of new Sylvers music in the near future.\nDuring the summer of 2011, the Sylvers were featured on the TV One hit series, Unsung. Leon, James, Charmaine, Angie and Pat—along with their mother Shirley—appeared on the show to discuss their career successes and aftermath. It was mentioned that both Foster and Ricky had been incarcerated at the time of taping for parole violations. However, after the release of Foster, he and his sisters Angie and Pat made a television appearance on The Cindy Davis Show to discuss the politics of the music industry, and more.\nFoster Sylvers died from complications of prostate cancer on May 30, 2026, at age 64.\n\n## Legacy and influence\nThe Sylvers track Only One Can Win appears as a sample in J Dilla’s track Two Can Win on his 2006 album Donuts.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1629703",
+   "title": "Madlib",
+   "url": "https://en.wikipedia.org/wiki/Madlib",
+   "source_type": "wikipedia",
+   "relation": "producer",
+   "verified": false,
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Otis Lee Jackson Jr. (born October 24, 1973), known professionally as Madlib, is an American DJ, record producer, and rapper. Critically acclaimed for his eclectic, sample-heavy production style, he is regarded as one of the most influential producers in modern hip-hop. His frequent collaborators include MF Doom (as Madvillain), J Dilla (as Jaylib), Freddie Gibbs (as MadGibbs), Talib Kweli, and Erykah Badu.\nAs a producer, Jackson has worked on numerous critically acclaimed projects. He produced the entirety of Freddie Gibbs' Piñata (2014) and Bandana (2019), both of which received widespread critical acclaim.\nFreddie Gibbs and Madlib announced plans for a collaboration album late in 2011 with the release of an EP titled Thuggin, which was followed by a second EP titled Shame on June 22, 2012, and a third EP titled Deeper on September 24, 2013. The duo's full-length collaboration album Piñata was released on March 18, 2014, to widespread critical acclaim. The pair, later known as MadGibbs, released a follow-up album titled Bandana on June 28, 2019.\nBandana Beats (2020)\nBandana (2019) (with Freddie Gibbs, as MadGibbs)\n\"Freddie Gibbs Confirms \"Bandana\" With Madlib Is Dropping In 2019\". Freddie Gibbs. October 31, 2018. Retrieved November 3, 2018.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-49893925",
+   "title": "Freddie Gibbs & Madlib",
+   "url": "https://en.wikipedia.org/wiki/Freddie_Gibbs_%26_Madlib",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Bandana Freddie Gibbs & Madlib album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Freddie Gibbs & Madlib, sometimes known as MadGibbs, is an American hip-hop duo formed in San Francisco, California, in 2011. The duo is composed of Gary, Indiana native Freddie Gibbs rapping and Oxnard, California native Madlib producing. The duo has released two studio albums, Piñata in 2014 and Bandana in 2019. They have also released five extended plays (EPs) together.\nDuring Madlib's talk with Red Bull Music Academy on May 7, 2016, he announced that he and Freddie Gibbs will be releasing a second collaborative studio album called Bandana. Madlib also mentioned that many of the rejected beats he auditioned for Kanye West's The Life of Pablo would appear on the new project. Freddie Gibbs confirmed this on Twitter while his manager tweeted a teaser picture of Madlib beats.\nOn February 7, 2019, Madlib posted an Instagram picture of his cartoon alter-ego Quasimoto with the cryptic caption \"we are clearing samples ...\", alluding to Bandana having finished being recorded. On February 12, Gibbs shared a clip of himself with Madlib further teasing the project and stating that they \"Might put some shit out. Might. Thinking about it. We thinking about it.\" The next day, on February 13, Gibbs continued to tease upcoming music and wrote on his Instagram story that the \"Album is done. Finished. Finito.\" On February 20, Gibbs and Madlib released the single \"Flat Tummy Tea\" and announced that Bandana was set to be released in 2019 by Keep Cool Records, RCA Records, Madlib Invazion and ESGN. A second single, the title track \"Bandana\", featuring the dancehall artist Assassin, was released on March 5, 2019. On May 11, 2019, Gibbs and Madlib announced that Bandana would be the second installment of a planned trilogy, following Piñata, and that the third would be called Montana. On May 28, 2019, the official album cover was revealed, showing Madlib's animated alter-ego Quasimoto wearing a bandana around his neck and sitting on a zebra as they watch buildings in Hollywood being set on fire. On May 30, the single \"Crime Pays\" was released and Bandana was later released June 28 to commercial and critical success.\nIn December 2019, Gibbs and Madlib recorded a concert for NPR's Tiny Desk Concerts series, performing four tracks from Bandana. Abby O'Neill of NPR called it \"the best Tiny Desk of the year.\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

@@ -1,0 +1,401 @@
+{
+ "song_id": 24147,
+ "full_title": "So Far to Go by J Dilla (Ft. Common & D'Angelo)",
+ "queries": [
+  "So Far to Go J Dilla song",
+  "Bye. J Dilla song",
+  "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+  "The Shining J Dilla album",
+  "J Dilla",
+  "Sampling controversies in hip hop"
+ ],
+ "candidates": [
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Common (rapper)",
+   "url": "https://en.wikipedia.org/?curid=210469",
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Clair (song)",
+   "url": "https://en.wikipedia.org/?curid=7320543",
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Bye. J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dillagence II",
+   "url": "https://en.wikipedia.org/?curid=83953189",
+   "query": "Bye. J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sorry (Beyoncé song)",
+   "url": "https://en.wikipedia.org/?curid=50294562",
+   "query": "Bye. J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nas",
+   "url": "https://en.wikipedia.org/?curid=146167",
+   "query": "Bye. J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=81842250",
+   "query": "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "T.I. discography",
+   "url": "https://en.wikipedia.org/?curid=8490502",
+   "query": "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1978 in music",
+   "url": "https://en.wikipedia.org/?curid=160784",
+   "query": "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2023 in American music",
+   "url": "https://en.wikipedia.org/?curid=71708803",
+   "query": "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Let's Dance (David Bowie song)",
+   "url": "https://en.wikipedia.org/?curid=3393868",
+   "query": "Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 The Isley Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Diary (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=38506026",
+   "query": "The Shining J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip-hop culture",
+   "url": "https://en.wikipedia.org/?curid=2632114",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hip Hop Is Dead",
+   "url": "https://en.wikipedia.org/?curid=3546963",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "East Coast hip-hop",
+   "url": "https://en.wikipedia.org/?curid=171272",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Midwestern hip-hop",
+   "url": "https://en.wikipedia.org/?curid=79813662",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Misogyny in rap music",
+   "url": "https://en.wikipedia.org/?curid=25725439",
+   "query": "Sampling controversies in hip hop",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-24147",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-so-far-to-go-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song features artists D’Angelo and Common rapping over a remixed version of “Bye.” from his 2006 classic, “Donuts”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-319440",
+   "title": "Bye. by J Dilla — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/J-dilla-bye-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another message is getting across: he’s leaving.\n\nWhile this doesn’t sound true and rather more disrespectful, it isn’t. Donuts is a deep album, even though it is a beat tape. In most tracks there are subliminal messages all around that relate to his death. “Don’t Cry” is an example for when he’s gone, “Anti-American Graffiti” says “you know what the doctors said” and so on. Rest in Beats, Jay Dee.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-99a35a18-a65e-411f-bbe9-aa92cb750c02",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/99a35a18-a65e-411f-bbe9-aa92cb750c02",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 So Far to Go (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Bye. - J Dilla: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, instrumental hip hop, hip-hop)\n- 샘플링: Don’t Say Goodnight (It’s Time for Love), Pt. 1 & 2 - The Isley Brothers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: funk, soul, r&b)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9127303",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9127303",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While emulating Ronald Isley’s breathy, soulful manner of singing, D'Angelo also interpolates a section from Junie Morrison’s “Tight Rope”:\n\nhttps://youtu.be/xgKKikOdASk?t=20\n\nIn the hook, D'Angelo may be referring to his girl’s level of experience, sexual or otherwise. Or he could be talking about the struggles in her past and in her future, asking her to stay with him for a little while as a respite.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9126955",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9126955",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Dilla samples the Isley Brothers' “Don’t Say Goodnight,” speeding it up and adding drums:\n\nhttps://youtu.be/Bl2v9GrU35U?t=41\n\nDilla previously used this song on “Bye.,” off of his 2006 masterpiece Donuts.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1917155",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1917155",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The pleasure will be shown in body language, not in words.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-309388",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/309388",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This references Common’s song “Go!” off his sixth album, Be.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-170998",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/170998",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He wants his girl to relax and let him inside of her mentally and physically.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-171001",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/171001",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Common is known as a conscious rapper but he’s saying he also uses his “other head” or his dick.\n\nThis also references the track he did with Kid Cudi where he had the line, “But they say you be on that conscious tip. Get your hair right and get up on this conscious dick.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-931385",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/931385",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Common wants the night to be special for him and his lover.  He wants to be romantically connected with her instead of having meaningless sex.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468934",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468934",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "She’s not a selfish lover, she makes love with him passionately and truly, not just meaningless sex.\n\nShe knows when to do things and when to let him be in control.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468933",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468933",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "She was shy and more reserved at first, but when they began making love, she let her guard down.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-171003",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/171003",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "They’re rubbing their bodies together and he’s noticing that she’s getting excited sexually.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-468936",
+   "title": "So Far to Go by J Dilla (Ft. Common & D'Angelo) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/468936",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "We are just moving on instincts now, no need to think about things too much…we are in a harmony and this is just pure human raw instinct. And thats all that he intended to do was to have a sexual experience with her.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nThe Shining was \"75% completed when Dilla died\" and was finished by Karriem Riggins and later released on August 8, 2006, on BBE Records.\nYancey's music has been used in various television programs. In 2006, Cartoon Network's late night programing block Adult Swim played the songs \"Waves\", \"Welcome to the Show\", and \"Mash\" during the commercial bumpers in between shows, as well as a number of tracks on their Chrome Children EP. In May 2010, UK mobile network O2 used Jaylib's \"The Red\" instrumental in their \"Pool Party\" ad. A recent BBC documentary inspired by the Olympic runner Usain Bolt contained two Yancey-produced songs—\"So Far To Go\" by Common and \"Runnin'\" by the Pharcyde.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5698237",
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/wiki/The_Shining_(J_Dilla_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "So Far to Go J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Shining is the third studio album by American hip-hop producer and rapper J Dilla, who died on February 10, 2006. The Shining was incomplete at the time of J Dilla's passing and was posthumously completed by producer Karriem Riggins. Discounting the instrumental album Donuts, The Shining was the first full-length solo release by J Dilla (featuring newly recorded vocals) since Welcome 2 Detroit five years earlier, and as such was highly anticipated. It was released on August 22, 2006, through BBE Records. It was his final album with his creative input, and an instrumental version of the album followed its release shortly afterward.\nIn the works for many years under working titles such as the rumored Welcome 2 LA, Dilla's manager, Tim Maynor, said in November 2005 that The Shining would come out in February 2006 on BBE and that the Dilla self-titled album would follow in the same year. While J Dilla underwent treatment at Cedars-Sinai Medical Center for complications brought on by TTP and a form of lupus, he worked on two albums: Donuts and The Shining using a Boss SP-303 sampler and a small 45 record player his friends brought him. Records his mother and friends would bring were used as sample sources. She recalled it in the Crate Diggers documentary:\nA few of the tracks on The Shining are vocal versions of previously heard material such as \"So Far to Go\" (Donuts track \"Bye\" revamped and extended to serve as an intended remix to Common's \"Go!\"). This song was originally to be released by Common during the last quarter of 2005, as part of a Be special edition package. In 2007, an alternate version of \"So Far to Go\" containing new verses and a new mix was released on Common's Finding Forever album.\nDilla features some of his past collaborators, such as the aforementioned Common on two songs, Busta Rhymes, D'Angelo, Madlib, and Black Thought on the LP. The closing track, \"Won't Do\", is the only song to feature Dilla rhyming solo. He also performs on \"Baby\" together with Madlib and Guilty Simpson and provide the chorus for \"E=Mc2\". \"Won't Do\" was also issued as a single (as The Shining EP2), accompanied by a video that premiered on December 12, 2006. The video included appearances by Common, Slum Village, will.i.am, Frank-N-Dank, Karriem Riggins, Black Thought, Talib Kweli, and J Dilla's younger brother, Illa J.\nThe advance copy of the album contains samples from The Shining over the tracks to prevent sharing. These samples are not in the retail version but the advance copy is available on the internet, leading many to believe that the samples are part of the album.\nAccording to J Rocc of the Beat Junkies, Dilla's original idea for the cover of The Shining was to use a photograph of him wearing the CPAP mask used to treat his thrombotic thrombocytopenic purpura at the time; the cover used instead was chosen after his death before the album's completion.\nAt the time of its release, The Shining was widely considered J Dilla's last opus as it showcased his broad set of talents, showcasing his ability to create distinct beats that would complement each performer that he worked with. The album showed off the growth that he made before his passing by showcasing his experimental nature in different ways throughout this album.\nAt Metacritic, which assigns a weighted average score out of 100 to reviews from mainstream critics, The Shining received an average score of 80% based on 21 reviews, indicating \"generally favorable reviews\".\n”So Far to Go\"",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

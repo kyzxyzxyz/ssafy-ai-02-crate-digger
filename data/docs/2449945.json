@@ -1,0 +1,298 @@
+{
+ "song_id": 2449945,
+ "full_title": "J.O.T.S. by Dynamic Duo (다이나믹 듀오) (Ft. nafla (나플라))",
+ "queries": [
+  "J.O.T.S. Dynamic Duo (다이나믹 듀오) song",
+  "Turn Down the Sound Adrian Younge song",
+  "J.O.T.S. Dynamic Duo song",
+  "Grand Carnival Dynamic Duo album",
+  "Gaeko",
+  "Choiza"
+ ],
+ "candidates": [
+  {
+   "title": "Dynamic Duo (South Korean duo)",
+   "url": "https://en.wikipedia.org/?curid=7015044",
+   "query": "J.O.T.S. Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "The Seasons (TV program)",
+   "url": "https://en.wikipedia.org/?curid=74865114",
+   "query": "J.O.T.S. Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2024 in South Korean music",
+   "url": "https://en.wikipedia.org/?curid=75454845",
+   "query": "J.O.T.S. Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ghostface Killah",
+   "url": "https://en.wikipedia.org/?curid=180505",
+   "query": "Turn Down the Sound Adrian Younge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "King Crimson",
+   "url": "https://en.wikipedia.org/?curid=16616",
+   "query": "Turn Down the Sound Adrian Younge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Beauty of Independence",
+   "url": "https://en.wikipedia.org/?curid=47762480",
+   "query": "Turn Down the Sound Adrian Younge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in rhythm and blues",
+   "url": "https://en.wikipedia.org/?curid=81856021",
+   "query": "Turn Down the Sound Adrian Younge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lætitia Sadier",
+   "url": "https://en.wikipedia.org/?curid=1723225",
+   "query": "Turn Down the Sound Adrian Younge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimmy & Wes: The Dynamic Duo",
+   "url": "https://en.wikipedia.org/?curid=27682672",
+   "query": "J.O.T.S. Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about New York City",
+   "url": "https://en.wikipedia.org/?curid=1248038",
+   "query": "J.O.T.S. Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs about New Orleans",
+   "url": "https://en.wikipedia.org/?curid=9962975",
+   "query": "J.O.T.S. Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of musician and band name etymologies",
+   "url": "https://en.wikipedia.org/?curid=904261",
+   "query": "J.O.T.S. Dynamic Duo song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Jedward concert tours",
+   "url": "https://en.wikipedia.org/?curid=31694451",
+   "query": "Grand Carnival Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dean (South Korean singer) discography",
+   "url": "https://en.wikipedia.org/?curid=53003473",
+   "query": "Grand Carnival Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pinoy Big Brother: Celebrity Collab Edition",
+   "url": "https://en.wikipedia.org/?curid=79029094",
+   "query": "Grand Carnival Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frenchy and the Punk",
+   "url": "https://en.wikipedia.org/?curid=39762343",
+   "query": "Grand Carnival Dynamic Duo album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gaeko",
+   "url": "https://en.wikipedia.org/?curid=25675494",
+   "query": "Gaeko",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Choiza",
+   "url": "https://en.wikipedia.org/?curid=48697334",
+   "query": "Gaeko",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Amoeba Culture",
+   "url": "https://en.wikipedia.org/?curid=43477702",
+   "query": "Gaeko",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sehun",
+   "url": "https://en.wikipedia.org/?curid=35486580",
+   "query": "Gaeko",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "CB Mass",
+   "url": "https://en.wikipedia.org/?curid=25477794",
+   "query": "Choiza",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sulli",
+   "url": "https://en.wikipedia.org/?curid=24124743",
+   "query": "Choiza",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ 투컷",
+   "url": "https://ko.wikipedia.org/?curid=271013",
+   "query": "다이나믹 듀오 J.O.T.S.",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "타블로",
+   "url": "https://ko.wikipedia.org/?curid=61396",
+   "query": "다이나믹 듀오 J.O.T.S.",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "은지원",
+   "url": "https://ko.wikipedia.org/?curid=175282",
+   "query": "다이나믹 듀오 J.O.T.S.",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "클래지콰이 프로젝트",
+   "url": "https://ko.wikipedia.org/?curid=182133",
+   "query": "다이나믹 듀오 J.O.T.S.",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "이현도",
+   "url": "https://ko.wikipedia.org/?curid=65560",
+   "query": "다이나믹 듀오 J.O.T.S.",
+   "lang": "ko",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2449945",
+   "title": "J.O.T.S. by Dynamic Duo (다이나믹 듀오) (Ft. nafla (나플라)) — Genius 곡 설명",
+   "url": "https://genius.com/Dynamic-duo-jots-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J.O.T.S. samples “Turn Down the Sound” by Adrian Younge (feat. Loren Oden).\n\nhttps://www.youtube.com/watch?v=8yeZe9lXA80",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-cf76f8fa-00ad-49ef-8252-752e4e3e3d6f",
+   "title": "J.O.T.S. by Dynamic Duo (다이나믹 듀오) (Ft. nafla (나플라)) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/cf76f8fa-00ad-49ef-8252-752e4e3e3d6f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 J.O.T.S. (Dynamic Duo (다이나믹 듀오))의 샘플링 관계를 확인한 결과.\n- 샘플링: Turn Down the Sound - Adrian Younge: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz, electronic, soul)",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7015044",
+   "title": "Dynamic Duo (South Korean duo)",
+   "url": "https://en.wikipedia.org/wiki/Dynamic_Duo_(South_Korean_duo)",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "J.O.T.S. Dynamic Duo (다이나믹 듀오) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Dynamic Duo (Korean: 다이나믹듀오; often stylized as Dynamicduo) is a South Korean hip hop duo that consists of rappers Choiza and Gaeko. They rose to fame with their 2004 debut album, Taxi Driver, which became the best-selling Korean hip hop album ever. They are signed to Amoeba Culture, a hip hop record label that they founded in 2006.\nTheir 8th album, Grand Carnival was released in November 2015.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-25675494",
+   "title": "Gaeko",
+   "url": "https://en.wikipedia.org/wiki/Gaeko",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Gaeko",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Kim Yoon-sung (Korean: 김윤성; born January 14, 1981), known professionally as Gaeko (개코; lit. 'dog's snout') is a South Korean hip hop recording artist. He and Choiza comprise the hip hop duo Dynamic Duo, which rose to fame upon the release of their debut album Taxi Driver in 2004. In 2015, he released his first solo album, Redingray.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  },
+  {
+   "doc_id": "wiki-en-48697334",
+   "title": "Choiza",
+   "url": "https://en.wikipedia.org/wiki/Choiza",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Gaeko",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Choi Jae-ho (Korean: 최재호; born March 17, 1980), known professionally as Choiza (Korean: 최자), is a South Korean hip hop recording artist. He and Gaeko comprise the hip hop duo Dynamic Duo, which rose to fame upon the release of their debut album Taxi Driver in 2004. In 2006, he co-founded the South Korean record label Amoeba Culture. He was previously a member of the hip hop trio CB Mass.",
+   "collected_at": "2026-10-21T06:31:42+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:42+00:00"
+}

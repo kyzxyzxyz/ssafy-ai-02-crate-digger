@@ -1,0 +1,563 @@
+{
+ "song_id": 90475,
+ "full_title": "Money Trees by Kendrick Lamar (Ft. Jay Rock)",
+ "queries": [
+  "Money Trees Kendrick Lamar song",
+  "Cartoon & Cereal Kendrick Lamar song",
+  "Silver Soul Beach House song",
+  "good kid, m.A.A.d city album",
+  "Dahi producer",
+  "Music sampling lawsuits"
+ ],
+ "candidates": [
+  {
+   "title": "Money Trees",
+   "url": "https://en.wikipedia.org/?curid=40146567",
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "List of songs recorded by Kendrick Lamar",
+   "url": "https://en.wikipedia.org/?curid=55559142",
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Good Kid, M.A.A.D City",
+   "url": "https://en.wikipedia.org/?curid=32766616",
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Not Like Us",
+   "url": "https://en.wikipedia.org/?curid=76820668",
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar singles discography",
+   "url": "https://en.wikipedia.org/?curid=77278601",
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cartoon and Cereal",
+   "url": "https://en.wikipedia.org/?curid=56208344",
+   "query": "Cartoon & Cereal Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Kendrick Lamar",
+   "url": "https://en.wikipedia.org/?curid=29909823",
+   "query": "Cartoon & Cereal Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kendrick Lamar live performances",
+   "url": "https://en.wikipedia.org/?curid=73953426",
+   "query": "Cartoon & Cereal Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Silver Soul (song)",
+   "url": "https://en.wikipedia.org/?curid=74681175",
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Beach House",
+   "url": "https://en.wikipedia.org/?curid=8756630",
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beach House discography",
+   "url": "https://en.wikipedia.org/?curid=54068490",
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Teen Dream",
+   "url": "https://en.wikipedia.org/?curid=24774121",
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Norway (song)",
+   "url": "https://en.wikipedia.org/?curid=48127961",
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "M.A.A.D City",
+   "url": "https://en.wikipedia.org/?curid=38000718",
+   "query": "good kid, m.A.A.d city album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Good Kid (song)",
+   "url": "https://en.wikipedia.org/?curid=76185689",
+   "query": "good kid, m.A.A.d city album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DJ Dahi",
+   "url": "https://en.wikipedia.org/?curid=47862830",
+   "query": "good kid, m.A.A.d city album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar albums discography",
+   "url": "https://en.wikipedia.org/?curid=56649885",
+   "query": "good kid, m.A.A.d city album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dahi",
+   "url": "https://en.wikipedia.org/?curid=47862897",
+   "query": "Dahi producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "XXX (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747592",
+   "query": "Dahi producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hogaya Dimaagh Ka Dahi",
+   "url": "https://en.wikipedia.org/?curid=47811680",
+   "query": "Dahi producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Time (Childish Gambino song)",
+   "url": "https://en.wikipedia.org/?curid=63440945",
+   "query": "Dahi producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Music sampling lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Music sampling lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bridgeport Music",
+   "url": "https://en.wikipedia.org/?curid=40276378",
+   "query": "Music sampling lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs subject to plagiarism disputes",
+   "url": "https://en.wikipedia.org/?curid=62184398",
+   "query": "Music sampling lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pat Shannahan",
+   "url": "https://en.wikipedia.org/?curid=52454265",
+   "query": "Music sampling lawsuits",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-90475",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 곡 설명",
+   "url": "https://genius.com/Kendrick-lamar-money-trees-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As explained in this, credits to Feeding Time of KTT for this summary.\n\nK.Dot recaps the story so far. He talks about robbing the house, “Home invasion was persuasive/From 9 to 5 I know its vacant.” He mentions fucking Sherane and bragging about it to his homies, “I fucked Sherane then went to tell my bros.” He references “Backseat Freestyle” when he talks about rhyming to beats, “Park the car then we started rhyming, ya bish/The only thing we had to free our mind.” And he talks about jumping dudes who looked like they had more money than them, “Then freeze that verse when we see dollar signs/You looking like an easy come up ya bish/A silver spoon I know you come from ya bish.\" The line in the chorus “Everybody gon' respect the shooter/But the one in front of the gun lives forever.” is deeply important, not just as a life motto, but in regards to the events that later take place in this story regarding Dave and his brother. It’s also a reference to Kendrick’s Uncle Tony, who was shot and killed at Louie’s Burgers; this event is a snap back to reality from the “dreams of living life like rappers do.”\n\nA sequel to this song titled “Money Trees Deuce,” was released on Jay Rock’s 2015 album, 90059.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-65722",
+   "title": "Cartoon & Cereal by Kendrick Lamar (Ft. Gunplay) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Kendrick-lamar-cartoon-and-cereal-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cartoon & Cereal – i.e. sugar and cheap entertainment – are pegged by Kendrick as the modern day “Opiates of the Masses”\n\nKendrick knows that if you eat sugar cereal and fast food, you are letting the system enslave your mind (so don’t eat that shit). Some fans might have heard this song and remembered this line from “Thanksgiving,” from Lamar’s EP:\n\nThe good kid from the mad city\nHolding a cereal box instead of a Glock\n\nThe track was produced by Axel of THC and J.LBS, mixed by Ali and features prominent use of sound-bites from classic cartoons. It features MMG lieutenant Gunplay, who shines brightest on the track.\n\nWatch Kendrick break down his favorite cartoons and cereals with Complex below:\n\nhttps://youtu.be/yheoOn-mbZc",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-100439",
+   "title": "Silver Soul by Beach House — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Beach-house-silver-soul-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Silver Soul” has the thick, churning gloom familiar from earlier Beach House records, but they acquire more force by being placed alongside tracks that allow for more light. Front to back, the arrangements and sequencing are superb.\n\nThe song has gained popularity from being sampled in one of Kendrick Lamar’s most popular songs, “Money Trees” and Lil Peep’s 2017 single “Downtown.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-794",
+   "title": "Hustlin' by Rick Ross — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Rick-ross-hustlin-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The debut single of Rick Ross which led to a bidding war and eventually landed him a huge record deal with Def Jam.\n\nIt was produced by The Runners and was known for its bombastic production and extremely catchy hook. You could not go ANYWHERE in Miami without hearing this being played on every corner. This track revolutionized the southern hip-hop sound.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-18377",
+   "title": "Big Ballin' With My Homies by E-40 — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/E-40-big-ballin-with-my-homies-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "40 water’s version of the Sir Mix-a-lot classic “My Posse’s on Broadway” (which also samples the aforementioned tune)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2343415",
+   "title": "Fade Away by Logic — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Logic-fade-away-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://twitter.com/Logic301/status/662060635493040128\n\nThe song re-introduces listeners to Thalia from his Under Pressure album, and features a cameo from Big Sean.\n\nLogic also sat with Genius to explain the song:\n\n“Fade Away” is about accepting death and this is just a personal opinion that no matter who you are, what historical figure, any of that, one day your name will be forgotten. Whether a comet hits the Earth or we all repopularize one day,  you’ll be forgotten. Do something for you before you fade away.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-c294757b-0430-4eb4-ae7a-6abcffb87405",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/c294757b-0430-4eb4-ae7a-6abcffb87405",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Money Trees (Kendrick Lamar)의 샘플링 관계를 확인한 결과.\n- 샘플링: Cartoon & Cereal - Kendrick Lamar: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, conscious hip hop, jazz rap)\n- 샘플링: Silver Soul - Beach House: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: indie pop, pop)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2339609",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석 (Kendrick Lamar)",
+   "url": "https://genius.com/2339609",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Kendrick Lamar (Genius 검증 아티스트, 본인 설명)\nhttps://soundcloud.com/rapgenius/kendrick-on-it-go-halle-berry\nYou can either go right, or you can go left and get crazy with us. Basically just saying we throw the evils of the world in the air. Now, K. Dot, you can either get with the program or you don’t have to, it’s whatever. Of course, hallelujah being the more good in me and Halle Berry being the actual vice of what’s going down – the lust for the money, the lust for this mission we are about to go on. Pick your poison, tell me what you’re doing. But when you tell me, tell me right now. We ain’t got time to wait.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2339671",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석 (Kendrick Lamar)",
+   "url": "https://genius.com/2339671",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Kendrick Lamar (Genius 검증 아티스트, 본인 설명)\nThat was a metaphor for both. Not saying that I actually had an STD.  But that is the consequences I could have gotten messing with somebody like Sherane.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142276",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1142276",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Although the shooter may get temporary attention from committing the murder, it’s the victim who is remembered and honored forever. Kendrick’s friend Dave dies in a shootout in the outro of “Swimming Pools (Drank)” and is immortalized in the first verse from “Sing About Me, I’m Dying of Thirst.” These lyrics are reflective of Lamar’s reality, who expanded on the lines in a 2012 interview with The Guardian:\n\nYou don’t hear no artists from Compton showing vulnerability. You always hear about the person pulling the trigger. You never hear about the one in front of it. That’s the most interesting story to me.\n\nKendrick might have been inspired by Nas when writing these lines, as Nas similarly covered this same idea in 1994’s “One Love” off Illmatic:\n\n‘Cause when the pistol blows\nThe one that’s murdered be the cool one\n\nThis can also be seen as an analogy to suggest that a controlling regime (the shooter) gets respect (obedience), but “the one in front of the gun” (the people) will always exist, no matter what threats are given. It’s worth noting that Lamar’s lines are similar to the famed last words of civil rights activist Huey Newton:\n\nYou can kill my body, but you can’t kill my soul. My soul will live forever!\n\nThis could also be interpreted as a statement on martyrdom in general given the heavy Christian themes of the album. The victim lives immortalised in heaven while the shooter sentences himself to damnation. There are countless examples throughout history of the inverse Jay-Z—respecting the one who got shot over the shooter.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7782995",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석 (Jay Rock)",
+   "url": "https://genius.com/7782995",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Jay Rock (Genius 검증 아티스트, 본인 설명)\nMoving out the projects was hard. That’s home. I still got family there and sometimes it feels good to come back. A lot of people that grew up in certain neighborhoods don’t get to come back. But even though I have good days and bad days in the projects, it taught me how to be strong and be a man. It’s gutter, that is all I can say.\n\nAny real street person will tell you, get money and move out when you are successful. See different things. Then come back and talk to the young cats and show them the way. The projects are always going to be here. But sometimes it’s good to see other people going through the same thing or even worse struggles than you.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1149811",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1149811",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a skit where K.Dot’s mother leaves another voice-mail. She wants her car back. In the background, Kendrick’s dad can be heard. Now that he’s in his groove (seemingly drunk/high), he playfully sings about his desire to handle the “assets” of Kendrick’s mom. This helps transition to the soothing and sexual vibe given off on the next track, “Poetic Justice”.\n\nAs is to be expected of an album that’s all about the narrative, the story of Kendrick’s parents mirror the overall tone of the album at any given time.\n\nHere, as the album continues its descent into despair, we see the same thing shown by Kendrick’s parents — his father’s already drunk/high, and his mother has gone from wanting the van to go to the County building and get food stamps for the family so they can eat (as shown at the end of “Sherane”) to figuring that Kendrick won’t be back in time so she may as well “get her thing going” (go get drunk too). The priorities of the characters shift with the tone as it gets darker and darker.\n\nThe tune Kendrick’s dad sings is also seen in the video for “Backseat Freestyle”.\n\nNote again that Kendrick’s dad wants his dominoes. Dominoes is slang for Amphetamines. Kendrick’s mom wants him to come back so he can help her deal with her drug-addicted husband.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1521481",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석 (Dahi)",
+   "url": "https://genius.com/1521481",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Dahi (Genius 검증 아티스트, 본인 설명)\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5237585611001",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1143581",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/1143581",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick is questioning whether his listeners pick worldly pleasures or a principled, religious life. Southern artist Big KRIT portrayed this very dilemma with the artwork of his March 2012 mixtape 4Eva N A Day.\n\nThis could also be a metaphor for our civilization’s future rather than just an individual. Will we carry on with a Hollywood-centered mindset or an enlightened one? Will we worship celebrities or God?\n\nThis concept goes all the way back to St. Augustine. In his 5th century philosophical piece, The City of God, he portrays all of human history and civilization as a conflict between the ‘City of Man’ and the ‘City of God.’ It was written shortly after Rome was sacked by Visigoths, but Augustine counsels the faithful not to worry about the fate of the material world, but rather, to be concerned with the heavenly world—the New Jerusalem.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7783004",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석 (Jay Rock)",
+   "url": "https://genius.com/7783004",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Jay Rock (Genius 검증 아티스트, 본인 설명)\nI first heard the record before it dropped, riding in the car with Top Dawg listening to the whole album. I was like, “Okay, I want to hit this shit hard and rock this.” So one day I was just at the studio and Top came in and K Dot was like, “Man, jump on it. Just do a verse.” I wrote two or three versions before I could get writing. I didn’t want to put just anything on there—I’m going against Dot. I wanted to go in for the homie. But I didn’t think he was going to put it on the album, honestly, because he was already done. Kendrick loved the song so he kept it. That was one of my favorites off the album too, that shit is too hard.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142557",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1142557",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Having a lot of money is the most comfortable place to be. Kendrick is trying to suggest that although he feels passionately about the above statements, having a large amount of money shades him from facing hardships that many people encounter today.\n\n\n\nYou have two options: pursue money or pursue meaning. Both can get you rich if you hustle hard enough. However, the pursuit of purely money is just a temporary place for security. This also implies that money and wealth is extremely susceptible to evil (might make you do some shady things).\n\nLater in the album, Kendrick tells us that they are ‘dying of thirst’. Literally speaking, shade can serve to temporally subdue their need to be saved, but does not fix the problem.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142354",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1142354",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Some people’s desire for money will, ironically, leave them exhausted, disillusioned, or alone—not to mention broke. Others may wander from their faith or loyalty. This notion coincides with the “Halle Berry” or “Hallelujah” theme found earlier in the chorus.\n\nThe closing lines, however, evoke winning the lottery; where the purchase of an inexpensive ticket can result in millions of dollars. This blurs the lines between the misconception that “money is the root of all evil” and its ability to change lives. In actuality, it is the love of money that is considered to be evil, according to 1 Timothy 6:10:\n\nFor the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.\n\n\n\nThese bars might also allude to Dolemite, an April 1975 blaxploitation film about a rebellious pimp.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142543",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1142543",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here, the phrase “condom wrappers” is used as a homonym, alongside “condom rappers.” The origins of the latter term are disputed, but it has been theorized that “condom rappers” are either ones who rap incessantly about sex or artists from the ‘80s who warned against the dangers of unprotected intercourse.\n\nKendrick reminisces about when he would dream of being as successful as the rappers he listened to. Back then, using condoms wasn’t considered “cool,” as the dangers of STDs were not very well known. At the time, Compton hip-hop was not yet famous—Compton was put on the map starting with N.W.A, who released their debut album Straight Outta Compton in 1988. Given the possible reference to 1980s hip-hop and condoms, this could also be a subtle shout-out to fellow Compton rapper and N.W.A member Eazy-E, who died from complications of AIDS in 1995.\n\nThe Notorious B.I.G. also mentioned this cultural transition from a contraception-averse society to wearing condoms due to the dangers of disease on his September 1994 track, “The What”:\n\nI used to get feels on a bitch\nNow I throw shields on the dick, to stop me from that HIV shit",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142799",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 아티스트 검증 주석",
+   "url": "https://genius.com/1142799",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick is pointing out how ironic it is that when he told his friends about having unprotected sex with Sherane during the album’s intro, “Let it Burn” by Usher came on the radio. This also provides the time period of the story, indirectly, as the song was released in July 2004.\n\nThe “burn” is a possible reference to an STD and ties in with the “condom wrappers” line from earlier.\n\nThis isn’t the first time this play on words has been used. Kanye said something similar on his August 2005 track, “Gone”:\n\nCaught something on the Usher tour he had to let it burn",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1143179",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1143179",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Ramen noodles are very famous cheap eats.\n\n\n\nThis is a continuation of the burn from fucking Sherane “ya bish.” Hot sauce in his noodles is a euphemism for an STD that burned his “noodle.”\n\nThere’s the literal meaning to adding hot sauce to Top Ramen to make them more palatable. But metaphorically, it’s also a way of improving on shitty situation by adding a certain condiment to make the situation easier to handle. That seems to be the theme of this song, which is about escaping poverty, mental depravity and the trappings of the hood.\n\nAlso a play on words as pronunciation sounds like “top rhymin'”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1142362",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1142362",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After the lavish lifestyle ideology propelled by the music, who’s influence he was under, Kendrick is back among the cruel reality of Compton,  a place where rivalry between gangs causes casualties, similar to a war. A victim of the the ongoing violence was his Uncle Tony, killed at Louis Burgers. Not only is Kendrick poor in a monetary sense, he and his crew are now pouring liquor on the curb in memory of his Uncle Tony.\n\nKendrick’s family have always been portrayed as supportive, but here his Uncle displays the kind of encouragement a lot of rappers and entertainers never experience; a belief in his abilities.\n\nThe shock of losing a supportive figure puts a permanent stain on that Louis Burgers, and exemplifies the deep ties that Kendrick has to his city. His “dreams of living life like rappers do” are interrupted by the pain that gang culture brings, and that pain is not eased by expensive clothing, such as a Louis Vuitton belt.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1158162",
+   "title": "Money Trees by Kendrick Lamar (Ft. Jay Rock) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1158162",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Anna Wise is a part of the group Sonnymoon. She has collaborated with TDE before, on Ab-Soul’s “Double Standards” as well as with Kendrick on “Cartoon and Cereal” and “Bitch, Don’t Kill My Vibe”\n\nThe second round of the bridge is punctuated with machine gun onomatopoeia, used as a reminder of the lifestyle that Kendrick and his homies are following in order to get their “Money Trees.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40146567",
+   "title": "Money Trees",
+   "url": "https://en.wikipedia.org/wiki/Money_Trees",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Money Trees\" is a song by American rapper Kendrick Lamar, taken from his major label debut studio album Good Kid, M.A.A.D City (2012). The song, which appears as the fifth track on the album, features a guest appearance from his Black Hippy cohort, fellow American rapper Jay Rock, and was produced by DJ Dahi. It entered the Billboard Bubbling Under Hot 100 chart at number 19 due to high downloads, following the album's release. The song, mixed by Top Dawg engineer Derek \"MixedByAIi\" Ali, features background vocals from American singer Anna Wise of Sonnymoon. Money Trees samples the 2010 song \"Silver Soul\" by Beach House, as well as vocals from Lamar's \"Cartoon and Cereal\" and interpolates lyrics from E-40's \"Big Ballin' With My Homies\".\nOn June 2, 2015, Jay Rock released the sequel \"Money Trees Deuce\" as a solo record with no feature from Kendrick Lamar.\n\n## Background\n\"Money Trees\" follows the storyline of Good Kid, M.A.A.D City, as Kendrick Lamar reassesses what happened so far in the story. He talks about having sex with his love interest Sherane and going to tell his friends about it. He also assesses his current situation in his hometown Compton, California, and reflecting on the immortalization of his uncle after he was shot. At the end of the track, Lamar's mom calls him again and asks him to bring her car back, a recurring theme of the story. His dad has forgotten about the dominoes he wanted by now, suggesting that Lamar \"has been out of the house for a while, driving around and trying to figure his life out, having just been attacked outside Sherane's house\".\n\n## Critical reception\nThe song was met with acclaim from music critics, and it is widely regarded as one of Lamar's best songs. XXL in their perfect \"XXL\" review, deemed the song a \"tale of hustler's ambitions\". In 2021, Rolling Stone ranked the track at number one on its list of \"The 50 Best Kendrick Lamar Songs\". A similar 2017 list by Complex placed it fifth on their list of \"The Best Kendrick Lamar Songs\", while The Guardian had it sixth on its 2022 list of \"Kendrick Lamar's 20 greatest songs – ranked!\"\nThe track especially received acclaim for the guest verse from Jay Rock. Complex praised Jay Rock's verse, calling it the tenth best guest appearance of 2012. They described his verse as \"stellar\", adding in the verse Rock \"contemplates a life of crime versus one stricken in dire poverty\". XXL included the verse on its 2019 list of the \"35 of the Most Iconic Hip-Hop Guest Verses Since 2000\", stating that Rock \"grounds the tune with a voice wizened by poverty and pushed by pursuit\".\n\n## Commercial performance\nEven without being released as a single, the song spent seven weeks on the US Billboard Bubbling Under Hot 100 Singles chart, peaking at number 19.\n\n## Music video\nOn August 28, 2013, Taj Stansberry revealed that he had begun to shoot a music video with Lamar and Jay Rock for \"Money Trees\". Stansberry, who called the song his favorite song on the album, said upon getting the job to come up with a treatment for the video that was due in a day, he dropped everything right then, and created a website for the idea to present to Lamar. He added: \"I started literally at 9 in the morning and finished at 9 at night\". The video remains unreleased.\n\n## Live performances\nLamar performed \"Money Trees\", alongside Jay Rock at the BET Experience concert at the Staples Center in Los Angeles. The duo also frequently performed the track on Lamar's Good Kid, m.A.A.d city world tour and at the 2013 South by Southwest music festival. On October 15, 2013, Lamar and Jay Rock performed \"Money Trees\" at the 2013 BET Hip Hop Awards. On July 4, 2016, Lamar performed \"Money Trees\" at President Obama's Fourth of July BBQ. On June 19, 2024, during the Pop Out show at the Kia Forum, Lamar performed the first verse of the song, and had Jay Rock raised from the floor to perform his verse.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-32766616",
+   "title": "Good Kid, M.A.A.D City",
+   "url": "https://en.wikipedia.org/wiki/Good_Kid,_M.A.A.D_City",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Money Trees Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Good Kid, M.A.A.D City (stylized as good kid, m.A.A.d city) is the second studio album by the American rapper Kendrick Lamar. It was released on October 22, 2012, by Interscope Records, Top Dawg Entertainment and Dr. Dre's Aftermath Entertainment. The album features guest appearances from Drake, Dr. Dre, Jay Rock, Anna Wise and MC Eiht. It is Lamar's first major label album, after his independently released debut album Section.80 in 2011 and his signing to Aftermath and Interscope the following year.\nGood Kid, M.A.A.D City was recorded mostly at several studios in California, with producers such as Dr. Dre, Just Blaze, Pharrell Williams, Hit-Boy, Scoop DeVille, Jack Splash, and T-Minus, among others, contributing to the album. Billed as a \"short film by Kendrick Lamar\" on the album cover, the concept album tells a coming-of-age story about Lamar's adolescence surrounded by the drug-infested streets and gang lifestyle of his native Compton. Good Kid, M.A.A.D City received widespread acclaim from critics, who praised its thematic scope and Lamar's lyrics. The album debuted at number two on the US Billboard 200, selling 242,000 copies in its first week – earning the highest first-week hip-hop album sales of 2012 from a male artist. It also became Lamar's first album to enter the UK Albums Chart, peaking at number 16, and entering the UK R&B Albums Chart at number two.\nGood Kid, M.A.A.D City has a low-key, downbeat production, with atmospheric beats and subtle, indistinct hooks. It eschews contemporary hip-hop tastes and generally features tight bass measures, subtle background vocals, and light piano. Writers draw comparisons of the music to Outkast's 1998 album Aquemini. Andrew Nosnitsky of Spin cites the music's \"closest point of reference\" as \"the cold spaciousness of ATLiens-era Outkast, but as the record progresses, that sound sinks slowly into the fusionist mud of those sprawling and solemn mid-2000s Roots albums.\" Sasha Frere-Jones of The New Yorker finds its use of \"smooth\" music as a backdrop for \"rough\" scenarios to be analogous to Dr. Dre's G-funk during the early 1990s, but adds that \"Lamar often sounds like Drake ... whose various dreamy styles have very little to do with the legacy of the West.\" Okayplayer's Marcus Moore writes that its \"expansive and brooding\" instrumentals eschew \"California's glossy West Coast funk\" for a \"Dungeon Family aesthetic.\"\nThe cover artwork for Good Kid, M.A.A.D City features a child Lamar, two of his uncles, and his grandfather, with the adults' eyes censored, possibly for privacy reasons. He explained that the reason why he had not censored his own eyes was that the album's story was told through his eyes, and is based around his experiences. The uncle who is holding Lamar also is displaying the Crips gang sign with his hand, and the poster above the head of the uncle features Lamar and his father.\nBefore and after the album's October 2012 release, Lamar toured as a supporting act alongside Drake and Steve Aoki. On May 5, 2013, he began his first headlining tour with the Good Kid, M.A.A.D City World Tour, in West Palm Beach, Florida. The tour consisted of 23 headlining shows, 22 international music festivals, and 15 United States music festivals. The tour ran through August 24, and featured other members of Black Hippy on all US dates.\nOn the week ending October 29, 2022, the album had spent a total of 10 years (520 weeks) on the Billboard 200, making Good Kid, M.A.A.D City the first hip-hop studio album to do so.\nGood Kid, M.A.A.D City was met with widespread critical acclaim. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 91, based on 36 reviews, indicating \"universal acclaim\". Aggregator AnyDecentMusic? gave it 8.6 out of 10, based on their assessment of the critical consensus. It was widely praised by reviewers for Lamar's lyrical ability and narratives.\nReviewing the album for Rolling Stone, Jody Rosen said it \"warrants a place in that storied lineage\" of \"Seventies blaxploitation soundtracks and Nineties gangsta rap blaxploitation revivals\". In the Chicago Tribune, Greg Kot applauded Lamar for giving \"gangsta tropes ... a twist, or sometimes upend[ing] them completely\" on a record that \"brims with comedy, complexity and the many voices in Kendrick Lamar's head.\" Pitchfork's Jayson Greene wrote that \"the miracle of this album is how it ties straightforward rap thrills\" to its \"weighty material\" and narrative, while David Amidon from PopMatters believed the album was simultaneously accessible and substantial, capable of appealing to both underground and mainstream hip-hop listeners. Fact journalist Joseph Morpurgo called it an autobiographical \"triumph of breadth\" and a \"wide-ranging, far-reaching success\". Jaeki Cho of XXL hailed Good Kid, M.A.A.D City as \"one of the most cohesive bodies of work in recent rap memory\" and wrote that each song sounded \"both complexly a",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-56208344",
+   "title": "Cartoon and Cereal",
+   "url": "https://en.wikipedia.org/wiki/Cartoon_and_Cereal",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Cartoon & Cereal Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Cartoon & Cereal\" is a song by American rapper and songwriter Kendrick Lamar, released for digital download on February 14, 2012. Collaborating with Florida-based rapper Gunplay, Lamar originally intended to include the song on his major-label debut album, Good Kid, M.A.A.D City, but was discarded due to sampling issues and the track being leaked online beforehand.\n\n## Critical reception\nJack Law, writing for Fact magazine, described experimentation that Lamar demonstrated on his album Section.80, released a year prior: \"Kendrick's verse is predictably tricky to penetrate, full of multi-layered imagery and word-play, and will doubtless reward further study\". Law further emphasized the unexpected collaboration between Lamar and Gunplay - a collaboration with an avant-garde musician and a \"street\" rapper. Writing for Pitchfork, Jordan Sargent referred to \"Cartoons & Cereal\" as the work of two artists who \"have an anti-social streak that runs through their music\".\nComplex, which listed it as the second best song of 2012, wrote that \"the best song ['Cartoon & Cereal'] that Kendrick Lamar released this year didn't even make the album [Good Kid, M.A.A.D City]\". Music critic Niyah Nel reflected: \"the 'inner voice' like approach on 'Cartoons & Cereal' made just the right impact to lead fans into wondering what to expect from his debut album, and it definitely boosted his ranking as an unmatched lyricist\".\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-74681175",
+   "title": "Silver Soul (song)",
+   "url": "https://en.wikipedia.org/wiki/Silver_Soul_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Silver Soul Beach House song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Silver Soul\" is a song by American dream pop duo Beach House, serving as the second track off their third studio album, Teen Dream (2010). Lead singer Victoria Legrand wrote the song, attaining inspiration from a scene in Twin Peaks, while the duo have described the song to be about a \"dark sexual being\".\nIn the years following its release, the song had received positive commentary from music critics, with a few of them considering it one of the duo's best songs, and was sampled on songs by rappers Kendrick Lamar and Lil Peep. Legrand also directed its music video, included on the DVD version of Teen Dream, which features several silver-painted women hula-hooping. In 2025, the song received gold and silver certifications in the United States and the United Kingdom, respectively.\n\n## Background and writing\nIn 2009, Beach House began working on their third studio album Teen Dream after extensive touring for their second album, Devotion (2008). Eventually signing a label contract with Sub Pop that same year, the entire album was leaked on the internet. It was later released officially on January 26, 2010, along with \"Silver Soul\", appearing as its second track. According to guitarist Alex Scally, one of the lyrics from \"Silver Soul\" was inspired by a scene in \"Episode 14\" of the television series Twin Peaks, where The Giant warns Dale Cooper, \"it is happening again\", which lead vocalist Victoria Legrand had remembered while writing the song. The song also features a \"trailing\" organ at the end of the song, which is used, on Teen Dream, to transition into the next track, \"Norway\".\n\n## Release and reception\nOn December 1, 2009, \"Silver Soul\" was unofficially released on the internet and was taken down shortly per request of Sub Pop. It was later officially released on January 26, 2010, as the second track from the duo's third studio album Teen Dream. In 2013, \"Silver Soul\" was listed as Beach House's best song by John Everhart of Stereogum, while Max Savage Levenson from Paste named it their second-best song in 2015. The song was also sampled on rapper Kendrick Lamar's 2012 song \"Money Trees\". It was also sampled on rapper Lil Peep's 2016 track \"Downtown\", which later saw an official posthumous release to streaming services in 2025 through a sample clearance. On June 10, 2025, \"Silver Soul\" received a gold certification by the Recording Industry Association of America (RIAA), denoting a total of 500,000 units sold in the United States.\n\n## Music video\nThe official music video for \"Silver Soul\" was first premiered on January 22, 2010, by music blog Gorilla vs. Bear, who also premiered four other music videos from the DVD version of Teen Dream earlier that week, with permission from the band and their label, Sub Pop. Directed by Victoria Legrand, the video solely consists of silver-painted women hula-hooping throughout the entire video. Brian Shultz of Punknews stated it \"looks like Goldust's lair... with hula hoops\". According to Legrand, inspiration for the video originated from a narrative she had imagined in her head while writing the song, subsequently explaining her visions and Scally's approval of such concept:\n\nI saw this girl, I saw the hula hoops, I saw the silver, I saw the shower and the leg; it was one after another and I was just like, \"What am I going to do? I have all these things in my brain?\" So I talked about it with Alex and he supported the idea of me making the video, even though I had no experience. And I felt compelled to do it because the vision was so strong.\n\n## Personnel\nCredits adapted from the liner notes of Teen Dream.\nBeach House\n\nVictoria Legrand\nAlex Scally\nAdditional musicians\n\nDaniel Franz – drums; percussion\nProduction\n\nChris Coady – production, engineering, mixing\nBeach House – production; arrangement\nNilesh Patel – mastering",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

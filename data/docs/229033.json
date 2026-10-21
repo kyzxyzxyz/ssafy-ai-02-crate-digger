@@ -1,0 +1,321 @@
+{
+ "song_id": 229033,
+ "full_title": "Workinonit by J Dilla",
+ "queries": [
+  "Workinonit J Dilla song",
+  "Yes It’s You Charles Sherrell song",
+  "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+  "Six Figures Skillz song",
+  "Donuts J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Workinonit J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Workin' on It",
+   "url": "https://en.wikipedia.org/?curid=10889652",
+   "query": "Workinonit J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sheet Music (10cc album)",
+   "url": "https://en.wikipedia.org/?curid=6138506",
+   "query": "Workinonit J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Raymond Scott",
+   "url": "https://en.wikipedia.org/?curid=146562",
+   "query": "Workinonit J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Love Life, Thank You",
+   "url": "https://en.wikipedia.org/?curid=33532001",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Poverty's Paradise",
+   "url": "https://en.wikipedia.org/?curid=4625068",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No Can Do",
+   "url": "https://en.wikipedia.org/?curid=20124378",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Numero Group discography",
+   "url": "https://en.wikipedia.org/?curid=76598372",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Glenn Henry (band leader)",
+   "url": "https://en.wikipedia.org/?curid=46422472",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Buffalo Gals (Malcolm McLaren song)",
+   "url": "https://en.wikipedia.org/?curid=27998343",
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Hey DJ (The World's Famous Supreme Team song)",
+   "url": "https://en.wikipedia.org/?curid=24652618",
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Malcolm McLaren",
+   "url": "https://en.wikipedia.org/?curid=149007",
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Malcolm McLaren discography",
+   "url": "https://en.wikipedia.org/?curid=29952993",
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Double Dutch (song)",
+   "url": "https://en.wikipedia.org/?curid=12404932",
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Breaks (song)",
+   "url": "https://en.wikipedia.org/?curid=10724579",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Con Calma",
+   "url": "https://en.wikipedia.org/?curid=59821068",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "With Love (Hilary Duff song)",
+   "url": "https://en.wikipedia.org/?curid=8644154",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nipsey Hussle",
+   "url": "https://en.wikipedia.org/?curid=25965399",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Favourite Things",
+   "url": "https://en.wikipedia.org/?curid=9193062",
+   "query": "Six Figures Skillz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts EP: J. Rocc's Picks",
+   "url": "https://en.wikipedia.org/?curid=11009963",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-229033",
+   "title": "Workinonit by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-workinonit-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "With one of the most memorable beats on the album, Dilla uses choppy samples to create a smooth sound scape at a perfect opening track to his last record created while alive, Donuts.\n\nThis track placed #38 on Complex Magazine’s list of “Best Rock Samples in Rap History.”\n\nSinger Dwele later sampled this track for his 2008 tribute to the late J Dilla, “Workin' on it,” seen below.\n\nhttp://www.youtube.com/watch?v=QI-J9NRns1I",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-148008",
+   "title": "Buffalo Gals by Malcolm McLaren & The World's Famous Supreme Team — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Malcolm-mclaren-and-the-worlds-famous-supreme-team-buffalo-gals-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the first truly influential British hip hop records. Following a journey to New York, Malcolm McLaren discovered the burgeoning hip hop scene and decided to put his own take on the sound. It was one of the first hip hop records to employ scratching, as Trevor Horn states:\n\nThe thing about scratching back in 1982, 1983, or whenever it was I did McLaren was that it was unheard-of over here. And actually ‘Buffalo Girls’ is the first rap record ever. The only other record with scratching before ‘Buffalo Girls’ that I know of was Grandmaster Flash’s ‘On The Wheels Of Steel’, which is where he’s just using a record and dubbing it — but not performing on top of it and having rapping and singing all on the same thing. So ‘Buffalo Girls’ was the first record and, believe me, it was no easy thing to work out. We were on it for weeks! It was one of those daft ideas. We had the World’s Famous Supreme Team but the World’s Famous Supreme Team were very conservative. I showed them the Fairlight — I thought their heads would explode, but instead their eyes went blank and they just wanted decks. Once I started to say ‘digital Mellotron’ — phew, it was a non-starter!\n\nNot only was it sonically forward thinking, but the music video that accompanied it was the first to introduce a British audience to what hip hop is supposed to look like. The scratching, the breakdancing, the fashion, the rapping, and the graffiti – straight from the birthplace of hip hop, New York.\n\nA version on Malcolm’s Duck Rock album features a unique intro from The World’s Famous Supreme Team.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-119850b9-540d-4209-92a6-12cf078a3ca7",
+   "title": "Workinonit by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/119850b9-540d-4209-92a6-12cf078a3ca7",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Workinonit (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Yes It’s You - Charles Sherrell: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Buffalo Gals - Malcolm McLaren & The World’s Famous Supreme Team: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Six Figures - Skillz: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, hardcore hip hop)\n- 샘플링: The Worst Band in the World - 10cc: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: pop, art rock, pop rock)\n- 샘플링: The New Style - Beastie Boys: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, rap rock, east coast hip hop)\n- 샘플링: Pee-Wee’s Dance - Joeski Love: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: King of the Beats - Mantronix: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: hip hop, electro-funk, house)\n- 샘플링: Sprite : Melonball Bounce - Raymond Scott: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: jazz, electronica, composers)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2254514",
+   "title": "Workinonit by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2254514",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The longest track, and one involving the most samples, “Workinonit” acts as a nice introduction to one of Dilla’s most emotional and meaningful works, Donuts. Four out of the six samples in this song are used in beats later on in the album.\n\nThe main vocal and chord samples, along with the name of the song, stem from 10cc’s song, “The Worst Band in the World.”\n\nMinor samples include Beastie Boys' “The New Style” and Mantronix’s “King of the Beats” throughout the song, Sweet Charles' “Yes It’s You” at 0:40, Joe Ski Love’s “Peewee’s Dance” at 1:46, Raymond Scott’s “Sprite: Melonball Bounce” at 1:53, and Malcolm McLaren’s “Buffalo Gals” at 2:25.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13638049",
+   "title": "Workinonit by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13638049",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 10cc song “The Worst Band in the World” features a shift in perspective from singer to song itself, and this sample is from that section. By including this, Dilla opens the album nicely, as the record itself requests it be played and hence listened to.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3915936",
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/wiki/Donuts_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Workinonit J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donuts is the second studio album by the American hip hop producer J Dilla, as well as the final album to be released in his lifetime. It was released on February 7, 2006, by Stones Throw Records, on his 32nd birthday, just three days before his death. Produced in 2005, it is an instrumental hip-hop album structured in an infinite loop, consisting of 31 tracks with 34 different samples from rock, jazz, and soul.\nDilla's health began to decline following a tour in early 2002. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and lupus; he spent the following years in and out of hospitals, including a stay at the Cedars-Sinai Medical Center in 2005. He continued producing music in his free time. Conflicting accounts exist regarding the recording of Donuts; one states Dilla produced the album at the Cedars-Sinai Medical Center, while another, presented by writer Dan Charnas, states it originated as a homemade demo tape that was later finalized by Stones Throw art director Jeff Jank.\nDonuts received widespread critical acclaim for its dense, eclectic sampling and its perceived confrontation of mortality. Pitchfork placed the album at number 38 on their list of the top 50 albums of 2006, and at number 66 on their list of the top 200 albums of the 2000s. In 2020, Rolling Stone ranked the album at 386 in their 500 Greatest Albums of All Time. It is regarded by fans and critics alike as J Dilla's magnum opus, a classic of instrumental hip-hop, and one of the most influential hip-hop albums of all time, with artists of many genres citing it as an inspiration.\nFollowing the release of two albums with Slum Village, J Dilla left the group to focus on his solo career. In 2001, he released Welcome 2 Detroit. Shortly after, he got signed by MCA. However, the label shelved his second solo album. During that period, he also started working with Madlib, with the duo releasing Champion Sound in 2003 through Stones Throw. In the process, he befriended people running the label and continued working with them, releasing Donuts through the label.\nHints of Donuts emerged as early as 2001, during J Dilla's interview with DJ and record label owner Gilles Peterson, while promoting his debut solo album, Welcome 2 Detroit (2001). When asked about the direction of the album, J Dilla emphasized that listeners should expect something completely new.\nTwo different accounts exist regarding the recording of Donuts; according to the popular version, J Dilla worked on the album at the Cedars-Sinai Medical Center. According to this narrative, most (or a small part) of Donuts was recorded at the hospital, using a portable turntable and Boss SP-303 sampler.  Throughout the years, J Dilla shared his latest work with friends and colleagues using short demo records, called \"beat tapes\". He played one of them, titled Donuts, to Madlib and Peanut Butter Wolf, the founder of Stones Throw, who then shared it with other members of the label. All of them loved it, but Eothen \"Egon\" Alapatt, Stones Throw's general manager, did not want to release it, since he thought J Dilla should instead work on a sequel to Champion Sound. Peanut Butter Wolf convinced him that they should release an instrumental album, as J Dilla was unable to record vocals due to his deteriorating condition. They brought vinyl records, portable turntables and samplers to the hospital, allowing J Dilla to work on the album. Concerns over compensation began to arise as Stones Throw was a small company at the time. The label agreed on a deal where it was going to own Donuts as an asset while allowing J Dilla to sell his beats from the album to other artists.\nDan Charnas, the author of Dilla Time, presented a different version of events. According to his 2022 book, written based on nearly 200 interviews he conducted, the album began as a beat tape made by J Dilla but was largely finished by Stones Throw's art director Jeff Jank. Citing people close to J Dilla, Charnas asserted that the original version of Donuts was not recorded in the hospital, but rather at home, using Pro Tools audio editing software. He pointed out that time stretching used throughout the album is impossible to achieve on an Akai MPC drum machine J Dilla used previously. The author concluded that while publications created the \"dramatic creation story\" of Donuts, based on the reports of J Dilla's condition and equipment being placed in his hospital room, Stones Throw, who at the time faced financial difficulties, chose not to refute it, as it increased popularity of the record and consequently its sales.\nWhen Peanut Butter Wolf refused to ask J Dilla, weakened, for any new material, Jeff Jank came up with an idea to release an extended version of the Donuts beat tape, which originally consisted of 27 tracks and was shorter than 30 minutes. However, when they asked J Dilla about making a longer version, he replied: \"Why don't y'all do that?\" Jank agreed to work on the album, while J Dilla focused on The Shi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-27998343",
+   "title": "Buffalo Gals (Malcolm McLaren song)",
+   "url": "https://en.wikipedia.org/wiki/Buffalo_Gals_(Malcolm_McLaren_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Buffalo Gals Malcolm McLaren & The World’s Famous Supreme Team song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Buffalo Gals\" is a 1982 hip hop single released by Malcolm McLaren and the World's Famous Supreme Team,  which was later included on McLaren's 1983 album Duck Rock. The song is composed of extensive scratching with calls from square dancing. The music video prominently features the Rock Steady Crew and was filmed all around the city of NYC.\n\n## History\nWhile in New York City looking for a support act for Bow Wow Wow, McLaren got the idea for the song when he went to an outdoor concert (known as a \"Block Party\") by Afrika Bambaataa and Universal Zulu Nation. This is where he was exposed to hip-hop for the first time and discovered the scratching technique he would use on this song. Most of the scratching and the beat of the song were composed by Trevor Horn.\nCharisma Records were not initially keen on releasing the song, but relented after a strong positive response to the first broadcast of the track by DJ Kid Jensen.\n\n## Recording\nIn the liner notes for Duck Rock, McLaren wrote that this track was \"recorded with the World's Famous Supreme Team and Zulu singers backing them up with the words 'she's looking like a hobo.' The performance by the Supreme Team may require some explaining, but suffice to say they are DJs from New York City who have developed a technique using record players like instruments, replacing the power chord of the guitar with the needle of a gramophone, moving it manually backwards and forwards across the surface of a record. We call it scratching.\"\nTrevor Horn recalled the recording: \"By the time Malcolm McLaren arrived, I'd got a Fairlight ... By the time I did McLaren I'd bought an Oberheim sequencer and drum machine, a DMX and a DSX. I told the World's Famous Supreme Team to tell me their favourite drum beat. It took a couple of hours for them to actually communicate it to me, but once I'd got it, that was 'Buffalo Girls': 'du du — cha — du du — cha'. That was done on this DMX and DSX and they just scratched on top of that.\"\n\n## Re-release\nMcLaren and the World's Famous Supreme Team released a record based on the song that includes several remixes, released on 25 September 1998 by Virgin Records, titled \"Buffalo Gals Back to Skool\". The record includes KRS-One, Rakim, Henri Scars Struck and Stephen Hague, among others.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nYancey died on February 10, 2006, at his home in Los Angeles, three days after the release of his final album, Donuts. Maureen said that the cause was cardiac arrest. He is buried at Forest Lawn in Glendale, California.\nA Yancey-inspired donut shop opened in Detroit on May 3, 2016, to a great reception. Created by Yancey's uncle Herman Hayes to honor his nephew's legacy, it sold out of donuts three times on its first day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

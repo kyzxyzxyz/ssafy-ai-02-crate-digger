@@ -1,0 +1,286 @@
+{
+ "song_id": 1187111,
+ "full_title": "Ya Mama by Fatboy Slim",
+ "queries": [
+  "Ya Mama Fatboy Slim song",
+  "Shake Whatcha Mama Gave Ya Stik E. and The Hoodz song",
+  "Block Rockin’ Beats The Chemical Brothers song",
+  "The Kettle Colosseum song",
+  "Halfway Between the Gutter and the Stars album",
+  "Fatboy Slim"
+ ],
+ "candidates": [
+  {
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/?curid=12903134",
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Break from the Norm",
+   "url": "https://en.wikipedia.org/?curid=4061802",
+   "query": "Shake Whatcha Mama Gave Ya Stik E. and The Hoodz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Raheem Rah-Nyse Gibson",
+   "url": "https://en.wikipedia.org/?curid=46928028",
+   "query": "Shake Whatcha Mama Gave Ya Stik E. and The Hoodz song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Block Rockin' Beats",
+   "url": "https://en.wikipedia.org/?curid=7789480",
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Chemical Brothers",
+   "url": "https://en.wikipedia.org/?curid=31628",
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dig Your Own Hole",
+   "url": "https://en.wikipedia.org/?curid=557014",
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Chemical Brothers discography",
+   "url": "https://en.wikipedia.org/?curid=12224434",
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brotherhood (The Chemical Brothers album)",
+   "url": "https://en.wikipedia.org/?curid=18116422",
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Valentyne Suite",
+   "url": "https://en.wikipedia.org/?curid=4582099",
+   "query": "The Kettle Colosseum song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Those Who Are About to Die Salute You",
+   "url": "https://en.wikipedia.org/?curid=10389485",
+   "query": "The Kettle Colosseum song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/?curid=571634",
+   "query": "The Kettle Colosseum song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=11090484",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunset (Bird of Prey)",
+   "url": "https://en.wikipedia.org/?curid=10470143",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Right Here, Right Now (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=5362410",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Praise You",
+   "url": "https://en.wikipedia.org/?curid=2896867",
+   "query": "Fatboy Slim",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1187111",
+   "title": "Ya Mama by Fatboy Slim — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-ya-mama-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Other than the samples mentioned below, this track also samples Let the Rhythm Pump by Doug Lazy and Shake Whatcha Mama Gave Ya by Stik E & the Hoodz.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-181000",
+   "title": "Block Rockin' Beats by The Chemical Brothers — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-chemical-brothers-block-rockin-beats-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The second single from Dig Your Own Hole, #1 in the British charts for a week in Feburary 1997",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1423880",
+   "title": "The Kettle by Colosseum — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Colosseum-the-kettle-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "i love it",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-530123b9-7c3e-46cd-a975-bf5c881748b8",
+   "title": "Ya Mama by Fatboy Slim — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/530123b9-7c3e-46cd-a975-bf5c881748b8",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ya Mama (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: Shake Whatcha Mama Gave Ya - Stik E. and The Hoodz: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Block Rockin’ Beats - The Chemical Brothers: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: electronic, breakbeat, dance)\n- 샘플링: The Kettle - Colosseum: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: progressive rock, jazz rock, 2008 universal fire victim)\n- 샘플링: Let the Rhythm Pump - Doug Lazy: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11797189",
+   "title": "Ya Mama by Fatboy Slim — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11797189",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The “Push the tempo” lyric is sampled from from Doug Lazy’s song, “Let The Rhythm Pump”.  The “Shake Whatcha Mama Gave Ya” lyric is sampled from Stik E & The Hoodz’s song, “Shake Whatcha Mama Gave Ya”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-12903134",
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/wiki/Song_for_Shelter/Ya_Mama",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Ya Mama Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Song for Shelter\"/\"Ya Mama\" is a double A-side single by British big beat musician Fatboy Slim, released in September 2001. Both songs are on his 2000 album Halfway Between the Gutter and the Stars. \"Ya Mama\" is on the Charlie's Angels soundtrack and film and in a trailer for Spy Kids. The single peaked at No. 30 on the UK singles chart. Both songs were omitted from his 2006 greatest hits compilation Why Try Harder.\n\"Song for Shelter\" is the first song on the single and the final and longest song on the album Halfway Between the Gutter and the Stars, lasting over 11 minutes, with the last two and a half minutes being the hidden track, \"Talkin' bout My Baby (Reprise)\". \"Song for Shelter\" features Roger Sanchez and Roland Clark. A remix for the song by The Chemical Brothers was made and released as a separate single.\n## \"Ya Mama\"\n\"Ya Mama\", often mistitled \"Push the Tempo\", is the second song in the single and is featured on the soundtrack of Charlie's Angels.\nThe song contains various samples; the guitar riffs are sampled from \"The Kettle\" by Colosseum from their 1969 album Valentyne Suite. The \"Push the tempo\" vocals are taken from \"Let the Rhythm Pump\" by Doug Lazy. The \"Shake what ya mama gave ya\" vocals are sampled from \"Shake Whatcha Mama Gave Ya\" by Stik E & The Hoodz produced by platinum producer Frankie Cutlass.\nSometimes, the single is known as \"Ya Mama/Song for Shelter\" instead of the titles appearing the other way around. This title is given to several import editions.\nThe music video of \"Ya Mama\" was produced by Traktor, a collective also known for producing Basement Jaxx's \"Where's Your Head At?\" video and Madonna's music video for \"Die Another Day\". The song's music video is centered on a tape of the song which makes its listeners unwillingly enter into chaotic uncontrolled arm movements, trembling, dancing, to their own amazement as well as the other persons'. Tom and Jerry shorts Baby Puss and Jerry and Jumbo, predominantly the audio of the girl from the former, can be heard in the background inbetween breaks in the song, airing on Cartoon Network.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-7789480",
+   "title": "Block Rockin' Beats",
+   "url": "https://en.wikipedia.org/wiki/Block_Rockin%27_Beats",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Block Rockin’ Beats The Chemical Brothers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Block Rockin' Beats\" is a song recorded and produced by British big beat duo the Chemical Brothers. Released in March 1997 by Freestyle Dust and Virgin Records as the second single and opening track from their second studio album, Dig Your Own Hole (1997), it topped the UK Singles Chart and peaked at number 40 on the US Billboard Modern Rock Tracks chart. It received a Grammy Award for Best Rock Instrumental Performance. The accompanying music video was directed by Nic Goffey and Dominic Hawley.\nTwo different edits of \"Block Rockin' Beats\" exist: the version found on Dig Your Own Hole has an intro, while the version released as a single begins with the bass line. The B-side \"Morning Lemon\" is also available on the second disc of the limited edition Singles 93–03. In 2005, Blender magazine included the song on their ranking of the \"Greatest Songs Since You Were Born\", while LA Weekly ranked it number 14 in their list of \"The 20 Best Dance Music Tracks in History\" in 2015.\n\n## Samples\nThe drums are sampled from \"Changes\" by Bernard Purdie. The vocals, \"Back with another one of those block rockin' beats\" is a sample from American rapper Schoolly D's 1989 song \"Gucci Again\".\nAnother reviewer wrote that the track uses (without compensation) the bass line from the track \"Coup\" by 23 Skidoo. The opening bass riff resembles the intro from the Pink Floyd song \"Let There Be More Light\", while the bass sound has been sampled from The Crusaders' song \"The Well's Gone Dry\".\n\"Morning Lemon\" opens with a vocal sample of a man singing \"Morning lemon\", and ends with a sample of Ice Cube saying \"Take that, motherfuckers!\" (from his song \"What They Hittin' Foe?\").\n\n## Critical reception\nNME made the song their single of the week. Stephen Thomas Erlewine from AllMusic noted the \"slamming cacophony\" of the song, \"where hip-hop meets hardcore techno, complete with a Schoolly D sample and an elastic bass riff.\" He added, \"Everything is going on at once in 'Block Rockin' Beats', and it sets the pace for the rest of the record, where songs and styles blur into a continuous kaleidoscope of sound.\" Larry Flick from Billboard magazine described it as a \"genre-spanning revelation\", and stated that \"after one spin, you'll be chanting the hook for hours, and the blend of scratchy funk beats and acidic keyboards are sure to get the body moving.\" The Daily Vault's Sean McCarthy commented, \"Beginning with a funky bass beat, the music explodes with a blast of sonic fury. The music itself is fit for dance halls, but what's striking about the leadoff track is the confidence that Simmons and Rowlands display\". David Browne from Entertainment Weekly remarked the \"burning-down-the-disco break beats\". \nIrish Evening Herald said tracks like this are based on infectious melodies \"that stick in your head for ages.\" Sally Stratton from Music & Media noted its \"frenetic pace\". British magazine Music Week gave it a score of four out of five, adding that \"this chunky techno/hip hop sound clash finds the Chemicals at their most in-your-face\". Gerald Martinez from New Sunday Times viewed it as \"thunderous\". A reviewer from People Magazine said that on the \"cacophonous, turbo-charged\" track, the duo \"borrow heavily from hip hop’s cut-and-paste production methods\". David Fricke from Rolling Stone named \"Block Rockin' Beats\" the \"Whole Lotta Love\" of Dance Floor '97. Terri Sutton from Salon described it as \"incorrigible\", with its \"frantic faux guitar interplay, funky bass and underwater detonations.\" Sunday Mirror commented, \"The dance kings follow up the Noel Gallagher flavoured No 1 'Setting Sun' with an even noisier mess of thumping drums and wailing guitars. No celebrity vocals this time but who needs them.\"\n\n## Chart performance\n\"Block Rockin' Beats\" peaked at number one during its first week on the UK Singles Chart on 30 March 1997. It spent one week at the top position before dropping to number eight the following week. The single also reached number two on the UK Dance Singles Chart and entered the top 10 in Finland, Iceland, and Ireland. Additionally, it was a top-20 hit in Norway and Sweden, as well as on the Eurochart Hot 100, where it peaked at number 12 in April 1997.\nIn Australia and New Zealand, \"Block Rockin' Beats\" charted at numbers 28 and 29, respectively. In the United States, the song charted on three different Billboard charts: number five on the Bubbling Under Hot 100 Singles chart, number 11 on the Maxi-Singles Sales chart and number 40 on the Modern Rock Tracks chart. In Canada, it reached numbers nine and six on the RPM Dance and Alternative 30 charts, respectively. \"Block Rockin' Beats\" received a silver record in the UK, after 200,000 singles were sold.\n\n## Impact and legacy\nIn 2003, English music journalist Paul Morley included \"Block Rockin' Beats\" in his list of \"Greatest Pop Single of All Time\". In 2005, Blender ranked it number 346 in their \"Greatest Songs Since You Were Born\". In 2013, Complex included it in their list of \"The 15 Best Songs From the Electronica Era\". A writer remarked that \"there was something about the combined fury of that Schoolly D vocal sample, that hypnotic bassline and those big drums that turned this one into an anthem for the breakbeat set.\" In 2015, LA Weekly ranked it number 14 in their list of \"The 20 Best Dance Music Tracks in History\". \nIn 2020, BBC included \"Block Rockin' Beats\" in their list of \"30 Tracks That Shaped Dance Music Over the Last 30 Years\". Jack Needham commented, \"Not only was the song an undeniable ear worm, but it took the art of sampling to a new level - borrowing its drums from Bernard Purdie and its vocals from US rapper Schoolly D. There have even been suggestions that the track covertly samples Pink Floyd too.\" Same year, Mixmag featured the track in their \"The Best Basslines in Dance Music\", writing, \"The bassline here forms one of the most memorable intros in the Chemical Brothers' canon, and continues to serve as a rock solid foundation throughout the explosive track.\" In 2022, Classic Pop ranked it number 25 in their list of the top 40 dance tracks from the 90's. In 2025, Billboard magazine ranked it number four in their list of \"The 100 Best Dance Songs of All Time\", adding, \"At their best, the Mancunian duo had a way of crafting songs where it felt like not only would the party never end, but it would somehow get better with every passing second. After this one, the block was forever rocked.\"\n\n## Credits and personnel\nCredits are lifted from the Dig Your Own Hole album booklet.\nStudios\n\nRecorded at Orinoco Studios (South London, England)\nMastered at The Exchange (London, England)\nPersonnel\n\nThe Chemical Brothers – production\nTom Rowlands – writing\nEd Simons – writing\nSchoolly D – writing (as Jesse Weaver)\nSteve Dub – engineering\nMike Marsh – mastering",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571634",
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/wiki/Halfway_Between_the_Gutter_and_the_Stars",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Kettle Colosseum song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Halfway Between the Gutter and the Stars is the third studio album by English electronic music producer Fatboy Slim. It was first released on 6 November 2000 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album features contributions from Macy Gray, Ashley Slater, Bootsy Collins, Roland Clark, and Roger Sanchez, and its title, referenced in the song \"Weapon of Choice\", is an allusion to the Oscar Wilde quote \"We are all in the gutter, but some of us are looking at the stars.\"\nHalfway Between the Gutter and the Stars received generally positive reviews. Robert Christgau of The Village Voice wrote \"this is where Norman Cook achieves the nonstop stupidity breakbeats alone could never bring him\", calling it \"All shallow, all pure as a result—pure escape, pure delight, and, as the cavalcade of gospel postures at the end makes clear, pure spiritual yearning. Transcendence, we all want it.\" The A.V. Club called it \"a big load of disposable fun and funk that's fluffier than cotton candy and just as weighty\".\nPitchfork wrote, \"After enjoying a few years of relative popularity, it seems big-beat's appeal and relevance are waning. [...] After listening to Slim's latest, Halfway Between the Gutter and the Stars, it seems we've reached come-down time. And surprise! It's no fun at all ... The problem lies more with the everchanging landscape of electronic music and the dying big-beat genre than it does with his technical skill.\" Entertainment Weekly called it \"Melodically repetitive, the songs only intermittently approach the energizing highs of earlier Fatboy cuts.\" Spin called it a \"post-masterpiece puzzler where the kicks just keep getting harder to find, spread-eagle between pop limitations and artistic aspirations.\" In 2006, Tim O'Neil of PopMatters said the album was \"extremely underrated\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4582099",
+   "title": "Valentyne Suite",
+   "url": "https://en.wikipedia.org/wiki/Valentyne_Suite",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Kettle Colosseum song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Valentyne Suite is the second album released by the band Colosseum. It was Vertigo Records' first album release, and reached number 15 in the UK Albums Chart in 1969. The album peaked at number 18 in Australia in 1970.\nThough the song \"The Kettle\" is officially listed as having been written by Dick Heckstall-Smith and Jon Hiseman, a credit which is confirmed by Hiseman's liner notes for the album, bassist and producer Tony Reeves later claimed that it was written by guitarist and vocalist James Litherland. The song's riff was later interpolated in three songs, notably \"Ya Mama\" by Fatboy Slim.\n\n## Reception\nAllMusic derided the first three tracks, referring to \"The Kettle\" and \"Butty's Blues\" as, \"tarted-up 12-bar blues\", and claiming that \"Elegy\" was beyond James Litherland's abilities as a vocalist. They were more approving of the rest of the album, and described Dave Greenslade's solo on \"The Valentyne Suite\" as, \"something to offer a challenge to vintage Keith Emerson, but with swing.\" They were critical of Litherland and Reeves's playing on the song, however, and concluded, \"In retrospect this might not quite be the classic it seemed at the time, but it remains listenable...\"\n\n## Colosseum\nDave Greenslade – Hammond organ, vibraphone, piano, backing vocal on \"The Machine Demands a Sacrifice\"\nDick Heckstall-Smith – saxophones\nJon Hiseman – drums, machine on \"The Machine Demands a Sacrifice\"\nJames Litherland – guitars, lead vocals\nTony Reeves – bass guitars\n\n## Guest musicians\nNeil Ardley – conductor on \"Butty's Blues\", string arrangement on \"Elegy\"\nBarbara Thompson – flute on \"The Machine Demands a Sacrifice\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

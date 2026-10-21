@@ -1,0 +1,537 @@
+{
+ "song_id": 3756523,
+ "full_title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR)",
+ "queries": [
+  "Ghost Town Kanye West song",
+  "Take Me for a Little While Vanilla Fudge song",
+  "Someday Shirley Ann Lee song",
+  "Ye Kanye West album",
+  "Kanye West",
+  "Ghost Town Kanye West sample clearance"
+ ],
+ "candidates": [
+  {
+   "title": "Ghost Town (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=57695553",
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ghost Town",
+   "url": "https://en.wikipedia.org/?curid=21192537",
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=49628307",
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kids See Ghosts",
+   "url": "https://en.wikipedia.org/?curid=57174905",
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vanilla Fudge",
+   "url": "https://en.wikipedia.org/?curid=162169",
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Vanilla Fudge (album)",
+   "url": "https://en.wikipedia.org/?curid=1758809",
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Keep Me Hangin' On",
+   "url": "https://en.wikipedia.org/?curid=1236851",
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vanilla Ice",
+   "url": "https://en.wikipedia.org/?curid=180532",
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Charlie and the Chocolate Factory",
+   "url": "https://en.wikipedia.org/?curid=57766",
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shirley Chisholm",
+   "url": "https://en.wikipedia.org/?curid=567269",
+   "query": "Someday Shirley Ann Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "4th Dimension (song)",
+   "url": "https://en.wikipedia.org/?curid=57636033",
+   "query": "Someday Shirley Ann Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donny Hathaway",
+   "url": "https://en.wikipedia.org/?curid=526562",
+   "query": "Someday Shirley Ann Lee song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Peggy Lee",
+   "url": "https://en.wikipedia.org/?curid=25147",
+   "query": "Someday Shirley Ann Lee song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ye (album)",
+   "url": "https://en.wikipedia.org/?curid=57178369",
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Cuck (album)",
+   "url": "https://en.wikipedia.org/?curid=79623804",
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased projects by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=78642401",
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bully (album)",
+   "url": "https://en.wikipedia.org/?curid=78202554",
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West albums discography",
+   "url": "https://en.wikipedia.org/?curid=2428820",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Kid Cudi",
+   "url": "https://en.wikipedia.org/?curid=19583036",
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "T.I.",
+   "url": "https://en.wikipedia.org/?curid=1532027",
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Solange Knowles",
+   "url": "https://en.wikipedia.org/?curid=543892",
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2019 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=59472732",
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3756523",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-ghost-town-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ghost Town” is perhaps the standout track on ye—at any rate, it’s the album’s sonic climax. Assisted by PARTYNEXTDOOR and long-time collaborator Kid Cudi, Kanye places Jersey newcomer 070 Shake center stage. The record culminates in her triumphant and memorable two-minute-long outro which captures Kanye’s feeling of liberation:\n\nAnd nothing hurts anymore, I feel kinda free\n\nThe song is somewhere between high up and down low: Cudi’s mournful vocals express the feeling of being unloved and rejected, then Shake deliriously chants about feeling free, almost invincible. Painting a picture of deep depression and manic euphoria side by side, “Ghost Town” essentially is the musical epitome of Kanye’s bipolar disorder, which is one of the central themes of the album.\n\nKanye also once again demonstrates his knack for making good use of relatively odd samples. The short track “Someday” by Shirley Ann Lee serves as the intro before Royal Jesters’s “Take Me For a Little While” from 1965 builds drums and guitar and serves as the lyrical template for Cudi’s chorus.\n\nInterestingly, Shake revealed that they finished the song on the day of the album’s release, which was also the day of Kanye’s listening party. Some earlier version of the song was apparently destined to feature on Kanye and Cudi’s collaborative album KIDS SEE GHOSTS, as the title “Ghost Town” appeared on an early tracklist. Eventually, KSG came with a sequel to “Ghost Town” called “Freeee”.\n\n“Ghost Town” was voted best song of 2018 by the Genius Community!",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3763530",
+   "title": "Take Me for a Little While by Vanilla Fudge — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Vanilla-fudge-take-me-for-a-little-while-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Take Me For a Little While was written by American songwriter Trade Martin, and has also been covered by the likes of Evie Sands, Jackie Ross (both released in 1965) and Dusty Springfield (released the same year as Vanilla Fudge’s version.\nWhich version of the song inspired Vanilla Fudge to record their own cover isn’t immediately obvious – it’s not even clear which of Sands or Ross’s recordings were released first in 1965.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1119891",
+   "title": "Take Me For A Little While by Dave Edmunds — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Dave-edmunds-take-me-for-a-little-while-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is a cover of the song “Take Me For A Little While” by Evie Sands in 1969.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-9405327",
+   "title": "leavemealone by Fred again.. & Baby Keem — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Fred-again-and-baby-keem-leavemealone-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The first ever Fred again x Baby Keem collab that delivers an energetic drum & bass style on their long-awaited track, “leavemealone.” The song uses chopped-up vocals from Keem’s 2019 song, “BULLIES” and The Melodic Blue 2021 cut, “south africa”.\n\nFirst heard in Fred’s set at the Byline Bank Aragon Ballroom in Chicago, the song would become a fan favourite thanks to its “glitchy” production along with the implementation of rapper Baby Keem to the song. While still being played at shows, the track wasn’t finished and still needed its vocals to be cleaned up from the long months of August and now. Fred would sarcastically address this in an Instagram post on October 24, quoting:\n\nDoes anyone have baby keems number?\n\nIt would not be until November 21 that he was able to contact him and get sample clearance for the release of the song, showing a screenshot of the call on his Instagram story.\n\n\n\nOn December 6, Fred posted a string of stories previewing the song and ended it with an announcement for the release of the song that Friday. The cover art depicts Fred with a crowd around him, making a clear reference to his famous 2022 set at the Boiler Room.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-69a96bec-b69c-482a-95fc-40dfde41f0b2",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/69a96bec-b69c-482a-95fc-40dfde41f0b2",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ghost Town (Kanye West)의 샘플링 관계를 확인한 결과.\n- 샘플링: Take Me for a Little While - Vanilla Fudge: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: psychedelic, rock, classic pop and rock)\n- 샘플링: Someday - Shirley Ann Lee: Genius와 MusicBrainz 모두 기록\n- 샘플링: Take Me for a Little While - Royal Jesters: MusicBrainz에만 기록, Genius에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14697304",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14697304",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This refers to the psychology behind self-harm. While some people cut or burn themselves as punishment, others do it because they feel emotionally numb—they inflict pain on themselves in order to feel alive again. This might relate to the euphoria some people experience from self-harm. Pain releases endorphins into the bloodstream, sometimes resulting in a natural high.\n\nIn a 2018 interview with Rolling Stone soon after the release of the album, 070 Shake explained the lyric as a metaphor for being numb to pain:\n\nIf you burn it a lot, burn it hard enough, you will actually bleed. A lot of people asked me about that line: ‘Do you know what a stove is?’ Bro, if you burn it for long enough, you’re going to bleed. It gets to the point where it’s so numb that you don’t even feel it. When it bleeds, it’s so numb that you don’t even feel it. It was a whole metaphor.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14699526",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14699526",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Being a child is usually perceived as a symbol of innocence. As an adult, we experience the world based on our past and what we’ve felt and learned along the way. Many of us have lost the innocence of youth and the ability to see clearly without a filter of past experiences, everything is colored by “how things should be.” We’re more often in a teaching mode than a learning mode that allows us to see things as children see them.\n\nAs adults, we often get caught up in the system. Most of us are self-conscious and care too much about how we are perceived and what people think about us. As we go through adulthood, a lot of us become more opinionated, and we start focusing on material matters like money and appearance above everything else.\n\nA child lives in their own world; a world free of stereotypes, social constructs and political ideologies—they are connected to nature.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14692866",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14692866",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On the surface, this sounds like a confession from Kanye (spoken through Cudi) that his one true desire is simply to be loved and adored, with 2018 outbursts attempts to make the masses love him.\n\nHowever, in the context of the song as a battle of internal personas, it’s not so much directed at “the masses”, but rather at himself. Self-love and acceptance is a central theme to ye as a whole album.\n\nThe lyrics and drums are sampled from “Take Me For A Little While” by Vanilla Fudge but the song was originally written by Trade Martin who is credited as a writer on the track. It was first recorded by Jackie Ross.\n\nhttps://www.youtube.com/watch?v=3qVqTpyLr6A",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14692690",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14692690",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2016 Kanye was hospitalized and he has more recently revealed in a TMZ interview that this was due to an opioid addiction acquired while recovering from liposuction surgery.\n\nI was taking two pills a day at that time. When I left the hospital how many pills do you think I was given? Seven. I went from taking two pills to taking seven.\n\nFentanyl is an opioid painkiller 50 times stronger than heroin, and is responsible for the death of singer Prince, and most recently (at the time of release) rapper Lil Peep. Synthetic and prescription opioids kill thousands in the US each year, becoming hooked can be deadly and after his hospitalization, Ye became acutely aware of this.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14692837",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14692837",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the Bible, the first book Genesis 1 describes God’s creation of the world. After creating all the parts of the universe in six days, he rested on the seventh. Kanye sees his legacy in the same way (this is not the first time he has compared himself to a God).\n\nKanye may be hinting that he’s not as concerned with his ambitions, and is more set on enjoying his life and family. He discussed this mindset in a 2015 interview with Time:\n\nI don’t care about having a legacy, I don’t care about being remembered. The most important thing to me is while I’m here, while we’re having fun, while we’re going to sleep and breathing oxygen, and living life, and falling in love, and having pain, and having joy.\n\nIn November 2016, Kanye was hospitalized for exhaustion following several mid-show rants during the second leg of the Saint Pablo tour. Afterwards, he went to Wyoming to take time for himself and stay away from the media.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14699246",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14699246",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Hitting “the red dot” could refer to the bullseye on a dartboard or a red dot sight on a gun—a piece of tactical gear that soldiers and police use for pin-point accuracy.\n\n\n\nThe second interpretation fits with the theme of isolation employed throughout “Ghost Town.” PARTYNEXTDOOR’s verse touches on getting away from the pressures of the world in particular. In the age of mass shootings, this line is particularly morbid.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14700951",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14700951",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These vocals are sampled from the short track “Someday” by Shirley Ann Lee. The track is more of a rehearsal, with Shirley stopping after 30 seconds to talk about the track.\n\nhttps://youtu.be/aJ1YPmC9l54\n\nDespite recording in the late 1960s, most of Shirley Ann Lee’s recordings did not surface until the late 2000s.\n\nThe starry crown appears in the Bible, Revelations 12:\n\nAnd there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars…\n\nKanye sampled a conversation at the end of the track in the song “4th Dimension” from KIDS SEE GHOSTS.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14692852",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14692852",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye is years ahead musically, as shown in albums that pre-dated other projects that followed their same structure and tone. For example, the use of heavily-autotuned emotional lyrics on 808’s and Heartbreak and My Beautiful Dark Twisted Fantasy was a foreshadowing of the success of Lil Uzi Vert, Future, and Young Thug.\n\nThough the media paints Kanye as behind in many ways too, such as the way he speaks about women, his views on Trump, and his outbursts of egotism. He’s a polarizing figure—either too far ahead, or a little behind, but you’ll never catch him in the middle.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14692832",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14692832",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye reflects on his past, and the controversial actions that it includes. He doesn’t mind defaming someone in order to put himself in the spotlight.\n\nPerhaps the most infamous of examples is one from the 2009 MTV Video Music Awards, where Taylor Swift, had just won Best Female Video. Before being able to say a word, the microphone got taken from her by Kanye, who proceeded to claim that instead “Beyoncé’s video is one of the best videos of all time.”\n\nSimilarly, in 2015, Kanye interrupted Beck after he had just won Album of the Year at the 57th Grammy awards, later claiming Beck should’ve given his award to Beyoncé instead.\n\nJust recently, Kanye paid a visit to tabloid news website TMZ, where he stated 400 years of slavery sounds like a choice. He tried to clarify by claiming “[…] slaves were mentally imprisoned. We need free thought now, and my opinion was an example of that.”\n\nAll these actions and more of Kanye’s controversial statements could be seen as done by someone who’s simply drunk. Much like a drunk person who has uttered something they regret, Ye has apologized for some of the more controversial statements he has made and regretted.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14740846",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14740846",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bipolar Kanye switches between addressing himself in the second person (‘you might think they wrote you off’) and the first (‘They going have to rope me off’) in these lines, and throughout ye.\n\nWhen he uses the second person, he is speaking to his “sunken-place” self. Depressed Kanye worries he’s becoming irrelevant, but happy Kanye won’t let that happen.\n\nThis could also be a reference to the common practice of doctors and clinics over-prescribing celebrities—sometimes resulting in the end of their career or life. “Write off” could be double entendre, as they’re writing the prescription as well as being responsible for the public dismissing (or “writing off”) the artist as troubled or insane.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15258316",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15258316",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye  is likely referencing the way his outsized public personality along with the massive spotlight he inherited from his ex-wife’s family has led to his life becoming a continued public spectacle that many times has overshadowed his music and his art.\n\nThe “drama” here is Kanye’s life but, over time, this will fade. The tabloids will move on. E! will find a new show. Popular memory is fleeting and fickle –already we can see Kanye’s “slavery is a choice” comments buried underneath an avalanche of recency– and all of his interviews and rants will eventually be forgotten.\n\nKanye says instead that his legacy will be his music and that people will one day play “Ghost Town” and remember 2018 and all the emotions his music wrought.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14697704",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14697704",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Being “on one” is to be under the influence of a controlled substance. Ye is commenting on his drug use. In May of 2018, during his TMZ visit, Ye revealed that he had been suffering with opiod addiction after having liposuction surgery.\n\nYe brought up the subject previously on Travis Scott’s “Watch”:\n\nWanna know how I feel? Step into my minefield\nWanna know how pain feels? I got off my main pills\nBet my wifey stay close, she know I’m on my Bezos\nOpioid addiction, pharmacy’s the real trap\n\n“Five” could also be significant here as five albums produced solely by Ye were rolled out in the summer of 2018, including ye.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14746769",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14746769",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kanye is referencing Einstein’s theory of special relativity which essentially suggests that space and time are the same thing.\n\n\n\nThis metaphor wraps the list of contrasting ideas (cf. “years ahead but way behind”, “no half-truths, just naked minds”) Kanye uses to describe his current position—a subtle reference to his bipolar diagnosis, as well as an admission that he’s failed to find whatever place he was hoping to reach.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14698513",
+   "title": "Ghost Town by Kanye West (Ft. 070 Shake, Kid Cudi & PARTYNEXTDOOR) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14698513",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As Kanye stated in “Ye vs. the People”, he feels that America is too divided along ideological lines, and longs for real connections between people, no matter what they believe.\n\n“You just readin' the headlines, you don’t see the fine print / You on some choosin'-side shit, I’m on some unified shit”\n\nKanye had previously hinted that this album would be called “Love Everyone” and feature the picture of the surgeon whose botched operation killed his mother: an overture of forgiveness and reconciliation.\n\n\n\nDespite the name change, Kanye expresses the theme of togetherness and unity all throughout this album, both within society and his own mind. Kanye doesn’t want the “headlines” of mainstream society, he wants two people, connecting on a deep, spiritual level, without any taboos, social conventions, or ideological conflicts.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-57695553",
+   "title": "Ghost Town (Kanye West song)",
+   "url": "https://en.wikipedia.org/wiki/Ghost_Town_(Kanye_West_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Ghost Town Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ghost Town\" is a song by the American rapper Kanye West from his eighth studio album, Ye (2018). It features a guest appearance from the Canadian singer PartyNextDoor and additional vocals from the American rappers Kid Cudi and 070 Shake. West produced \"Ghost Town\" with assistance from Mike Dean, Francis and the Lights, Benny Blanco, and Noah Goldstein. It was recorded for West and Kid Cudi's collaborative album Kids See Ghosts (2018), but was moved to Ye shortly before its release on June 1, 2018.\nA hip-hop track with rock elements, \"Ghost Town\" is based on samples of \"Take Me for a Little While\" by the Royal Jesters and \"Someday\" by Shirley Ann Lee, while the chorus interpolates the Dave Edmunds recording of \"Take Me for a Little While\". Music critics described \"Ghost Town\"'s tone as psychedelic. It portrays West's mind unraveling, connecting to Ye's themes of mental illness, and he gargles unfinished thoughts. PartyNextDoor and Kid Cudi sing the intro and chorus, while during the outro, 070 Shake belts about numbness.\n\"Ghost Town\" received acclaim from critics, who considered it one of Ye's best tracks. They praised the production and 070 Shake's outro, though West's verse drew mixed responses, with some criticizing his singing ability. Multiple publications, including Consequence and NME, named \"Ghost Town\" one of the best songs of 2018. West and Kid Cudi released a sequel, \"Freeee (Ghost Town, Pt. 2)\", that features Ty Dolla Sign and interpolates the original's lyrics in Kids See Ghosts on June 8.\n\"Ghost Town\" peaked at number 16 on the US Billboard Hot 100 and in the top 20 in New Zealand and the UK. It has been certified double platinum and platinum in the US and the UK by the Recording Industry Association of America and the British Phonographic Industry, respectively. West and Kid Cudi performed \"Ghost Town\" on Saturday Night Live in 2018 and at the Coachella Music Festival in 2019. BadBadNotGood and Jungle performed cover versions in 2018.\n\n## Background and development\nA link was shared by West via his blog on February 7, 2009, to a cover version of his 2007 single \"Can't Tell Me Nothing\" by American pop project Francis and the Lights. They first collaborated on the latter's single \"Friends\" in 2016 alongside Bon Iver, and West has a cameo in the accompanying music video. Along with \"Ghost Town\", Francis and the Lights contributed production to the tracks \"I Thought About Killing You\" and \"All Mine\". He handled additional production for the former of the three, alongside Benny Blanco and Noah Goldstein, while Mike Dean co-produced it and West served as the lead producer.\nIn a November 2016 interview with NOW Magazine, Canadian musician PartyNextDoor cited West as someone he wanted to produce and write at the level of, while also stating that he was influenced by West when he was younger. Following the release of his third EP Colours 2 in June 2017, PartyNextDoor tweeted on July 20 of that year that he had new music on the way with West, and Apple Music simultaneously responded via Twitter. At the time, it was unknown what project the two were recording for, and PartyNextDoor had only previously contributed to West's work by co-writing \"Waves\" in 2016. PartyNextDoor later tweeted a picture of the two of them talking on July 22, 2017, the first photographic evidence of their collaboration. Alongside \"Ghost Town\", PartyNextDoor provided vocals and songwriting for Ye's track \"Wouldn't Leave\", though he wasn't properly credited until the album's credits were updated on streaming services on June 15, 2018.\n\nInitially an unknown SoundCloud user, American hip-hop artist 070 Shake refused to sign with anyone other than West. 070 Shake ultimately signed to his record label GOOD Music in 2016 and recalled West advising her \"to ultimately be 100 percent open when you're creating and let your mind wander,\" as well as to not \"set any boundaries for yourself.\" The song and fellow album track \"Violent Crimes\" both include vocals from 070 Shake. In an interview with Rolling Stone, she stated that after the song, a lot of people were contacting her by phone and recalled being \"like, 'How did you get my number?' and shit.\" When listening to the song for the first time, 070 Shake labeled the feeling \"surreal\" and said she placed focus on taking the whole moment in so she would not have regretted failing to take it in properly after the time, while 070 Shake opined that being on a record with West felt \"crazy\".\nA promotional video was displayed on West's official website from the Ye listening party that was set to \"Ghost Town\" and \"I Thought About Killing You\", though the website was ultimately updated on October 22, 2019. West assembled the listening party on the night before the album's release in Jackson Hole, Wyoming, which is the same place that it was recorded by him. Kevin Parker of Tame Impala initially believed that he was credited as a co-writer on the song instead of \"Violent Crimes\", until he was informed that the latter was played at the listening party. Parker had allegedly sent a number of samples to West for Ye, but assumed that they hadn't made the cut after not hearing back from him. West began to come to Jackson Hole often from early 2017 onwards, months after his stay in the hospital. After he left the hospital, notes were made by West about his experiences and feelings. As part of the album's songwriting process, West gave his notes to various writers for them to help add structure to his thoughts. When discussing his songwriting process during an interview with The New York Times on June 25, 2018, West revealed that co-writer Malik Yusef was responsible for the lyrics \"Sometimes I take all the shine/Talk like I drank all the wine.\" Before combining rap with rock, West and Kid Cudi had shown admiration for rock artists.\n\n## Composition and lyrics\nMusically, \"Ghost Town\" is a hip-hop track that is often noted for its rock elements. The song includes a sample of \"Take Me for a Little While\", written by Trade Martin and performed by the Royal Jesters, within its leading bass, drum, and keys combination. The opening of the track features a sample of \"Someday\", as performed by Shirley Ann Lee. Guitars are included within the song, which some writers viewed as psychedelic. In particular, \"Ghost Town\" has been noted for taking rock influence from Kid Cudi's work, with a \"strong presence of guitars\" that Will Lavin of Joe.co.uk called \"very reminiscent of a couple of tracks\" from his second studio album Man on the Moon II: The Legend of Mr. Rager (2010). The Atlantic's Spencer Kornhaber commented that the song features \"psychedelic, space-soul, and prog sounds.\" West's tone is dazed, with him using the same verse melody as that of his Pusha T-featuring single \"Runaway\" (2010). In the outro, laser sounds are featured.\nThe song presents the mind of West going through the process of unraveling, with the ongoing speculation that his mental health is often poor. Mental illness is a common theme on Ye; the song is linked to the subject matter of the album that West's mind is unraveling. PartyNextDoor sings about feeling so good that it is dangerous. West's verse in the song sees him gargling multiple half-finished thoughts as he opens up his mind. The lyrics of West's verse include a reference to the opioid painkiller fentanyl. While singing the chorus of \"Ghost Town\", Kid Cudi interpolates vocals from rock and roll artist Dave Edmunds' 1979 version of \"Take Me for a Little While\". The outro is performed by 070 Shake, featuring her singing about freedom and numbness in a manner that has been described as belting. 070 Shake explained that she used a metaphor for numbness with the line, \"Put my hand on the stove, to see if I still bleed.\"\n\n## Release and recording\n\"Ghost Town\" was released on June 1, 2018, as the sixth and penultimate track on West's eighth studio album, Ye. However, West tweeted out an early track list of the eponymous debut studio album by Kids See Ghosts, a hip-hop duo consisting of him and Kid Cudi, on May 15 of that year, and this showed the song as originally being scheduled for release on the album. It was slated to be released as the fourth track, though the shuffling of tracks between albums recorded by West led to the song being released on Ye instead. The song's follow-up was released by Kids See Ghosts under the title \"Freeee (Ghost Town, Pt. 2)\" on June 8, 2018, also being led to by the shuffling.\nIn an interview with Pigeons & Planes, 070 Shake revealed that the song was finished hours before the album's listening party on May 31, 2018, and recalled reference tracks being recorded: \"I had done a reference for it, and then I guess he forgot about it. We put that reference on another song, then Kanye did his own reference for that 'free' concept.\" She explained in the interview that it came close to not making the album's final cut during the recording sessions: \"At the end, we were talking and asking, 'Is this the one right here?' And I kind of mentioned 'Ghost Town' and said maybe we could use something from that.\" 070 Shake elaborated, revealing that after listening to the reference again, West \"said, 'Oh yeah, this is the one.'\" She concluded, stating, \"So 'Ghost Town' almost didn't make it.\" According to 070 Shake, she wrote the reference track after first arriving in Wyoming, and West had forgotten about it due to him being \"very focused on a lot of other things, other songs and stuff  [sic], and it just left his mind a little bit.\" Recording for Ye started after West made controversial comments about slavery in a TMZ interview earlier in May 2018 that led to the album being re-done afterward.\n\n## Critical reception\n\"Ghost Town\" was met with acclaim from music critics, often being ranked as one of the album's highlights. Meaghan Garvey of Pitchfork pointed to the track as \"ye's clear highlight,\" while she regarded the outro by 070 Shake and Kid Cudi's refrain as being better than West's verse, especially noting that 070 Shake's \"performance is unexpectedly magnetic.\" Carrie Battan from The New Yorker named the track as the best song, pointing out its elements of soul and pop punk, though she viewed the track as \"the finest example of hip-hop's current fascination with rock music\" and praised the outro by 070 Shake for showing that her \"androgynous, pubescent voice is used to create a bridge between the joyous and the morbid.\" Outside of \"I Thought About Killing You\" and \"Yikes,\" The Independent's Christopher Hooton billed the track as the album's \"only other remotely good song.\" Hooton continued, viewing it as being salvaged by 070 Shake \"with a stunning, anthemic and sincere vocal over a crunchy guitar riff.\" Rob Sheffield of Rolling Stone complemented the song for being the only track on Ye that \"stands on its own\" and also directed praise towards 070 Shake's vocals, though concluded by writing that the song has \"genuine heart – enough heart to make you wish Kanye could find a way out of his current creative trap.\" Douglas Greenwood from NME described the song as the album's \"penultimate and perhaps strongest track\" and argued that it \"owes a great deal to its euphoric, rocky outro\" from 070 Shake, with him viewing the outro as \"a moment of real clarity on a record that's immediately impactful.\" Writing for Entertainment Weekly, Alex Suskind highlighted the song as one of Ye's \"few bright spots,\" commenting that it \"resembles My Beautiful Dark Twisted Fantasy opus 'Runaway'\" and Suskind directed praise towards the lyrical content. Adam Rothbarth of Tiny Mix Tapes commented with praise for Kid Cudi's \"purposely gnarly\" refrain, West's \"elegant vocal performance\" and the production of the song. However, Rothbarth opined that the production \"sets the perfect foundation for 070 Shake's cyclical\" outro and cited the outro as one of the highlights of Ye.\nClayton Purdom from The A.V. Club stated that \"Ghost Town\" \"holds up the entire album\" and labeled the song as \"a staggeringly dense sound collage that sounds like a wide-open Wyoming night sky coming alive with dreamy laser blasts.\" The Irish Times' Ed Power referred to the song as \"gorgeous and uncomplicated.\" Trent Clark from HipHopDX pointed towards the \"passionate cameo\" from 070 Shake on the song as what \"unveils a star-in-the-making.\" Greg Kot of the Chicago Tribune said that it shows \"West telegraphing his vulnerability through shaky singing,\" despite concluding that 070 Shake \"walks away with the song.\" AllMusic writer Neil Z. Yeung asserted that the song shines as one of the album's \"moments of clarity\" and commended the lyrical content. For the Los Angeles Times, Mikael Wood viewed West and 070 Shake's singing as \"just astounding\" and cited the latter's outro as \"a star-making cameo,\" while also noting the clarity displayed by 070 Shake. Zachary Hoskins was less enthusiastic in Slant Magazine, dismissing West's verse despite naming the song as the most polished track on Ye and positively writing of the guitar, as well as Kid Cudi's vocals. In a negative review for The Line of Best Fit, Ross Horton panned the singing on the song and called it \"the kind of thing that you once could, objectively, understand to be joke,\" with the loudness of the vocals receiving criticism from him. Similarly, Steve 'Flash' Juon of RapReviews complained that having to listen to West's singing on the song makes him \"just like 'Whyyyyyyy?'\" Juon insisted that his opinion of West lacking in singing ability bore no relevance to any dislike towards him, as Juon admitted that Chris Brown can sing despite not liking him either.\n\n## Commercial performance\nFollowing the release of Ye, \"Ghost Town\" debuted on the US Billboard Hot 100 at number 16, standing as the highest charting non-single from the album. The song entered the US Streaming Songs chart at number eight, with 29.7 million streams. On the US Hot R&B/Hip-Hop Songs chart, it opened at number 11. By debuting at number two on the US Hot R&B Songs chart, the song stood as the only track from the album to enter the charts. The next week, following the release of Kids See Ghosts, the song descended 44 places to number 60 on the Hot 100, though it was two places higher on the chart than \"Freeee (Ghost Town, Pt. 2)\". For 2018, \"Ghost Town\" ranked at number 42 on the year-end US Hot R&B Songs chart. The song was certified double platinum by the Recording Industry Association of America (RIAA) for amassing 2,000,000 certified units in the United States on July 6, 2022.\nThe track performed best in New Zealand, peaking at number 14 on the NZ Singles Chart. Similarly, the track debuted on the UK Singles Chart at number 17, giving West his third top 40 entry on the chart issue that fell on the date of his 41st birthday. On January 9, 2026, \"Ghost Town\" received a platinum certification from the British Phonographic Industry (BPI) for pushing 600,000 units in the United Kingdom. The track reached number 21 on the Canadian Hot 100. On the ARIA Singles Chart, it debuted at number 22 and came close to giving West his third top 20 entry for that week. The track also reached the top 30 in Slovakia, Greece, Ireland, and Portugal. In Estonia, the song entered at number 37 on the Singlid tipp-40. The following week, it rose five places to number 32 on the chart. The track experienced lesser performance in the Czech Republic, reaching number 42 on the country's Singles Digitál Top 100 chart.\n\n## Live performances\n070 Shake performed solely her part on the song live on June 22, 2018 for her set at Ladyland Fest in Brooklyn. The performance generated a positive reaction from the crowd, and they were able to recall the words to 070 Shake's part, though it marked the first time that any portion of the song had been performed live. On August 16, 2018, West and Kid Cudi delivered a performance of a rendition of it live at a surprise show in the Los Angeles nightclub Los Candiles as part of a private party in celebration of West's Yeezy Season 4 collaborator Willo Perron. A small room was covered in red lights for the performance, and the crowd joined in when the rappers shouted lyrics from the song, while this marked the first time that West had performed it live. The track was performed live by West, Kid Cudi, and 070 Shake on the outro of the 44th season premiere of Saturday Night Live in September 2018, with them being accompanied by a backing band. However, the performance was cut off around the time that 070 Shake began to deliver her part of it, and the song was followed by a speech from the West about his support of US President Donald Trump. Prior to West's appearance, SNL creator Lorne Michaels revealed in an interview on the Origins With James Andrew Miller podcast that West was booked for the show when he stepped up after singer Ariana Grande dropped out. For West and Kid Cudi's first performance, billed as Kids See Ghosts, the duo performed the song live as the closer to their set at the 2018 Camp Flog Gnaw Carnival.\nWest was joined by Kid Cudi and 070 Shake when leading his gospel group the Sunday Service Choir through a rendition of \"Ghost Town\" at their first concert on January 7, 2019. Later that month, the group collaborated with West for a rendition of the song as part of their concert. The performance began once West got up off a stool 36 minutes into the concert, with the rendition including an extended outro that saw him deliver a sermon. During the sermon, West said, \"Don't it feel to know you can never be canceled. They say, 'You can't do this. You can't do that, you'll lose your career,' but I'm still here.\" On March 24, 2019, the Sunday Service Choir performed the song in Los Angeles for their 12th weekly concert. Kid Cudi brought out West as a surprise during the start of his weekend two set at the 2019 Coachella Music Festival, where the two performed a rendition of \"Ghost Town\".\n\n## Appearances in media\nFollowing the release of Ye, the song became a popular topic with fans of West across Twitter. Avenged Sevenfold member M. Shadows' published a list of his favorite tracks from 2018, which included \"Ghost Town\" on it. At a fashion show by Virgil Abloh during 2018 Paris Fashion Week, Canadian instrumental music group BadBadNotGood performed a cover version of the song. During the show, West and Kid Cudi were both in attendance. The laser sounds from the song resurfaced on singer Teyana Taylor's track \"Issues/Hold On\", which was produced by West and released on K.T.S.E. in June 2018. The song was covered by English soul musical collective Jungle on September 12, 2018, during a BBC Radio 1 session.\n\n## Sequel\nOn June 8, 2018, the sequel to \"Ghost Town\", \"Freeee (Ghost Town, Pt. 2)\", was released as the fourth track on Kids See Ghosts. Originally, the prequel was slated for release in this position, while the sequel had not been slated for inclusion initially. Prior to the album's release, Revolt TV writer Ralph Bristout stated that the song managed to \"set up the excitement for\" it. The titles of the album and the sequel, respectively, are part of a \"spooky-ghost routine.\" The routine is continued by \"Ghost Town\" being titled as such, while Kids See Ghosts track \"4th Dimension\" is also linked to the song since they both sample Ann Lee's \"Someday\". Kids See Ghosts are the lead performers of the sequel, differing from the prequel, in which Kid Cudi is an additional vocalist and West is the lead performer. The sequel includes vocals from American musician Ty Dolla Sign. The song also interpolates lyrics from the prequel.\nThe song was less successful than the prequel on the Hot 100, debuting at number 62 on the chart. During Kid Cudi's appearance at Coachella 2019, he brought out West as a surprise. The two of them performed \"Ghost Town\" and the song alongside other collaborations. The staff of NME reassembled Ye and Kids See Ghosts for an edited album entitled Ye Sees Ghosts, featuring the prequel leading into the sequel.\n\n## Credits and personnel\nRecording \n\nRecorded at West Lake Ranch, Jackson Hole, Wyoming\nPersonnel\n\nCredits adapted from Tidal.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-162169",
+   "title": "Vanilla Fudge",
+   "url": "https://en.wikipedia.org/wiki/Vanilla_Fudge",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Take Me for a Little While Vanilla Fudge song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Vanilla Fudge is an American rock band from New York City formed in 1966 and originally active until 1970, during which time they released five albums. They became known for their hard rock arrangements of contemporary pop songs, particularly with their cover of \"You Keep Me Hangin' On\", a Motown song originally recorded by the Supremes, which became a hit single in 1968. After occasional reunions during the 1980s and early 1990s, the band reformed full time in 1999.\nThe group's foundational lineup remained consistent during 1967–1970, comprising vocalist/organist Mark Stein and bassist/vocalist Tim Bogert, who left another band to form The Pigeons (later renamed Vanilla Fudge), guitarist/vocalist Vince Martell, and drummer/vocalist Carmine Appice. Bogert retired from live music in 2010, whereafter Pete Bremy joined on bass; Bogert died from cancer in 2021. \"The Fudge\", as members call the group, with Stein, Martell, Appice, and Bremy, have scheduled concerts for September and October 2026.\nVanilla Fudge has been cited as \"one of the few American links between psychedelia and what soon became heavy metal\" and as a proto-prog band.\n\n## History\nMark Stein and Tim Bogert had played in a local band called Rick Martin & the Showmen.  The pair were so impressed by the swinging, organ-heavy sound of the Rascals they decided to form their own band in 1965 with Martell and Rick Martin's drummer, Mark Dolfen, who was quickly replaced by Joey Brennan. Originally calling themselves the Electric Pigeons, they soon shortened the name to the Pigeons. In December 1966, Brennan moved on to the Younger Brothers Band and Bogert became impressed with a young drummer named Carmine Appice he had heard playing at the Headliner Club on 43rd Street in a cover band called Thursday's Children. Appice was asked to join the Pigeons and in his 2016 autobiography, Stick It!, Carmine explained the name change to 'Vanilla Fudge':\n\nIn April 1967 the Pigeons got signed to Atlantic Records. But there was one drawback, however: Atlantic didn't want to sign a band called the Pigeons. Ahmet Ertegun, the label's founder and president, didn't like that name and told us we had to change it. We didn't mind, in fact, I had always thought the Pigeons was a weird thing to be called but had just gone with it. We tried to think up a new name but were getting nowhere until we played a gig at the Page 2 club on Long Island and ended up talking to a chick named Dee Dee who worked there. She told us how her grandfather used to call her Vanilla Fudge. Then she looked at us and added \"Maybe you guys should call yourselves that—you're like white soul music\". We liked it. We told our manager, Phil Basile. He liked it. We told Atlantic and they liked it, too. So Vanilla Fudge it was.\n\nA recording of the Pigeons, \"While the World Was Eating Vanilla Fudge\", was released by Scepter/Wand in 1970.\nVanilla Fudge was managed by Phillip Basile, a reputed Lucchese crime family member, who operated several popular clubs in New York. Their first three albums (Vanilla Fudge, The Beat Goes On, and Renaissance) were produced by Shadow Morton, whom the band met through the Rascals. When Led Zeppelin first toured the United States in early 1969, they opened for Vanilla Fudge on some shows.\nThe band's biggest hit was its cover of \"You Keep Me Hangin' On,\" a slowed-down, hard rocking version of a song originally recorded by the Supremes. This version featured Stein's psychedelic-baroque organ intro and Appice's energetic drumming. It was a Top 10 hit in Canada, the United States, and Australia, and a Top 20 hit in the UK in 1967.\nThe members of Vanilla Fudge were great admirers of the Beatles, and covered several of their songs including \"Ticket to Ride\", \"Eleanor Rigby\", and \"You Can't Do That\". Their debut album quotes \"Strawberry Fields Forever\" at the end, with the lines \"Nothing is real; Nothing to get hung about\".\nAccording to Ritchie Blackmore and Jon Lord, Vanilla Fudge's organ-heavy sound was a large influence on the British band Deep Purple, with Blackmore even stating that his band wanted to be a \"Vanilla Fudge clone\" in its early years.\n\n## Breakup and reunions\nVanilla Fudge played a farewell concert at the Phil Basile's Action House on March 14, 1970. After that, Bogert and Appice departed to form another group, Cactus, that they had been planning since late 1969. They ended up leaving Cactus and formed Beck, Bogert & Appice with guitarist Jeff Beck in 1972. Stein, left on his own, tried to keep Vanilla Fudge afloat with two new players, Sal D'Nofrio (bass) and Jimmy Galluzi (drums), both of whom had been members of a Poughkeepsie, New York, group known as the Dirty Elbows. But when nothing came from this, Stein ended up forming a new group, Boomerang, with Galluzi.\nSince the band's breakup in 1970, Vanilla Fudge has reunited several times. They reunited in support of the Atco Records release Best of Vanilla Fudge in 1982. This resulted in Mystery, another album of new material, released in 1984. Martell was not included in this initial reunion and Ron Mancuso played guitar on Mystery instead, along with Jeff Beck, who guested under the moniker \"J. Toad\". Two reunion tours followed in 1987/1988, with Paul Hanson on guitar. Lanny Cordola was guitarist when the band took the stage on May 14, 1988, for Atlantic Records' 40th anniversary celebration. After that, band members went their own ways once again to pursue separate projects.\nIn 1991, Appice revived the Vanilla Fudge name for a tour with Ted Nugent's former band members Derek St. Holmes (guitar, vocals), Martin Gerschwitz (keyboards, vocals), and Tom Croucier (bass, vocals), which resulted in the album The Best of Vanilla Fudge – Live.\nThree of the original members, Appice, Bogert, and Martell, reunited in 1999 with vocalist/organist Bill Pascali replacing Mark Stein to record a \"greatest hits\" album, The Return / Then And Now  (2001), with new recordings of previous songs and three new songs. 2002 had Pete Bremy and T. M. Stevens subbing on bass for an ill Bogert and 2003 saw a release of Vanilla Fudge's live album, The Real Deal – Vanilla Fudge Live, recorded on tour in 1987 with Paul Hanson on guitar.  Martell overdubbed his guitar and vocals later. In 2003–2005, the group toured with Teddy Rondinelli standing in on guitar for Martell.\nIn 2005, all four original Vanilla Fudge members reunited for a tour with members of the Doors (touring as Riders on the Storm) and Steppenwolf. Pascali returned in place of Stein for some 2005 and 2006 shows before leaving to join the New Rascals. Vanilla Fudge was inducted into the Long Island Music Hall of Fame on October 15, 2006, with Billy Joel, Joan Jett, and producer Shadow Morton. Fellow Long Islander Felix Cavaliere of the Rascals inducted them.\nIn the summer of 2007, HBO's final episode of The Sopranos featured \"You Keep Me Hangin' On\" (with Pascali's lead vocals) as a theme for their cliffhanger. The band also went back into the studio to record Out Through the In Door, a Led Zeppelin cover album released in 2007 only in Europe. Also, the band (Stein & Martell with Steve Argy on bass and Jimmyjack Tamburo on drums) performed \"You Keep Me Hangin' On\" for the PBS fundraising program My Music: My Generation – The '60s for the March 2008 pledge drive.\nIn March 2008, the original lineup of Vanilla Fudge embarked on a tour of the United States (mostly in New England). But in the summer of that year, Bogert and Appice left to concentrate on Cactus, which they had reformed in 2006. Stein and Martell continued on in 2008 and 2009 as Mark Stein and Vince Martell of Vanilla Fudge with a tour that was called \"Let's Pray For Peace,\" with Jimmyjack Tamburo on drums and Pete Bremy returning on bass. Out Through the In Door was released in the US in 2008. Stein and Martell also performed shows during this period with Steve Argy and Jimmyjack Tamburo again as the rhythm section.\nIn 2010 Tim Bogert announced his retirement from touring and was replaced by Pete Bremy.\nIn early 2011, Vanilla Fudge embarked on what was announced as their farewell tour. The lineup for the tour included Carmine Appice, Mark Stein, Vince Martell, and Pete Bremy (bass). On March 29, 2011, the band appeared on Late Night with Jimmy Fallon and performed \"You Keep Me Hangin' On\". This lineup has continued to tour since.\nIn 2015 Vanilla Fudge released its first album in ten years, Spirit of '67.\nAs of 2021, Vanilla Fudge was still performing concerts regularly. On January 13, 2021, Tim Bogert died at the age of 76 after a long battle with cancer. The band did release (on September 6, 2021) a cover version of \"Stop! in the Name of Love\" as digital streaming content and with an official music video on YouTube, dedicated to Tim Bogert.\n\n## Collections and live albums\nVanilla Fudge – The Fantastic Vanilla (1969). This compilation was released as double LP in special gatefold/ poster cover and only in Italy, to celebrate  the first rock band to be awarded the prestigious Golden Gondola Award.\nBest of Vanilla Fudge (1982)\nThe Best of Vanilla Fudge – Live/Alive-Back on Stage/Golden Age Dreams (1991 under different titles)\nPsychedelic Sundae – The Best of Vanilla Fudge (1993)\nThen and Now (2002)\nThe Return – Live in Germany Part 1 (2003)\nThe Real Deal – Vanilla Fudge Live (2003)\nRocks the Universe – Live in Germany Part 2 (2003)\nGood Good Rockin' – Live at Rockpalast (2007)\nOrchestral Fudge (live) (2008)\nWhen Two Worlds Collide (live) (2008)\nBox of Fudge – Rhino Handmade (2010)\nThe Complete Atco Singles (2014)\nLive at Sweden Rock 2016: The 50th Anniversary (live) (2017)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-526562",
+   "title": "Donny Hathaway",
+   "url": "https://en.wikipedia.org/wiki/Donny_Hathaway",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Someday Shirley Ann Lee song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donny Edward Hathaway (October 1, 1945 – January 13, 1979) was an American soul singer, keyboardist, songwriter, backing vocalist, and arranger who Rolling Stone described as a \"soul legend\". His most popular songs include \"The Ghetto\", \"This Christmas\", \"Someday We'll All Be Free\", and \"Little Ghetto Boy\". Hathaway is also renowned for his renditions of \"A Song for You\", \"For All We Know\", \"Jealous Guy\" and \"I Love You More Than You'll Ever Know\", along with \"Where Is the Love\" and \"The Closer I Get to You\", two of many collaborations with Roberta Flack. He has been inducted into the St. Louis Walk of Fame and won one Grammy Award from four nominations. Hathaway was also posthumously honored with a Grammy Lifetime Achievement Award in 2019. Dutch director David Kleijwegt made a documentary called Mister Soul – A Story About Donny Hathaway, which premiered at the International Film Festival Rotterdam on January 28, 2020.\n\n## Early life\nHathaway, the son of Drusella Huntley, was born into a Black American family in Chicago, Illinois, and was raised by his grandmother, Martha Pitts, also known as Martha Crumwell, in the Carr Square housing project of St. Louis, Missouri. Hathaway began singing in the church choir with his grandmother, a professional gospel singer, at the age of three, and studying piano. He graduated from Vashon High School in 1963. Hathaway then studied music on a fine arts scholarship at Howard University in Washington, D.C., where he met his roommate and drummer Ric Powell, who ultimately launched Donny's musical career as a member of \"The Ric Powell Trio\". At Howard, he was also a member of the Alpha Phi Alpha fraternity, but during 1967, just before completing a degree, Donny and Ric left Howard after receiving job offers in the music business with the likes of Curtis Mayfield's Curtom Records in Chicago.\n\n## Career\nHathaway worked as a songwriter, session musician, and producer for Curtis Mayfield's Curtom Records in Chicago. He did the arrangements for hits by the Unifics (\"Court of Love\" and \"The Beginning of My End\") and took part in projects by the Staple Singers, Jerry Butler, Aretha Franklin, the Impressions and Curtis Mayfield himself. After becoming a \"house producer\" at Curtom, he started recording there. Hathaway recorded his first single under his own name in 1969, a duet with singer June Conquest called \"I Thank You, Baby\". They also recorded the duet \"Just Another Reason\", released as the B-side. Former Cleveland Browns president Bill Futterer, who as a college student promoted Curtom in the southeast in 1968 and 1969, was befriended by Hathaway and has cited Hathaway's influence on his later projects.\nThat year, Hathaway signed to Atco Records, then a division of Atlantic Records, after being spotted for the label by producer/musician King Curtis at a trade convention. He released his first single of note, \"The Ghetto, Pt. 1\", which he co-wrote with former Howard roommate Leroy Hutson, who became a performer, writer, and producer with Curtom. The track appeared the following year on his critically acclaimed debut LP, Everything Is Everything, which he co-produced with Ric Powell while also arranging all the cuts.\nHis second LP, Donny Hathaway, consisted mostly of covers of contemporary pop, soul, and gospel songs. His third album Roberta Flack & Donny Hathaway was an album of duets with former Howard University associate and label mate Roberta Flack, for whom he previously sang backup on \"Killing Me Softly with His Song\" that established him, especially on the pop charts. The album was a critical and commercial success, including the Ralph MacDonald-penned track \"Where Is the Love\", which proved to be not only an R&B success, but also scored Top Five on the pop Hot 100. It sold over one million copies, and was awarded a gold disc by the RIAA on September 5, 1972. The album also included other covers, including versions of Carole King's \"You've Got a Friend\", \"Baby I Love You\", originally a hit for Aretha Franklin, and \"You've Lost That Loving Feeling\".\nPerhaps Hathaway's most influential recording is his 1972 album, Live, which has been termed \"one of the best live albums ever recorded\" by Daryl Easlea of the BBC. The album is on the list of \"40 Favourite Live Albums\" published by British online music and culture magazine The Quietus. It was recorded at two concerts: side one at the Troubadour in Hollywood, and side two at The Bitter End in Greenwich Village, Manhattan.\nHathaway was the co-composer and performer of the Christmas standard, \"This Christmas\". The song, released in 1970, has become a holiday staple and is often used in movies, television and advertising. \"This Christmas\" has been covered by numerous artists across diverse musical genres, including The Whispers, Diana Ross, Aretha Franklin, The Temptations, The Four Tops, Stevie Wonder, Alexander O'Neal, Christina Aguilera, Chicago, Harry Connick, Jr., Dru Hill, *NSYNC, Gloria Estefan, Boney James, The Cheetah Girls, Chris Brown, Anthony Arnett (First Baptist Bracktown Christmas Celebration), Patti LaBelle and Mary J. Blige (A Mary Christmas), Seal, Train and CeeLo Green, among other artists.\nHathaway followed this flurry of work with contributions to soundtracks, along with his recording of the theme song to the TV series Maude. He composed and conducted music for the 1972 soundtrack of the movie Come Back Charleston Blue. In the mid-1970s, he produced albums for other artists including Cold Blood, where he expanded the musical range of lead singer Lydia Pense.\nHis final studio album, Extension of a Man came out in 1973 with two tracks, \"Love Love Love\" and \"I Love You More Than You'll Ever Know\" reaching both the pop and R&B charts. It also included his classic ballad, \"Someday We'll All Be Free\" and a six-minute symphonic-styled instrumental piece called \"I Love The Lord, He Heard My Cry\". He told UK music journalist David Nathan in 1973, \"I always liked pretty music and I've always wanted to write it.\" Added the writer, \"He declined to give one particular influence or inspiration but said that Ravel, Debussy and Stravinsky were amongst whom he studied.\"\nHe returned to the charts in 1978 after again teaming up with Roberta Flack for a duet, \"The Closer I Get to You\" on her album, Blue Lights in the Basement. The song topped the R&B chart and reached the No. 2 spot on the Hot 100. Atlantic then put out another solo single, \"You Were Meant For Me\" shortly before his sudden death.\nLiner notes for later releases of his final solo album explain: \"Donny is no longer here, but the song \"Someday We'll All Be Free\" gathers momentum as part of his legacy... Donny literally sat in the studio and cried when he heard the playback of his final mix. It's pretty special when an artist can create something that wipes them out.\" Edward Howard, lyricist of the song, adds, \"It was a spiritual thing for me... What was going through my mind at the time was Donny, because Donny was a very troubled person. I hoped that at some point he would be released from all that he was going through. There was nothing I could do but write something that might be encouraging for him. He's a good leader for young black men\".\n\n## Family\nIn 1967, Hathaway married Eulaulah Vann. The two met while attending Howard University where both were studying music. They had two daughters, Eulaulah Donyll (Lalah) and Kenya Canc'Libra. Lalah has enjoyed a successful solo career, while Kenya is a session singer and one of the three backing vocalists on the hit TV program American Idol. Both daughters are graduates of the Berklee College of Music.\n\n## Mental illness\nDuring the peak of his career, Hathaway began experiencing severe bouts of depression and exhibiting unusual behavior. Between 1973 and 1974, he was hospitalized several times until he was eventually diagnosed with paranoid schizophrenia for which he was prescribed various medications. At one point, Hathaway was prescribed fourteen different medications that he was to take twice a day. After Hathaway was diagnosed and began taking medication, his mental state improved. However, Eulaulah Hathaway has said that her husband became less than diligent about following his prescription regimen when he began feeling better and often stopped taking his medications altogether. \nFrom 1973 to 1977, Hathaway's mental instability wreaked havoc on his life and career and required several hospitalizations. The effects of his depression and severe mood swings also drove a wedge in his and Flack's friendship; they did not reconcile for several years, and did not release additional music until the successful release of \"The Closer I Get to You\" in 1978. Flack and Hathaway then resumed studio recording to compose a second album of duets.\n\n## Death\nSessions for another album of duets were under way in 1979. On January 13, Hathaway began a recording session with producers/musicians Eric Mercury and James Mtume. Each reported that although Hathaway was singing fine, he began behaving irrationally, seeming to be paranoid and delusional. According to Mtume, Hathaway said that white people were trying to kill him and had connected his brain to a machine for the purpose of stealing his music and his voice. Given Hathaway's behavior, Mercury said that he decided the recording session could not continue, so he aborted it and all of the musicians went home.\nHours later, Hathaway was found dead on the pavement below the window of his 15th-floor room in New York City's Essex House hotel at 160 Central Park South. It was reported that he had jumped from his balcony. His hotel room door was locked from the inside and the window glass had been carefully removed. There were no signs of a struggle, leading investigators to rule that Hathaway's death was a suicide. Flack was devastated and, spurred by his death, included the few duets they had finished on her next album, Roberta Flack Featuring Donny Hathaway (1980). According to Mercury, Hathaway's final recording was \"You Are My Heaven\", a song Mercury co-wrote with Stevie Wonder.\nHathaway's funeral was conducted by the Reverend Jesse Jackson. Later in 1979, the Whispers recorded the tribute \"Song for Donny\" for their self-titled album. The song reached No. 21 on the R&B chart. That same year, they used that tribute song's arrangement to do a cover of Hathaway's song \"This Christmas\", included on their Christmas album, Happy Holidays to You.\n\n## Influence\nElton John’s music was heavily influenced by Hathaway. According to Allison Keyes from NPR, Hathaway's solo recordings are \"part of the foundation of American soul music\" and have \"influenced performers from R&B singers Alicia Keys & Aaliyah to rapper Common to singer-guitarist George Benson\". He was named the 49th-greatest singer of all time in a 2010 list published by Rolling Stone. Justin Timberlake called him \"the best singer of all time.\" Raúl Midón said that Hathaway is \"the strongest soul singer that ever existed\" and compares his vocal technique to a classical vocalist. \"When Donny sings any song, he owns it,\" Stevie Wonder was quoted by David Ritz as saying. \nAmy Winehouse called Hathaway her favorite artist of all time and refers to \"Mr Hathaway\" in her song \"Rehab.\" The Korean indie pop group Hathaw9y named themselves in honor of him. Rock critic Robert Christgau described Hathaway as \"a synthesizer of limitless cultural aspiration\" who \"conveyed a sense of roots\" and was never content with \"the classbound pop fantasies of Ashford & Simpson\", but mused that \"the idealistic credulousness of a project that incorporated pop, jazz, a little blues, lots of gospel, and the conservatory into an all-over black style is linked to the floridity that mars much of his work.\"\n\n## As guest\nPhil Upchurch – Upchurch (Cadet, 1969)\nPhil Upchurch – The Way I Feel (Cadet, 1970)\nAretha Franklin – Young, Gifted and Black (Atlantic, 1972)\nRoberta Flack – Roberta Flack Featuring Donny Hathaway (Atlantic, 1980)\n\n## Tributes\nOn the 1999 Rise album by Gabrielle, the track \"When a Woman\" references singing along to Roberta Flack and Donny Hathaway. Gabrielle also later went on to cover \"This Christmas\".\nOn soul group the Whispers' 1979 self-titled album, the group paid homage with \"Song for Donny\", written by fellow soul singer Carrie Lucas. The song was set to the melody of Hathaway's \"This Christmas\".\nIn 1999, Aaron Hall recorded a brief tribute version of \"Someday We'll All Be Free\" on the third album for his group Guy titled Guy III, with Teddy Riley and Damion Hall\nIn September 2001, Alicia Keys performed \"Someday We'll All Be Free\" on the 9/11 televised tribute concert America: A Tribute to Heroes.\nIn 2005, neo-soul singer songwriter guitarist- Raul Midón (Blue Note) worked with Hathaway's longtime producer Arif Mardin and created a tribute song to Hathaway called \"Sittin' in the Middle\".\nIn her 2006 song \"Rehab\", Amy Winehouse sings of learning from \"Mr. Hathaway\" instead of going to rehab.\nIn 2007, Deniece Williams covered \"Someday We'll All Be Free\" for her Love, Niecy Style album. Williams later shared that she broke down in tears in the studio while recording.\nThe song \"What a Catch, Donnie\", from Fall Out Boy's fourth studio album, Folie à Deux (2008), is named for Hathaway and mentions Roberta Flack, his writing partner.\nBizzy Bone's song entitled \"A Song for You\", is a track that includes an interpretation of Donny Hathaway's original recording of the same name.\nIn 2010, Amy Winehouse sang one of Donny's songs, \"We're Still Friends\", for a live concert.\nIn the 2013 song \"Classic\", band MKTO references writing songs \"like Hathaway\"\nIn 2017, in the episode \"The First Day of the Rest of Your Life\" from AMC's The Walking Dead. The character of Sasha, played by Sonequa Martin-Green, dies by suicide while listening to \"Someday We'll All Be Free.\"\nIn 2019, in the episode \"And Salt the Earth Behind You\" from HBO's Euphoria. Hathaway's cover of \"A Song for You\" plays during a montage of the day of the death of the father of the character of Rue Bennett, played by Zendaya.\nIn the 2019 song \"Ladies, Ladies, Ladies\", JID raps that he knew a girl who \"used to love Donny Hathaway\".\nIn 2021, Hathaway's cover of John Lennon's \"Jealous Guy\" was used during the credits in episode 7 of the second season of Mythic Quest.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-57178369",
+   "title": "Ye (album)",
+   "url": "https://en.wikipedia.org/wiki/Ye_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Ye Kanye West album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Ye ( YAY; stylized in all lowercase) is the eighth studio album by the American rapper Kanye West. It was released on June 1, 2018, by GOOD Music and Def Jam Recordings. West began working on it in 2017, but restarted it after a controversial interview with TMZ in May 2018, completing it over a period of two weeks. Guest appearances include Ty Dolla Sign, Kid Cudi, 070 Shake, Charlie Wilson, Jeremih, PartyNextDoor, and Nicki Minaj.\nWest returned to Wyoming in May 2018 for the recording of then-upcoming albums, which were later referred to as the \"Wyoming Sessions\". Outside of his own albums, West also executive produced and provided guest vocals for all of the albums by other artists that came out of the sessions, with him having announced taking on the role of producer beforehand. American rapper Pusha T released his third studio album, Daytona, on May 25, 2018, as the first album from the recordings. West released Ye on June 1 as the second album of the sessions. Prior to referencing mental health on the album, West had mentioned it within his music in the past, especially on The Life of Pablo. On June 8, 2018, a week after Ye's release, Kids See Ghosts, the hip-hop duo consisting of West and Kid Cudi, released their eponymous studio album Kids See Ghosts. A sequel to Ye track \"Ghost Town\", entitled \"Freeee (Ghost Town, Pt. 2)\", is included on the album, with the sequel featuring vocals from American singer Ty Dolla Sign. West revealed via Twitter that the former was originally slated for release on Kids See Ghosts. On June 15, 2018, American rapper Nas released his eleventh studio album, Nasir, as the fourth album from the sessions. American singer Teyana Taylor released her second studio album, K.T.S.E., on June 23 as the fifth and final album of the \"Wyoming Sessions\".\nSteven Hyden compared the composition of the tracks on Ye to West's previous works in Uproxx, expressing the viewpoint that none of them stand out \"as a decisive break with what he's done before\". Clayton Purdom of The A.V. Club claimed that the old West is present on Ye \"bringing plump, stirring soul samples\". He elaborated, writing that \"if you missed the new Kanye, there's plenty of abrasive, Yeezus-style abstraction, too\", and noted the inclusion of multitudes on the album. Writing for The Observer, Kitty Empire viewed the work as \"veering between sparse, hyper-modern styles and compositions which hark back to the soulful bent\" of West's early career. Lucy Jones of The Daily Telegraph noted certain works as being reminiscent of West's third studio album Graduation (2007), viewing the piano chords and Slick Rick sample on the track \"No Mistakes\" as \"old-school West,\" which she also pointed to certain vocals on \"Ghost Town\" as being.\nYe gives a look into the psyche of West, with the character of the artist being focused on. The album includes references to the rapper's mental health, with a large amount of it seeing him unravel his mind, and \"Ghost Town\" is specifically linked to the theme. The theme contrasts The Life of Pablo's delving into the darker corners of fame and family, with Ye being more uncomfortable in comparison. West's bipolar disorder and suicidal thoughts are mentioned on the album, which are in relation to the theme of mental health. According to Rapzilla magazine's Elijah Matos, the album is among the select mainstream examples of hip hop that examines mental health similar to the younger waves of contemporary emo and Christian rap artists. Ye also includes West expressing his thoughts towards women.\nThe album's opener, \"I Thought About Killing You\", sees West confess to thoughts of both suicide and homicide. West delivers spoken word over a backing vocal within the opener for a couple of minutes until the beat changes and he switches to rapping. \"Yikes\" includes West referencing his experiences with psychedelic drugs, as well as his struggle with mental health. Within \"All Mine\", West moves \"into more explicit territory\" and raps about having interest in multiple dating options. West uses \"Wouldn't Leave\" to reference his controversial comments about slavery, and his relationship with Kardashian. \"No Mistakes\" includes a series of self-righteous outbursts, coming from the perspective of a multi-millionaire in West. The mind of the rapper is presented as being in the process of unravelling within \"Ghost Town\", which is in reference to his mental health state. West raps about fears towards fathering his daughter within \"Violent Crimes\".\nBy June 6, 2018, West's official website had been updated to include footage from the listening party for Ye. A promotional video of the listening party was played on the website, set to the album tracks \"I Thought About Killing You\" and \"Ghost Town\". Rock provided narration for the video. West's website was later updated on October 22, 2019, in promotion of his ninth studio album Jesus Is King.\nAll seven tracks from Ye debuted in the top 40 of the Billboard Hot 100, with lead single",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-78710051",
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Kanye_West_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Ghost Town Kanye West sample clearance",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout the course of his career, American rapper Kanye West has been recognized for his frequent use of sampling, or the practice of taking of parts from other songs to incorporate into his own. Following the release of The Life of Pablo in 2016, Vice Media wrote: \"West's knack for picking samples, both obscure and unexpected, (and the right producers to turn them into chart-topping hits) remains unparalleled.\"\n## \"Freeee (Ghost Town, Pt. 2)\"\nIn March 2019, actor Ronald Oslin Bobb-Semple claimed that West and Kid Cudi's \"Freeee (Ghost Town, Pt. 2)\" illegally sampled his 2002 one-man show titled \"The Spirit Of Marcus Garvey (Garvey speaks to an all-Black audience)\" without providing credit or compensation. As Ty Dolla Sign was featured on the song, he was also named in the lawsuit. West admitted to sampling Bobb-Semple's one-man show without permission but claimed the sample's usage fell under fair use and thus demanded that the case be dismissed. In January 2020, Bobb-Semple and West settled.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

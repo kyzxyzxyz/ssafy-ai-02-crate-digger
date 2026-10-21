@@ -1,0 +1,568 @@
+{
+ "song_id": 3035222,
+ "full_title": "DNA. by Kendrick Lamar",
+ "queries": [
+  "DNA. Kendrick Lamar song",
+  "Mary Jane (Live 1982) Rick James song",
+  "Reaction to Kendrick Lamar’s 2015 BET Awards Performance Fox News song",
+  "Mary Jane Rick James song",
+  "DAMN. Kendrick Lamar album",
+  "Mike WiLL Made-It"
+ ],
+ "candidates": [
+  {
+   "title": "DNA (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747559",
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "XXX (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747592",
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alright (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=46751381",
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Humble (song)",
+   "url": "https://en.wikipedia.org/?curid=53646795",
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Kendrick Lamar",
+   "url": "https://en.wikipedia.org/?curid=55559142",
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mary Jane (Rick James song)",
+   "url": "https://en.wikipedia.org/?curid=4673844",
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Rick James",
+   "url": "https://en.wikipedia.org/?curid=408259",
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Street Songs",
+   "url": "https://en.wikipedia.org/?curid=977972",
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jane Curtin",
+   "url": "https://en.wikipedia.org/?curid=102947",
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "John Doe",
+   "url": "https://en.wikipedia.org/?curid=51853",
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blood (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747558",
+   "query": "Reaction to Kendrick Lamar’s 2015 BET Awards Performance Fox News song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Not Like Us",
+   "url": "https://en.wikipedia.org/?curid=76820668",
+   "query": "Reaction to Kendrick Lamar’s 2015 BET Awards Performance Fox News song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Swizz Beatz",
+   "url": "https://en.wikipedia.org/?curid=1934516",
+   "query": "Reaction to Kendrick Lamar’s 2015 BET Awards Performance Fox News song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Robin Thicke",
+   "url": "https://en.wikipedia.org/?curid=2434503",
+   "query": "Reaction to Kendrick Lamar’s 2015 BET Awards Performance Fox News song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All Night Long (Mary Jane Girls song)",
+   "url": "https://en.wikipedia.org/?curid=31923997",
+   "query": "Mary Jane Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mary Jane Girls",
+   "url": "https://en.wikipedia.org/?curid=1443872",
+   "query": "Mary Jane Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mary Jane",
+   "url": "https://en.wikipedia.org/?curid=363185",
+   "query": "Mary Jane Rick James song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Damn (album)",
+   "url": "https://en.wikipedia.org/?curid=53711218",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Pride (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/?curid=53747581",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kendrick Lamar albums discography",
+   "url": "https://en.wikipedia.org/?curid=56649885",
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It",
+   "url": "https://en.wikipedia.org/?curid=37114091",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "23 (Mike Will Made It song)",
+   "url": "https://en.wikipedia.org/?curid=40592151",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It production discography",
+   "url": "https://en.wikipedia.org/?curid=38044404",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chief Keef discography",
+   "url": "https://en.wikipedia.org/?curid=39984320",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Almighty So 2",
+   "url": "https://en.wikipedia.org/?curid=76855633",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3035222",
+   "title": "DNA. by Kendrick Lamar — Genius 곡 설명",
+   "url": "https://genius.com/Kendrick-lamar-dna-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “DNA.,” Kendrick Lamar adopts multiple viewpoints; celebrating, critiquing, and exploring his black heritage and culture. In the music video, Kendrick and actor Don Cheadle appear to trade bars, engaging in an argument using the song’s lyrics during an interrogation scene. We also learn that “DNA” stands for “Dead Nigger Association.”\n\nLamar is wearing a traditional Kung Fu uniform throughout the piece. In an interview with Pitchfork, Don Cheadle confirmed that he inadvertently inspired the ‘Kung Fu Kenny’ persona. Cheadle portrayed a Chinese-speaking martial artist named Kenny in the 2001 action-comedy sequel Rush Hour 2.\n\n\n\nAt the beginning of the video, the song “YAH.” can be heard echoing above—almost as if it is playing in Kendrick’s head as the camera pans down. “YAH.” comes directly after “DNA.” on DAMN.’s tracklist.\n\nFollowing his initial encounter with Cheadle, who seems to be portraying a law enforcement figure, the ending of “BLOOD.” suddenly begins playing; when Cheadle turns on the lie-detector device, he begins convulsing, almost as if in a trance. This snippet comes from the video of Geraldo Rivera criticizing Kendrick’s lyrics on “Alright,” one of his most successful singles. The music video also contains snippets from “Hood Politics,” another song from Lamar’s March 2015 award-winning album, To Pimp A Butterfly.\n\nLastly, the song’s second verse samples a different segment of the same Fox News clip from “BLOOD.” and it’s worth noting that “BLOOD.” precedes “DNA.” on the album.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3047147",
+   "title": "DUCKWORTH. by Kendrick Lamar — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kendrick-lamar-duckworth-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“DUCKWORTH.” is a street tale about how Anthony “Top Dawg” Tiffith was planning a second robbery at a local KFC where Kendrick’s father, nicknamed “Ducky,” was working back in the ‘90s. The robbery could have resulted in Ducky’s death, but his generosity caused Top Dawg to refrain from harming him. This happened many years before Top Dawg would coincidentally sign a 15-year-old Kendrick to his label, Top Dawg Entertainment. Duckworth is Kendrick’s legal surname.\n\nOn the song “​untitled 02 | 06.23.2014,” Kendrick touches on his relationship with Top and how dangerous he can be:\n\nMe and Top is like a Kobe and Phil\nA father figure, fuck with him, you get killed\nFuck with me and he’ll kill you himself\n\nThe producer, 9th Wonder, samples Ted Taylor’s 1978 song “Be Ever Wonderful,” Hiatus Kaiyote’s 2015 track “Atari,” 1976’s “Ostavi Trag” by September, 1975’s “Let the Drums Speak” by the Fatback Band, and 1972’s “Mole on the Dole” by Climax Blues Band.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3952351",
+   "title": "Loyal by ODESZA — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Odesza-loyal-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Since 2015, ODESZA only played this song at live shows during their In Return and A Moment Apart tours.  It was a huge hit among the fans and was known as “Alex Adair’s – Make Me Feel Better (ODESZA remix)” , “Bronko”, or just “Unreleased Trap Song.”  ODESZA finally released the official studio version of the song on September 12, 2018.\n\nThe duo stated on their Instagram: “The response to ‘Loyal’ at our live shows has been absolutely incredible over the years.  This song has grown and changed with us and with the show, and we couldn’t be happier to finally be releasing the studio version of ‘Loyal.’”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-898059a0-753c-4943-9604-d3c0e2929d81",
+   "title": "DNA. by Kendrick Lamar — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/898059a0-753c-4943-9604-d3c0e2929d81",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 DNA. (Kendrick Lamar)의 샘플링 관계를 확인한 결과.\n- 샘플링: Mary Jane (Live 1982) - Rick James: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: funk, soul, boogie)\n- 샘플링: Reaction to Kendrick Lamar’s 2015 BET Awards Performance - Fox News: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11665443",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11665443",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The bridge samples a FOX News clip in which commentator Geraldo Rivera criticizes lyrics from Kendrick’s March 2015 single, “Alright.” This segment received criticism from across the music scene, with Kendrick himself stating that he was preaching hope in the face of adversity, not violence. He also used a different clip of the same segment on “BLOOD.,” and named Geraldo outright on “YAH.”\n\nThe “5-4-3-2-1” countdown audio is sampled from Al Shepard’s 1961 space flight on Freedom 7. The track time of the record lines up exactly at 1:05, 1:04, 1:03, 1:02, and 1:01—ticking down to 1:00 where the second beat begins.\n\nOn the day that DAMN. was released, Geraldo Rivera responded with the following statement:\n\nAside from Drake, in my opinion [Lamar is] probably the best hip-hop artist today.\n\nDespite his endorsement of Kendrick, he continued to criticize the culture of hip-hop:\n\n[Hip-hop is] the worst role model. It’s the worst example. It’s the most negative possible message.\n\nKendrick also asserts that his African DNA is royalty, a common tenet of Afrocentricism. This echoes a similar sentiment as another single from his 2015 album To Pimp a Butterfly, titled “i”:\n\nN-E-G-U-S definition: royalty; King royalty\nN-E-G-U-S description: Black Emperor, King, ruler, now let me finish\nN-E-G-U-S, say it with me",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666737",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666737",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick’s mom taught him the value of loyalty, as described on September 2010’s “Cut You Off (To Grow Closer)”:\n\nYeah, my momma as loyal as any sister would come\n\nIn an April 2017 interview with The Breakfast Club, he spoke about loyalty for his friends and significant other, Whitney Alford:\n\nI’m loyal to the soil. At the end of the day, you want to always have real people around you. Period. Whether it’s male or female. Everybody that’s been around me, they’ve been around since day one.\n\nKendrick addressed his royalty before on March 2015’s “i”:\n\nWell, this is my explanation straight from Ethiopia\nN-E-G-U-S definition: royalty; king royalty—wait, listen\nN-E-G-U-S description: Black emperor, king, ruler, now let me finish\nThe history books overlook the word and hide it\n\nIn track six on DAMN, Kendrick dives deeper into the concept of loyalty with assistance from Rihanna.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666500",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666500",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick has addressed his family’s history of selling cocaine several times. On September 2010’s “Night Of The Living Junkies,” he talked about how his uncles sold drugs in front of his house, and on Pusha-T’s October 2013 track “Nosetalgia,” he rapped about his father’s days of dealing dope:\n\nMy daddy turned a quarter piece to a four and a half\nTook a L, started selling soap fiends bubble bath\n\nKendrick’s seen both war and peace throughout his life. While he has voiced his dislike for gang violence and has hopes of bringing unity and peace to the streets of Compton, he’s detailed darker times throughout his music, including the dichotomy of themes on his second album, good kid, m.A.A.d city. This is represented both in the title itself and in such songs as “m.A.A.d city”:\n\nIf I told you I killed a nigga at 16, would you believe me?\nPerceive me to be innocent Kendrick you seen in the street\n\nIn addition to this, the book War and Peace is a literary work by Leo Tolstoy. In  July 2018 article, Andrew Kaufman summarizes the book:\n\nIf you like history, you’ll love War and Peace, which depicts a transformative era in a way that continues to stir and enlighten readers. Tolstoy brings the past alive by taking you inside the forgotten little moments of everyday life that historians often overlook. He’s so successful, in fact, that many Soviet soldiers who were given sections of War and Peace to read in their barracks during World War II claimed to have been more moved by Tolstoy’s descriptions of the war than by the battle taking place before their very eyes.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11690400",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11690400",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This outro is only found in the music video version of the song:\n\nhttps://youtu.be/NLZRYQMLDW4?t=248\n\nThis lyrics “Gimme some ganja” are sampled from a 1982 live performance of Rick James' “Mary Jane.”\n\n“Aint no ho inside my DNA” may be a nod to Earl Sweatshirt’s song “DNA,” where Earl raps:\n\nAin’t no bitch in my DNA",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666305",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666305",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On a biological level, hormones dictate sexual differentiation—males develop as a result of more testosterone, while females develop as a result of more estrogen. Kendrick insults his male competition by saying they have more feminine traits.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666802",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666802",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These two lines reference Kurtis Blow’s “The Breaks,” and black rapper stereotypes. To add another layer, it’s also a reference to 9th Wonder’s program that he runs at Harvard University of the exact same name. This same program also immortalised Kendrick’s critically acclaimed 2015 album To Pimp A Butterfly in it’s library archive. 9th Wonder also has production credits on DAMN. for DUCKWORTH., the final song on the album.\n\nThroughout “The Breaks,” Kurtis gives “the breaks” various, ambiguous definitions; all describing the sometimes unfortunate “facts of life.”\n\nA similar reference to the “facts of life” is in “untitled 05 | 9.21.2014.,” when Jay Rock references “the breaks” towards the end of his verse–just after Kendrick mentions having to deal with dream-killers:\n\nI’m sleep walkin', I’m street stalkin', I’m outta place\nReinforcing this heat barking, these are the brakes\n\nInterestingly, Sex, Money & Murder is the name of one of the original Blood gangs in New York City.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666067",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666067",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick compares his birth to the Immaculate Conception of the Virgin Mary. Catholics believe that the Virgin Mary was free from sin since she had to give birth to Christ.\n\nYeshua (יֵשׁוּעַ) is Hebrew for Jesus. Kendrick discussed the return of Yeshua on DJ Khaled’s July 2016 track, “Holy Key”:\n\nI don’t wear crosses no more, Yeshua’s coming back\n\nBy depicting himself as a son of God and a tool for His will, Kenny’s suggesting that he’s a savior—for both rap and his community. In a March 2017 interview with Rolling Stone, K-Dot talked about using God to solve real world problems:\n\nTo Pimp a Butterfly was addressing the problem. I’m in a space now where I’m not addressing the problem anymore. We’re in a time where we exclude one major component out of this whole thing called life: God. Nobody speaks on it because it’s almost in conflict with what’s going on in the world when you talk about politics and government and the system.\n\nHe also aligned himself with Jesus in the video for “HUMBLE.,” as he sat in the middle seat during a live reenactment of the Last Supper portrait.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666655",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666655",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "An “extrovert” is a person that is outgoing and sociable, while an antisocial person prefers not to associate with people. Kendrick’s juxtaposition of “antisocial” and “extrovert” makes him ambivert, which is a balanced mixture of the two personality traits. Similarly, on March 2016’s “untitled 06 | 06.30.2014,” he calls himself “evenly odd.”\n\nIn a January 2011 LA Weekly article, Kendrick admits that he was quiet and shy in school. In a January 2015 interview with Billboard he says:\n\nI’ve been called a recluse. There’s definitely truth in that. I like to spend time alone.\n\nIn a June 2015 Rolling Stone interview, his mother confirmed he was a lonely child until the age of seven.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11667937",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11667937",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick purposely pre-meditates the murder of his enemies. On the flip side, he has rapped about meditation on multiple occasions, like on December 2014’s “untitled 03,” November 2015’s  “Black Friday,” and on the sixth track of this project, “LOYALTY.”\n\nIn a 2016 GQ interview with Rick Rubin, he said that he often meditates in order to get himself in the right place, particularly to gain perspective on subjects for his songs:\n\nI have to have at least 30 minutes to myself. If it’s not on the daily, every other day, to just sit back, close my eyes, and absorb what’s going on. You know, the space that I’m in.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11665063",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11665063",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Wimbledon, also known as “The Championships,” is a renowned London-based tennis Grand Slam tournament, founded in 1877. The serve is a shot in tennis that is used to start a point. To further reinforce this line, the sound of a tennis ball being hit plays on the beat.\n\nAs of this song’s release, Kendrick’s fellow Compton alumni, Serena and Venus Williams, have 11 Wimbledon singles trophies between them and have won Wimbledon doubles six times together. Kendrick “serves” up great albums, but instead of winning trophies, he picked up seven Grammys in two years.\n\n\n\nThis could also be a nod to bars JAY-Z spit on October 2004’s “The Return (Remix)”:\n\nSo when we does what we do, we win\nAnd win again, like deja vu\nThen we win again, like MJ do",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11667742",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11667742",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick’s personality traits align with those of the people around him. While commenting on “The Blacker The Berry” during a 2015 MTV interview, Kendrick said:\n\nA few people think it’s just talk and it’s just rap; no, these are my experiences. When I say, ‘Gang banging made me kill a nigga blacker than me,’ this is my life that I’m talking about. I’m not saying you, you might not even be from the streets. I’m not speaking to the community, I’m not speaking of the community, I am the community.\n\nHe reiterated a similar point during an interview later that year with The Guardian, saying:\n\nThese are issues that if you come from that environment it’s inevitable to speak on. It’s already in your blood because I am Trayvon Martin, you know. I’m all of these kids.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666493",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666493",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In an August 2017 Rolling Stone article, Kendrick spoke about this line:\n\nI can’t tell you the shit that I’ve been through without telling you the shit that I’ve been through. I’m gonna say, ‘I know murder, conviction, burners, boosters, burglars, dead, redemption, scholars, fathers dead.’ I’m-a give you a breakdown of my life from the time I was born all the way till I was 21.\n\nOn tracks like October 2012’s “Compton,” Kendrick detailed his life in the city plagued with gang violence:\n\nSo come and visit the tire screeching, ambulance, policeman\nWon’t you spend a weekend on Rosecrans nigga\nKhaki creasing, crime increasing on Rosecrans nigga\n\nHe used the same “belly of the beast” analogy on March 2015’s “King Kunta” and March 2016’s “untitled 02 | 06.23.2014.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11676575",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11676575",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick Lamar takes aim at those who profit from Black culture by appropriating it for their own personal gain. He touched on this theme throughout “Untitled 03,” released in March 2016:\n\n(What the white man say?)\nA piece of mine’s\nThat’s what the white man wanted when I rhyme\nTelling me that he selling me just for $10.99\n\nReferring to DNA as an abomination may allude to people who have historically committed atrocities such as slavery, police brutality, or mass incarceration—backed by a misguided belief in superiority. It’s also seemingly a shot at Geraldo Rivera and the media for twisting his message of hope and spreading the false notion that hip-hop has done more damage than racism.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-12275039",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/12275039",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In an interview with NPR, Mike WiLL-Made It revealed that Kendrick recorded this verse a cappella and asked him to build the beat around it:\n\nWith ‘DNA.,’ he went the whole way [through] and then he just started rapping a cappella. He said, ‘I just want to see if you can put some drums around this.’ I said, ‘Man, hell yeah.’ But he was going so hard; that man was rapping so crazy. Just imagine him a cappella rapping the second half of ‘DNA.’ and I had to build a beat around that. I didn’t want the beat to just sound like a regular boom-clap, boom-clap. I wanted that shit to sound just as crazy. I wanted it to sound like he’s battling the beat.\n\nAlso note that throughout this verse that you can hear someone shouting “gimme some ganja!” continuously in the background. This sample comes from the deceased American musician and composer Rick James performance of “Mary Jane” live, where he shouts “gimme some ganja!” on stage:\n\nhttps://www.youtube.com/watch?v=IVxatH_VyQo\n\nSampling an influential American legend also plays into one of the themes of “DNA.” – celebrating black heritage and the major accomplishments African-Americans have made within the music industry.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11666969",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11666969",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick called himself Paula Oliver’s oldest son before on December 2009’s “Trip”:\n\nCourtesy of Paula’s oldest son, pay homage\n\nHe also discussed being the oldest on “Wanna Be Heard”:\n\nI don’t represent no colors, I represent my lil' sisters and brothers,\nI’m the oldest, nigga",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11674795",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11674795",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick was 29 years old when he released DAMN.. At age 9, just after graduating from second grade, Kendrick was living in motels, near Section 8 housing. On the bonus October 2012 track, ‘'County Building Blues,’' he elaborated on these struggles:\n\nI’ve been waiting on this day since Dr. Dre and Pac\nWas on Rosecrans in that burgerstand at ‘95\nPeople staring at 'em in amazement\nReservations at the Days Inn\nWe was living out a hotel at the time\n\nIn 2014, Kendrick bought a house in Eastvale, California worth $500,000.\n\nKendrick also spoke of his success at the age of 29 on his feature for Isaiah Rashad’s September 2016 track, “Wat’s Wrong”:\n\nI told Zay, I’m the best rapper since twenty five\nBeen like that for a while now, I’m twenty-nine\nAny nigga that disagree is a fuckin' liar",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11671581",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11671581",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These bars may suggest two interpretations: Kendrick’s DNA enables him to kill beats and his competition. He said something similar on his August 2013 “Control” verse, addressed to his hip-hop contemporaries:\n\nI got love for you all, but I’m tryna murder you niggas\n\nIn a voicemail skit on August 2012’s “Real,” Kendrick’s dad tells him:\n\nAny nigga can kill a man, that don’t make you a real nigga. Real is responsibility. Real is taking care of your motherfucking family. Real is God, nigga.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11667544",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11667544",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Being “spineless” means being cowardly. As such, Kendrick likens his competition to Jellyfish, which don’t have backbones.\n\nIn addition, part of the structure of the DNA is called the “backbone.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11672292",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11672292",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick’s probably referring the Ten Plagues of Egypt, or the ten biblical plagues from the Book of Exodus. The plagues were actions of Yahweh (God) and were used to free the persecuted Israelites from Egyptian slavery. Kendrick refers to being an Israelite on the next song, “YAH.”\n\nThe ninth plague was “Darkness for three days,” which ties into the “look up at the sky” lyric. The tenth plague was “Death of firstborn sons,” which ties into the next line: “sentence on the way, killings on the way.”\n\nKendrick has alluded to Biblical end of the world events before, citing Judgement Day from Revelations on “Untitled 01” and “Untitled 02,” as well as commenting on the “last days” in a 2015 interview with Billboard, saying:\n\nWe’re in the last days, man – I truly in my heart believe that. It’s written. I could go on with Biblical situations and things my grandma told me. But it’s about being at peace with myself and making good with the people around me.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11667203",
+   "title": "DNA. by Kendrick Lamar — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11667203",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Back in the days of the Wild West, gunslingers would add a notch to their belt for everybody they killed. Those with no notches on their belt wouldn’t be taken seriously if they tried to act tough, but someone with a ton of notches was not to be trifled with.  He may also be referring to a gun; whoever he is adressing has no power or influence without their gun.\n\nKendrick has hinted several times that he may have actually killed someone, but he could also be referring to “killing” other rappers on songs— something he’s constantly trying to do.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53747559",
+   "title": "DNA (Kendrick Lamar song)",
+   "url": "https://en.wikipedia.org/wiki/DNA_(Kendrick_Lamar_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "DNA. Kendrick Lamar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"DNA\" (stylized as \"DNA.\") is a song by American rapper Kendrick Lamar from his fourth studio album Damn. Despite not being released as a single, the song received support at rhythmic radio after its official music video was released. The second track on the album (thirteenth on the Collector's Edition of Damn), it was written by Lamar, while the production was handled by Mike Will Made It.\nThe song's music video was released on April 18, 2017, and features American actor Don Cheadle.\n\n## Recording and production\n\"DNA\" was the second song from Damn to be recorded by Lamar and Mike Will, after \"Humble\". After the first verse was recorded with the beat that Mike Will had already prepared, Lamar started rapping the second verse a capella, requesting that Mike Will build the beat around the rap.  Lamar proposed that it sound like \"chaos\", and Mike Will put together the second half of the song with the intention to make it \"sound like he's battling the beat\". The song samples \"Mary Jane\" by Rick James.\n\n## Critical reception\nThe song has been described as \"the most virtuosic display\" on Damn by Vice. Entertainment Weekly praised the song as \"technically peerless\" and Lamar's \"astonishing flow\". Music critic Neil McCormick, for The Telegraph, called \"DNA\" a \"punchy electro mantra about identity\".\nBillboard named \"DNA\" as the thirty-first best song of the year in their list of the 100 best songs of the year.\n\n## Music video\nThe song's music video, directed by Nabil Elderkin and released on April 18, 2017, features American actor Don Cheadle. The video, directed by Nabil and The Little Homies, begins with Cheadle entering an interrogation room, where Lamar is being held captive and attached to a lie detector machine. After Cheadle mocks Lamar, he turns the machine on where he's shocked with Lamar's life force and begins rapping the track. From here, Cheadle and Lamar switch back and forth from rapping the song, mirroring each other's movements along the way until Cheadle finally succumbs to Lamar and lets him go. Afterwards, scenes of Lamar rapping alone along with some of his friends, including American rapper Schoolboy Q, follow. The video ends with an extended outro for the song, as Schoolboy Q approaches and punches the camera in slow motion. The video features the use of Chinese in the second half, with Kendrick subtitled \"功夫肯尼\" (\"Kung Fu Kenny\", an alternate name used throughout the Damn album) and Kendrick's crew being given \"的家庭\" (De jiātíng; \"the family\"). The Top Dawg Entertainment logo is presented alongside \"顶级狗娱乐\" (Dǐngjí gǒu yúlè, literally \"top level dog entertainment\").\nUpon release, the music video received positive reviews from critics.\n\n## Live performances\nLamar performed \"DNA\" at the Coachella Valley Music and Arts Festival on April 23, 2017. Lamar also performed \"DNA\" on The Damn Tour. He also performed the song at the 60th Annual Grammy Awards. He also performed \"DNA\" at the Super Bowl LIX halftime show.\n\n## Usage in media\nAn unreleased version of the song, with a new verse, was used during ESPN's coverage of the 2017 NBA Finals, and Lamar also appeared in accompanying promos. It was also used to introduce NBA Live 18 in promotional material. The song was also used as a part of Madden NFL 18's soundtrack, along with NBA Live 18.\nThe song was featured in a Beats headphones commercial starring New England Patriots quarterback Tom Brady. The song was also featured in a Beats X commercial featuring DJ Khaled.\nThe song was also featured on Apple's HomePod smart speaker advertisement named \"Beat\".\nThe song is featured in the first trailer for Creed II.\nOn October 12, 2018, the soundtrack for the film The Hate U Give featured the song.\nThe song appears in the third episode of the Hulu science fiction series Utopia Falls.\nThe song was played to close Dave Chappelle's 2019 stand-up special Sticks & Stones.\nThe song was also featured in the launch trailer of Mortal Kombat 11: Aftermath expansion.\n\n## Credits and personnel\nCredits adapted from the official Damn digital booklet.\n\nKendrick Lamar – vocals, songwriter\nMike Will Made It – songwriter, producer\nMatt Schaeffer – additional guitar\nDerek Ali – mixing\nTyler Page – mix assistant\nCyrus Taghipour – mix assistant",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4673844",
+   "title": "Mary Jane (Rick James song)",
+   "url": "https://en.wikipedia.org/wiki/Mary_Jane_(Rick_James_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Mary Jane (Live 1982) Rick James song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Mary Jane\" is a song by American musician Rick James. It was released on September 9, 1978, as the second single from his debut album Come Get It!. The song peaked in the top five on the R&B charts in the United States in 1978, and crossed over to the US Hot 100.\n\n## Background\nAs one of his earliest hits as a solo artist, it is one of his most notable songs. It was composed by James, along with keyboardist Billy Nunn, who was credited for the keyboards, strings, background vocals, helping to compose the song, arranging flute parts, and other instrumentation work. The lyrics of the song are a thinly veiled ode to James' love of marijuana aka \"Mary Jane\". During live performances of the song, James frequently had stage props that looked like giant joints and then would light up an actual joint.\n\n## Sampling (live versions)\n\"Mary Jane\" has been sampled many times within rap, pop, and R&B, mainly coming from James's live performances of the song in 1981 (from Live in Long Beach, CA, July 1981) and in 1982.\nThe 1-second phrase \"look at ya\" from the 1981 recording was used 20 years later as the vocal refrain following a piano intro in Kanye West's song \"Runaway\". Three months before, West appeared on and produced \"Live Fast, Die Young\" for Rick Ross which sampled the same performance 20 seconds earlier (\"I wanna show you how you all look like beautiful stars tonight\") and three minutes later (\"sing!\"). The \"sing\" clip was additionally used in Lana Del Rey's \"Blue Jeans\" and on Travis Scott's song \"Sin City\" from West's album Cruel Summer. In January 2011, West sampled once again, with James saying \"Come on, baby\", on the song \"Eyez Closed\" on Snoop Dogg's 2011 album Doggumentary.\nThe 1982 live performance of \"Mary Jane\" was sampled by Kendrick Lamar on his song \"DNA\", where Rick James exclaimed, \"Give me some ganja\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53711218",
+   "title": "Damn (album)",
+   "url": "https://en.wikipedia.org/wiki/Damn_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "DAMN. Kendrick Lamar album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Damn (stylized as DAMN.) is the fourth studio album by the American rapper Kendrick Lamar, released on April 14, 2017, by Top Dawg Entertainment, Aftermath Entertainment, and Interscope Records. Lamar assembled numerous artists and producers to create the album, including executive producer and Top Dawg Entertainment label head Anthony \"Top Dawg\" Tiffith, Sounwave, DJ Dahi, Mike Will Made It, and Ricci Riera, as well as further production contributions from James Blake, Steve Lacy, BadBadNotGood, Greg Kurstin, the Alchemist, and 9th Wonder, among others. It features guest appearances from Rihanna, Zacari, and U2.\nOn April 11, 2017, Lamar revealed the cover artwork for Damn. The album cover was designed by Vlad Sepetov, who created the album covers for two of Lamar's projects – To Pimp a Butterfly and Untitled Unmastered. Sepetov described Damn's cover as \"loud and abrasive\" and \"not uber political like To Pimp a Butterfly but it has energy\". Sepetov went on to say the decision to put the Parental Advisory sticker in its unconventional position (near the center-right of the frame) was so it could be a part of the design instead of an \"afterthought\". Billboard listed the cover as one of the best of 2017, dubbing it \"both meme-able and memorable\".\nIn a radio interview on June 29, 2017, Lamar revealed the original title for the album was going to be What Happens on Earth Stays on Earth, but eventually settled on Damn. He stated the working title \"didn't read right\". Lamar went on to say about its final title, \"There was so many different ways you could put it in my head. Damned if I do, damned if I don't. The loudness of the record. When I think about 'DNA', when I think of \"Humble\", when I think these records, it just felt like that.\"\nOn March 23, 2017, Lamar released a promotional single, \"The Heart Part 4\", which contained lyrics hinting at a possible April 7 release date for his fourth studio album. On April 7, 2017, the album was made available for pre-order and confirmed to be released on April 14. On April 11, Lamar revealed the track listing for Damn.\nAndy Kellman of AllMusic stated that \"it contains some of Lamar's best writing and performances, revealing his evolving complexity and versatility as a soul-baring lyricist and dynamic rapper\". Christopher R. Weingarten, an author for Rolling Stone, said, \"Much like the recent A Tribe Called Quest record, Damn. is a brilliant combination of the timeless and the modern, the old school and the next-level. The most gifted rapper of a generation stomps into the Nineties and continues to blaze a trail forward\". In his review, Greg Kot of the Chicago Tribune states, \"Damn. strips down the rhythms to their essence, flavored with the occasional cameo (notably Rihanna and U2). Lamar's voice does most of the heavy lifting, playing multiple roles and characters. His supple singing complements a variety of rap tones and textures\". Jon Caramanica of The New York Times gave the album a positive review, calling it \"Tart and punchy. ... Sometimes boisterous, sometimes swampy, rarely fanciful album—it's Mr. Lamar's version of the creeping paranoia that has become de rigueur for midcareer Drake. And yet this is likely Mr. Lamar's most jubilant album, the one in which his rhymes are the least tangled.\" Eric Renner Brown of Entertainment Weekly said, \"After delving into the personal on 2012's Good Kid, M.A.A.D City and going broader on Butterfly, Lamar has found a middle ground on Damn. that yields some of his most emotionally resonant music yet\".\nAlexis Petridis of The Guardian wrote: \"If it seems a more straightforward listen than To Pimp a Butterfly, there's a cheering sense that this doesn't equate to a lessening of musical ambition. There's none of that album's wilfully jarring quality – its sudden, anxious musical lurches and abrupt, short-circuiting leaps between genres – but the tracks on Damn still feel episodic and expansive. Whether Damn will have the same epochal impact as To Pimp a Butterfly remains to be seen, but either way it sounds like the work of a supremely confident artist at the top of his game.\" Neil McCormick of The Daily Telegraph stated that Damn \"is the work of a future all-time great in full command of his powers\". Leonie Cooper of NME said, \"Damn. is by far his shortest release to date – but the ideas, thoughts and feelings it contains are massive, weighty things, from sexual tension to deep, dark depression\". In Pitchfork's review of Damn, Matthew Trammell writes Damn \"is a widescreen masterpiece of rap, full of expensive beats, furious rhymes, and peerless storytelling about Kendrick's destiny in America\". Writing for The A.V. Club, Evan Rytlewski concluded, \"Lamar trusts every idea to stand on its own. When you're making art this substantial, vital, and virtuosic, there's no need to wrap a tidy bow around it.\" In a mixed review, A. Harmony of Exclaim! wrote that Damn \"is the first time in Lamar's career that he hasn't broken new ground, explore",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

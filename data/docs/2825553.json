@@ -1,0 +1,146 @@
+{
+ "song_id": 2825553,
+ "full_title": "Cola Bottle Baby by Edwin Birdsong",
+ "queries": [
+  "Cola Bottle Baby Edwin Birdsong song",
+  "Edwin Birdsong album",
+  "Edwin Birdsong"
+ ],
+ "candidates": [
+  {
+   "title": "Edwin Birdsong",
+   "url": "https://en.wikipedia.org/?curid=13922624",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Harder, Better, Faster, Stronger",
+   "url": "https://en.wikipedia.org/?curid=2103928",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stronger (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=11549075",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stoned Soul Picnic (Roy Ayers album)",
+   "url": "https://en.wikipedia.org/?curid=45564687",
+   "query": "Edwin Birdsong album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mystic Voyage",
+   "url": "https://en.wikipedia.org/?curid=58387656",
+   "query": "Edwin Birdsong album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vibrations (Roy Ayers album)",
+   "url": "https://en.wikipedia.org/?curid=32121459",
+   "query": "Edwin Birdsong album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lifeline (Roy Ayers album)",
+   "url": "https://en.wikipedia.org/?curid=58375501",
+   "query": "Edwin Birdsong album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Edwin",
+   "url": "https://en.wikipedia.org/?curid=774770",
+   "query": "Edwin Birdsong",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2825553",
+   "title": "Cola Bottle Baby by Edwin Birdsong — Genius 곡 설명",
+   "url": "https://genius.com/Edwin-birdsong-cola-bottle-baby-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Known mostly as the song sampled in Daft Punk’s French house hit “Harder, Better, Faster, Stronger”, “Cola Bottle Baby” is a funky ‘70s pop track by Edwin Birdsong, a keyboard player, organ player, and singer. The song was written as a tribute to the “beautiful black women” whose spirituality “got us through” slavery.",
+   "collected_at": "2026-10-21T05:46:03+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15600194",
+   "title": "Cola Bottle Baby by Edwin Birdsong — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15600194",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cola bottle shape is a reference to a woman’s bodily dimensions; slim neckline, curvy bust, slim waist and curvy hips. The lyrics are Edwin’s take on the classic “hourglass figure” idiom.",
+   "collected_at": "2026-10-21T05:46:04+00:00"
+  },
+  {
+   "doc_id": "genius-ann-15600217",
+   "title": "Cola Bottle Baby by Edwin Birdsong — Genius 커뮤니티 주석",
+   "url": "https://genius.com/15600217",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line is loaded with sexual innuendo. It’s a sly referencing a sexual act that leads a man to orgasm.",
+   "collected_at": "2026-10-21T05:46:04+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13922624",
+   "title": "Edwin Birdsong",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Birdsong",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Edwin L. Birdsong (August 22, 1941 – January 21, 2019) was an American keyboardist and organist, known in the 1970s and 1980s for his experimental funk/disco music. Birdsong did not achieve much chart success, but developed a strong fan base. Birdsong has also been sampled by other artists many times, most famously by Daft Punk who sampled \"Cola Bottle Baby\" in \"Harder, Better, Faster, Stronger\", and Gang Starr who sampled his single \"Rapper Dapper Snapper\" for their song \"Skills\".\nIn 1971 he signed a record deal with Polydor. Under Polydor, he issued his first two full-length albums, What It Is and Supernatural. Birdsong then issued one album for Bamboo, Dance of Survival, in 1975, and recorded Edwin Birdsong for Philadelphia International in 1979, which included the single \"Phiss-Phizz\". Birdsong also worked extensively with Roy Ayers, co-producing three of his albums and writing \"Running Away\" and \"Freaky Deaky\" with him.\nEdwin Birdsong (1979, Philadelphia International)",
+   "collected_at": "2026-10-21T05:46:04+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T05:46:04+00:00"
+}

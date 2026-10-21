@@ -1,0 +1,331 @@
+{
+ "song_id": 179888,
+ "full_title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins)",
+ "queries": [
+  "Weapon of Choice Fatboy Slim song",
+  "The Choice Is Yours Black Sheep song",
+  "Make the Music With Your Mouth, Biz Biz Markie song",
+  "Word Play The X-Ecutioners song",
+  "Make the Music With Your Mouth Biz Markie song",
+  "Halfway Between the Gutter and the Stars album"
+ ],
+ "candidates": [
+  {
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/?curid=5309893",
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Fatboy Slim discography",
+   "url": "https://en.wikipedia.org/?curid=28699809",
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fatboy Slim",
+   "url": "https://en.wikipedia.org/?curid=36615",
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Star 69 (Fatboy Slim song)",
+   "url": "https://en.wikipedia.org/?curid=11090484",
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Radioactivity (song)",
+   "url": "https://en.wikipedia.org/?curid=5114906",
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Choice Is Yours (Revisited)",
+   "url": "https://en.wikipedia.org/?curid=28719550",
+   "query": "The Choice Is Yours Black Sheep song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Black Sheep (group)",
+   "url": "https://en.wikipedia.org/?curid=47473715",
+   "query": "The Choice Is Yours Black Sheep song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Choice Is Yours",
+   "url": "https://en.wikipedia.org/?curid=28720640",
+   "query": "The Choice Is Yours Black Sheep song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Baja California (Myke Towers song)",
+   "url": "https://en.wikipedia.org/?curid=80038867",
+   "query": "The Choice Is Yours Black Sheep song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Biz Markie",
+   "url": "https://en.wikipedia.org/?curid=212133",
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Greatest Hits (Biz Markie album)",
+   "url": "https://en.wikipedia.org/?curid=18561662",
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Juice Crew",
+   "url": "https://en.wikipedia.org/?curid=3290385",
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Backstage: Music Inspired by the Film",
+   "url": "https://en.wikipedia.org/?curid=22644867",
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Marley Marl",
+   "url": "https://en.wikipedia.org/?curid=19041",
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Patton",
+   "url": "https://en.wikipedia.org/?curid=225718",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gangster Tripping",
+   "url": "https://en.wikipedia.org/?curid=10338108",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rob Swift",
+   "url": "https://en.wikipedia.org/?curid=4118252",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DVLP",
+   "url": "https://en.wikipedia.org/?curid=40848600",
+   "query": "Word Play The X-Ecutioners song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Best of Me, Part 2",
+   "url": "https://en.wikipedia.org/?curid=55656499",
+   "query": "Make the Music With Your Mouth Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Big Daddy Kane discography",
+   "url": "https://en.wikipedia.org/?curid=26714113",
+   "query": "Make the Music With Your Mouth Biz Markie song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/?curid=571634",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Song for Shelter/Ya Mama",
+   "url": "https://en.wikipedia.org/?curid=12903134",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunset (Bird of Prey)",
+   "url": "https://en.wikipedia.org/?curid=10470143",
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-179888",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — Genius 곡 설명",
+   "url": "https://genius.com/Fatboy-slim-weapon-of-choice-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Weapon of Choice” is linked to fellow single “Star 69,” with both tracks being released as a double A-side single from Halfway Between The Gutter and the Stars.\n\nThe song is most famous for its massive music video, and the incredible dance moves of movie star Christopher Walken. It was directed by Spike Jonze, and Fatboy Slim said of the partnership:\n\nHe volunteered. Spike Jonze had become a friend of years, and he met Spike before he became an actor and he trained as a dancer. He said to Spike, “I would love to get my dancing on film while I’m still young enough to do it”. So Spike went outside and phoned me and said “Mr. Walken tap-dancing in the video” and I was like “Yes”. I think it’s full of irony, and to see an actor that I really admire but who’s famous for playing psychopaths, to see him do that silly un-psychopathic dancing made me smile and made everyone else smile.\n\nWalken said:\n\nIt’s a very catchy tune. The big thing about that for me was to work with Spike Jonze. He’s terrific. And young. He asked me to do that based on my work on a movie twenty years ago, Pennies from Heaven. The best thing about that for me was I’m going to be 84 years old [kidding] and at this point [it’s nifty] to be able to be in a music video and actually have kids think it’s cool.\n\nThe star power paid off, with the video winning the 2002 Grammy Award for Best Music Video. Bootsy Collins is also featured on the record, with guest vocals. The track samples “Into My Own Thing” by Sly & The Family Stone, and features an interpolation of the song “The Choice Is Yours (Revisited)” by The Black Sheep. There’s also elements of the novel Dune, and an Oscar Wilde play, Lady Windermere’s Fan.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-a50cdb3a-18c5-4439-8981-a8609cb6a13d",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/a50cdb3a-18c5-4439-8981-a8609cb6a13d",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Weapon of Choice (Fatboy Slim)의 샘플링 관계를 확인한 결과.\n- 샘플링: The Choice Is Yours - Black Sheep: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Make the Music With Your Mouth, Biz - Biz Markie: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, east coast hip hop)\n- 샘플링: Word Play - The X-Ecutioners: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Into My Own Thing - Sly & the Family Stone: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1911708",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1911708",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to the classic Frank Herbert novel, Dune. The main character, Paul, is taught by a Freman to transverse sand dunes in a way that does not disturb underground worms. If you move without rhythm, the worms think that you are just the wind and do not try to eat you.\n\n“Now remember, walk without rhythm, and we won’t attract the worm.”\n\nIn the same way, spending your life wandering with no pace or rhythm will keep you safe, but bored.\n\n\n\nCoincidentally, Christopher Walken who stars in the song’s music video was also cast as Emperor Shaddam IV in Denis Villeneuve’s Dune: Part Two.\n\n\n\nChristopher Walken in \"Weapon of Choice\"",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4042313",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4042313",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Voice is one of many Bene Gesserit powers available to Paul Atreides in Dune, allowing a kind of mind control.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5100979",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/5100979",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Spoken by Lord Darlington in Act 3 of *Lady Windemere’s Fan:\n\n\nDUMBY\nI don’t think we are bad. I think we are all good, except Tuppy.\n\nLORD DARLINGTON\nNo, we are all in the gutter, but some of us are looking at the stars.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4042293",
+   "title": "Weapon of Choice by Fatboy Slim (Ft. Bootsy Collins) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4042293",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Another dune reference. Whenever the young Paul Atreides begins to feel the onset of fright, he remembers his rigid Bene Gesserit training. In particular, the Litany Against Fear:\n\n“I must not fear.\nFear is the mind-killer.\nFear is the little-death that brings total obliteration.\nI will face my fear.\nI will permit it to pass over me and through me.\nAnd when it has gone past I will turn the inner eye to see its path.\nWhere the fear has gone there will be nothing….only I will remain”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5309893",
+   "title": "Weapon of Choice (song)",
+   "url": "https://en.wikipedia.org/wiki/Weapon_of_Choice_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Weapon of Choice Fatboy Slim song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Weapon of Choice\" is a song by English big beat musician Fatboy Slim from his third studio album, Halfway Between the Gutter and the Stars. It features vocals by American funk musician Bootsy Collins. It was released as a double A-side single with \"Star 69\" on 23 April 2001; in the United States, it was released as a standalone single the following month. The single peaked at No. 10 on the UK Singles Chart. In 2010, the song was re-released in a remixed form.\nThe music video, directed by Spike Jonze, features actor Christopher Walken dancing around a deserted hotel lobby. It won multiple awards at the 2001 MTV Video Music Awards and won the 2002 Grammy Award for Best Music Video.\n\n## Background\n\"Weapon of Choice\" features a lead vocal by Bootsy Collins, known as a member of the funk group Parliament-Funkadelic and leader of Bootsy's Rubber Band. On the album version, Collins's normal vocals are heard through the right audio channel; the same vocals, distorted to a much deeper pitch, are heard through the left. The song features a prominent sample of Sly & the Family Stone's 1968 song \"Into My Own Thing\", as well as samples from \"All Strung Out Over You\" by The Chambers Brothers and \"Word Play\" by The X-Ecutioners, the latter of which was previously sampled on another Fatboy Slim song, \"Don't Forget Your Teeth\", the B-side to his single \"Right Here, Right Now\", and \"Gangster Trippin\".\nThe chorus of the song, \"You could blow with this, or you could blow with that\", is a homage to the Black Sheep song \"The Choice Is Yours (Revisited)\", which has a similar chorus. The lines \"Walk without rhythm/and it won't attract the worm\" quote the science fiction novel Dune, while the line \"tone of my voice\" may be the titular weapon, as used by some of the book's characters. The line \"halfway between the gutter and the stars\" refers to a line in Oscar Wilde's play Lady Windermere's Fan: \"We are all of us in the gutter, but some of us are looking at the stars\", and was also used as the album title.\nThe radio edit is referred to as the \"Attack Hamster Edit\", and is the version featured on Fatboy Slim's greatest hits album The Greatest Hits – Why Try Harder. Collins's vocal tracks, both normal and distorted, remain intact, but the distorted track is barely audible. It peaked at No. 137 on the UK Singles Chart. The song was briefly featured in the 2001 film Joe Somebody, the Malcolm in the Middle episode \"Malcolm vs. Reese\", The Lone Gunmen episode \"All About Yves\" and the 2006 film Night at the Museum. It was used in the E3 trailer of Skylanders: Swap Force in 2013.\nOn the album, the song segues from \"Retox\" and thus the ending of \"Retox\" is on this track. At 5:06 on the \"single version\", the last second (5:05) gets repeated many times until it finishes at 5:36. On the album, the last two seconds get repeated until 5:23, and scratching sounds start at 5:14 until the conclusion at 5:45. The single version and album version also have several other differences, including the ordering of vocal snippets towards the five-minute mark.\n\n## Music video\nThe music video was filmed in the lobby of the Marriott Hotel (now the L.A. Grand Hotel Downtown) in Los Angeles in December 2000. Directed by Spike Jonze, it features actor Christopher Walken, who trained as a dancer in musical theatre before his acting career. Walken had asked Jonze to film his dancing, and Jonze suggested that he participate in the video. Fatboy Slim had originally been scheduled to have a cameo in the video, replacing Walken in the harness shots, but was unavailable that weekend because his wife, Zoe Ball, was giving birth.\nIn the video, Walken is relaxing in a chair in a deserted hotel lobby when he hears the song being played from a radio on a cleaning cart nearby. He begins to dance around the hotel before getting in an elevator, leaping off the balcony, and flying around the mezzanine. At the end, he returns to the chair and sits back down. \nThe \"Weapon of Choice\" video won six awards at the 2001 MTV Video Music Awards. Walken was awarded one of MTV's \"Moonmen\" for Best Choreography. The clip was also ranked number one on a list of the top 100 videos of all time by VH1 in April 2002 compiled from a music industry survey. The Swedish actor Mikael Persbrandt has also danced in a version of the video directed by Malik Bendjelloul. In 2012, British comedian and presenter Rowland Rivron also won charity TV show Let's Dance for Sport Relief with his reenactment of the video's choreography. In 2025, the music video was once again referenced in a promo for an episode of Saturday Night Live that featured that week's host, Glen Powell, reenacting the video's choreography in Studio 8H, only to accidentally break his neck and get sent to the hospital.\nWalken has cited admiration for Jonze as one of his main reasons for appearing in the video, which he also welcomed as a chance to do \"something different\". He also noted that as a trained tap dancer, dancing to electronic music suited him well.\nThe music video enjoyed a resurgence in popularity in the 2020s following the announcement of Walken's casting as Shaddam IV in Dune: Part Two. The song prominently features lyrics that reference Dune, though it had no impact on Walken's casting. In an interview with GQ, Walken stated that he had not been aware of the connection between the song and Dune prior to appearing in the film.\nIn 2021, the video was remastered in 4K by Vanderquest; DJ Mag described the restoration as including wire and rig removal, face replacement work, and other visual effects.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-28719550",
+   "title": "The Choice Is Yours (Revisited)",
+   "url": "https://en.wikipedia.org/wiki/The_Choice_Is_Yours_(Revisited)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "The Choice Is Yours Black Sheep song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"The Choice Is Yours (Revisited)\" is a song by the Native Tongues affiliate Black Sheep, from their debut album A Wolf in Sheep's Clothing.\n\n## Samples\nThe track samples \"Big Sur Suite\" by Johnny Hammond Smith from his album Higher Ground.\n\n## In popular culture\nThe song was featured prominently at the first Olympic breakdancing event at the 2024 Summer Olympics.\nThe song was featured in a commercial for the 2010 Kia Soul. The song was also featured in a JCPenney commercial from 2005.\nA new rerecording of the song was created for a Venmo ad campaign in 2025, with the original lyrics changed from \"You can get with this, or you can get with that\" to \"You can Venmo this, or you can Venmo that.\" Original lyricist Andres \"Dres\" Titus returned for the track and the music was reproduced by Samuel “Tone” Barnes of the Trackmasters.\nThe song appears in the movies Spider-Man: Into the Spider-Verse,Transformers: Rise of the Beasts,The Beanie Bubble,Dope, You Got Served,Step Up,Lakeview Terrace, and Fanboys.\nThe song has appeared in television episodes of Power Book III: Raising Kanan,Fresh Off the Boat,Surviving Jack and You.\nThe song appears in the video games Aggressive Inline,NBA Street Vol. 2, and True Crime: New York City. The original mix is featured in Major League Baseball 2K10.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-212133",
+   "title": "Biz Markie",
+   "url": "https://en.wikipedia.org/wiki/Biz_Markie",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Make the Music With Your Mouth, Biz Biz Markie song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Marcel Theo Hall (April 8, 1964 – July 16, 2021), known professionally as Biz Markie, was an American rapper, singer, songwriter, DJ, and record producer who gained prominence during hip-hop's golden age. He was known for his comedic style and often called the \"Clown Prince of Hip-Hop\".\nMarkie achieved mainstream success with his 1989 single \"Just a Friend\", which reached No. 9 on the U.S. Billboard Hot 100 chart and became a platinum-certified hit. The song is widely regarded as a classic, featuring prominently in pop culture and recognized on VH1's list of the greatest hip-hop songs. During his career, Markie was associated with such influential hip-hop groups and labels as the Juice Crew collective and Cold Chillin' Records.\nBeyond his music, Biz Markie had an extensive presence in television and film, appearing in various roles and voiceovers in popular shows, movies, and commercials, including Men in Black II, Yo Gabba Gabba!, Empire, and SpongeBob SquarePants. He also appeared as himself in numerous television and radio broadcasts, and became a cultural personality beyond the music industry.\nBiz Markie continued performing and making media appearances until health complications related to type 2 diabetes limited his activities in 2020. He died in July 2021, at the age of 57. His legacy has been honored through various tributes, including street dedications, public memorials, and the documentary film All Up in the Biz.\n\n## Early life and education\nMarkie was born in Manhattan in the neighborhood of Harlem, New York City, on April 8, 1964. He was raised on Long Island in the hamlet of Brentwood and the village of Patchogue, where he spent his teenage years and where, on September 25, 2021, the intersection of South Street and West Avenue, across the street from his then-home, was dedicated as Biz Markie Way. He graduated from Longwood High School in Middle Island in 1982. Markie began his career in New York City nightclubs and later gained regional recognition by performing at colleges in Washington, D.C., Maryland, Virginia and Pennsylvania.\nRegarding the origin of his stage name, the rapper said:\n\nBiz comes from the first hip-hop tape I heard. It was '77, '78, from the L Brothers. Grand Wizard Theodore was the DJ, and the rappers was Kevvy Kev, Master Rob and Busy Bee Starski. I loved Busy Bee. Busy Bee just stuck with me. My name used to be Bizzy B Markie, and after a while I put the Biz with the Markie. My nickname in my neighborhood was Markie.\n\n## 1980s\nIn the early 1980s after meeting in a mall, Biz Markie and Roxanne Shante developed a close friendship that led to their collaboration on the 1986 freestyle track \"Def Fresh Crew\", with Biz Markie beatboxing as depicted in the Netflix movie Roxanne Roxanne. Biz Markie played a significant role in Shante's early career and is considered a pioneer in the rap industry. Up until his death in 2021, they remained friends.\nBiz Markie was interviewed in the 1986 cult documentary Big Fun in the Big Town. Markie released his debut album Goin' Off in 1988, which attracted a fair amount of attention, largely due to the lead single, \"Make the Music with Your Mouth, Biz\". The album also featured the underground hit singles \"Nobody Beats The Biz\", \"Vapors\", and \"Pickin' Boogers\". Biz also appeared briefly in the music video for Rob Base's single \"It Takes Two\".\nOn October 10, 1989, Markie's second studio album, The Biz Never Sleeps, was released on Cold Chillin'/Warner Bros. Records, produced by Markie, his cousin Cool V and Paul C. The single \"Just a Friend\" became Markie's most successful single, reaching No. 9 on the Billboard charts. The song interpolates the 1968 song \"You Got What I Need\" by singer-songwriter Freddie Scott, whose basic chord and melody provided the base for the song's chorus. \"Just a Friend\" was ranked 81st on VH1's 100 Greatest One-Hit Wonders in 2000, and later as number 100 on VH1's 100 Greatest Songs of Hip Hop in 2008. The music video, directed by Lionel C. Martin, chronicles the rapper's woman problems.\n\n## 1990s\nMarkie's third studio album I Need a Haircut was released on August 27, 1991, on Cold Chillin'/Warner Bros. Records; it was produced by Markie and his cousin Cool V. Sales of the album were already low when Markie was served a lawsuit by Gilbert O'Sullivan, who claimed that the album's \"Alone Again\" featured an unauthorized sample from his hit \"Alone Again (Naturally)\". O'Sullivan's claim was upheld in a landmark ruling, Grand Upright Music, Ltd. v. Warner Bros. Records Inc. that altered the landscape of hip-hop, finding that all samples must be cleared with the original artist before being used. In accordance with the ruling, Warner Bros., the parent company of Cold Chillin', had to pull I Need a Haircut from circulation, and all companies had to clear samples with the samples' creators before releasing the records. This development reflected the increasing popularity of hip-hop and the financial stakes involved. Markie responded in 1993 with the mischievously titled All Samples Cleared!, but his career had been hurt by the publicity emanating from the lawsuit, and the record suffered accordingly.\nFor the remainder of the decade, Markie occasionally made television appearances, including guest appearances on In Living Color; as contestant Damian \"Foosball\" Franklin in the recurring game show sketch \"The Dirty Dozens\"; as Marlon Cain in \"Ed Bacon: Guidance Counselor\"; in a 1996 freestyle rap commercial on MTV2; and in the 1993 superhero film Meteor Man. He also made numerous guest appearances with the Beastie Boys on Check Your Head (1992), Ill Communication (1994), Hello Nasty (1998), and their anthology The Sounds of Science (1999). He also rapped on the song \"Schizo Jam\" on Don Byron's 1998 release, Nu Blaxploitation (Blue Note/Capitol) and worked with Canibus on the first track on the Office Space soundtrack (1999). He also rapped on the track \"So Fresh\" alongside Slick Rick on Will Smith's 1999 album Willennium.\nIn 1996, Markie appeared on the Red Hot Organization's compilation CD, America Is Dying Slowly, alongside Wu-Tang Clan, Coolio, and Fat Joe, among others. The CD was meant to raise awareness of the AIDS epidemic among African-American men. In 1997, a sample of a Markie recording appeared in the Rolling Stones' song \"Anybody Seen My Baby?\" from their album Bridges to Babylon. Markie also teamed up with Frankie Cutlass on his third single and music video titled \"The Cypher Part 3\" with some of Marley Marl's Juice Crew veterans. He also appeared of Fünf Sterne deluxe's song \"Will Smith, Meer Gayne?\" from the album Sillium.\nIn 1999, Markie appeared on Len's song \"Beautiful Day\" on their album You Can't Stop the Bum Rush, as well as on Alliance Ethnik's album Fat Comeback.\n\n## 2000s\nIn 2000 and 2001, Markie participated in the Spitkicker Tour, which also hosted alternative hip-hop acts like De La Soul and Common. In 2002, Markie appeared in Men in Black II, with Will Smith and Tommy Lee Jones, playing an alien parody of himself, whose native language sounded exactly like beatboxing. He also provided rap vocals and sang the hook for the remixed version of Mario's single \"Just a Friend 2002\", which sampled his own song from 13 years before. Between 2002 and 2003, he appeared in episode 5 of the TV series Fastlane playing himself as a nightclub DJ.\nIn 2003, he appeared in the international television series Kung Faux performing a series of voice-over characters featured in a variety of episodes.  In 2005, Markie detoured from his recording duties to appear on the first season of the television show Celebrity Fit Club, which challenged celebrities to lose weight by a combination of diet and exercise. Markie lost more weight than anybody else in the competition. That year, he was also in an episode of The Andy Milonakis Show. In 2006, his song \"Pickin' Boogers\" appeared on the soundtrack of the Volition video game Saints Row. Markie was a special guest on Nick Cannon's Wild 'n Out on season 1 and a cast member on season 4. Markie also had a beatboxing segment, \"Biz's Beat of the Day\", on the Nick Jr. Channel show Yo Gabba Gabba!\nMarkie began opening in 2008 for Chris Rock on the comedian's \"No Apologies\" tour. Markie's act included spinning records ranging from old-school hip-hop to Lynyrd Skynyrd and then performing \"Just a Friend\". In December 2009, Biz Markie appeared in a RadioShack commercial, repeating the line: \"Oh Snap! Guess what I saw!\" from his song \"Just a Friend\". That same year saw his debut with Andy Milonakis in television commercials for the commercial Internet service Tune Up.\n\n## 2010s\nIn 2010, Markie appeared on VH1's 100 Greatest Artists of All Time, providing commentary throughout the series. Markie himself was not included on the list. On November 9, 2010, he appeared on the Aquabats! new EP, Radio Down! on the title track. On November 11, 2010, Markie sat in with the Roots on Late Night with Jimmy Fallon, and performed \"Just a Friend\" with actor Jeff Goldblum.\nIn 2013, Markie toured with the Yo Gabba Gabba! live show. That year, his song, \"Just a Friend\" was featured in Saints Row IV, which included the Pop station, 107.7 The Mix FM. He appeared on the Cartoon Network show Mad, as the Hip Hop Hobbit. He voiced Rudd Rhymez's DJ Tiny Timmy Scratch It in the Randy Cunningham: 9th Grade Ninja episode \"Hip Hopocalypse Now\".\nMarkie guest starred in the SpongeBob SquarePants episode \"Kenny the Cat\" in the episode's title role. His voice acting work also includes the voice of Snorlock the Beatboxing Slug in an episode of Adventure Time.\nIn 2014, Markie appeared in the Syfy network film Sharknado 2: The Second One. That same year, he threw a ceremonial first pitch for an Oakland Athletics baseball game. In 2016, his song \"Just a Friend\" was featured in the Netflix series Love as an ending theme for episode 4. He also made an appearance in the song \"The Noisy Eater\" off the album Wildflower by the Avalanches. Also in 2016, he appeared on the Fox TV series Empire as himself, where he performed \"Just a Friend\".\nMarkie was the DJ on the VH1 game show Hip Hop Squares between 2017 and 2019, a spin-off of the popular game show Hollywood Squares. He also rapped alongside singer Ke$ha on the Flaming Lips song \"2012 (You Must Be Upgraded)\". He made an appearance in the season 3 finale of the ABC series Black-ish in 2017. He performed a personal version of the song \"Just a Friend\", in which he added the names of the characters.\n\n## 2020s\nIn 2020, Markie started hosting a radio show on SiriusXM on LL Cool J's Rock the Bells Radio (channel 43) every weekday from 1:00 to 4:00 EST.\n\n## Legal issues\nIn 1991, Biz Markie was sued for copyright infringement by Gilbert O'Sullivan. Judge Duffy ordered him to pay $250,000 in damages.\nIn March 2022, Markie's widow, Tara Hall, sued Jennifer Izumi, his former business manager, for damages and control of Biz Markie Inc. over widespread alleged intellectual property violations, including claims the manager stole song royalties and sold unauthorized merchandise.\n\n## Illness and death\nIn April 2020, Markie was hospitalized due to severe complications from type 2 diabetes. In December 2020, it was reported that Markie was staying in a rehabilitation facility as a result of a stroke he had suffered after going into a diabetic coma.\nOn July 1, 2021, rumors of his death circulated on Twitter. His representative told Rolling Stone, \"The news of Biz Markie's death is not true, Biz is still under medical care, surrounded by professionals who are working hard to provide the best healthcare possible.\" Markie died at a Baltimore hospital 15 days later on July 16, at age 57. His wife, Tara Hall, held his hand as he took his last breath. He was buried at Pinelawn Memorial Park and Arboretum in Farmingdale, New York.\n\n## Legacy\nUpon news of Markie's death, many celebrities and figures expressed their sympathies. Tara Hall received condolences from President Barack Obama and his wife Michelle Obama. Markie's funeral in Patchogue, New York, was attended by friends and family, including Ice T, Fat Joe, Montell Jordan, and Al B. Sure!. His eulogy was read by Reverend Al Sharpton.\nIn November 2022, Paramount Global announced that Showtime in conjunction with Mass Appeal would release a documentary on Biz Markie's life. The documentary, All Up in the Biz, was directed by Sacha Jenkins. The movie features reenactments, interviews, and stock footage. Featured in the documentary are Big Daddy Kane, Rakim, Doug E Fresh, Nick Cannon, Tracy Morgan, Tara Hall and more. The score was produced by Markie's friend Prince Paul.  In June 2023, Hall announced the Just A Friend Foundation and confirmed All Up in the Biz was premiering at the Tribeca Film Festival.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-571634",
+   "title": "Halfway Between the Gutter and the Stars",
+   "url": "https://en.wikipedia.org/wiki/Halfway_Between_the_Gutter_and_the_Stars",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Halfway Between the Gutter and the Stars album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Halfway Between the Gutter and the Stars is the third studio album by English electronic music producer Fatboy Slim. It was first released on 6 November 2000 in the United Kingdom by Skint Records and a day later in the United States by Astralwerks. The album features contributions from Macy Gray, Ashley Slater, Bootsy Collins, Roland Clark, and Roger Sanchez, and its title, referenced in the song \"Weapon of Choice\", is an allusion to the Oscar Wilde quote \"We are all in the gutter, but some of us are looking at the stars.\"\nHalfway Between the Gutter and the Stars received generally positive reviews. Robert Christgau of The Village Voice wrote \"this is where Norman Cook achieves the nonstop stupidity breakbeats alone could never bring him\", calling it \"All shallow, all pure as a result—pure escape, pure delight, and, as the cavalcade of gospel postures at the end makes clear, pure spiritual yearning. Transcendence, we all want it.\" The A.V. Club called it \"a big load of disposable fun and funk that's fluffier than cotton candy and just as weighty\".\nPitchfork wrote, \"After enjoying a few years of relative popularity, it seems big-beat's appeal and relevance are waning. [...] After listening to Slim's latest, Halfway Between the Gutter and the Stars, it seems we've reached come-down time. And surprise! It's no fun at all ... The problem lies more with the everchanging landscape of electronic music and the dying big-beat genre than it does with his technical skill.\" Entertainment Weekly called it \"Melodically repetitive, the songs only intermittently approach the energizing highs of earlier Fatboy cuts.\" Spin called it a \"post-masterpiece puzzler where the kicks just keep getting harder to find, spread-eagle between pop limitations and artistic aspirations.\" In 2006, Tim O'Neil of PopMatters said the album was \"extremely underrated\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

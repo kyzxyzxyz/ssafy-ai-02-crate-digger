@@ -1,0 +1,337 @@
+{
+ "song_id": 113105,
+ "full_title": "Harder Better Faster Stronger by Daft Punk",
+ "queries": [
+  "Harder Better Faster Stronger Daft Punk song",
+  "Cola Bottle Baby Edwin Birdsong song",
+  "Daft Punk",
+  "Homework Daft Punk album",
+  "Discovery Daft Punk album",
+  "Alive 1997 Daft Punk album"
+ ],
+ "candidates": [
+  {
+   "title": "Harder, Better, Faster, Stronger",
+   "url": "https://en.wikipedia.org/?curid=2103928",
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=976189",
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Daft Punk discography",
+   "url": "https://en.wikipedia.org/?curid=4506577",
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Stronger (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=11549075",
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Club",
+   "url": "https://en.wikipedia.org/?curid=1017558",
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Edwin Birdsong",
+   "url": "https://en.wikipedia.org/?curid=13922624",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daft Punk",
+   "url": "https://en.wikipedia.org/?curid=168310",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/?curid=962410",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Random Access Memories",
+   "url": "https://en.wikipedia.org/?curid=38898753",
+   "query": "Daft Punk",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Homework (Remixes)",
+   "url": "https://en.wikipedia.org/?curid=73712520",
+   "query": "Homework Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Face to Face (Daft Punk song)",
+   "url": "https://en.wikipedia.org/?curid=19540252",
+   "query": "Discovery Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/?curid=1145348",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Alive 2007",
+   "url": "https://en.wikipedia.org/?curid=12977010",
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-113105",
+   "title": "Harder Better Faster Stronger by Daft Punk — Genius 곡 설명",
+   "url": "https://genius.com/Daft-punk-harder-better-faster-stronger-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of Daft Punk’s most popular and famous singles, “Harder Better Faster Stronger” draws you in with its catchy beat, irresistible electronic vocals, and fun lyrical wordplay. Put together like an assembly line, this song begins as just disconnected lines and words, but in the end, these words come together to form coherent phrases and sentences.\n\nThe single cover is the only one that explicitly draws from Interstella 5555: The 5tory of the 5ecret 5tar 5ystem  - showing how the anime uses the song to score the blue alien band going through a machine that makes them look human.\n\nhttps://www.youtube.com/watch?v=gAjR4_CbPpQ\n\nThe song’s limited lyrics were also exploited in the viral video “Daft Hands” (which in turn inspired a full-bodied performance, “Daft Bodies”).\nhttps://www.youtube.com/watch?v=K2cYWfq--Nw\n\nThe song was sampled in Kanye West’s “Stronger”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2825553",
+   "title": "Cola Bottle Baby by Edwin Birdsong — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Edwin-birdsong-cola-bottle-baby-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Known mostly as the song sampled in Daft Punk’s French house hit “Harder, Better, Faster, Stronger”, “Cola Bottle Baby” is a funky ‘70s pop track by Edwin Birdsong, a keyboard player, organ player, and singer. The song was written as a tribute to the “beautiful black women” whose spirituality “got us through” slavery.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-525",
+   "title": "Stronger by Kanye West — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-stronger-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The biggest hit and second single from Kanye’s third studio album, Graduation, “Stronger” samples French electronic music duo Daft Punk’s “Harder, Better, Faster, Stronger,” which in turn samples Edwin Birdsong’s 1979 track, “Cola Bottle Baby.”\n\nhttp://www.youtube.com/watch?v=Z3AKrwna2C8\n\nTimbaland helped Kanye a little with the drums on the track.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3654162",
+   "title": "Extreme Meme Music Megamashup 2 by DaymanOurSavior — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Daymanoursavior-extreme-meme-music-megamashup-2-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“EXTREME MEME MUSIC MEGAMASHUP 2”, released on April 13, 2018, is the follow-up to the widely successful and well acclaimed “EXTREME MEME MUSIC MEGAMASHUP” by DaymanOurSavior. This version contains samples of 65 songs and combines them into a 9 minute mashup.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-3027306",
+   "title": "Daft Mouth by Neil Cicierega — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Neil-cicierega-daft-mouth-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track puts a twist on the album’s theme of using Smash Mouth samples by featuring “Walkin' On The Sun” rather than the usual “All Star”. The lyrics are superimposed on Daft Punk’s “Harder, Better, Faster, Stronger”. Toward the end of the track, however, All Star does make an appearance.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-530918",
+   "title": "Around the World / Harder, Better, Faster, Stronger by Daft Punk — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Daft-punk-around-the-world-harder-better-faster-stronger-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Grammy award winning single from Daft Punk’s Alive 2007 show.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-f1a6a40f-78f5-4918-968d-f64363bae94c",
+   "title": "Harder Better Faster Stronger by Daft Punk — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/f1a6a40f-78f5-4918-968d-f64363bae94c",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Harder Better Faster Stronger (Daft Punk)의 샘플링 관계를 확인한 결과.\n- 샘플링: Cola Bottle Baby - Edwin Birdsong: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1456189",
+   "title": "Harder Better Faster Stronger by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1456189",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "These lyrics fit with the film, Interstella 5555: The 5tory of the 5ecret 5tar 5ystem , an animated imagining of the album Discovery.\n\nhttps://www.youtube.com/watch?feature=player_embedded&v=gAjR4_CbPpQ#t=0\n\nIn the music video, the band are brainwashed and turned into a manufactured band in a conveyer-belt type assembly line.\n\nThink of this song, if you will, as a factory’s assembly line. The assembly line begins with pieces and progressively builds upon those pieces to create a finished product. This song begins in pieces as well. Work it. Make it. etc. After a bit, newer, slightly more complex ‘pieces’ are added, but the whole of the meaning and structure is still incomplete. More than hour. Hour never.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1456193",
+   "title": "Harder Better Faster Stronger by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1456193",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Engineers strive to make products and processes more efficient, and powerful. The engineer’s passion is to innovate, to improve what is, and make things more durable (harder), more useful (better), more efficient (faster), and more powerful (stronger). This is the same for “musical engineers” like Daft Punk, who work to “engineer” music which is constantly improving and pushing the house/dance scene forward.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1456211",
+   "title": "Harder Better Faster Stronger by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1456211",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The continuous strive for efficient perfection is never over. New ideas and advances are always being made.\n\n\n\nThe stanza’s meaning as a whole is left up to the individual listener to decide. Whether the listener enjoys constant work for perfection, leaving out the love and joy of living, or dislikes the idea of striving for something unobtainable, losing out on all the fun of life.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1456191",
+   "title": "Harder Better Faster Stronger by Daft Punk — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1456191",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Finally, the song hits the final and most complex sentence verse. This verse is finely structured compared to the earlier, rougher stanzas. It is efficient and to the point, though vague, as it can be. Efficiency comes in the pun with hour. It would take more words to include the true meaning.\n\n\n\nThe mechanical voice and constant, pulsating beat in this song greatly add to the effect of an assembly line.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2103928",
+   "title": "Harder, Better, Faster, Stronger",
+   "url": "https://en.wikipedia.org/wiki/Harder,_Better,_Faster,_Stronger",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Harder, Better, Faster, Stronger\" is a song by Daft Punk, released on 13 October 2001 as the fourth single from their second studio album Discovery. A live version of \"Harder, Better, Faster, Stronger\" was released as a single from the album Alive 2007 on 15 October 2007. This version won a Grammy Award for Best Dance Recording in 2009. In October 2011, NME placed it at number 132 on its list \"150 Best Tracks of the Past 15 Years\".\n\n## Composition\nA French house, nu-disco and electro song, \"Harder, Better, Faster, Stronger\" is built around a \"bouncy\" keyboard riff sampled from the 1979 track \"Cola Bottle Baby\" by the funk musician Edwin Birdsong. In 2016, Birdsong said, \"I recorded ['Cola Bottle Baby'] 30 years ago, and here come some guys from France. I asked them, 'Where did you find the music?' And they said, 'I was going through bins and it popped out.' ... I'm blessed and I continue to be blessed by opening my arms to God every day.\" The track's vocals are vocoded. It is set in the key of F♯ minor.\n\n## Reception\nIn 2016, Daniel Jeakins wrote for HuffPost: \"For all the gifts electronic deities Daft Punk have bestowed upon pop music, no track feels quite as iconic or ingenious as 'Harder Better Faster Stronger' ... Fifteen years on from its release and it's hard to think of a dance track that's as prominent in popular culture or influential to modern electronic music.\" In 2021, Billboard ranked the song number two on its list of the 20 greatest Daft Punk songs.\n\n## Music video\nThe animated music video for \"Harder, Better, Faster, Stronger\" was produced by Daft Punk and directed by Kazuhisa Takenouchi, director for Toei Animation, under the supervision of Leiji Matsumoto. It features the four alien characters shown on the single cover in a vast electronic facility. There, they are cosmetically changed by various machines to resemble humans, and have their memories replaced. The video was first released as an individual episode in promotion for the single release. It later appeared as a scene in the feature film Interstella 5555: The 5tory of the 5ecret 5tar 5ystem.\nA music video for the live version of \"Harder, Better, Faster, Stronger\" was directed by Olivier Gondry. It contains footage shot by the audience on 250 cameras at Daft Punk's Brooklyn performance in KeySpan Park (now called Maimonides Park) in Coney Island. The video was inspired by the Beastie Boys concert film Awesome; I Fuckin' Shot That!. The video had its world premiere online on 26 October 2007, at Webcastr.\n\n## Live performances\nA live version of \"Harder, Better, Faster, Stronger\" was recorded at Bercy in Paris from 14 June 2007. It was released as a download single on 15 October 2007, for the live album Alive 2007. The track also contains a part of the \"Television Rules the Nation / Crescendolls\" segment of the Bercy performance that features elements of the songs \"Around the World\", \"Steam Machine\", and \"Television Rules the Nation\". This version of the song won the Grammy Award for Best Dance Recording at the 51st Grammy Awards.\n\n## Other versions\nDiplo released a remix of \"Harder, Better, Faster, Stronger\" titled \"Work Is Never Over\". It appeared in his compilation album Decent Work for Decent Pay. The title of the song was also parodied in an episode of The Cleveland Show called \"Harder, Better, Faster, Browner\", which was a part of season two. Neil Cicierega used the \"Harder, Better, Faster, Stronger\" instrumental, along with Smash Mouth's songs \"Walkin' on the Sun\" and \"All Star\", for the mashup \"Daft Mouth\" as part of Cicierega's Mouth Sounds album.\nPhilippe Uminski of the band Circus released a cover version of \"Harder, Better, Faster, Stronger\" in 2004. Mike Tompkins released an a cappella version of the song in May 2012.\nKanye West's song \"Stronger\" from the album Graduation prominently features a sample of \"Harder, Better, Faster, Stronger\". Two actors who wore the robotic Daft Punk costumes in the film Daft Punk's Electroma appear in the music video for \"Stronger\". It was performed live at the 50th Annual Grammy Awards with Daft Punk in their trademark pyramid while West was on stage rapping. Daft Punk member Guy-Manuel de Homem-Christo said that \"Stronger\" was \"not a collaboration in the studio, but the vibe of the music we do separately connected in what [West] did with the song\". He later clarified that the live version was \"truly a collaboration from the start. We really did it all hand in hand.\"\n\n## Usage in media\n\"Harder, Better, Faster, Stronger\" is featured in the 2007 YouTube viral video Daft Hands, which shows a pair of hands moving to reveal each word of the song's lyrics. The video was performed by Austin Hall, who later appeared on The Ellen DeGeneres Show. In 2010, Time magazine included Daft Hands in a list of \"YouTube's 50 Best Videos\". The video inspired numerous remakes including the variant Daft Bodies; both videos, along with other viral videos, were referenced in Weezer's \"Pork and Beans\" music video. It also appeared in the trailers for Ralph Breaks the Internet (2018) and the 2025 film adaptation of Dog Man.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-976189",
+   "title": "Discovery (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Harder Better Faster Stronger Daft Punk song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Discovery is the second studio album by the French electronic music duo Daft Punk, released on 12 March 2001 by Virgin Records. It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B. Thomas Bangalter of Daft Punk described Discovery as an exploration of song structures, musical forms, and childhood nostalgia, compared to the \"raw\" electronic music of Homework.\nDiscovery uses a number of samples. The liner notes credit samples from \"I Love You More\" by George Duke on \"Digital Love\", \"Cola Bottle Baby\" by Edwin Birdsong on \"Harder, Better, Faster, Stronger\", \"Can You Imagine\" by The Imperials on \"Crescendolls\", and \"Who's Been Sleeping In My Bed\" by Barry Manilow on \"Superheroes\". \"One More Time\" contains a sample of the 1979 disco song \"More Spell on You\" by Eddie Johns. Daft Punk pay royalties to the publishing company that owns the rights, but Johns has never been located; as of 2021, he was owed an estimated \"six-to-seven-figure sum\" based on streams. Edwards recalled that he and Daft Punk curated 70 samples each to incorporate into \"Face to Face\". Bangalter said Daft Punk also created \"fake samples\", which listeners assumed were from disco or funk records. Homem-Christo estimated that the duo played half of the sampled material on Discovery themselves.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-13922624",
+   "title": "Edwin Birdsong",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Birdsong",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Cola Bottle Baby Edwin Birdsong song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Edwin L. Birdsong (August 22, 1941 – January 21, 2019) was an American keyboardist and organist, known in the 1970s and 1980s for his experimental funk/disco music. Birdsong did not achieve much chart success, but developed a strong fan base. Birdsong has also been sampled by other artists many times, most famously by Daft Punk who sampled \"Cola Bottle Baby\" in \"Harder, Better, Faster, Stronger\", and Gang Starr who sampled his single \"Rapper Dapper Snapper\" for their song \"Skills\".\n\n## Biography\nBirdsong was the son of a minister and grew up in a strict fundamentalist environment. He joined the Los Angeles Community Choir for a period before serving in the army during the Vietnam War era. While in the army, he was stationed in Germany. He went on to play in clubs in Germany, and then moved to New York City to pursue his music career. There he headed a jazz and blues trio but experienced little success. While in New York he attended the Manhattan School of Music as well as Juilliard as a composition major.\nIn 1971 he signed a record deal with Polydor. Under Polydor, he issued his first two full-length albums, What It Is and Supernatural. Birdsong then issued one album for Bamboo, Dance of Survival, in 1975, and recorded Edwin Birdsong for Philadelphia International in 1979, which included the single \"Phiss-Phizz\". Birdsong also worked extensively with Roy Ayers, co-producing three of his albums and writing \"Running Away\" and \"Freaky Deaky\" with him.\nBirdsong slowly stopped making his own music but carried on playing session work for many well known artists including Stevie Wonder.\nBirdsong served as a mentor early in the career of hip-hop artist/producer Funkghost.\n\n## Albums\nWhat It Is (1971, Polydor)\nSupernatural (1973, Polydor)\nDance of Survival (1975, Bam-Boo)\nEdwin Birdsong (1979, Philadelphia International)\nFuntaztik (1981, Salsoul)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-962410",
+   "title": "Homework (Daft Punk album)",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Daft Punk",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1145348",
+   "title": "Alive 1997",
+   "url": "https://en.wikipedia.org/wiki/Alive_1997",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Alive 1997 Daft Punk album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Alive 1997 is the first live album by French electronic music duo Daft Punk, released on 1 October 2001 by Virgin Records. It contains a 45-minute excerpt of a live performance recorded during Daftendirektour at Birmingham's Que Club on 8 November 1997. It was later followed by Alive 2007.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

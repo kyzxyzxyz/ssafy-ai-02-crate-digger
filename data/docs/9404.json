@@ -1,0 +1,407 @@
+{
+ "song_id": 9404,
+ "full_title": "Brass Monkey by Beastie Boys",
+ "queries": [
+  "Brass Monkey Beastie Boys song",
+  "Bring It Here Wild Sugar song",
+  "Licensed to Ill album",
+  "Rick Rubin",
+  "Beastie Boys",
+  "Sampling controversies in music"
+ ],
+ "candidates": [
+  {
+   "title": "Brass Monkey (song)",
+   "url": "https://en.wikipedia.org/?curid=8393081",
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/?curid=197557",
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Brass monkey",
+   "url": "https://en.wikipedia.org/?curid=428173",
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Brass monkey (colloquialism)",
+   "url": "https://en.wikipedia.org/?curid=2277590",
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys discography",
+   "url": "https://en.wikipedia.org/?curid=13190453",
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rebecca Sugar",
+   "url": "https://en.wikipedia.org/?curid=39177665",
+   "query": "Bring It Here Wild Sugar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sugar (Brockhampton song)",
+   "url": "https://en.wikipedia.org/?curid=61519315",
+   "query": "Bring It Here Wild Sugar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Billboard Year-End Hot 100 singles of 1971",
+   "url": "https://en.wikipedia.org/?curid=30296603",
+   "query": "Bring It Here Wild Sugar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bring Me the Horizon",
+   "url": "https://en.wikipedia.org/?curid=7776260",
+   "query": "Bring It Here Wild Sugar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sunny Bak",
+   "url": "https://en.wikipedia.org/?curid=27050219",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ill Communication",
+   "url": "https://en.wikipedia.org/?curid=1150698",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rap rock",
+   "url": "https://en.wikipedia.org/?curid=1069359",
+   "query": "Licensed to Ill album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin",
+   "url": "https://en.wikipedia.org/?curid=399397",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rick Rubin production discography",
+   "url": "https://en.wikipedia.org/?curid=21538085",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Balloonerism",
+   "url": "https://en.wikipedia.org/?curid=78385416",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Metallica",
+   "url": "https://en.wikipedia.org/?curid=18787",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rob Bisel",
+   "url": "https://en.wikipedia.org/?curid=75097599",
+   "query": "Rick Rubin",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beastie Boys",
+   "url": "https://en.wikipedia.org/?curid=3735",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hello Nasty",
+   "url": "https://en.wikipedia.org/?curid=710794",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sabotage (Beastie Boys song)",
+   "url": "https://en.wikipedia.org/?curid=2782868",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paul's Boutique",
+   "url": "https://en.wikipedia.org/?curid=197569",
+   "query": "Beastie Boys",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lists of legal issues",
+   "url": "https://en.wikipedia.org/?curid=56717671",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=84550949",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Who I Smoke",
+   "url": "https://en.wikipedia.org/?curid=77794801",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-9404",
+   "title": "Brass Monkey by Beastie Boys — Genius 곡 설명",
+   "url": "https://genius.com/Beastie-boys-brass-monkey-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Brass Monkey\" is Track #11 on Beastie Boys' debut full-length album, Licensed To Ill.  The record was released on 6.6.1986 by Def Jam Recordings, a division of CBS/Columbia Records.  The track was co-produced by Beastie Boys, engineered by Steve Ett, and mastered by Howie Weinberg.  It was released as a single in support of the album on 1.5.1987.\n\n\n\n\nSamples “Bring it Here“ by Wild Sugar, from the single, \"Bring It Here” (1981)\n\n\n\n“Brass Monkey“ has been performed in 92 known concerts…\n\n\n1st Known Performance: 2.7.1987 — Hollywood Paladium, Los Angeles, CA, US\nhttps://www.youtube.com/watch?v=-ujkj9SP_Nk\nhttps://www.youtube.com/watch?feature=player_embedded&v=nBbQyXZvkbA\nhttp://www.youtube.com/watch?v=WxrhJJT5AzA\nhttps://www.youtube.com/watch?feature=player_detailpage&v=X8vsLWonkpQ#t=355s\n\nLast known Performance: 3.8.2008 — Centro Dinamico Pegaso, Mexico City, Mexico",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-69875",
+   "title": "Lord of the Game by Death Grips (Ft. Liz Liles) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Death-grips-lord-of-the-game-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As with many Death Grips songs, this one has multiple meanings, many of which are up for interpretation, but the main message is that Death Grips is quickly becoming a dominant force in the rap game. This is one of the few times that Death Grips bothers with a common hip hop subject.\n\nThis was the first Death Grips track to feature a guest vocalist, and excluding the Björk vocals sampled throughout Niggas On the Moon, there would not be a feature on a Death Grips song for five years, concluding with the release of “Giving Bad People Good Ideas” on Bottomless Pit.\n\nThis track is notably also the first use of a sample from Blue Devils' “The Ditty”, a common sample in Death Grips' work.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3114846",
+   "title": "40 Years of Hip-Hop by The Hood Internet — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-hood-internet-40-years-of-hip-hop-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“40 Years of Hip Hop” is a rhyming mashup of classic songs from Hip Hop’s first 40 years. It features some pioneering tracks from back in the day and newer material that is popular with the modern listener. Every Hip Hop fan will recognize some of these songs, but hopefully you’ll learn some new ones also.\n\nHere is a Spotify playlist with almost all of the songs:\nhttps://open.spotify.com/user/21mabsvdo6qgdvtuxunfsupcq/playlist/1E8Gbc2PDibFdxt6nQJfJT?si=A3_yJr6JRcaUQObw6it53A",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-e9d7362a-4022-4027-800b-4f5ab793ff14",
+   "title": "Brass Monkey by Beastie Boys — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/e9d7362a-4022-4027-800b-4f5ab793ff14",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Brass Monkey (Beastie Boys)의 샘플링 관계를 확인한 결과.\n- 샘플링: Bring It Here - Wild Sugar: Genius와 MusicBrainz 모두 기록",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-169468",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/169468",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "So here’s the history of the homemade Monkey, and how it became a knock-off pre-mixed drink:\n\nThe name of the song, “Brass Monkey”, usually refers to the cocktail that consists of equal parts of beer and orange juice; a mixture of gin, triple sec, tequila, orange juice, sour mix and grapefruit juice; or a mixture of rum, vodka, and orange juice (with or without Galliano).\n\nWhen this song was popular, and for about 10 years afterwards, Heublein Cocktails produced a pre-mixed version of Brass Monkey.  It came in a tiny one-shot bottle, a 750mL, and a gonzo 1.75L.\n\n\n\nThe instructions on the side label said to Pour Over Ice.  Highly recommended… it was pretty terrible warm.  It was almost glow-in-the-dark green in color.\n\nMy crew had a standing rule: you were prohibited from purchasing your own Monkey.  It could only be given as a gift and the lucky recipient had to finish he bottle in the same night.  Any night with a 1.75 of that stuff never ended well.  And you always woke up with the Monkey on your back…",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-169472",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/169472",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There’s a lot of drinks called “brass monkey,” but the Beastie Boys are specifically referring to Club’s Brass Monkey premixed cocktail.  One “funky monkey” ad featured a neon mechanical monkey dancing in a box distributed to Brass Monkey distributors.\n\n\n\nSOURCE: http://www.wnyc.org/story/sideshow-podcast-40-ounces-trouble-mike-d-sets-record-straight/",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-188474",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/188474",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "During their tenure at Def Jam, Mike D. endured teasing and cruel pranks from the other two Beasties. It was reported that one time, Ad-Rock and MCA dumped the contents of a plantpot over the sleeping Mike D’s face.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-178994",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/178994",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Spanish Fly is an extremely dangerous aphrodisiac made from crushed blister beetles. It’s almost impossible to find, because it’s more likely to kill you than make you aroused, but it appears often in fiction as a sort of magic potion.  He mixes it with his drink in an attempt to sexually arouse the girl. It’s safe to assume he was already pretty aroused.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-188473",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/188473",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "‘DJ Double R’ was the Beasties' handle for Licensed to Ill co-producer and sometime DJ, Rick Rubin.  Rick’ll pay the bill.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-177667",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/177667",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is before the Beasties migrated to the Left Coast for the recording of Paul’s Boutique.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9273525",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9273525",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The alternative version of Brass Monkey is a 40-ounce bottle of malt liquor that has been consumed to the top of the label and then filled with orange juice.\n\n\n\nIt’s NOT the one that the Beastie Boys drank, but it’s popular enough that it has caused genuine confusion over the years.  For example, in an episode of “Crate Diggers” Dj Jazzy Jay claims to be the one who introduced the Beasties on how to make brass monkey.\n\nhttps://www.youtube.com/watch?v=OdjfbYGgHQU",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1016840",
+   "title": "Brass Monkey by Beastie Boys — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1016840",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Reelin' & Rockin' is a Chuck Berry song, released as a 7\" Single in 1972 on Chess Records.\nhttp://www.youtube.com/watch?v=n5NwvAiRmvw",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-8393081",
+   "title": "Brass Monkey (song)",
+   "url": "https://en.wikipedia.org/wiki/Brass_Monkey_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Brass Monkey\" is a song by the American hip-hop group Beastie Boys. It was a single released from their first album Licensed to Ill. It is also on the Beastie Boys' compilation album Solid Gold Hits.\n\n## Background\n\"Brass Monkey\" samples \"Bring It Here\" by Wild Sugar. The song features the Roland TR-808 drum machine. The song is named after the Heublein Company alcoholic drink of the same name, which is mentioned several times throughout the song. Cash Box called it a \"scratchy rap send up.\" Notably, professional wrestler \"Speedball\" Mike Bailey uses \"Brass Monkey\" as his entrance song on the worldwide independent circuit, particularly in Deadlock Pro Wrestling (DPW), Pro Wrestling Guerrilla (PWG) and Game Changer Wrestling (GCW).\n\n## Covers\nThe Dave Matthews Band covered this song at Jones Beach, New York, in 2013. It was strung in with \"Too Much\" and \"Ants Marching\".\nRichard Cheese covered the song on his studio album Aperitif for Destruction, as well as on his live album Viva la Vodka as a medley, interpolated with lyrics from \"Intergalactic\", \"Ch-Check It Out\", \"Sabotage\" and \"Three MC's and One DJ\".",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-197557",
+   "title": "Licensed to Ill",
+   "url": "https://en.wikipedia.org/wiki/Licensed_to_Ill",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Brass Monkey Beastie Boys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Licensed to Ill is the debut studio album by the American hip-hop group Beastie Boys, released on November 15, 1986, by Def Jam and Columbia Records. The album became the first rap LP to top the Billboard 200 chart, and was the second rap album to be certified Platinum by the Recording Industry Association of America (RIAA). It is one of Columbia Records' fastest-selling debut records to date and was certified Diamond by the RIAA in 2015 for shipping over ten million copies in the United States. The album received critical acclaim for its unique musical style, chemistry between the group members, and their stylized rapping. Since its release, Licensed to Ill has been ranked by critics as one of the greatest hip-hop and debut albums of all time.\nCBS/Fox Video released a video album of the five Licensed to Ill videos, plus \"She's on It\" in 1987 to capitalize on the album's success. A laserdisc version was also released in Japan. All versions of the CBS/Fox release are currently out of print because the rights to the album passed from Columbia and Sony Music to Universal Music Group, and also because of the acrimonious nature of the band's departure from Def Jam Records. Until the 2005 release of the CD/DVD Solid Gold Hits, none of the Def Jam-era videos had been included on any subsequent Beastie Boys video compilations. The Solid Gold Hits DVD includes the videos for \"Fight for Your Right\" and \"No Sleep Till Brooklyn\", as well as a live version of \"Brass Monkey\" from a 2004 concert.\nLicensed to Ill was met with critical acclaim. In 1998, the album was selected as one of The Source's 100 Best Rap Albums. It is the only album by a Jewish hip-hop act to receive 5 mics from The Source. In 2003, the album was ranked number 217 on Rolling Stone magazine's list of the 500 greatest albums of all time, 219 in a 2012 revised list, and 192 in a 2020 revised list. In 2013 the magazine named it the 48th best debut album of all time. Vibe included it in Vibe's 100 Essential Albums of the 20th Century. Q gave the album four out of five stars, saying \"Licensed to Ill remains the world's only punk rock rap album, arguably superior to Never Mind the Bollocks ... knowing that apathy and slovenliness were just around the corner.\" Melody Maker gave the album a positive review, saying \"There's lots of self-reverential bragging, more tenuous rhymes than are usually permitted by law and, most importantly of all, an unshakably glorious celebration of being alive ... A surprisingly enduring classic.\" In 2002, Pitchfork ranked the album at number 41 on its list of the \"Top 100 Albums of the 1980s\", despite their prior unflattering review of the album. In the 2018 edition of the \"Top 200 Albums of the 1980s\", the album placed number 103.\nThe album was certified Platinum by the Recording Industry Association of America (RIAA) on February 2, 1987 and eventually was certified Diamond on March 4, 2015. The single \"Brass Monkey\" was certified Gold for shipment of 500,000+ sales. In 2012, in the week following Adam Yauch's death, which subsequently resulted in a surge in sales of Beastie Boys albums, Licensed to Ill reached number 1 on Billboard's Catalog Albums chart. The album also re-entered the Billboard 200 chart at number 18.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

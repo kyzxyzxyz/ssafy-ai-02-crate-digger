@@ -1,0 +1,505 @@
+{
+ "song_id": 70324,
+ "full_title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T)",
+ "queries": [
+  "Mercy Kanye West song",
+  "Lambo YB (Chicago) song",
+  "Dust a Sound Boy Super Beagle song",
+  "Cuh Oonuh Reggie Stepper song",
+  "NBA 2K13 Soundtrack",
+  "Mike WiLL Made-It"
+ ],
+ "candidates": [
+  {
+   "title": "Mercy (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=35398132",
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Cold (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=35584211",
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donda",
+   "url": "https://en.wikipedia.org/?curid=62377974",
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West production discography",
+   "url": "https://en.wikipedia.org/?curid=2427914",
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Kanye West",
+   "url": "https://en.wikipedia.org/?curid=49628307",
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cruel Summer (GOOD Music album)",
+   "url": "https://en.wikipedia.org/?curid=36250023",
+   "query": "Lambo YB (Chicago) song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Jesus Is King",
+   "url": "https://en.wikipedia.org/?curid=58513658",
+   "query": "Lambo YB (Chicago) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bandana (album)",
+   "url": "https://en.wikipedia.org/?curid=51853528",
+   "query": "Dust a Sound Boy Super Beagle song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "WarioWare",
+   "url": "https://en.wikipedia.org/?curid=1304812",
+   "query": "Dust a Sound Boy Super Beagle song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kurt Cobain",
+   "url": "https://en.wikipedia.org/?curid=16707",
+   "query": "Dust a Sound Boy Super Beagle song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of years in animation",
+   "url": "https://en.wikipedia.org/?curid=43150588",
+   "query": "Dust a Sound Boy Super Beagle song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby Tarantino II",
+   "url": "https://en.wikipedia.org/?curid=56780308",
+   "query": "Cuh Oonuh Reggie Stepper song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NBA 2K13",
+   "url": "https://en.wikipedia.org/?curid=35930276",
+   "query": "NBA 2K13 Soundtrack",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NBA 2K",
+   "url": "https://en.wikipedia.org/?curid=987153",
+   "query": "NBA 2K13 Soundtrack",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NBA 2K14",
+   "url": "https://en.wikipedia.org/?curid=39603599",
+   "query": "NBA 2K13 Soundtrack",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NBA 2K12",
+   "url": "https://en.wikipedia.org/?curid=31645240",
+   "query": "NBA 2K13 Soundtrack",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "NBA 2K15",
+   "url": "https://en.wikipedia.org/?curid=42612514",
+   "query": "NBA 2K13 Soundtrack",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It",
+   "url": "https://en.wikipedia.org/?curid=37114091",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "23 (Mike Will Made It song)",
+   "url": "https://en.wikipedia.org/?curid=40592151",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mike Will Made It production discography",
+   "url": "https://en.wikipedia.org/?curid=38044404",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chief Keef discography",
+   "url": "https://en.wikipedia.org/?curid=39984320",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Almighty So 2",
+   "url": "https://en.wikipedia.org/?curid=76855633",
+   "query": "Mike WiLL Made-It",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-70324",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 곡 설명",
+   "url": "https://genius.com/Kanye-west-mercy-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Matthew 5:7, which states “Blessed are the merciful, for they shall receive mercy,” contrasts starkly with the song’s portrayal of “Mercy” as a symbol of materialism and excess. This ironic use of “Mercy,” typically associated with compassion and forgiveness, highlights a stark divergence from its traditional moral and spiritual implications, especially in the context of the song’s themes of wealth and power.\n\nOriginally titled “Lamborghini, Murci,” this cut is the first single from Cruel Summer.\n\nThe beat was originally produced by Lifted (signed to G.O.O.D. Music). Kanye added the intro vocals, which sample Super Beagle’s 1996 dancehall track “Dust a Soundboy.” The intro and refrain vocals on Beagle’s track are by Fuzzy Jones who’s known for his singular dubplate intros.\n\nThe track has been certified quadruple platinum by the RIAA, selling over four million copies, and peaked at #13 on the Billboard Hot 100.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-75045",
+   "title": "Lambo by YB (Chicago) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Yb-chicago-lambo-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song was on YB’s first mixtape “YB Freshman Year” which was released in 2011. It didn’t gain notoriety until it was sampled in “Mercy” by Kanye West and Lifted of G.O.O.D. music.\n\nIn this song, YB describes his thoughts on Lamborghinis.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-10607694",
+   "title": "Games & Kush by Autumn Trauma (Ft. Wiz Khalifa) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Autumn-trauma-games-and-kush-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "this song is about twerking and Kush and games that was leaked on friday",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-10318812",
+   "title": "Buenos tiempos by Dillom — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Dillom-buenos-tiempos-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "En “Buenos tiempos”, Dillom consigue integrar su estilo clásico de letras a la historia del álbum. Las comparaciones y referencias sobre sexo, drogas y el humor negro muestran al protagonista viviendo una vida de excesos; conforme y seguro de que este es el camino que tomará hasta morir. Sobre el final de la canción, acompañado por el brusco cambio instrumental, nos cuenta que esta nueva avocación al mal no se queda solo en eso y está pensando en cometer acciones mucho más graves.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-13529861",
+   "title": "RockWave by EsDeeKid — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Esdeekid-rockwave-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "EsDeeKid embraces a heavier, rock-rap sound on “RockWave”, a Bhristo-produced track that sees him boast about his drug use and wealth, along with stating his claim as the “first kid on this rock wave”.\n\n“RockWave” was first premiered in full at Rolling Loud Orlando in May 2026, and was surprise-dropped just over a month later, with EsDee teasing it hours before release in a Tweet:\n\n🪨🌊",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-0d8930a0-bb4c-46d7-9b9b-a5655d2b6f67",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/0d8930a0-bb4c-46d7-9b9b-a5655d2b6f67",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Mercy (Kanye West)의 샘플링 관계를 확인한 결과.\n- 샘플링: Lambo - YB (Chicago): Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Dust a Sound Boy - Super Beagle: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Cuh Oonuh - Reggie Stepper: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2107543",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (Big Sean)",
+   "url": "https://genius.com/2107543",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Big Sean (Genius 검증 아티스트, 본인 설명)\ni was actually freestyling this verse to ye backstage at the “WTT” tour to this beat and was just messing around and a month later when we brought the song back up he remembered those 1st 4 lines and was like “man that’s it! you should say that”. i thought it was funny he remembered that but i guess he knew what was best. (3 million records later)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1461783",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (Pusha T)",
+   "url": "https://genius.com/1461783",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Pusha T (Genius 검증 아티스트, 본인 설명)\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5237590748001\n\nI spell it like either “Y-U-U-G-H” or just “U-U-G-H,” but it’s usually “Yuugh.” I gotta look at my rap books.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-707827",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/707827",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There are seven references to “weeping and gnashing of teeth” in the Bible.\n\nPerhaps the most famous is the description of Hell in Matthew 13:42, which states that:\n\n[…] into a furnace of fire: there shall be wailing and gnashing of teeth.\n\nKanye’s use of this sample implies that his presence in the game brings Hell to other rappers.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1458795",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (Pusha T)",
+   "url": "https://genius.com/1458795",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Pusha T (Genius 검증 아티스트, 본인 설명)\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5237582444001\n\nYeah so the line ‘That white frost on that pound cake so your Duncan Hines is irrelevant’ – everybody considered that and took that as a drug line, when in all actuality it was just me talking about a description of the car.\n\nSometimes in my verses you can’t just take the line that you are questioning, you have to go to the line before or maybe a couple of lines before.\n\nSo it is really two-door preference, roof gone, George Jefferson, That white frost on that pound cake, which is the white paint job on the tan seat. And the Duncan Hines is irrelevant is because I used a cake reference and an icing reference, Duncan Hines was just the tie-in, essentially.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-943899",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/943899",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "8 years after the release of “Mercy,” 2 Chainz claimed that his verse is the song’s best:\nhttps://twitter.com/2chainz/status/1247964814841962498",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683256",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683256",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "2 Chainz is rocking a chain with black diamonds as dark as Akon’s skin.\n\nIt’s worth noting Akon owns a diamond mine in South Africa\n\n\n\nThis also contrasts 2 Chainz’s white-colored Coupe from his first lines.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-899739",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (2 Chainz)",
+   "url": "https://genius.com/899739",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: 2 Chainz (Genius 검증 아티스트, 본인 설명)\nhttps://players.brightcove.net/4863540648001/HklmClHkx_default/index.html?videoId=5237798709001",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683189",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683189",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Finally indulges us after only teasing in the last song. It’s a pun: “D” as in dick, and “D” as in Detroit. Strictly speaking Big Sean wasn’t actually born and raised in Detroit. He was born in California (hence the previous line) but moved to the D at two months old.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683299",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683299",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This isn’t the first time Kanye’s opened a verse this way, but he never learns.\n\nScissor doors, or butterfly doors, are doors that open by lifting up. These are the standard doors for Lamborghinis (hence the nickname “Lambo doors”), not suicides. .\n\n\n\nSuicide doors are designed to open on an opposite hinge than regular doors. Kanye made the exact same mistake in “Can’t Tell Me Nothing”. .\n\n\n\nHowever, if you’re Kanye, it is possible to “let the suicide doors up.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683134",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683134",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lamborghini Murciélago to be specific (Mercy: short for Murciélago).\n\nSince Kanye has been picking up some French, this could be seen as Lamborghini, “merci”, which means “thank you” in French. Or he could be saying mercy as in “mercy me” when he walks by the car.\n\n\n\nWhile the song is obviously about the Murcielago, the music video features the Lamborghini Gallardo LP560-4.\n\nThe use of “Mercy” in a song that mainly boasts about wealth, power, and sexual prowess creates a sharp contrast. It’s a literary technique that enhances the irony of using a term typically associated with kindness and forgiveness in a context that is anything but.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8506692",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (Pusha T)",
+   "url": "https://genius.com/8506692",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Pusha T (Genius 검증 아티스트, 본인 설명)\nI’m describing the scene and essentially it was like I’m bill droppin’, I’m spending money. And Ms. Pac-Man, gobbles up the pills. She is poppin’ pills.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-698283",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/698283",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As revealed in an interview with Hip-Hop Wired, Chicago legend The Twilight Tone dug up this sample of Fuzzy Jones, a legend in dancehall for his work on dubplates and in sound clashing culture.\n\n\nThen we just got to talking and I just thought, ‘What could I do that would just be counter establishment? Or counter cliché, like what could I put on there.?‘ For some reason, I heard that dude [in the beginning of the track], I heard him, I had a vision. I heard that  ‘Well it’s the weeping and the moaning’ and I was like ‘Oh!‘ Then it just literally, I hate to sound so like comic book or some sh-t, but literally I was like ‘Oh my God,’ like I had chills. So then, I was invited to the studio. I talked him, maybe that was Friday, or Saturday, We met up.\n\n“The next day he invited me to the studio, and he was there and a couple of his crew, and I played the sample and everybody froze, everybody paused. Like everybody. It’s just that everybody was keyed to it. and Ye was like ‘Oh snap,‘ and he started hitting the buttons on it. The rest is, as you would say, history or our story.”\n\n\nThis particular intro comes from Dust A Soundboy by Super Beagle, released originally in 1996. It came out on Technique Record’s version of the Stalag 17 Riddim, which was originally produced in 1973 by Winston Riley and has heralded over 300 songs.\n\nIn this case, Kanye’s rivals will be tearing their hair out and cursing themselves for not being able to compete with G.O.O.D. Music, Hip-Hop’s champion sound.\n\nThe good folks over at Large Up did a great write up on the Dust a Sound Boy that you can read here, and also put up one of the few photos on Mr. Jones.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683424",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683424",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael Jordan is pretty tall, so you know 2 Chainz is getting paid since his money is tall like the 6'6\" guard. 2 Chainz himself is 6'5\", so both his money and himself are tall like Jordan.\n\n\n\nAccording to the U.S. Treasury, a single bill has a thickness of .0043 inches. It would take roughly 18,140 bills to make a stack 6'6\" tall. Assuming those are all hundreds, that would equal out to about $1.8 million.\n\nToo bad his money ain’t as tall as Michael Jordan’s money–Jordan has been a millionaire since 1984 and owns the most popular basketball shoe line and an NBA team.\n\nAlso note that 2 Chainz and Kanye both end their verse with a Jordan reference.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-707837",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/707837",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sound System ‘clashes’ were a very popular thing in Jamaica, where two or more ‘sounds’ (comprising of sound system, a selector and a disk Jock) would ‘battle’ and decide who was best.\n\nThis sample was previously used by Brother Ali on his track “Champion”. Furthermore, this could be a nod to the Champion Sound album by Madlib and J Dilla, which Kanye has noted as an influence on his early career.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-683374",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/683374",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "More wordplay! 2 Chainz is drunk from drinking champagne, and not high from doing drugs, but instead literally high up from the altitude that private jets fly at. Over 30,000 feet up, but you are not invited. Feel me?",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8506695",
+   "title": "Mercy by Kanye West (Ft. 2 Chainz, Big Sean & Pusha T) — Genius 아티스트 검증 주석 (Pusha T)",
+   "url": "https://genius.com/8506695",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: Pusha T (Genius 검증 아티스트, 본인 설명)\nBasically I am just bragging about me having more money than the next man. He’s taking his time, he’s probably counting one by one, and I am just weighing up bricks of money.\n\nI’ve definitely counted a million-plus dollars. Definitely.\n\nI got so lazy that we would put it on a scale and be like, “Okay, weigh it up.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-35398132",
+   "title": "Mercy (Kanye West song)",
+   "url": "https://en.wikipedia.org/wiki/Mercy_(Kanye_West_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Mercy Kanye West song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Mercy\" (stylized as \"Mercy.1\" on the album) is a song by American rapper Kanye West featuring fellow American rappers Big Sean, Pusha T, and 2 Chainz. The song was released on April 6, 2012, through GOOD Music and Def Jam Recordings, as the lead single from the compilation album, Cruel Summer (2012). The song's production was handled by Lifted, with additional production from West, Mike Dean, Mike Will Made It, Anthony Kilhoffer, and Hudson Mohawke. The song heavily samples the spoken intro for the dancehall song, \"Dust a Sound Boy\" by Super Beagle.\n\"Mercy\" received mostly positive reviews from music critics, who commented on the blathering production, the varying quality of the verses, and the wordplay of the individual rappers. The song peaked at number 13 on the US Billboard Hot 100, and peaked at number one on both the US Hot Rap Songs, Hot R&B/Hip-Hop Songs, and Rhythmic Airplay charts. The song has since been certified 7x platinum in the US, as of April 2023. A music video was released on June 6, 2012. The highly stylized video shows a long take of all four rappers featured on the song, with editing to make them appear as if they're disappearing and reappearing behind walls. The video received positive reviews from critics.\nWest performed his portion of the song at the 2012 Watch the Throne Tour. 2 Chainz, Pusha T, and Big Sean performed the song during Sean's setlist at the 2012 Summer Jam festival. The song was performed by all four rappers at the 2012 BET Awards, with West substituting his verse from \"Mercy\" with his verses from \"Cold\" and \"New God Flow\" (2012). Multiple music magazines ranked \"Mercy\" as one of the best songs of 2012, and the song later received two nominations at the 55th Grammy Awards for Best Rap Song and Best Rap Performance. West would later use the song on the set lists of The Yeezus Tour (2013–14), Saint Pablo Tour (2016), Free Larry Hoover Benefit Concert (2021), and Ye Live Concert Tour (2026).\n\n## Background and release\n\"Mercy\" was first announced by Pusha T on Twitter on April 3, 2012, stating that West's signees were planning a GOOD Music collaborative album. The song was released to the iTunes Store by GOOD Music and Def Jam Recordings during Good Friday on April 6, 2012, after it was premiered by Funkmaster Flex's Hot 97 radio show the previous night. \"Mercy\" serves as the first official single from Cruel Summer, a compilation album by West's record label, GOOD Music. The release of the song was compared to GOOD Fridays, a music giveaway from West that provided free MP3 downloads every week to anticipate his album My Beautiful Dark Twisted Fantasy in 2010. While \"Mercy\" was officially released first to the iTunes Store, another GOOD Music single \"Cold\" was previewed by Flex on April 4, a day before the former's preview.\n\n## Production\n\"Mercy\" features Big Sean and Pusha T, rappers both signed to West's GOOD Music, along with 2 Chainz, all delivering a verse each along with West. Reflecting on his collaboration with West, 2 Chainz noted that they had worked together for about a year before the song's release. He recalled contracting West to hear his own verse again, describing the experience as a strong addition to his professional résumé.\nThe song was produced by Lifted, with additional production from West, Hudson Mohawke, and Anthony Kilhofer. Lifted had produced the beat in November 2011, and his manager was responsible for playing the beat to West, which led to him wanting to work with Lifted. Furthermore, West added additional production with sampling and his rap verse. Both Pusha T and Big Sean recorded their verses in January 2012, with the song mixed and finalized in March. Producer Hit-Boy, known for producing West's \"Niggas in Paris\" (2011), described the song as a fresh and innovative blend that incorporated trap elements while maintaining a unique sound. He expressed enthusiasm for the result and admitted that he wished he had produced it himself.\n\n## Composition\n\"Mercy\" is a Southern hip-hop song with dancehall influences. Beginning with a sample of the early 1990s dancehall track, \"Dust a Sound Boy\" by Fuzzy Jones, the song spans a haunting bass track, sparse drums, piano keys, and a Scarface film sample. It plays off a hook (sampled from YB's song \"Lambo\") about a \"two-seat Lamborghini\". West's posse references Sarah Palin, Rick James, and Ms. Pac-Man.\nLyrically, Big Sean continues the strip clubs-inspired themes of his earlier single \"Dance (Ass)\", while Pusha T delivers verses focused on his luxury car collection. West's lines center on his wealth and relationship with models, often used to taunt less successful rappers. Without an overarching concept, 2 Chainz closes the song with a free-associative verse referencing high-end jewelry, designed accessories, and premium marijuana strains. LA Weekly journalist, Brian McManus, noted that the song contains references to suicide doors, which West has previously discussed in his song, \"Can't Tell Me Nothing\".\n\n## Critical reception\n\"Mercy\" received mostly positive reviews from music critics. Josiah Hughes of Exclaim! remarked that the song met expectations with its lavish, cinematic production, slowed-down samples, and aggressive synthesizer elements, also referencing West's distinctive vocal exclamation that had become a signature of his style. Corban Goble of Stereogum described the song as a massive, forceful production in which the featured rappers exchange confident, swagger-filled verse over a hook influence by \"syrup-music inspired\" Southern rap.\nJayson Rodriguez of XXL observed that while the concept and presentation might seem familiar, the song's execution felt elevated, crediting West for assembling the lineup and delivering a polished result. He noted that the earlier surprise release of \"Cold\" had been more thrilling in both sound and spectacle. Idolator stated that while the song lands along West's GOOD Fridays singles, it's not as elevated with companions \"Good Friday\" and \"Devil in a New Dress\". Kia Makarechi of The Huffington Post commented that although he song offered little lyrical depth, it functioned effectively as a confident display of boastful rap.\n\n## Commercial performance\n\"Mercy\" debuted on the Billboard Hot 100 at position 38, later achieving a peak position of 13. It also peaked at number one on the Hot R&B/Hip-Hop Songs, Hot Rap Songs, and Rhythmic Airplay charts in the United States. By July 2012, it sold one million digital copies, and in May 2018, was ranked as West's 14th biggest success on the Hot 100. Internationally, \"Mercy\" charted in Australia, Belgium, Canada, France, and the United Kingdom, also charting at number nine on the latter's Hip-Hop/R&B charts.\nIn the year-end charts of 2012, \"Mercy\" appeared on four Billboard charts, ranking at number two on Hot Rap Songs, number five on Hot R&B/Hip-Hop Songs, number six on Rhythmic Airplay, and number 27 on the Hot 100. \"Mercy\" revisited the Hot R&B/Hip-Hop Songs chart for 2013, ranking at number 92. In the decade-end chart of the 2010s for the Hot R&B/Hip-Hop Songs chart, \"Mercy\" peaked at number 37.\n\n## Music video\nWest released a black-and-white image of a Lamborghini on his Twitter account, serving as promotion for the video. Directed by Nabil, it was filmed in a university at Qatar Foundation's parking garage in Doha, Qatar, while West was producing his short film, Cruel Summer. On June 6, West \"unleashed the deceptively minimalist video\" onto his website. The video was shot in a wide aspect ratio, featuring the artists performing in what appears to be a parking garage as the camera pans smoothly across the space. A Lamborghini Gallardo LP560-4 is prominently displayed in the background, adding to the video's sleek aesthetic. Marc Hogan of Spin praised the video for its minimalistic black-and-white visuals, primarily featuring West and his collaborates exuding style and attitude. He highlighted the sequence coinciding with the song's synth lift as the visual peak, noting the moment when two versions of West appear simultaneously as a standout creative choice. Carrie Batton of Pitchfork described the video as a minimalist yet visually striking black-and-white production, notable for its use of leather outfits, keffiyehs, and sharply composed camera angles that enhance its stylish presentation.\n\n## Live performances\nThe song's debut performance was at the O2 Arena in London, during West's Watch the Throne Tour in May 2012, with him performing his portion of the song. Big Sean performed the song with Pusha T and 2 Chainz during his 2012 setlist at Summer Jam, which was described as a \"possibly a show-stealing performance\". At the 2012 BET Awards in July, all four featured rappers performed the song live, with a stage design that included a Lamborghini model as part of the set. Los Angeles Times critic Randall Roberts observed that the performance reached its peak when West transitioned into his hit \"Cold\", followed by an improved freestyle on \"New God Flow\" that ended in a powerful, rhythm-driven breakdown. \"Mercy\" was later included on the set lists of The Yeezus Tour (2013–14), Saint Pablo Tour (2016), Free Larry Hoover Benefit Concert (2021), and Ye Live Concert Tour (2026).\n\n## Personnel\nCredits were adapted from Tidal.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-36250023",
+   "title": "Cruel Summer (GOOD Music album)",
+   "url": "https://en.wikipedia.org/wiki/Cruel_Summer_(GOOD_Music_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Lambo YB (Chicago) song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Kanye West Presents: GOOD Music – Cruel Summer, commonly referred to simply as Cruel Summer, is a compilation album by recording artists of American record label GOOD Music, released on September 14, 2012, by the label itself and its parent company, Def Jam Recordings. GOOD Music's founder, American rapper Kanye West, first revealed plans for the label's collaborative album in October 2011. It was preceded by four singles—\"Mercy\", \"Cold\", \"New God Flow\", and \"Clique\"—that saw mixed success on the US Billboard Hot 100 chart. \n\"Mercy\", a collaboration between Kanye West, Big Sean, Pusha T and 2 Chainz, was released as the album's lead single on April 3, 2012. The track was premiered by Funkmaster Flex's Hot 97 radio show and was released onto the Internet the following day onto West's official website. The release of the track continued West's GOOD Fridays, a music giveaway that provided free MP3 downloads every week, which had been on hiatus since December 2010. The song peaked at number 13 on the US Billboard Hot 100 and topped the Billboard Hot R&B/Hip-Hop Songs and Hot Rap Songs charts.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

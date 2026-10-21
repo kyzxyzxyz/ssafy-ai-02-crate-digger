@@ -1,0 +1,597 @@
+{
+ "song_id": 1423,
+ "full_title": "Check the Rhime by A Tribe Called Quest",
+ "queries": [
+  "Check the Rhime A Tribe Called Quest song",
+  "Baby, This Love I Have Minnie Riperton song",
+  "Love Your Life Average White Band song",
+  "Hydra Grover Washington Jr. song",
+  "The Low End Theory album",
+  "A Tribe Called Quest"
+ ],
+ "candidates": [
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Check the Rhime",
+   "url": "https://en.wikipedia.org/?curid=4938283",
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "A Tribe Called Quest discography",
+   "url": "https://en.wikipedia.org/?curid=16801756",
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Anthology (A Tribe Called Quest album)",
+   "url": "https://en.wikipedia.org/?curid=6098968",
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=195618",
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Minnie Riperton",
+   "url": "https://en.wikipedia.org/?curid=256706",
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Adventures in Paradise (Minnie Riperton album)",
+   "url": "https://en.wikipedia.org/?curid=19664111",
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lovin' You",
+   "url": "https://en.wikipedia.org/?curid=7326229",
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Petals: The Minnie Riperton Collection",
+   "url": "https://en.wikipedia.org/?curid=48466231",
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Daydream (Mariah Carey album)",
+   "url": "https://en.wikipedia.org/?curid=1723978",
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hard Candy (Ned Doheny album)",
+   "url": "https://en.wikipedia.org/?curid=30490600",
+   "query": "Love Your Life Average White Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Seem Pretty Sad for a Girl So in Love",
+   "url": "https://en.wikipedia.org/?curid=82856265",
+   "query": "Love Your Life Average White Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Resurrection Band",
+   "url": "https://en.wikipedia.org/?curid=702859",
+   "query": "Love Your Life Average White Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Why",
+   "url": "https://en.wikipedia.org/?curid=962487",
+   "query": "Love Your Life Average White Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "(I Just) Died in Your Arms",
+   "url": "https://en.wikipedia.org/?curid=5483274",
+   "query": "Love Your Life Average White Band song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How Many MC's...",
+   "url": "https://en.wikipedia.org/?curid=69288035",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Louis Johnson (bassist)",
+   "url": "https://en.wikipedia.org/?curid=2240885",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Basic Training: Boot Camp Clik's Greatest Hits",
+   "url": "https://en.wikipedia.org/?curid=4703028",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Can't Stop the Bum Rush",
+   "url": "https://en.wikipedia.org/?curid=4618578",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Coming",
+   "url": "https://en.wikipedia.org/?curid=2848400",
+   "query": "Hydra Grover Washington Jr. song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=197464",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Live at Low End Theory",
+   "url": "https://en.wikipedia.org/?curid=15444152",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bob Power",
+   "url": "https://en.wikipedia.org/?curid=46869961",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Don Killuminati: The 7 Day Theory",
+   "url": "https://en.wikipedia.org/?curid=763471",
+   "query": "The Low End Theory album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Find a Way (A Tribe Called Quest song)",
+   "url": "https://en.wikipedia.org/?curid=4818312",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beats, Rhymes & Life: The Travels of A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=35627275",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hot Sex",
+   "url": "https://en.wikipedia.org/?curid=4811951",
+   "query": "A Tribe Called Quest",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1423",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 곡 설명",
+   "url": "https://genius.com/A-tribe-called-quest-check-the-rhime-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Check the Rhime” is the quintessential and most celebrated hip-hop song for call-and-response rhyme cipher. Q-Tip and Phife Dawg celebrate their middle-class roots from Queens, with Phife delivering one of his most inspired verses.\n\n“Check the Rhime” was released as the lead single for Tribe’s sophomore album The Low End Theory on September 6, 1991, with “Skypager” on the B-side. “Check The Rhime” was ranked #30 on VH1’s 100 Greatest Hip-Hop Songs list and included on The Source’s list of the 100 Best Rap Singles of All Time.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-21322",
+   "title": "ALONGWAYTOGO by Gang Starr — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Gang-starr-alongwaytogo-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This was originally created for the movie Poetic Justice, but it didn’t make it on the soundtrack.\n\nFun fact: Guru was really really drunk when this was recorded. If you listen closely, you can hear it’s not the regular Guru attitude.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-1867587",
+   "title": "When Doves Cry by Ginuwine — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Ginuwine-when-doves-cry-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track got the “thumbs up” by Prince himself.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-song-3074183",
+   "title": "Bacc In da Dayz by Snoop Dogg (Ft. Big Tray Deee) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Snoop-dogg-bacc-in-da-dayz-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The third song on Snoop Dogg’s 15th studio album samples A Tribe Called Quest’s Check the Rhyme.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-4bd3726c-c926-4637-b3b2-b5a5bf5417bf",
+   "title": "Check the Rhime by A Tribe Called Quest — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/4bd3726c-c926-4637-b3b2-b5a5bf5417bf",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Check the Rhime (A Tribe Called Quest)의 샘플링 관계를 확인한 결과.\n- 샘플링: Baby, This Love I Have - Minnie Riperton: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: soul, r&b, rock and indie)\n- 샘플링: Love Your Life - Average White Band: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: funk, classic pop and rock, r&b)\n- 샘플링: Hydra - Grover Washington Jr.: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: jazz, soul jazz, smooth jazz)\n- 샘플링: Nobody Beats the Biz - Biz Markie: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop, boom bap, east coast hip hop)\n- 샘플링: Fly Like an Eagle - Steve Miller Band: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: rock, blues rock, psychedelic rock)",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-129528",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/129528",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Tribe was notoriously anti-label; they spoke about this at length in “Show Business” on the same album. Rule #4080 became ingrained in hip-hop culture as rappers began to realize how twisted the industry could be. This line also inspired the title for the 1990s hip-hop publication 4080 Magazine.\n\n\n\nIt’s speculated that this line was directed at the group’s then-label Jive Records. Throughout their contract they had a tumultuous relationship with the company, which contributed to their breakup in 1998.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13680239",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13680239",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Rapper MC Hammer was at the forefront of hip-hop in 1991 when “Check the Rhime” was released. He had just achieved massive crossover success with his album Please Hammer, Don’t Hurt ‘Em and its lead single “U Can’t Touch This” the year before.\n\nThe new-found fame led to MC Hammer’s casting in multiple TV commercials, including those for KFC and Pepsi, the contents of which Q-Tip based his lyrics on. In the former, Hammer proclaimed “Now that’s pop” after catching and eating a piece of KFC’s popcorn chicken, while the latter saw him professing “Proper!” atop a stage after his mojo returned when a fan offered him a drink of Pepsi.\n\nhttps://www.youtube.com/watch?v=MrsCIK9s2wI\n\nQ-Tip’s lines are a depiction of the vast differences between hip hop and pop culture that once existed. While Tribe’s contemporaries like Redman, 3rd Bass, and RBL Posse were quick to take potshots at the crossover sensation, Tip has stated he was actually defending Hammer’s position in hip hop:\n\nAt the time people were calling hip hop music pop music and I was saying Hammer was a hip hop artist, he’s not pop. ‘Rap is not pop, if you call it that then stop’.\n\nRegardless, Hammer didn’t take kindly to Tip’s lyrics on “Check the Rhime” and dissed the Tribe member when he acknowledged all the (assumed to be) cynics in the 1994 song “Break ‘Em Off Somethin’ Proper”. On the record, Hammer specifically rapped, “A Tribe Called Quest is a bad investment”, “Q-Tip couldn’t flow if he was a river” and that he was “gonna put [Q-Tip] on a hoe stroll”. Tip responded with 1996’s “Keeping It Moving”, Tribe’s neutrality statement amidst the East Coast–West Coast conflict, and he’s since explained the rivalry has been resolved.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-41963",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/41963",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is classic old school call and response that’s common on songs with multiple rappers performing, similar to the chorus of their 1990 single “Can I Kick It?” (Yes, you can). They’re keeping each other accountable in keeping their lyrical abilities sharp.\n\nThey would later interpolate this section on the intro of their 1996 single “1nce Again.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-129525",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/129525",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife makes a play on Q-Tip’s name to suggest his listeners stop listening to garbage and put on the Tribe.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-129526",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/129526",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip was known as the resurrector for his invigorating rhymes full of life and knowledge.\n\nI don’t really mind if it’s over your head\nCause the job of resurrectors is to wake up the dead",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-41661",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/41661",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Malik “Phife Dawg” Taylor (November 20, 1970 – March 22, 2016) was a short dude, standing at only 5'3'‘. His height lead to his nickname Phife as in “the Phifooter.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-41961",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/41961",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A reference to a pair of classics from the Tribe’s previous album People’s Instinctive Travels (“Push It Along” and “I Left My Wallet In El Segundo”), as well as the De La Soul x Jungle Brothers x Q-Tip collaboration from ‘89, “Buddy”. While he wasn’t featured on the original version, Phife Dawg had his debut verse on the Native Tongue Decision remix of “Buddy.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-129524",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/129524",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Phife Dawg was famous for his bravado despite his 5'3\" stature.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-85332",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/85332",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lou Brock was a baseball player known for his blazing speed. He actually owned the all-time stolen base record before Rickey Henderson stole the record in May 1991, shortly before the release of this album in September, meaning Brock possibly still held the record at the time this song was written/recorded. Despite Tip’s smallish stature, he is as fast as Lou Brock when he’s on the mic.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-47378",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/47378",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Linden Boulevard is a major thoroughfare in Queens, near the neighborhood where Tip and Phife grew up in. This is where they first practiced their rhyming abilities and honed their stage presence, so Linden Blvd has become pretty heavily associated with the Tribe.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-129523",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/129523",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Regarding delivering messages, trained pigeons were used to deliver secret messages in the Franco-Prussian War, WWI, and WWII.\n\nAdditionally, he says he “didn’t get the message,” perhaps indicating it should be said more simply. “Pidgin” is a term for a simpler form of language, and sounds phonetically like “pigeon.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-179542",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/179542",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Native Tongues songs, Jimbrowksi A/K/A Jimmy often refers to dick. Basically if Phife is gonna get ass, he has to be hard.\n\n\n\nConversely, a “Jimmy Hat” is a condom.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-97617",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/97617",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here’s a little taste of my steez go spread the word – the reference to “telegrams” rhymes with the earlier reference to carrier pigeons – ironic references to outmoded forms of communication.\n\n\n\nThe first line was later used for the chorus of the 1995 single “How Nice I Am” by the underground rap group World Renown and scratched by DJ Premier in the intro of Gang Starr’s 1994 track “ALONGWAYTOGO.”",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4421645",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4421645",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Q-Tip is completely intelligent despite the African American stereotypes that he has heard others wrongfully say. Q-Tip is proud to be African, but can also be nonchalant about it.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-41952",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/41952",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Abstract (or The Abstract Poetic) is a well-known nickname Q-Tip has used in multiple songs. Abstract is a word used to describe a complex artist or work of art, so Tip uses the Abstract name to apply to his persona and his lyricism.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-290948",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/290948",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Tidbit” and “smidgen” are both Old English slang words for a little bit. Phife is being sarcastic, as it can be assumed that he clearly remembers the routines he and Tip performed back in the day.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3252576",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3252576",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This mimics the intro to the first verse, except Phife is the one starting things off with Tip following him.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-101754",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/101754",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Tribe was a part of the Native Tongues collective, known for their laid-back and positive rhymes.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3252642",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3252642",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "North Carolina, short for N.C. is a U.S. state in the southeastern region of the United States, while Cackalacky which is an old nickname for NC used by military members stationed in North Carolina back in the days.\n\nThe world “Cackalacky” also gets shouted out later in the album on “Scenario”.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "genius-ann-140626",
+   "title": "Check the Rhime by A Tribe Called Quest — Genius 커뮤니티 주석",
+   "url": "https://genius.com/140626",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The rock” is slang for a basketball – if you pass it to Tip, he will score with finesse.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4938283",
+   "title": "Check the Rhime",
+   "url": "https://en.wikipedia.org/wiki/Check_the_Rhime",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Check the Rhime\" is a song by American hip-hop group A Tribe Called Quest, released in September 1991 by Jive Records as the first single from their second album, The Low End Theory (1991). The song was written by group members Phife Dawg, Q-Tip, and Ali Shaheed Muhammad. It was recorded at the legendary Greene St. Recording studio in New York City. The song peaked at number 59 on the US Billboard Hot 100 on November 16, 1991. Rolling Stone listed \"Check the Rhime\" as one of the group's 20 essential songs, noting that Phife Dawg \"quickly proves himself Q-Tip's lyrical equal.\"\n\n## Composition\nThe song samples \"Love Your Life\" by Average White Band; this is why the band members are credited.\n\n## Music video\nThe music video for \"Check the Rhime\", directed by American director Jim Swaffield, starts out in front of houses and moves to a dry cleaning business in St. Albans, Queens, New York City, where the group performs on the roof in front of a large crowd. The dry cleaners shop featured in the video is still at the corner of 192nd St. & Linden Blvd. in St. Albans. In 2016, a mural was commissioned on the wall of the business after the death of the group's founding member, Phife Dawg.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-195618",
+   "title": "The Low End Theory",
+   "url": "https://en.wikipedia.org/wiki/The_Low_End_Theory",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Check the Rhime A Tribe Called Quest song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The Low End Theory is the second studio album by American hip-hop group A Tribe Called Quest, released on September 24, 1991, by Jive Records. Recording sessions for the album were held mostly at Battery Studios in New York City, from 1990 to 1991. The album was primarily produced by group member Q-Tip, with a minimalist sound that combines bass, drum breaks, and jazz samples, in a departure from the group's debut album, People's Instinctive Travels and the Paths of Rhythm (1990). Lyrically, the album features social commentary, word play, humor, and interplay between Q-Tip and fellow member Phife Dawg.\nSupported by the lead single \"Check the Rhime\", The Low End Theory debuted at number 45 on the Billboard 200 chart. Upon its release, the album's commercial potential was doubted by music critics and Jive record executives. However, the release of two additional singles, \"Jazz (We've Got)\" and \"Scenario\", brought further attention and popularity to the group. On February 19, 1992, the album was certified gold by the Recording Industry Association of America (RIAA), with shipments of 500,000 copies in the United States, and on February 1, 1995, it was certified platinum by the RIAA, with shipments of one million copies.\nIn the years since its release, The Low End Theory has garnered recognition from music critics and writers as a milestone in alternative hip-hop. The album is regarded as Phife Dawg's breakout and is credited for helping launch rapper Busta Rhymes's successful solo career. The album's influence on artists in hip-hop, R&B and other genres has been attributed to the group's lyricism and Q-Tip's production, which bridged the gap between jazz and hip-hop. The album is widely regarded as one of the greatest albums of all time, appearing on many best album lists by music critics and writers. In 2020, it was ranked at number 43 on Rolling Stone's list of the 500 Greatest Albums of All Time. In 2022, the album was selected by the Library of Congress for preservation in the National Recording Registry for being \"culturally, historically, or aesthetically significant\".\nA month after the release of A Tribe Called Quest's debut album, People's Instinctive Travels and the Paths of Rhythm (1990), group member Phife Dawg learned that he was diabetic and considered leaving the group. After a discussion with fellow member Q-Tip, they agreed to increase his participation on their second album and to \"step it up in general as a group.\" Recording sessions for the second album began when sessions from People's Instinctive Travels kept creatively flowing. The group wanted to begin recording the album shortly after the completion of People's Instinctive Travels, for which they still had to tour and film music videos. Phife Dawg later recalled, \"Tip didn't want to stop.\" The album's title, The Low End Theory, referred to both the status of black men in society and bass frequencies in the music, while the album cover featured an altered photograph of a kneeling woman painted in Afrocentric colors.\nDuring the recording sessions, the group fired their manager Kool DJ Red Alert and joined Russell Simmons's Rush Artist Management, with Chris Lighty serving as their new manager. They also fired their lawyer, who was Red Alert's manager, and faced a lawsuit as a result. Both moves created tension within the Native Tongues collective, which was never fully resolved. After switching managers, the group demanded more advances from Jive, who eventually extended their recording contract for one more album. However, the negotiations between the group and Jive lasted over a year and strained their relationship. These events created a disillusionment with the music industry among the group, which affected \"both material and approach\" on The Low End Theory.\nThe majority of the recording sessions took place at Battery Studios in Manhattan, from 1990 to 1991, where the songs were recorded on a Neve 8068 mixing console that had been used by John Lennon. Like People's Instinctive Travels, production on The Low End Theory was primarily handled by Q-Tip, while Ali Shaheed Muhammad provided DJ scratching and co-production. Skeff Anselm produced two songs, which were programmed at Jazzy Jay's Studio in The Bronx. Producer Pete Rock created the original beat for the second single, \"Jazz (We've Got)\", before it was recreated by Q-Tip, who credited Rock in the outro of the song.\nGroup member Jarobi White, who previously appeared on People's Instinctive Travels, had verses recorded for The Low End Theory. However, he left the group during the sessions to study culinary art and his verses did not make the final cut. The song \"Butter\" was originally supposed to feature a verse by Q-Tip, but Phife Dawg insisted on rapping solo on it, causing a brief argument. It essentially became a Phife Dawg solo record, with Q-Tip performing the chorus.\nThe Low End Theory is also regarded for its engineering. The mixing engineer, Bob Power, used several methods",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  },
+  {
+   "doc_id": "wiki-en-256706",
+   "title": "Minnie Riperton",
+   "url": "https://en.wikipedia.org/wiki/Minnie_Riperton",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Baby, This Love I Have Minnie Riperton song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Minnie Julia Riperton (November 8, 1947 – July 12, 1979) was an American soul singer and songwriter best known for her 1974 single \"Lovin' You\", her five-octave vocal range, and her use of the whistle register.\nBorn in 1947, Riperton grew up in Chicago's Bronzeville neighborhood on the South Side. As a child, she studied music, drama and dance at Chicago's Abraham Lincoln Center. In her teen years, she sang lead vocals for the Chicago-based girl group The Gems. Her early affiliation with the Chicago-based Chess Records afforded her the opportunity to sing backing vocals for established artists such as Etta James, Fontella Bass, Ramsey Lewis, Bo Diddley, Chuck Berry and Muddy Waters. While at Chess, Riperton also sang lead for the psychedelic soul band Rotary Connection from 1967 to 1971. She also performed backing vocals in Stevie Wonder's live band, Wonderlove, in the early 1970s to 1974.\nOn April 5, 1975, Riperton reached the pinnacle of her career with her No. 1 single \"Lovin' You\". The single was the last release from her 1974 gold album titled Perfect Angel.  In January 1976, Riperton was diagnosed with breast cancer; in April, she underwent a radical mastectomy. By the time of diagnosis, the cancer had metastasized and she was given about six months to live. Despite the prognosis, she continued recording and touring.\nShe was one of the first celebrities to go public with a breast cancer diagnosis, but she did not disclose that she was terminally ill. In 1977, she became a spokesperson for the American Cancer Society. In 1978, she received the American Cancer Society's Courage Award, which was presented to her at the White House by President Jimmy Carter. Riperton died of breast cancer on July 12, 1979, at the age of 31.\n\n## Early life\nRiperton was born on November 8, 1947, in Chicago, to Thelma Inez (née Matthews) (1911–2005) and Daniel Webster Riperton (1898–1991), a Pullman porter. The youngest of eight children in a musical family, she embraced the arts early. Although she began with ballet and modern dance, her parents recognized her vocal and musical abilities and encouraged her to pursue music and voice training. \nAt Chicago's Abraham Lincoln Center, she received operatic vocal training from Marion Jeffery. She practiced breathing and phrasing, with particular emphasis on diction. Jeffery also trained Riperton to use her full range. While studying under Jeffery, she sang operettas and show tunes, in preparation for a career in opera. \nJeffery was so convinced of her pupil's abilities that she strongly pushed her to further study the classics at Chicago's Junior Lyric Opera. The young Riperton became interested in soul, rhythm and blues, and rock. After graduating from Hyde Park High School, now Hyde Park Academy High School, she enrolled at Loop College, now named Harold Washington College, and became a member of Zeta Phi Beta sorority. She dropped out of college to pursue her music career.\n\n## Early career\nRiperton's first professional singing engagement was with The Gems, when she was 15. Raynard Miner, a blind pianist, heard her singing during her stint with Hyde Park's A Cappella Choir and became her musical patron. The Gems had relatively limited commercial success, but proved to be a good outlet for Riperton's talent. Eventually the group became a session group known as Studio Three and it was during this period that they provided the backing vocals on the classic 1965 Fontella Bass hit \"Rescue Me\". \nIn 1964, The Gems released a local hit, I Can't Help Myself, and their last single, He Makes Me Feel So Good, was released in 1965. The Gems later released records under numerous names—most notably 1966's Baby I Want You by the Girls Three and 1967's My Baby's Real by the Starlets. The latter has achieved cult status with northern soul fans and remains a favorite. It was a Motown-style song reminiscent of Tammi Terrell.\nIn 1968, Watered Down was released as a follow-up, under the name The Starlets. It was the last release of Riperton's former girl group. While a part of Studio Three, Riperton met her mentor, producer Billy Davis, who wrote her first local hit, \"Lonely Girl\", as well as its B-side, \"You Gave Me Soul\". In honor of Davis, she used the pseudonym Andrea Davis for the release of those two singles.\n\n## Rotary Connection\nIn 1966, some months after her Andrea Davis singles hit the radio, Riperton joined Rotary Connection, a funky rock-soul group creation of Marshall Chess, the son of Chess Records founder Leonard Chess. Rotary Connection consisted of Riperton, Chess, Judy Hauff, Sidney Barnes, and Charles Stepney. They released their debut album Rotary Connection in 1968 and, subsequently, five more albums: 1968's Aladdin and Christmas album Peace, Songs (1969),  Dinner Music (1970), and Hey Love (1971).\nIn 1969, Riperton, along with Rotary Connection, played in the first Catholic Rock Mass at the Liturgical Conference National Convention, Milwaukee Arena, Milwaukee, WI, produced by James F. Colaianni.\n\n## Come to My Garden\nIn 1970, Riperton's debut solo album titled Come to My Garden was produced, arranged, and orchestrated by her Rotary Connection band mate Charles Stepney and released by GRT Records. Several of the songs were co-written by Stepney and Richard Rudolph, who married Riperton in August 1970. She was presented as a solo artist by Ramsey Lewis on Saturday, December 26, 1970, at Chicago's famed London House. Riperton performed several numbers from the album while accompanied by Stepney. Although the record was not commercially successful at the time of its release, Come to My Garden is now acclaimed by music critics.\n\n## Perfect Angel and \"Lovin' You\"\nIn 1973, a college intern for Epic Records found Riperton in semi-retirement. She had become a homemaker and a mother of two in Gainesville, Florida. After he heard a demo of the song \"Seeing You This Way\", the rep took the tape to Don Ellis, VP of A&R for Epic. Riperton signed with Epic Records, and the family moved to Los Angeles, California.\nThe subsequent record, Perfect Angel, became one of Riperton's best-selling albums. Included were the rock-soul anthem \"Reasons\"; the second single, \"Take a Little Trip\" (written by Stevie Wonder, who also coproduced the album); and the third single, \"Seeing You This Way\". Sales of the album started out slow. Epic was ready to move on to the next record, but Rudolph convinced them to release another single. With the fourth single, \"Lovin' You\", the album caught on, and in April 1975, the song went to the top of the charts in the U.S. and 24 other countries.\nThe song reached no. 2 in the UK Singles Chart, and number three on the U.S. R&B charts. It sold more than one million copies, and was awarded a gold disc by the RIAA in April 1975. Perfect Angel went gold and Riperton was revered as the \"lady with the high voice and flowers in her hair.\" The album also featured the song \"Every Time He Comes Around\", with Deniece Williams singing the background vocals.\n\n## Later career\nAfter Perfect Angel, Riperton and her husband, songwriter and music producer Richard Rudolph started on Riperton's third album, Adventures in Paradise (1975). Joe Sample of The Crusaders cowrote the title song, \"Adventures in Paradise\", and Crusaders producer Stewart Levine co-produced the album. While shooting a promotional clip for the album, she was attacked by a lion, but was not seriously injured. \nDuring an appearance on The Sammy Davis Jr. Show, she played the footage of the incident for Sammy and her fellow guests, including Richard Pryor. The album was a modest success. Despite the R&B hit \"Inside My Love\" (a no. 5 U.S. R&B hit, later covered by Trina Broussard, Chanté Moore, and Delilah), the album did not match the success of Perfect Angel. Some radio stations refused to play \"Inside My Love\" due to the lyrics: \"Will you come inside me?\"\nHer fourth album for Epic Records, titled Stay in Love (1977), featured another collaboration with Stevie Wonder in the funky disco tune \"Stick Together\".\nIn 1978, Richard Rudolph and Riperton's attorney Mike Rosenfeld orchestrated a move to Capitol Records for Riperton and her CBS Records catalog. In April 1979, Riperton released her fifth and final album, Minnie. \"Memory Lane\" was a hit from the album.\n\n## Collaborations\nRiperton provided backing vocals on Stevie Wonder's songs \"Creepin'\" and \"It Ain't No Use\" from 1974's Fulfillingness' First Finale and \"Ordinary Pain\" from 1976's Songs in the Key of Life. In 1977, she lent her vocal abilities to a track named \"Yesterday and Karma\" on Osamu Kitajima's album, Osamu.\n\n## Personal life\nRiperton was married to songwriter and music producer Richard Rudolph from August 1970 until her death in July 1979. She and Rudolph had two children: music engineer Marc Rudolph, born 1968, and actress and comedian Maya Rudolph, born 1972. Maya was a toddler when \"Lovin' You\" was recorded. According to the liner notes from Riperton's Petals compilation CD, the melody to \"Lovin' You\" was created as a distraction for Maya when she was a baby, so that Riperton and Richard Rudolph could spend time together. Near the end of the unedited \"Lovin' You\", Riperton sings \"Maya, Maya, Maya\".\n\n## Illness and death\nOn August 24, 1976, Riperton revealed on The Tonight Show that she had undergone a mastectomy due to breast cancer. At the time of her diagnosis, Riperton found out her cancer had already spread to her lymphatic system, and she was given about six months to live. She continued touring in 1977 and 1978, and she became the national spokeswoman for the American Cancer Society's 1978–1979 campaign. \nDuring the recording of her final non-posthumous album, Minnie, her cancer progressed to the point that she was in a great deal of pain. In early 1979, extreme lymphedema immobilized her right arm. In her final singing appearances on television, most notably on the Mike Douglas Show, her right arm remained in a fixed position during her performances. Near her death, in concert, she changed the end of \"Lovin' You\", \"Maya, Maya, Maya\" to \"Maya, Maya, Ringo, Maya.\" Ringo was her nickname for her son, Marc. By mid-June, Riperton was bedridden. She entered Cedars-Sinai Medical Center in Los Angeles on July 10 and died there two days later in her husband Richard's arms while listening to a recording Stevie Wonder had made for her. \nThat Sunday, following a funeral service attended by more than five hundred mourners, Riperton was interred in the Westwood Village Memorial Park Cemetery in Los Angeles. Her epitaph is the opening line of her most famous song: \"Lovin' you is easy 'cause you're beautiful\". Stevie Wonder paid tribute to Riperton during a September 1979 episode of Soul Train. In June 2009, TV One's Unsung series aired a one-hour documentary on Riperton's life and career, featuring her husband and children, her sister Sandra, and many others who worked with her in the music industry.\n\n## Posthumous releases\nAfter Riperton died, several artists contributed vocals to tracks she had recorded before her death, to help compile Richard Rudolph's final tribute to his late wife, Love Lives Forever. Included, among others, were Peabo Bryson, Michael Jackson, and Stevie Wonder. In 1980, Riperton's last single, \"Give Me Time\", was released. Richard Rudolph wrote the song, \"Now That I Have You\" for her, but she never got the chance to record it. He gave the song to Teena Marie, who recorded it, and co-produced it with Rudolph, on Marie's second LP, Lady T. \nIn 1981, Capitol Records released The Best of Minnie Riperton, a greatest hits collection. The \"new\" song on the album was a remake of Joni Mitchell's \"A Woman of Heart and Mind\", which was a holdover from the Minnie sessions. Included was an alternate mix of \"Memory Lane\"; live versions of \"Can You Feel What I'm Saying\", \"Lover And Friend\", and \"Young, Willing, and Able\"; and two \"Moments with Minnie\". It included the hits \"Perfect Angel\", \"Lovin' You\", \"Inside My Love\", \"Adventures In Paradise\", and two tracks from Love Lives Forever: the single \"Here We Go\" (a duet with Peabo Bryson), and the song \"You Take My Breath Away\". In the 1990s, Riperton's music was sampled by rap and hip-hop artists including Tupac Shakur, Dr. Dre, A Tribe Called Quest, Blumentopf, the Orb and Tragedy Khadafi.\n\n## Vocal ability\nRiperton's official \"press bio\" reported that she had a coloratura soprano vocal range. Aside from her various hits, she is also remembered for her ability to sing in high head voice (occasionally the whistle register which is often mistakenly confused with the former), in which she had rare facility. In 2023, Rolling Stone ranked Riperton at number 65 on its list of the 200 Greatest Singers of All Time.\nMariah Carey cited Riperton as one of her musical influences.\n\n## Grammy Awards\nRiperton received a sum of two Grammy nominations.\n\n## Tours\nGeorge & Minnie Live! (1976–77)\nRiperton joined with established jazz guitarist George Benson, to kick-off a co-headlining North American concert tour. The tour ran from 1976 through the fall of 1977.\nSet list\n\nNotes\n\nOn select dates during the tour, Riperton's performance of her hit song \"Lovin' You\" included a reprise version that featured George Benson.\nRiperton performed \"Can You Feel What I'm Saying?\" only at select dates during the tour.\nDates\n\nNot all North American dates are listed.",
+   "collected_at": "2026-10-21T06:31:41+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:41+00:00"
+}

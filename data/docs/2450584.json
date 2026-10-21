@@ -1,0 +1,487 @@
+{
+ "song_id": 2450584,
+ "full_title": "One Dance by Drake (Ft. Kyla & Wizkid)",
+ "queries": [
+  "One Dance Drake song",
+  "Do You Mind (Crazy Cousinz Mix) Kyla song",
+  "Do You Mind Kyla song",
+  "Views Drake album",
+  "40 record producer",
+  "Nineteen85 record producer"
+ ],
+ "candidates": [
+  {
+   "title": "One Dance",
+   "url": "https://en.wikipedia.org/?curid=50054820",
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Maid of Honour (album)",
+   "url": "https://en.wikipedia.org/?curid=83184776",
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/?curid=48982820",
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Which One",
+   "url": "https://en.wikipedia.org/?curid=80528762",
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Do You Mind (Kyla song)",
+   "url": "https://en.wikipedia.org/?curid=53002502",
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Kyla (British singer)",
+   "url": "https://en.wikipedia.org/?curid=50737550",
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Do You Mind",
+   "url": "https://en.wikipedia.org/?curid=52650881",
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kyla Tyson",
+   "url": "https://en.wikipedia.org/?curid=9865329",
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Voice (American TV series) season 14",
+   "url": "https://en.wikipedia.org/?curid=56093849",
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Views Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scorpion (Drake album)",
+   "url": "https://en.wikipedia.org/?curid=57145976",
+   "query": "Views Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Take Care",
+   "url": "https://en.wikipedia.org/?curid=4635361",
+   "query": "Views Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 (music producer)",
+   "url": "https://en.wikipedia.org/?curid=25499788",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "MK (record producer)",
+   "url": "https://en.wikipedia.org/?curid=2183856",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cirkut",
+   "url": "https://en.wikipedia.org/?curid=35771162",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40",
+   "url": "https://en.wikipedia.org/?curid=38345637",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 production discography",
+   "url": "https://en.wikipedia.org/?curid=28683058",
+   "query": "40 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nineteen85",
+   "url": "https://en.wikipedia.org/?curid=40687442",
+   "query": "Nineteen85 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "OVO Sound",
+   "url": "https://en.wikipedia.org/?curid=34010837",
+   "query": "Nineteen85 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "To Be Eaten Alive",
+   "url": "https://en.wikipedia.org/?curid=75162233",
+   "query": "Nineteen85 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Obsidian (Naomi Sharon album)",
+   "url": "https://en.wikipedia.org/?curid=77901336",
+   "query": "Nineteen85 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Majid Jordan",
+   "url": "https://en.wikipedia.org/?curid=40351110",
+   "query": "Nineteen85 record producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2450584",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 곡 설명",
+   "url": "https://genius.com/Drake-one-dance-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“One Dance” is an R&B song with dancehall and Afrobeats inflections, featuring a slowed down sample of the vocals and chord stabs from a 2008 UK Funky house anthem, Kyla’s “Do You Mind,” produced by Crazy Cousinz.\n\n“One Dance” also features Nigerian singer Wizkid—he and Drake teamed up in 2015 to remix his track “Ojuelegba.”\n\nSpotify released their list of most-streamed songs of summer 2016—“One Dance” took the number one spot on the US and Global charts. On October 17, 2016, “One Dance” became the number one streamed song in the streaming service’s history.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2450753",
+   "title": "Do You Mind (Crazy Cousinz Mix) by Kyla — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Kyla-do-you-mind-crazy-cousinz-mix-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Produced by Crazy Cousinz, a duo consisting of Paleface (Errol Reid) and his cousin Fluke (Luke Reid), this was a minor song for the UK funky/bassline market, reaching number 48 on the UK singles chart in February 2009.\nThe song received widespread attention when it was sampled by Drake’s worldwide chart-topping smash, “One Dance”, with Kyla credited on the track.\nShortly after the song’s original release, Kyla married Paleface and started a family. Only when One Dance’s success became apparent, that her music career restarted.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-107606",
+   "title": "Like Glue by Sean Paul — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Sean-paul-like-glue-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A modest chart success for Sean Paul, “Like Glue” is the third single off of Dutty Rock. Released in 2003, it notably topped the singles chart in Hungary while also being a top 10 hit in Canada, Ireland, Italy, Switzerland and the United Kingdom.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-2186616",
+   "title": "Bend Over by RDX — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Rdx-bend-over-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://youtu.be/MXa3OeLd6pk",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-8110885",
+   "title": "Currents by Drake — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Drake-currents-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Currents”, Drake speaks on a complicated relationship that lacks communication. It consists on the artist listing many accusations against his lover, and suddenly asking for forgiveness, when he then starts to list apologies.\n\nA common feeling in toxic and one-sided relationships, where the person can’t be true to their  own thoughts. They try, possibly even detrimentally,  not to upset nor let down the one they love.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-13560221",
+   "title": "New Bestie by Drake — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Drake-new-bestie-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "New Bestie is a song by Drake released on May 15, 2026, as part of his surprise three-album drop, specifically featured on the project Maid Of Honour. It is a dancehall-influenced track that pays homage to Vybz Kartel with lyrics like “Addi yah mi daddy, yah di teacha” and “big up the teacha”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-4203692",
+   "title": "Baila Baila Baila by Ozuna — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Ozuna-baila-baila-baila-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Baila Baila Baila” es el segundo sencillo del tercer álbum de Ozuna, llamado Nibiru. En este tema, se habla de una chica que se distanció del amor porque la trataron mal en su antigua relación; sin embargo, Ozuna quiere que ella olvide sus malas experiencias, haciéndola sentir como nadie nunca lo hizo antes.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-be9e4a6b-3f56-468a-aa61-b1bcb6fc277f",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/be9e4a6b-3f56-468a-aa61-b1bcb6fc277f",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 One Dance (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: Do You Mind (Crazy Cousinz Mix) - Kyla: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: rnb, pop, ballad)",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8940646",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8940646",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Yoruba (one of the Nigerian languages that Wizkid speaks), there’s some great wordplay going on that English listeners will miss.  See, “oti” means “no,” but “ọtí” (that’s oti with a short o and a rising i) means “liquor.”\n\nBack in English, “OT” is an acronym for “overtime” or “out of town.” Drake has used it before, on ILoveMakonnen’s “Tuesday”:\n\nAlways workin' OT, overtime and outta town\n\nDrake claims whenever he and his girl venture out of the city, they’re greeted with nothing but the threat of violence. He wants one more euphoric dance before they have to return to the dangerous streets.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8939318",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8939318",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line was sampled from British singer Kyla’s 2008 hit “Do You Mind.” When she was first contacted by Drake’s team, she initially thought she was being pranked.\n\n“Baby I like your style” is a common Nigerian pick-up line. Many Naija artists have used this phrase, including:\n\n\n\nDavido on “One of a Kind,”\n\n\nCapital FEMI on “Tonight,”\n\n\nWizkid on “Drop”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8939988",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8939988",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake needs one more dance with his lady before he leaves. These “higher powers” he’s talking about seem to be his desire to dance more when he’s drunk.\n\nDrake famously busted a move in his video for “Hotline Bling.” Critics called his dancing “awkward” and “interesting,” but the vid sparked one of the biggest internet memes of 2015.\n\nToronto has a large Caribbean population, and the West Indian influence can be seen in the city’s food, music, and culture. It’s these flavors that Drake used to spice up Views, showcasing the city’s love of reggae and dancehall as seen in Rihanna’s “Work” music video.\n\n\n\nHennessy is a French cognac and a staple within hip-hop culture. Drake has referenced the brand before on “HYFR.”",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8940841",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8940841",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Wining is a dance of Caribbean descent (also part of Wizkid’s Nigerian heritage) in which one slowly winds their waist in a circular motion. The pace of rotation varies, depending on the music and the beats per minute.\n\n\n\nWizkid and Kyla are playing the characters of two people who enjoy dancing together.\n\nThe phrase “love me long time” is thought to have originated in Stanley Kubrick’s 1987 film Full Metal Jacket about the Vietnam War.\nIn it, there’s a scene in which a Vietnamese prostitute, trying to solicit sex from American soldiers, promises “me love you long time.” The phrase has since been used in 2 Live Crew’s “Me So Horny” (another phrase uttered in the scene) and Fergie’s “London Bridge.”\n\nIn this part of the song, Wizkid says, “Back up, back up, back up and wine am,” not “wine it,” because “wine am” is Nigerian pidgin English and the direct translation for “wine it” in normal English.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8939156",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8939156",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake’s got his hands on his girl’s waist as they grind to dancehall music. The dance he describes is the Caribbean “wine/whine,” which involves hip gyration.\n\n“Front way, back way” is a common dancehall phrase that calls for a switch in positions during the wine: the woman moves from facing the man to turning around, so that her partner can grind on her from behind.\n\nIt has been used in numerous dancehall songs, including Beenie Man’s “Wine Gal,” Sean Paul’s “Like Glue,” and RDX’s “Bend Over”.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8940742",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8940742",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drake has expressed his dislike for people who don’t reply to his texts before on Riz’s April 2012 song, “Waiting Up”:\n\nYeah, I wonder if I should call you\nBut then again you never call me\nAnd I’m just looking at my phone girl\nAnd the last three messages are all me",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-9072419",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/9072419",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In spite of troubles on the ground, Drizzy stays loyal to his girl and to his city, no matter how rough-and-tumble things get. Even though he’s often on the road, Drake can be counted on to stay in touch—and expects the same in return.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8940024",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8940024",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Strength and guidance” is a popular phrase among members of the Jamaican Rastafari community and the wider Jamaican diaspora worldwide.\n\nAdhering to the Caribbean nature of the song, Drake uses the phrase to explain what he hopes his day-one friends may find, and perhaps what he hopes for as well. Under the latter reading, he may be praying for strength and guidance as it relates to the girl he’s with, since they appear to be getting into some rough situations.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8939522",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8939522",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Ends” is a slang term for an area where you live, or have grown up in; often used in London (UK) and Toronto. Drake has used the term before when giving a nod to Skepta’s “That’s Not Me” on his song “Used To”:\n\nShout out to the G’s from the ends\nWe don’t love no girls from the ends\n\nThe term originates from Jamaican patois as both Toronto and London have a rather large Caribbean diaspora.\n\nDrake grew up in many different parts of Toronto and spent his early years on Weston Road, a place known for its working class. Here, he might be reaffirming that he defied odds and rose from very little, as he did in his 2013 hit single, “Started From The Bottom.” However, he could also be referring to his hometown’s relatively small music scene, and how he’s the only artist to reach a certain level of international success.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-23910054",
+   "title": "One Dance by Drake (Ft. Kyla & Wizkid) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/23910054",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This spoken word outro is present only on the physical copy of the album, not the digital version on streaming services.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-50054820",
+   "title": "One Dance",
+   "url": "https://en.wikipedia.org/wiki/One_Dance",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"One Dance\" is a song by Canadian rapper Drake from his fourth studio album Views (2016). It features guest vocals from Nigerian afrobeats artist Wizkid and British singer Kyla. The artists co-wrote the dancehall and afrobeats song with its co-producers Nineteen85, DJ Maphorisa and Noah \"40\" Shebib, with production assistance from Wizkid. Crazy Cousinz and Kyla received songwriting credits for the sampling of their 2008 UK funky song \"Do You Mind\".\n\"One Dance\" was released for digital download on April 5, 2016, and was serviced to US urban, rhythmic, and contemporary hit radio on April 12, 2016. \"One Dance\" was released shortly after the release date for Views was announced, alongside \"Pop Style\". \"One Dance\" was the first of three dancehall singles to be released from Views, along with \"Controlla\" and \"Too Good\".\n\"One Dance\" reached number one in 15 countries, including Australia, Canada, France, Germany, Ireland, the Netherlands, New Zealand, Switzerland, the United Kingdom - where it later also became the longest running top 10 single of the 2010s decade in the region, and the United States, becoming Drake's first number-one single in all 15 countries as the lead artist. It topped the US Billboard Hot 100 for 10 non-consecutive weeks and became the joint-second longest consecutive number one in the UK Singles Chart with 15 consecutive weeks at the summit. Featured artist Wizkid became the first Nigerian artist to (chart on and) top the US Billboard Hot 100. \"One Dance\" became the second dancehall song of 2016 to top the Billboard Hot 100 after Rihanna's \"Work\" which also featured Drake.\nOn September 7, 2016, Billboard named \"One Dance\" the 2016 Song of the Summer. As of December 2016, it has sold 2 million copies in the US, thus being the fifth-best-selling song of the year. For Apple Music it was the best performing song of the year. On October 15, 2016, \"One Dance\" became the most played song ever on streaming media service Spotify, with over one billion individual streams, overtaking the previous record held by Major Lazer and DJ Snake's \"Lean On\". Ed Sheeran's \"Shape of You\" overtook \"One Dance\" as the most streamed song on Spotify on September 21, 2017. \"One Dance\" was the best-performing single worldwide of 2016 and is one of the best-selling digital singles of all-time.\n\n## Background and release\nIn early 2016, UK funky artist Kyla was first contacted by Drake's production team regarding the use of her 2008 song \"Do You Mind (Crazy Cousinz remix)\", in a new afrobeats and dancehall song with Drake and Nigerian artist Wizkid, whom Drake had met one year previously through British grime artist Skepta, to work on a remix of Wizkid's song Ojuelegba. Drake had reportedly been a fan of Kyla's song for several years and so convinced his producer Nineteen85 to use \"Do You Mind (Crazy Cousinz remix)\" as a bridge within their new song. \"Do You Mind\" was subsequently worked on by South African DJ Maphorisa who slowed down its tempo before adding Wizkid's background vocals. Production of \"One Dance\" was finished within one week and quickly released in early April 2016 due to fear of it being leaked, which had occurred with Drake's \"Controlla\"'s original version featuring Jamaican dancehall artist Popcaan in March 2016. In addition to Wizkid's work on \"One Dance\", Drake provided vocals for the Wizkid track \"Come Closer\", which was recorded at the same time, but released a year later in March 2017.\nDrake and his team were unsure over how \"One Dance\" would be received upon being released since they considered it to be a considerable shift from his previous work. They therefore decided on it being released jointly with the song \"Pop Style\", featuring The Throne (Kanye West and Jay Z), since they felt it was a more conventional rap record and would therefore cushion the criticism had it been negative.\n\n## Composition and recording\n\"One Dance\" is a dancehall, pop and UK funky song with a length of two minutes and fifty-four seconds. The song is Drake's first dancehall single as the lead artist, having previously explored the genre in his 2015 mixtape, If You're Reading This It's Too Late and in the January 2016 single \"Work\" with Rihanna. The single marks the second time Drake has worked on an afrobeats song, having previously featured on Wizkid's \"Ojuelegba (Remix)\" (2015) along with British grime artist Skepta.\nAccording to the sheet music published at Musicnotes.com, \"One Dance\" is written in the key of B♭ minor and has a tempo of 104 beats per minute in common time. The song follows a chord progression of B♭m – D♭ – E♭m, and Drake's vocals span from A♭2 to B♭3.\n\n## Critical reception\nJon Caramanica of The New York Times wrote \"One Dance\" is a transnational dance-floor lullaby, one of Drake's breeziest and most accessible songs, and also one of his savviest.\" Pitchfork stated of the song: \"Kyla's voice and that resonant piano mash are the first things heard before they cave into a throbbing, wine-worthy tropical thumper. The message is as simple as the beat is mesmerizing: \"One Dance\" is about the spiritual connection two people can have in a club, when vibrations charge the air and they lose themselves. Drake's verses drift while Wizkid's echoing chirps melt into the fabric of the rhythm. In the closing seconds, a series of tones and polyrhythms collapse in on one another as Kyla's croons give way the Drake's once more. It feels symbolic of the full-fledged multiculturalism on display.\" Luke Morgan Britton of NME called \"One Dance\" a \"dancehall-indebted dancefloor-filler, the size of which we've not heard since 'Hotline Bling'.\" Similarly, Mikael Wood of Los Angeles Times praised the song's \"swirl warm, bubbly dance styles from Africa and the Caribbean\".\n\n## United Kingdom\nIn the United Kingdom, \"One Dance\" debuted at number 21 on the UK Singles Chart on April 8, 2016—for the week ending date April 14, 2016—with just three days of sales. The following week, the single jumped twenty spaces to the top of the chart, becoming Drake's second number-one single in the UK and first as a lead artist, having previously peaked at the top in collaboration with Rihanna on \"What's My Name?\" in January 2011. Furthermore, \"One Dance\" became Kyla's first chart-topping song in her home country. In its ninth week at number-one, it gained the lowest ever paid-for sales for a number-one single, with just 16,903 downloads. The following week, on its tenth week at the top, it sold even less, with just 13,152 paid-for sales; it also equalled Rihanna's ten-week reign with \"Umbrella\" in 2007 to become the longest-lasting number one single of the century. It remained at number one for fifteen consecutive weeks, tying with Wet Wet Wet's \"Love Is All Around\" as the second longest consecutive number-one hit in UK chart history and behind only \"(Everything I Do) I Do It for You\" by Bryan Adams. The song was later replaced at the top by Major Lazer's \"Cold Water\" on the week of August 4, 2016. It was later named the best-selling single of 2016 in the United Kingdom, selling a total of 1.95 million combined units consisting of 530,000 digital copies and 142 million streams. As of September 2017, the song has gained 554,000 copies in sales, 179 million in streams, making a total of 2,345,000 combined units.\n\n## United States\nIn the United States, the single debuted at number 21 on the Billboard Hot 100 for the week ending April 23, 2016. The following week (April 30, 2016), it moved to number 13. It sold 104,000 copies during its first week of release, debuting at four on the US Digital Songs chart. The song reached number one on the Digital Songs chart the following week, its sales increasing by 14% to 119,000 copies, becoming Drake's seventh leader on the chart. In its third week (May 7, 2016), \"One Dance\" jumped to number three, aided by large gains on radio and streaming. In its fourth week (May 14, 2016), it climbed to number two, tying with \"Best I Ever Had\" and \"Hotline Bling\" as Drake's highest-charting Billboard Hot 100 singles as a lead artist. In the next week (May 21, 2016), the song topped the chart, making it Drake's first number one on the chart as a lead artist. In the next week (May 28, 2016), \"One Dance\" fell to number two on the US Billboard Hot 100 behind Justin Timberlake's \"Can't Stop the Feeling!\" but regained the spot the week after (June 4, 2016) for an additional nine weeks until it was knocked off by Sia's \"Cheap Thrills\" on the week ending August 6, 2016. On the issue dated July 30, 2016, \"One Dance\" became the 32nd song to top the Billboard Hot 100 for at least ten weeks. As of December 2016, \"One Dance\" sold 2 million copies in the US, thus being the fifth best-selling song of the year, behind Lukas Graham's \"7 Years\", Flo Rida's \"My House\", The Chainsmokers' \"Closer\" and Justin Timberlake's \"Can't Stop the Feeling!\".\n\n## Canada\nIn his native Canada, the single debuted at number 13 on the Canadian Hot 100 on the week of April 23, 2016 and moved up to number two on the week of April 30, 2016. On the week of May 7, 2016, Drake received his first number-one as the lead artist in his native Canada, having previously peaked at the top in collaboration with Rihanna on \"Work\" in March 2016.\n\n## Lack of music video\nDavid Bakula, Nielsen's SVP of Analytics said in an interview that \"If a song is going to reach that pinnacle of success, it's got to be everywhere\". However, the lack of a music video for \"One Dance\" contributed to its success in countries where YouTube streams do not influence the singles charts, such as in the UK, as those wanting to listen to \"One Dance\" were forced to stream it on services such as Spotify or Apple Music, which do count towards the singles charts.\nA scene with \"One Dance\" featured on the short film Please Forgive Me directed by Anthony Mandler, released on September 26, 2016, exclusively on Apple Music. The short film was produced in South Africa. Material Culture, part of the country's dance battle subculture, is part of the dance crew.\n\n## Performances and remixes\nDrake gave his first live performance of \"One Dance\" on April 14, 2016, in Toronto during Rihanna's Anti World Tour. Drake later promoted the song, along with \"Hype\" from Views, on NBC's Saturday Night Live on May 14, 2016. \"One Dance\" was later performed during Drake's Summer Sixteen Tour (2016) and was performed during his Boy Meets World Tour (2017).\nA remix of the song, featuring lead vocals by Canadian singer Justin Bieber, premiered on Drake's Beats 1 radio show OVO Sound on June 4, 2016, but was never released to music outlets or mainstream music sites.\nA Greek Easter parody of the song, titled \"One Lamb,\" was released by Greek-American parody artist So Tiri and musical artist Annet Artani on the former's YouTube channel on April 16, 2017.\n\"One Dance\" is sampled in Palestinian rapper Saint Levant's 2022 song \"Baby\".",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-48982820",
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/wiki/Views_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "One Dance Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Views is the fourth studio album by Canadian rapper Drake. It was released on April 29, 2016, by Cash Money Records, Republic Records, and Young Money Entertainment. Recording sessions took place from 2015 to 2016, with both Drake and his longtime collaborator and record producer 40 serving as the record's executive producers. 40 also primarily handled the production on the album alongside Nineteen85, Maneesh Bidaye, Kanye West, and Jordan Ullman, among others. It also features guest appearances by PartyNextDoor, the late Pimp C, Dvsn, Wizkid, Kyla, Future, and Rihanna.\nViews takes influence from West Indian and West African music. The album marks Drake's first full foray into Jamaican dancehall music, while also featuring other genres such as R&B, trap, Afrobeats, UK funky, and pop. Similar to his previous records, the album sees Drake discussing romance, experiences with betrayal, and celebrations of loyalty and friendship. The album was supported by five singles: \"One Dance\", which topped the US Billboard Hot 100, \"Hotline Bling\", \"Pop Style\", \"Controlla\", and \"Too Good\".\nThe album received lukewarm reviews from critics, many of whom found it to be an overlong retread of Drake's previous work. Despite this, it became one of Drake's most commercially successful albums having sold over seven million certified units worldwide. The album has been certified eight times platinum by the Recording Industry Association of America (RIAA) and six times platinum by Music Canada. It won Top Billboard 200 Album and Top Rap Album at the 2017 Billboard Music Awards, among other awards.\nThe album's title was first announced as Views from the 6, as it first appeared from a report in a July 2014 article from Billboard. According to Drake on Twitter, \"the 6\" is a reference to his hometown of Toronto, Ontario. On April 29, 2016, it was revealed that the title had been shortened to Views.\nThe cover artwork for Views was released via Drake's Twitter account on April 24, 2016, which features Drake sitting atop the CN Tower in Toronto. The fact that Drake was significantly larger than life-size on the cover was widely discussed, and CN Tower's Twitter account later confirmed it to be photoshopped. The album cover and booklet were shot by Toronto-based photographer Caitlin Cronenberg.\nSongs on Views see Drake discussing his relationship woes, experiences with betrayal, and celebrations of loyalty and friendship. Writing for Vice, Emma Garland said that what the album \"lacks in lyrical sentiment, it makes up for in musical experimentation and production.\" Garland further define the album as a \"minimal nuance of If You're Reading This It's Too Late [that] has bloomed into the more fleshed-out format of Take Care.\" Elliott Sharp of Red Bull Music described the album's vibe as \"chill, slow, smooth, soft, silk, and sleepy\". In an interview with Apple Music's Zane Lowe, Drake said that the theme of the album is the \"haphazard, ever-changing weather in Toronto.\"\nViews takes influence from West Indian and West African music, while it marks Drake's first full foray into Jamaican dancehall music, after having previously explored the genre on his 2015 mixtape, If You're Reading This It's Too Late. Of the five singles released from Views, three were primarily dancehall songs (\"One Dance\", \"Controlla\" and \"Too Good\"). Other genres featured on the album include R&B, hip hop, trap, Afrobeat, UK funky, and pop.\nOn April 4, 2016, the album was initially teased in London. On April 9, Drake released a trailer for Views on Twitter. On April 26, Drake revealed that Views would include 20 songs, more than any of his previous albums, excluding the bonus tracks. After his last \"pop-up\" store stop in his home city of Toronto, Drake released the album's cover artwork on social media. On April 29, the album premiered on Apple Music's OVO Sound Radio, following his interview with Beats 1's radio host Zane Lowe, and then released on both Apple Music and iTunes exclusively, followed by a release on to other digital retailers and a physical release a week later, and a release on to other streaming services a week after that. On May 14, Drake was the host and musical guest on an episode of Saturday Night Live, where he sang \"One Dance\" and \"Hype\". On September 26, Drake released a short film on Apple Music, titled \"Please Forgive Me\", which features several songs from Views.\n\"Hotline Bling\" was released as the album's lead single on July 31, 2015, the song was produced by Nineteen85. Despite the song being released as the official lead single for Views, \"Hotline Bling\" was included as the bonus track on the physical album.\n\"One Dance\" was released as the album's second single on April 5, 2016. The song features guest appearances from Nigerian singer Wizkid and British singer Kyla. Wizkid also co-wrote and co-produced the song. Nineteen85 also produced the song, with co-production by DJ Maphorisa and Drake's longtime collaborator 40. It spent 15 consecutive week",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53002502",
+   "title": "Do You Mind (Kyla song)",
+   "url": "https://en.wikipedia.org/wiki/Do_You_Mind_(Kyla_song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Do You Mind\" is the debut single by British singer Kyla. It was released as a digital download in the United Kingdom on 26 January 2009. The song peaked at number 48 on the UK Singles Chart in 2009.\n\n## Samples\n\"Do You Mind (Crazy Cousinz Remix)\" was later heavily sampled in Drake's \"One Dance\" (2016) which peaked at number-one in the UK, US and Canada.\n\"Do You Mind\" was also sampled in ArrDee's 2022 single \"Hello Mate\", with Kyla being credited as a featured artist. The single peaked at number 37 on the UK charts.\n\n## Resurgence\nIn 2026, the social media platform TikTok declared the track as its Song of the Summer, having featured in approximately 650,000 videos, amassing over 500 million views, over the course of the summer.\n\n\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-50737550",
+   "title": "Kyla (British singer)",
+   "url": "https://en.wikipedia.org/wiki/Kyla_(British_singer)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Do You Mind Kyla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Kyla Reid (née Smith; born 22 September 1983) is a British singer associated with the UK funky subgenre. She is best known for the song \"Do You Mind\" which was later sampled in Drake's biggest hit \"One Dance\".\n\n## Career\nKyla featured on the Crazy Cousinz UK funky song \"Do You Mind\", released in 2008, which peaked at number 48 on the UK Singles Chart in 2009. DJ Paleface liked Kyla's voice after seeing her in a video for the song \"Be What I Wanna Be\".\nIn early 2016, Kyla was first contacted by Drake's production team regarding the use of her 2008 song \"Do You Mind\" in a new afrobeats and dancehall-infused song with Drake and Nigerian artist Wizkid. The song, \"One Dance\", was quickly produced and released in early April 2016, due to fear of it being leaked, and became an international hit, reaching number 1 in the singles chart in 15 different countries, including her native UK, the US and Drake's native Canada.\nThe success of \"One Dance\" allowed Kyla to reboot her career, with guest appearances in a number of 2016 British summer music festivals, including the Wireless Festival. Kyla was later featured on English producer Naughty Boy's single, \"Should've Been Me\", which was released in November 2016 and peaked at number 61 on the UK Singles Chart.  She was later featured on another single by producer Zac Samuel, \"Play It Cool\".\nKyla released her first single as a lead artist, called \"You Ain't Mine\", featuring dancehall artist Popcaan, on 15 September 2017.\n\n## Personal life\nKyla was born in Germany to a father of Jamaican and English heritage; and a mother of American heritage/citizenship with \"Native American somewhere and Chinese down the line\". Kyla and her family moved to the UK at the age of 6. Kyla is married to Errol Reid (also known as DJ Paleface, one half of the Crazy Cousinz production team) and has two sons, one of whom gained Internet notoriety in 2026 after performing a dance routine that would go on to become an online meme. Kyla gave up her music career to start a family. She was previously an ESL teacher.\n\n## As featured artist\n== References ==",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}

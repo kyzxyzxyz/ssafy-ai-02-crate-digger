@@ -1,0 +1,326 @@
+{
+ "song_id": 297531,
+ "full_title": "Time: The Donut of the Heart by J Dilla",
+ "queries": [
+  "Time: The Donut of the Heart J Dilla song",
+  "Yes It’s You Charles Sherrell song",
+  "All I Do Is Think of You The Jackson 5 song",
+  "Strangers In The Night Charles Sherrell song",
+  "Donuts J Dilla album",
+  "J Dilla"
+ ],
+ "candidates": [
+  {
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/?curid=3915936",
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Comeback Season (mixtape)",
+   "url": "https://en.wikipedia.org/?curid=27643395",
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kitty (musician)",
+   "url": "https://en.wikipedia.org/?curid=37102725",
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Roots",
+   "url": "https://en.wikipedia.org/?curid=212126",
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Game Theory (album)",
+   "url": "https://en.wikipedia.org/?curid=5698099",
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Love Life, Thank You",
+   "url": "https://en.wikipedia.org/?curid=33532001",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Poverty's Paradise",
+   "url": "https://en.wikipedia.org/?curid=4625068",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "No Can Do",
+   "url": "https://en.wikipedia.org/?curid=20124378",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Numero Group discography",
+   "url": "https://en.wikipedia.org/?curid=76598372",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Glenn Henry (band leader)",
+   "url": "https://en.wikipedia.org/?curid=46422472",
+   "query": "Yes It’s You Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All I Do Is Think of You",
+   "url": "https://en.wikipedia.org/?curid=2160593",
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Son of a Gun (I Betcha Think This Song Is About You)",
+   "url": "https://en.wikipedia.org/?curid=2781902",
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All for You (Janet Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1445665",
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "All I Want for Christmas Is You",
+   "url": "https://en.wikipedia.org/?curid=1822980",
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=14995351",
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2023 deaths in the United States (January–March)",
+   "url": "https://en.wikipedia.org/?curid=79848571",
+   "query": "Strangers In The Night Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deaths in March 2023",
+   "url": "https://en.wikipedia.org/?curid=72512688",
+   "query": "Strangers In The Night Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Brown University alumni",
+   "url": "https://en.wikipedia.org/?curid=69560534",
+   "query": "Strangers In The Night Charles Sherrell song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/?curid=30860874",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "The Shining (J Dilla album)",
+   "url": "https://en.wikipedia.org/?curid=5698237",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla discography",
+   "url": "https://en.wikipedia.org/?curid=7723316",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donuts EP: J. Rocc's Picks",
+   "url": "https://en.wikipedia.org/?curid=11009963",
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dilla Time",
+   "url": "https://en.wikipedia.org/?curid=72754623",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J Dilla production discography",
+   "url": "https://en.wikipedia.org/?curid=67640947",
+   "query": "J Dilla",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-297531",
+   "title": "Time: The Donut of the Heart by J Dilla — Genius 곡 설명",
+   "url": "https://genius.com/J-dilla-time-the-donut-of-the-heart-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Timeless track from the late great J Dilla.\n\nBlack Thought used this beat for the track “Can’t Stop This,” a tribute song to James Yancey on The Roots’ album Game Theory (Def Jam, 2006).\n\nGreat record!",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-1168598",
+   "title": "All I Do Is Think of You by The Jackson 5 — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-jackson-5-all-i-do-is-think-of-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song was written by Michael Lovesmith and Brian Holland (formerly of the popular songwriting team of Holland-Dozier-Holland). The song is about a boy who’s talking about how he’s in love with a girl with whom he goes to school and how he’s always thinking about her.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-40425",
+   "title": "Can't Stop This by The Roots — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-roots-cant-stop-this-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here, the Roots tribute J Dilla by rapping over his song: “Time: Donut of the Heart.”\nhttps://www.youtube.com/watch?v=c6qOBFkvdG0\n\nJ DILLA FOREVER",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-567671b0-53f8-4314-91bc-fae87cd0197b",
+   "title": "Time: The Donut of the Heart by J Dilla — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/567671b0-53f8-4314-91bc-fae87cd0197b",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Time: The Donut of the Heart (J Dilla)의 샘플링 관계를 확인한 결과.\n- 샘플링: Yes It’s You - Charles Sherrell: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: All I Do Is Think of You - The Jackson 5: Genius와 MusicBrainz 모두 기록\n- 샘플링: Strangers In The Night - Charles Sherrell: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2553224",
+   "title": "Time: The Donut of the Heart by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2553224",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Instrumental sample:\n“All I Do Is Think of You” by The Jackson 5\n\nhttp://www.youtube.com/watch?v=skgukknH8T8#t=8s\n\nVocal samples:\n“Yes It’s You” by Sweet Charles\n\nhttp://www.youtube.com/watch?v=YDFrehI9KGU",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "genius-ann-31919576",
+   "title": "Time: The Donut of the Heart by J Dilla — Genius 커뮤니티 주석",
+   "url": "https://genius.com/31919576",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sample from Charles Sherrell’s song “Dedicated to the one I love”.\nhttps://youtu.be/hE8SMsc8C-0?feature=shared",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3915936",
+   "title": "Donuts (album)",
+   "url": "https://en.wikipedia.org/wiki/Donuts_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Time: The Donut of the Heart J Dilla song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Donuts is the second studio album by the American hip hop producer J Dilla, as well as the final album to be released in his lifetime. It was released on February 7, 2006, by Stones Throw Records, on his 32nd birthday, just three days before his death. Produced in 2005, it is an instrumental hip-hop album structured in an infinite loop, consisting of 31 tracks with 34 different samples from rock, jazz, and soul.\nDilla's health began to decline following a tour in early 2002. He was diagnosed with thrombotic thrombocytopenic purpura (TTP) and lupus; he spent the following years in and out of hospitals, including a stay at the Cedars-Sinai Medical Center in 2005. He continued producing music in his free time. Conflicting accounts exist regarding the recording of Donuts; one states Dilla produced the album at the Cedars-Sinai Medical Center, while another, presented by writer Dan Charnas, states it originated as a homemade demo tape that was later finalized by Stones Throw art director Jeff Jank.\nDonuts received widespread critical acclaim for its dense, eclectic sampling and its perceived confrontation of mortality. Pitchfork placed the album at number 38 on their list of the top 50 albums of 2006, and at number 66 on their list of the top 200 albums of the 2000s. In 2020, Rolling Stone ranked the album at 386 in their 500 Greatest Albums of All Time. It is regarded by fans and critics alike as J Dilla's magnum opus, a classic of instrumental hip-hop, and one of the most influential hip-hop albums of all time, with artists of many genres citing it as an inspiration.\nFollowing the release of two albums with Slum Village, J Dilla left the group to focus on his solo career. In 2001, he released Welcome 2 Detroit. Shortly after, he got signed by MCA. However, the label shelved his second solo album. During that period, he also started working with Madlib, with the duo releasing Champion Sound in 2003 through Stones Throw. In the process, he befriended people running the label and continued working with them, releasing Donuts through the label.\nHints of Donuts emerged as early as 2001, during J Dilla's interview with DJ and record label owner Gilles Peterson, while promoting his debut solo album, Welcome 2 Detroit (2001). When asked about the direction of the album, J Dilla emphasized that listeners should expect something completely new.\nTwo different accounts exist regarding the recording of Donuts; according to the popular version, J Dilla worked on the album at the Cedars-Sinai Medical Center. According to this narrative, most (or a small part) of Donuts was recorded at the hospital, using a portable turntable and Boss SP-303 sampler.  Throughout the years, J Dilla shared his latest work with friends and colleagues using short demo records, called \"beat tapes\". He played one of them, titled Donuts, to Madlib and Peanut Butter Wolf, the founder of Stones Throw, who then shared it with other members of the label. All of them loved it, but Eothen \"Egon\" Alapatt, Stones Throw's general manager, did not want to release it, since he thought J Dilla should instead work on a sequel to Champion Sound. Peanut Butter Wolf convinced him that they should release an instrumental album, as J Dilla was unable to record vocals due to his deteriorating condition. They brought vinyl records, portable turntables and samplers to the hospital, allowing J Dilla to work on the album. Concerns over compensation began to arise as Stones Throw was a small company at the time. The label agreed on a deal where it was going to own Donuts as an asset while allowing J Dilla to sell his beats from the album to other artists.\nDan Charnas, the author of Dilla Time, presented a different version of events. According to his 2022 book, written based on nearly 200 interviews he conducted, the album began as a beat tape made by J Dilla but was largely finished by Stones Throw's art director Jeff Jank. Citing people close to J Dilla, Charnas asserted that the original version of Donuts was not recorded in the hospital, but rather at home, using Pro Tools audio editing software. He pointed out that time stretching used throughout the album is impossible to achieve on an Akai MPC drum machine J Dilla used previously. The author concluded that while publications created the \"dramatic creation story\" of Donuts, based on the reports of J Dilla's condition and equipment being placed in his hospital room, Stones Throw, who at the time faced financial difficulties, chose not to refute it, as it increased popularity of the record and consequently its sales.\nWhen Peanut Butter Wolf refused to ask J Dilla, weakened, for any new material, Jeff Jank came up with an idea to release an extended version of the Donuts beat tape, which originally consisted of 27 tracks and was shorter than 30 minutes. However, when they asked J Dilla about making a longer version, he replied: \"Why don't y'all do that?\" Jank agreed to work on the album, while J Dilla focused on The Shi",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2160593",
+   "title": "All I Do Is Think of You",
+   "url": "https://en.wikipedia.org/wiki/All_I_Do_Is_Think_of_You",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "All I Do Is Think of You The Jackson 5 song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"All I Do Is Think of You\" is a song released by the Jackson 5 on the Motown label in 1975. It was initially released as the B-side to the group's single \"Forever Came Today\" before being released as an A-side single months later. The song is the final charted single by the group before they left Motown for Epic Records in 1976.\nIn 1990, R&B group Troop had a No. 1 hit on the R&B chart with their version of the song.\n\n## Overview\nThe song was written by Michael Lovesmith and Brian Holland (formerly of the popular songwriting team of Holland-Dozier-Holland). The lyrics are from the viewpoint of a boy talking about how he fell in love with a girl at his school, and how he is always thinking about her.\nThe song was originally issued as a B-side to the Jackson 5's disco version of the Supremes' \"Forever Came Today\" in June 1975. That month, the group announced that they would leave Motown for Epic Records, however, they still remained under contract to Motown until March 1976. Jermaine Jackson, the song's second co-lead vocalist, left the group and remained with Motown, with Randy Jackson officially replacing him.\n\"All I Do Is Think of You\" was gaining airplay on urban radios and was issued as a single in October 1975. It peaked at No. 50 on the Billboard Hot Soul Singles chart. The group later performed the song on shows without Jermaine, including Soul Train and The Mike Douglas Show.\nRecord World described the song as \"a moving love ballad incorporating [the Jackson 5's] distinctive blend and a sitar sound.\"\n\n## Personnel\nMichael Jackson: lead vocals\nJermaine Jackson: co-lead vocals, spoken part\nJackie Jackson, Tito Jackson and Marlon Jackson: background vocals\nProduced by Michael Lovesmith & Brian Holland\n\n## Troop version\nIn 1989, New jack swing/contemporary R&B group Troop released a cover version on their album, Attitude. Produced by Chuckii Booker, their version was released by Atlantic Records and reached number-one on the R&B singles chart on June 30, 1990. It peaked at No. 47 on the Billboard Hot 100.\nIn 2018, Billboard magazine ranked Troop's version No. 46 on their list of The 100 Greatest Boy Band Songs of All Time, calling their rendition \"near-definitive; with its lush, layered harmonies, gauzy production, and molasses-slow sway, imbuing every lyric with the rose-colored daydreaminess you'd expect from a song with this title and chorus.\"\n\n## Personnel\nTroop (John Harreld, Allen McNeil, Reggie Warren, Rodney Benford, Steve Russell): vocals\nDerek Organ: drums (overdubs)\nChuckii Booker: all other instruments",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  },
+  {
+   "doc_id": "wiki-en-30860874",
+   "title": "J Dilla",
+   "url": "https://en.wikipedia.org/wiki/J_Dilla",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Donuts J Dilla album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "James Dewitt Yancey (February 7, 1974 – February 10, 2006), better known by the stage names J Dilla, Jay Dee, or simply Dilla, was an American record producer, rapper, and composer. He emerged from the mid-1990s underground hip-hop scene in Detroit, Michigan, as a member of the group Slum Village. He was a founding member of the Soulquarians, a musical collective active during the late 1990s and early 2000s. Yancey and Madlib collaborated as the duo Jaylib, releasing the album Champion Sound. Yancey's final album, Donuts, was released three days before his death. He was also known for producing the Pharcyde album Labcabincalifornia.\nYancey died on February 10, 2006, at his home in Los Angeles, three days after the release of his final album, Donuts. Maureen said that the cause was cardiac arrest. He is buried at Forest Lawn in Glendale, California.\nA Yancey-inspired donut shop opened in Detroit on May 3, 2016, to a great reception. Created by Yancey's uncle Herman Hayes to honor his nephew's legacy, it sold out of donuts three times on its first day.",
+   "collected_at": "2026-10-21T06:31:40+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T06:31:40+00:00"
+}
