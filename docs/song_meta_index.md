@@ -42,4 +42,4 @@ Niggas in Paris by JAŸ-Z & Kanye West | 앨범: Watch the Throne | 발매: 2011
 
 ## 데이터 보완
 
-점검 중에 CLAUDE.md의 대표 예시인 Stronger가 데이터에 없다는 것을 발견했다(Kanye 인기곡 37위라 아티스트당 12곡 제한에 걸림). `config.yaml`에 `collect.include_songs`를 추가해 대표 예시 곡(Stronger, POWER, Hotline Bling)은 제한과 관계없이 넣도록 했다. 수집 결과는 163 → 165곡.
+점검 중에 프로젝트 계획서의 대표 예시인 Stronger가 데이터에 없다는 것을 발견했다(Kanye 인기곡 37위라 아티스트당 12곡 제한에 걸림). `config.yaml`에 `collect.include_songs`를 추가해 대표 예시 곡(Stronger, POWER, Hotline Bling)은 제한과 관계없이 넣도록 했다. 수집 결과는 163 → 165곡.

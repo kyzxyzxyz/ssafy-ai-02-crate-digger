@@ -15,11 +15,11 @@
 
 | ID | 요구사항 | 구현 위치 | 확인 방법 | 판정 |
 |---|---|---|---|---|
-| F2001 | 항목 메타데이터 로드, 1건 = 1텍스트, 100건 이상 | `scripts/collect_songs.py`, `src/collect/songs.py` `meta_text` | T01 170곡, T04 텍스트 속성 확인 | 통과 |
-| F2002 | 임베딩 색인, 청크 수 확인, 재실행 시 중복 없음 | `scripts/index_song_meta.py`, `src/store/chroma_store.py` `upsert_documents` | T01, T02 (변경 0, 170→170) | 통과 |
+| F2001 | 항목 메타데이터 로드, 1건 = 1텍스트, 100건 이상 | `scripts/collect_songs.py`, `src/collect/songs.py` `meta_text` | T01 182곡, T04 텍스트 속성 확인 | 통과 |
+| F2002 | 임베딩 색인, 청크 수 확인, 재실행 시 중복 없음 | `scripts/index_song_meta.py`, `src/store/chroma_store.py` `upsert_documents` | T01, T02 (변경 0, 182→182) | 통과 |
 | F2003 | 전문가 역할 프롬프트 1로 검색어 추출, 항목 자체 문서 항상 포함, 파싱 가능한 형식 | `src/rag/prompts.py` `QUERY_*`, `src/collect/docs.py` `extract_queries`·`forced_queries` | T05 (JSON 배열, 곡 자체·원곡 검색어 포함) | 통과 |
 | F2004 | 외부 출처 검색 → 프롬프트 2 선별, 항목 자체 문서 우선, 본문·원문 출처 수집, 수집 검색어 재수집 금지 | `src/rag/prompts.py` `SELECT_*`, `src/collect/docs.py`, `src/collect/wikipedia.py` | T06(수동), T07 (HTTP 0·LLM 0), T08 (158/158) | 통과 |
-| F2005 | 청킹(설정값), 별도 컬렉션, 청크에 제목·출처·관련 항목, 덮어쓰지 않는 ID | `src/store/song_docs.py`, `config.yaml` `chunk` | T03, T09 (500/100: 14,081 · 1000/200: 7,853 · 1500/300: 5,995) | 통과 |
+| F2005 | 청킹(설정값), 별도 컬렉션, 청크에 제목·출처·관련 항목, 덮어쓰지 않는 ID | `src/store/song_docs.py`, `config.yaml` `chunk` | T03, T09 (500/100: 15,206 · 1000/200: 8,476 · 1500/300: 6,457) | 통과 |
 | F2006 | 메타 청크 항상 포함, 유사도 검색, 병합·중복 제거, Top-k 설정 | `src/rag/graph.py` `retrieve`, `src/rag/evidence.py` `merge_evidence` | T10 (Gold Digger "원곡의 어느 부분을 어떻게 가져다 썼어?" k=3/5/10 → 근거 4/6/11) | 통과 |
 | F2007 | LangGraph 2노드, 프롬프트 3, 출처 유형 구분, 근거 없으면 "확인되지 않음" | `src/rag/graph.py`, `src/rag/prompts.py` `ANSWER_*` | T11, T13, T14 | 통과 |
 | F2008 | 주요 주장에 근거 번호, 인용 근거만 표시, 제목·원문 출처, 인용 0개 안내 | `src/rag/evidence.py` `cited_evidence`, `app.py` `render_evidence` | T12 (불일치 0), T15 | 통과 |
@@ -35,7 +35,7 @@
 | F2013 | HTML/CSS/JS 프론트 + 서버 분리 | 구현하지 않음 (Streamlit) | 미선택 |
 | F2014 | MMR vs 유사도 비교 | `config.yaml` `retrieve.mmr`, `scripts/ask.py --mmr`로 동작. 아래 비교 기록 있음. 비교 문서는 아직 정식 작성 전 | 미확인 |
 | F2015 | RAG 사용 전후 비교 (대표 질문 5개 이상) | 구현하지 않음 | 미선택 |
-| F2016 | 여러 종류 출처 결합·구분 표시 | Genius 곡 설명 / Genius 검증 주석(공식 해설) / Genius 커뮤니티 주석(커뮤니티 해석) / 위키백과(영·한) / MusicBrainz(CC0)를 근거 목록에 구분 표시. Genius 샘플 441개 중 118개를 MusicBrainz와 교차 확인해 ✔ 표시 (T13, T28) | 통과 |
+| F2016 | 여러 종류 출처 결합·구분 표시 | Genius 곡 설명 / Genius 검증 주석(공식 해설) / Genius 커뮤니티 주석(커뮤니티 해석) / 위키백과(영·한) / MusicBrainz(CC0)를 근거 목록에 구분 표시. Genius 샘플 457개 중 121개를 MusicBrainz와 교차 확인해 ✔ 표시 (T13, T28) | 통과 |
 
 F2014 간단 비교 (유사도 top_k 10 vs MMR fetch_k 30 → k 10, 둘 다 메타 1 + 외부 문서 10):
 
@@ -53,7 +53,7 @@ F2014 간단 비교 (유사도 top_k 10 vs MMR fetch_k 30 → k 10, 둘 다 메�
 
 | ID | 요구사항 | 구현 | 확인 | 판정 |
 |---|---|---|---|---|
-| NF2001 | 처리 시간 | 답변 생성만 gpt-4.1, 나머지 캐시 | T22 대표 질문 1.0~1.9초 | 통과 |
+| NF2001 | 처리 시간 | 답변 생성만 gpt-4.1, 나머지 캐시 | T22 대표 질문 2.3~3.5초 | 통과 |
 | NF2002 | 수집 캐시 | `data/cache/`(Genius·위키·LLM), `data/collected_queries.json`, 곡 단위 건너뛰기, 텍스트 해시 재색인 생략 | T02, T03, T07 | 통과 |
 | NF2003 | API 키 관리 | `.env`만, `.env.example` 제공, `.gitignore` | T23 (키 값이 든 파일 0) | 통과 |
 | NF2004 | 내부 정보 비노출 | 안내 문구만 표시, traceback은 서버 콘솔, `showErrorDetails = "none"`, 프롬프트 미표시 | T24 | 통과 |
@@ -61,7 +61,7 @@ F2014 간단 비교 (유사도 top_k 10 vs MMR fetch_k 30 → k 10, 둘 다 메�
 | NF2006 | 외부 API 예절 | 재시도 3회, 호출 간격(Genius 0.5초, 위키 1초, MusicBrainz 1.1초), 429 `Retry-After`, User-Agent에 앱 이름·연락처 | T26 | 통과 |
 | NF2007 | 출처·이용 조건 | 문서마다 `license` 필드, 단계별 문서에 기록, 화면 사이드바 표기. README 정리는 8번 작업에서 | T27 | 통과 |
 
-절대 규칙(CLAUDE.md) 점검: 가사 미수집 — referent `fragment`·`range`·`url`·`path`(가사 슬러그)와 `embed_content`를 캐시 전에 제거. 출력 가사 인용은 `src/rag/safety.py`가 걸러 냄(검증 실행 중 6건 제거 — 그중 원곡명 표기 차이로 곡명이 지워진 오탐이 있음, `rag_graph.md` 남은 한계 참고).
+절대 규칙(프로젝트 규칙) 점검: 가사 미수집 — referent `fragment`·`range`·`url`·`path`(가사 슬러그)와 `embed_content`를 캐시 전에 제거. 출력 가사 인용은 `src/rag/safety.py`가 걸러 냄(검증 실행 중 6건 제거 — 그중 원곡명 표기 차이로 곡명이 지워진 오탐이 있음, `rag_graph.md` 남은 한계 참고).
 
 ---
 
@@ -71,15 +71,15 @@ F2014 간단 비교 (유사도 top_k 10 vs MMR fetch_k 30 → k 10, 둘 다 메�
 
 | ID | 명세 | 확인 항목 | 실제 결과 | 판정 |
 |---|---|---|---|---|
-| T01 | 4.1 | 곡 수 = song_meta 청크 수 | 170 / 170 | 통과 |
-| T02 | 4.1 | song_meta 재색인 | 변경 0, 170→170 | 통과 |
-| T03 | 4.1 | song_docs 재색인 | 변경 0, 삭제 0, 7,853→7,853 | 통과 |
+| T01 | 4.1 | 곡 수 = song_meta 청크 수 | 182 / 182 | 통과 |
+| T02 | 4.1 | song_meta 재색인 | 변경 0, 182→182 | 통과 |
+| T03 | 4.1 | song_docs 재색인 | 변경 0, 삭제 0, 8,476→8,476 | 통과 |
 | T04 | 4.1 | 색인 텍스트 속성 (Stronger) | 앨범·발매·프로듀서·작곡·샘플링·장르·설명 요약 모두 포함 | 통과 |
 | T05 | 4.2 | 프롬프트 1 검색어 (Stronger) | 곡 자체·원곡 2곡·앨범·아티스트·저작권 소송 검색어 6개 | 통과 |
 | T06 | 4.2 | 프롬프트 2 선별 (Stronger) | 선택 4 / 버림 19 — 수동 검토 결과 적절 | 통과(수동) |
 | T07 | 4.2 | 재수집 시 외부 호출 | HTTP 0, LLM 0 (빈 캐시로 시작한 첫 실행은 HTTP 21·LLM 2로 실패, 캐시가 채워진 두 번째 실행부터 0) | 통과 |
 | T08 | 4.2 | 곡 자체 문서 포함 | 158/158곡, 위키 self 116곡 | 통과 |
-| T09 | 4.2 | 청크 설정 변경 → 청크 수 | 14,081 / 7,853 / 5,995, Stronger 실제 색인 135 vs 249 | 통과 |
+| T09 | 4.2 | 청크 설정 변경 → 청크 수 | 15,206 / 8,476 / 6,457, Stronger 실제 색인 135 vs 249 | 통과 |
 | T10 | 4.3 | Top-k 변경 → 근거 목록 | k=3: 4 · k=5: 6 · k=10: 11 ("원곡의 어느 부분을 어떻게 가져다 썼어?"로 재측정) | 통과 |
 | T11 | 4.3 | LangGraph 노드 | retrieve, generate | 통과 |
 | T12 | 4.3 | 근거 번호 = 근거 목록 | 3개 질문 불일치 0 | 통과 |
@@ -92,13 +92,13 @@ F2014 간단 비교 (유사도 top_k 10 vs MMR fetch_k 30 → k 10, 둘 다 메�
 | T19 | 4.4 | 색인 없음 안내 | 스크립트 실행 안내 | 통과 |
 | T20 | 4.4 | 곡별 대화 분리 | 2 → 0 → 2 | 통과 |
 | T21 | 4.4 | 진행 상태 표시 | "답변 완료 · 검색된 근거 6개" | 통과 |
-| T22 | 4.7 | 처리 시간 | 2.3s, 3.0s, 2.3s | 통과 |
+| T22 | 4.7 | 처리 시간 | 2.3s, 3.1s, 3.5s | 통과 |
 | T23 | 4.7 | API 키 노출 | 0개 파일 (.env 없이 환경 변수로 키를 넣은 경우도 검사) | 통과 |
 | T24 | 4.7 | 화면 비노출 | 프롬프트·키 출력 없음, showErrorDetails none | 통과 |
 | T25 | 4.7 | 모듈 분리 | collect / store / rag / service / app.py | 통과 |
 | T26 | 4.7 | API 예절 | UA 연락처, 재시도, Retry-After, 간격 | 통과 |
 | T27 | 4.7 | 출처·이용 조건 | CC BY-SA 4.0, Genius API 약관, CC0(MusicBrainz) | 통과 |
-| T28 | 4.5 | F2016 교차 확인 | MusicBrainz 녹음 154/170곡, 교차 확인 샘플 118/441, MusicBrainz 문서 159청크, 메타에 교차 확인 표기 | 통과 |
+| T28 | 4.5 | F2016 교차 확인 | MusicBrainz 녹음 168/182곡, 교차 확인 샘플 121/457, MusicBrainz 문서 169청크, 메타에 교차 확인 표기 | 통과 |
 
 ---
 
