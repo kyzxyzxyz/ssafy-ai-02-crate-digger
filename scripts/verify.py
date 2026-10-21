@@ -2,7 +2,7 @@
 
 사용법: python scripts/verify.py [--skip-ui]
 결과: docs/verification_results.md (테스트 결과표), docs/verification_results.json
-LLM 호출이 몇 번 들어간다(대표 질문 답변, 조건 탐색, 계보). 수집은 캐시만 쓰고 외부 호출이 없어야 통과.
+LLM 호출이 몇 번 들어간다(대표 질문 답변, 조건 탐색, 샘플 트리). 수집은 캐시만 쓰고 외부 호출이 없어야 통과.
 """
 import argparse
 import json
@@ -249,7 +249,7 @@ def check_services(rag, songs):
             if r["how"] != NOT_FOUND:
                 rel_with_how += 1
                 rel_cited += bool(r["cited"])
-    record("T17", "4.4", "특화 기능(샘플링 계보) 결과에 근거 제시", "설명이 있는 관계는 모두 근거 ≥1",
+    record("T17", "4.4", "특화 기능(샘플 트리) 결과에 근거 제시", "설명이 있는 관계는 모두 근거 ≥1",
            f"관계 {rel_total}개, 설명 {rel_with_how}개, 그중 근거 있음 {rel_cited}개", rel_with_how == rel_cited)
 
     gs = [s for r in recs for s in r["samples"]]

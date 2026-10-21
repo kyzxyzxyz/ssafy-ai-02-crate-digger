@@ -1,6 +1,6 @@
 """Crate Digger — 샘플링 원곡 탐색 RAG 서비스 (Streamlit 진입점).
 
-화면: 💬 대화(F2009) / 🧬 샘플링 계보(F2010), 사이드바 🔎 조건 탐색(F2011), 진행 상태·안내(F2012)
+화면: 💬 대화(F2009) / 🌳 샘플 트리(F2010), 사이드바 🔎 조건 탐색(F2011), 진행 상태·안내(F2012)
 """
 import logging
 import os
@@ -17,7 +17,7 @@ from src.store.chroma_store import StoreError
 from src.ui import theme
 
 ROOT = Path(__file__).resolve().parent
-VIEWS = ["💬 대화", "🧬 샘플링 계보"]  # 조건 탐색은 사이드바
+VIEWS = ["💬 대화", "🌳 샘플 트리"]  # 조건 탐색은 사이드바
 EXAMPLES = ["이 곡이 샘플링한 원곡은 뭐야?", "이 곡 프로듀서는 누구고 어떻게 만들어졌어?", "원곡의 어느 부분을 어떻게 가져다 썼어?"]
 
 st.set_page_config(page_title="Crate Digger", page_icon="💿", layout="wide")
@@ -82,9 +82,9 @@ ss = st.session_state
 ss.setdefault("song_id", 525 if 525 in songs else next(iter(songs)))
 ss.setdefault("view", VIEWS[0])
 ss.setdefault("chats", {})          # song_id → [{"role", "content", "cited"}]  (곡별 대화 분리, F2009)
-ss.setdefault("lineages", {})       # song_id → 계보 결과
+ss.setdefault("lineages", {})       # song_id → 샘플 트리 결과
 ss.setdefault("search_result", None)       # {"condition", "results", "n_cands"}
-ss.setdefault("pending_add", None)  # 계보에서 고른, 목록 밖 곡 id
+ss.setdefault("pending_add", None)  # 샘플 트리에서 고른, 목록 밖 곡 id
 
 
 def go_song(song_id, view=None):
@@ -152,9 +152,9 @@ def show_collect_log():
             st.markdown("\n".join(f"- {t}" for t in log["titles"]) + f"\n- Genius 주석 {log['n_ann']}건")
 
 
-# 계보에서 목록 밖 원곡을 눌렀을 때: 곡 선택 위젯을 그리기 전에 즉석 수집하고 그 곡으로 이동한다
+# 샘플 트리에서 목록 밖 원곡을 눌렀을 때: 곡 선택 위젯을 그리기 전에 즉석 수집하고 그 곡으로 이동한다
 if ss.pending_add:
-    # 계보 카드는 페이지 아래쪽에 있어서, 맨 위로 올리고 로딩 배너·알림을 띄워 진행 중임을 바로 알 수 있게 한다
+    # 샘플 트리 카드는 페이지 아래쪽에 있어서, 맨 위로 올리고 로딩 배너·알림을 띄워 진행 중임을 바로 알 수 있게 한다
     target, ss.pending_add = ss.pending_add, None
     _cur = songs[ss.song_id]
     st.markdown(theme.inject(target.get("art") or _cur.get("art_url"), _cur.get("art_colors")), unsafe_allow_html=True)
@@ -290,18 +290,18 @@ if view == VIEWS[0]:
                 history += [{"role": "user", "content": question, "cited": []},
                             {"role": "assistant", "content": result["answer"], "cited": result["cited"]}]
 
-# ---------------- 🧬 샘플링 계보 (F2010) ----------------
+# ---------------- 🌳 샘플 트리 (F2010) ----------------
 
 else:
     from src.service.lineage import build_lineage
 
     if rec["id"] not in ss.lineages:
-        with st.status("계보 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
+        with st.status("샘플 트리 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
             try:
                 ss.lineages[rec["id"]] = build_lineage(rag, rec, songs)
-                status.update(label="계보 완성", state="complete")
+                status.update(label="샘플 트리 완성", state="complete")
             except Exception as e:  # noqa: BLE001
-                status.update(label="계보 생성 실패", state="error")
+                status.update(label="샘플 트리 생성 실패", state="error")
                 friendly_error(e)
     lineage = ss.lineages.get(rec["id"])
 

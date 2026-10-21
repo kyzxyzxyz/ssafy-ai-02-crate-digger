@@ -169,7 +169,7 @@ def genius_docs(client, rec, cfg):
         docs.append(_doc(f"genius-song-{rec['id']}", f"{rec['full_title']} — Genius 곡 설명", rec["url"],
                          "genius_song", "self", rec["description"], verified=_description_verified(song)))
 
-    # 관계 곡의 Genius 설명: 계보(F2010)에서 "어떻게 쓰였는지"의 근거가 된다
+    # 관계 곡의 Genius 설명: 샘플 트리(F2010)에서 "어떻게 쓰였는지"의 근거가 된다
     related = [("sample", "샘플링 원곡", rec["samples"][: cfg["max_sample_docs"]]),
                ("interpolation", "인터폴레이션 원곡", rec["interpolates"][: cfg["max_interp_docs"]]),
                ("sampled_in", "이 곡을 샘플링한 곡", rec["sampled_in"][: cfg["max_sampled_in_docs"]])]

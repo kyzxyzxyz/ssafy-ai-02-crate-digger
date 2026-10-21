@@ -4,7 +4,7 @@ collect:
   genius_min_interval: 0.5      # Genius 호출 간격(초)
   pages_per_artist: 2           # /artists/{id}/songs 인기순 페이지 수 (페이지당 50곡)
   max_songs_per_artist: 12      # 아티스트당 최대 채택 곡 수 (특정 아티스트 쏠림 방지)
-  sampled_in_top: 5             # 계보 ↓에 남길 "이 곡을 샘플링한 곡" 수 (조회수 순)
+  sampled_in_top: 5             # 샘플 트리 ↓에 남길 "이 곡을 샘플링한 곡" 수 (조회수 순)
   sampled_in_min_pageviews: 5000  # 이보다 조회수가 낮은 sampled_in 곡은 잡음으로 보고 버림
   # 샘플링 많이 쓰는 아티스트. genre는 Genius가 장르를 주지 않아 아티스트 단위로 지정
   artists:
@@ -50,8 +50,8 @@ docs:                           # 외부 문서 수집 (F2003~F2004)
   search_limit: 5               # 검색어당 위키백과 후보 수
   max_selected: 6               # 프롬프트 2가 고를 최대 문서 수 (곡 자체 문서는 별도로 항상 포함)
   max_sample_docs: 3            # 원곡 문서를 수집할 샘플링 원곡 수
-  max_interp_docs: 3            # Genius 설명을 수집할 인터폴레이션 원곡 수 (계보 근거)
-  max_sampled_in_docs: 5        # Genius 설명을 수집할 "이 곡을 샘플링한 곡" 수 (계보 근거)
+  max_interp_docs: 3            # Genius 설명을 수집할 인터폴레이션 원곡 수 (샘플 트리 근거)
+  max_sampled_in_docs: 5        # Genius 설명을 수집할 "이 곡을 샘플링한 곡" 수 (샘플 트리 근거)
   max_annotations: 20           # 곡당 Genius 주석 수 (추천수 순)
   min_annotation_chars: 40      # 이보다 짧은 주석은 근거로 쓰기 어려워 제외
   max_sample_chars: 15000       # 샘플링 원곡 위키 문서 최대 길이
@@ -68,7 +68,7 @@ musicbrainz:                    # 샘플링 관계 교차 확인 (F2016). CC0, �
   max_recordings: 3             # 곡당 관계를 조회할 녹음 수 (같은 곡의 녹음이 여러 개라 음반 수가 많은 순)
   genre_tags: 3                 # 샘플링 원곡 아티스트 장르 태그 수
 
-lineage:                        # F2010 샘플링 계보
+lineage:                        # F2010 샘플 트리
   docs_per_relation: 3          # 관계 하나당 "어떻게 쓰였는지" 근거로 검색할 청크 수
 
 search:                         # F2011 조건 탐색
