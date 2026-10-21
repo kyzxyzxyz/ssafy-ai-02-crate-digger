@@ -3014,6 +3014,175 @@
      "url": "https://musicbrainz.org/recording/f1a6a40f-78f5-4918-968d-f64363bae94c"
     }
    ]
+  },
+  "2851948": {
+   "found": true,
+   "mbid": "ebd8f597-6191-44c1-a40f-c511e31d7842",
+   "url": "https://musicbrainz.org/recording/ebd8f597-6191-44c1-a40f-c511e31d7842",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "67cd7bb7-0baa-4a4a-ac0f-a7de5e3e39bb",
+     "title": "Encore: Stress Revolution / Waters of Nazareth",
+     "artist": "TeeVex",
+     "url": "https://musicbrainz.org/recording/67cd7bb7-0baa-4a4a-ac0f-a7de5e3e39bb"
+    }
+   ]
+  },
+  "3614919": {
+   "found": true,
+   "mbid": "7cb711e2-5980-4396-9390-e3c32d524126",
+   "url": "https://musicbrainz.org/recording/7cb711e2-5980-4396-9390-e3c32d524126",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "5049949": {
+   "found": true,
+   "mbid": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+   "url": "https://musicbrainz.org/recording/1a67e215-a19e-40c9-9b12-732de134bf5f",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "606ad722-d4c3-422b-9e89-e5f22d38ac0f",
+     "title": "Good 4 U",
+     "artist": "The Speed Freak",
+     "url": "https://musicbrainz.org/recording/606ad722-d4c3-422b-9e89-e5f22d38ac0f"
+    },
+    {
+     "mbid": "1e1648d8-9579-4c49-9e4a-1bb072a01926",
+     "title": "positions (the megamix)",
+     "artist": "PaulGMashups",
+     "url": "https://musicbrainz.org/recording/1e1648d8-9579-4c49-9e4a-1bb072a01926"
+    }
+   ]
+  },
+  "460183": {
+   "found": true,
+   "mbid": "e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+   "url": "https://musicbrainz.org/recording/e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "5273521": {
+   "found": true,
+   "mbid": "be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+   "url": "https://musicbrainz.org/recording/be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "62635": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "2911554": {
+   "found": true,
+   "mbid": "926e2884-e53c-433a-ac97-d876a4260c16",
+   "url": "https://musicbrainz.org/recording/926e2884-e53c-433a-ac97-d876a4260c16",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "35a824dc-b915-42da-bc02-9582a10f35a0",
+     "title": "You Don’t Know My Name",
+     "artist": "Alicia Keys",
+     "url": "https://musicbrainz.org/recording/35a824dc-b915-42da-bc02-9582a10f35a0"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2273458": {
+   "found": true,
+   "mbid": "11275af9-c8bf-4e5c-a62c-f5d88074053a",
+   "url": "https://musicbrainz.org/recording/11275af9-c8bf-4e5c-a62c-f5d88074053a",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "152385": {
+   "found": true,
+   "mbid": "ffbfb9b3-9cf2-4a16-bf04-062c37744def",
+   "url": "https://musicbrainz.org/recording/ffbfb9b3-9cf2-4a16-bf04-062c37744def",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "7509553c-34a9-4901-812f-8a1ffbf27a83",
+     "title": "La Ritournelle",
+     "artist": "Sébastien Tellier",
+     "url": "https://musicbrainz.org/recording/7509553c-34a9-4901-812f-8a1ffbf27a83"
+    }
+   ],
+   "sampled_by": []
+  },
+  "2273462": {
+   "found": true,
+   "mbid": "98436671-5859-4fc4-b10f-076a3d2b1d71",
+   "url": "https://musicbrainz.org/recording/98436671-5859-4fc4-b10f-076a3d2b1d71",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "50236": {
+   "found": false,
+   "mbid": null,
+   "url": null,
+   "checked": 0,
+   "samples": [],
+   "sampled_by": []
+  },
+  "4212306": {
+   "found": true,
+   "mbid": "704c3bd0-e889-42bb-9c34-34c2a79a7060",
+   "url": "https://musicbrainz.org/recording/704c3bd0-e889-42bb-9c34-34c2a79a7060",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3796301": {
+   "found": true,
+   "mbid": "4f5ab6d6-573e-43ff-bd0f-2e1ac430015e",
+   "url": "https://musicbrainz.org/recording/4f5ab6d6-573e-43ff-bd0f-2e1ac430015e",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "90483": {
+   "found": true,
+   "mbid": "e0049d71-e65c-463c-8fab-1be555786859",
+   "url": "https://musicbrainz.org/recording/e0049d71-e65c-463c-8fab-1be555786859",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "32771": {
+   "found": true,
+   "mbid": "8c18dfcb-5b66-4fe5-bf8a-0f8c3e1199dc",
+   "url": "https://musicbrainz.org/recording/8c18dfcb-5b66-4fe5-bf8a-0f8c3e1199dc",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "25762": {
+   "found": true,
+   "mbid": "48f666d3-bf27-4f97-91c2-c26b5164ba0d",
+   "url": "https://musicbrainz.org/recording/48f666d3-bf27-4f97-91c2-c26b5164ba0d",
+   "checked": 1,
+   "samples": [
+    {
+     "mbid": "770d5005-0c29-4734-890c-31dc8c904dba",
+     "title": "Bells",
+     "artist": "Billy Preston",
+     "url": "https://musicbrainz.org/recording/770d5005-0c29-4734-890c-31dc8c904dba"
+    }
+   ],
+   "sampled_by": []
   }
  },
  "artist_genres": {
@@ -3202,8 +3371,8 @@
   "Cold Grits": [],
   "Coldcut": [
    "electronic",
-   "house",
-   "electro"
+   "downtempo",
+   "house"
   ],
   "Colosseum": [
    "progressive rock",
@@ -3226,7 +3395,7 @@
   "Daft Punk": [
    "electronic",
    "house",
-   "dance"
+   "french house"
   ],
   "Dan Fogelberg": [
    "pop",
@@ -3774,7 +3943,7 @@
   "PARTYNEXTDOOR": [
    "r&b",
    "contemporary r&b",
-   "soul"
+   "alternative r&b"
   ],
   "Pastor T.L. Barrett": [],
   "Paul Humphrey": [],
@@ -4162,7 +4331,51 @@
    "soul and reggae",
    "deep soul"
   ],
-  "YB (Chicago)": []
+  "YB (Chicago)": [],
+  "A$AP Rocky": [
+   "hip hop",
+   "east coast hip hop",
+   "experimental hip hop"
+  ],
+  "Alicia Keys": [
+   "r&b",
+   "contemporary r&b",
+   "soul"
+  ],
+  "Billy Preston": [
+   "funk",
+   "soul",
+   "gospel"
+  ],
+  "Ebi": [],
+  "Hiro (saburo hiro)": [],
+  "Hoomaan": [],
+  "Nicolás Jaar": [
+   "electronic",
+   "house"
+  ],
+  "Nükhet Duru": [
+   "jazz"
+  ],
+  "Siouxsie and the Banshees": [
+   "post-punk",
+   "new wave",
+   "art rock"
+  ],
+  "Soul Dog": [],
+  "Sébastien Tellier": [
+   "electronic",
+   "downtempo",
+   "pop"
+  ],
+  "The Madd Rapper": [
+   "hip hop"
+  ],
+  "The Weeknd": [
+   "r&b",
+   "contemporary r&b",
+   "alternative r&b"
+  ]
  },
  "artist_tags": {
   "10cc": [
@@ -6019,6 +6232,82 @@
    "rhythm & blues",
    "southern soul"
   ],
-  "YB (Chicago)": []
+  "YB (Chicago)": [],
+  "A$AP Rocky": [
+   "hip hop",
+   "east coast hip hop",
+   "cloud rap",
+   "experimental hip hop",
+   "trap",
+   "pop rap",
+   "underground hip hop",
+   "hardcore hip hop"
+  ],
+  "Alicia Keys": [
+   "r&b",
+   "contemporary r&b",
+   "soul",
+   "neo soul",
+   "pop",
+   "jazz",
+   "neo-soul",
+   "jazz pop"
+  ],
+  "Billy Preston": [
+   "funk",
+   "soul",
+   "gospel",
+   "r&b",
+   "session",
+   "2008 universal fire victim",
+   "fifth beatle",
+   "death by kidney failure"
+  ],
+  "Ebi": [],
+  "Hiro (saburo hiro)": [],
+  "Hoomaan": [],
+  "Nicolás Jaar": [
+   "electronic",
+   "minimal",
+   "house"
+  ],
+  "Nükhet Duru": [
+   "turkish",
+   "jazz"
+  ],
+  "Siouxsie and the Banshees": [
+   "post-punk",
+   "new wave",
+   "gothic rock",
+   "art rock",
+   "art pop",
+   "pop rock",
+   "alternative rock",
+   "neo-psychedelia"
+  ],
+  "Soul Dog": [],
+  "Sébastien Tellier": [
+   "electronic",
+   "downtempo",
+   "synthpop",
+   "pop",
+   "france",
+   "francophone",
+   "français",
+   "french house"
+  ],
+  "The Madd Rapper": [
+   "hip hop"
+  ],
+  "The Weeknd": [
+   "r&b",
+   "contemporary r&b",
+   "alternative r&b",
+   "dance-pop",
+   "synth-pop",
+   "pop",
+   "2010s",
+   "2020s"
+  ]
  }
 }

@@ -161,7 +161,14 @@
       }
     ],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-21T07:01:12+00:00"
+    "collected_at": "2026-10-21T07:01:12+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "4f5ab6d6-573e-43ff-bd0f-2e1ac430015e",
+      "url": "https://musicbrainz.org/recording/4f5ab6d6-573e-43ff-bd0f-2e1ac430015e",
+      "checked": 3
+    },
+    "mb_only_samples": []
   },
   {
     "id": 90483,
@@ -222,13 +229,22 @@
         "url": "https://genius.com/Cold-grits-its-your-thing-lyrics",
         "release_year": 1969,
         "pageviews": null,
-        "art_url": "https://images.genius.com/4f90f603cda3d1df55bfd67b3a9fe262.300x298x1.jpg"
+        "art_url": "https://images.genius.com/4f90f603cda3d1df55bfd67b3a9fe262.300x298x1.jpg",
+        "mb_verified": false,
+        "genres": []
       }
     ],
     "interpolates": [],
     "sampled_in": [],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-21T07:01:54+00:00"
+    "collected_at": "2026-10-21T07:01:54+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "e0049d71-e65c-463c-8fab-1be555786859",
+      "url": "https://musicbrainz.org/recording/e0049d71-e65c-463c-8fab-1be555786859",
+      "checked": 3
+    },
+    "mb_only_samples": []
   },
   {
     "id": 32771,
@@ -325,7 +341,8 @@
         "url": "https://genius.com/Missy-elliott-get-ur-freak-on-lyrics",
         "release_year": 2001,
         "pageviews": 255370,
-        "art_url": "https://images.genius.com/18baf13e5f41e15df357c3a85d673632.300x300x1.jpg"
+        "art_url": "https://images.genius.com/18baf13e5f41e15df357c3a85d673632.300x300x1.jpg",
+        "mb_verified": false
       }
     ],
     "sampled_in": [
@@ -376,7 +393,14 @@
       }
     ],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-21T07:04:24+00:00"
+    "collected_at": "2026-10-21T07:04:24+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "8c18dfcb-5b66-4fe5-bf8a-0f8c3e1199dc",
+      "url": "https://musicbrainz.org/recording/8c18dfcb-5b66-4fe5-bf8a-0f8c3e1199dc",
+      "checked": 3
+    },
+    "mb_only_samples": []
   },
   {
     "id": 25762,
@@ -418,7 +442,14 @@
         "url": "https://genius.com/Billy-preston-bells-lyrics",
         "release_year": 1976,
         "pageviews": null,
-        "art_url": "https://images.genius.com/6d794875dc5bf7cf257eb82c238d1070.300x300x1.png"
+        "art_url": "https://images.genius.com/6d794875dc5bf7cf257eb82c238d1070.300x300x1.png",
+        "mb_verified": true,
+        "mb_url": "https://musicbrainz.org/recording/770d5005-0c29-4734-890c-31dc8c904dba",
+        "genres": [
+          "funk",
+          "soul",
+          "gospel"
+        ]
       }
     ],
     "interpolates": [
@@ -429,7 +460,8 @@
         "url": "https://genius.com/Jay-z-show-you-how-lyrics",
         "release_year": 2002,
         "pageviews": 86675,
-        "art_url": "https://images.genius.com/3bef90d8c5699f773bdb93a513786c66.300x300x1.png"
+        "art_url": "https://images.genius.com/3bef90d8c5699f773bdb93a513786c66.300x300x1.png",
+        "mb_verified": false
       },
       {
         "id": 3085,
@@ -438,11 +470,19 @@
         "url": "https://genius.com/Public-enemy-cant-do-nuttin-for-ya-man-lyrics",
         "release_year": 1990,
         "pageviews": 30871,
-        "art_url": "https://images.genius.com/d344f797b0dbaca8cac9aa138cee3ba3.300x300x1.jpg"
+        "art_url": "https://images.genius.com/d344f797b0dbaca8cac9aa138cee3ba3.300x300x1.jpg",
+        "mb_verified": false
       }
     ],
     "sampled_in": [],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-21T07:05:57+00:00"
+    "collected_at": "2026-10-21T07:05:57+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "48f666d3-bf27-4f97-91c2-c26b5164ba0d",
+      "url": "https://musicbrainz.org/recording/48f666d3-bf27-4f97-91c2-c26b5164ba0d",
+      "checked": 1
+    },
+    "mb_only_samples": []
   }
 ]

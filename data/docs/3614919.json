@@ -1,0 +1,422 @@
+{
+ "song_id": 3614919,
+ "full_title": "Call Out My Name by The Weeknd",
+ "queries": [
+  "Call Out My Name The Weeknd song",
+  "The Birds Pt. 2 The Weeknd song",
+  "Killing Time Nicolás Jaar song",
+  "Earned It The Weeknd song",
+  "My Dear Melancholy, The Weeknd album",
+  "Frank Dukes"
+ ],
+ "candidates": [
+  {
+   "title": "Call Out My Name",
+   "url": "https://en.wikipedia.org/?curid=56980146",
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "My Dear Melancholy",
+   "url": "https://en.wikipedia.org/?curid=56977304",
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Hurry Up Tomorrow",
+   "url": "https://en.wikipedia.org/?curid=77790446",
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd in Japan",
+   "url": "https://en.wikipedia.org/?curid=62112766",
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "The Birds Pt. 2 The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thursday (album)",
+   "url": "https://en.wikipedia.org/?curid=32793325",
+   "query": "The Birds Pt. 2 The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Birds (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=47904849",
+   "query": "The Birds Pt. 2 The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by the Weeknd",
+   "url": "https://en.wikipedia.org/?curid=51916787",
+   "query": "The Birds Pt. 2 The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trilogy (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=37284162",
+   "query": "The Birds Pt. 2 The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sirens (Nicolás Jaar album)",
+   "url": "https://en.wikipedia.org/?curid=51790901",
+   "query": "Killing Time Nicolás Jaar song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Honorific nicknames in popular music",
+   "url": "https://en.wikipedia.org/?curid=18361730",
+   "query": "Killing Time Nicolás Jaar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "David Holmes (musician)",
+   "url": "https://en.wikipedia.org/?curid=864134",
+   "query": "Killing Time Nicolás Jaar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of 2011 albums",
+   "url": "https://en.wikipedia.org/?curid=29862716",
+   "query": "Killing Time Nicolás Jaar song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Earned It",
+   "url": "https://en.wikipedia.org/?curid=44958274",
+   "query": "Earned It The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "Earned It The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "Earned It The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd Asia Tour",
+   "url": "https://en.wikipedia.org/?curid=58146264",
+   "query": "My Dear Melancholy, The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Dukes",
+   "url": "https://en.wikipedia.org/?curid=45401527",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chester Hansen",
+   "url": "https://en.wikipedia.org/?curid=64442871",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Frank Dukes discography",
+   "url": "https://en.wikipedia.org/?curid=58999399",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Matthew Tavares",
+   "url": "https://en.wikipedia.org/?curid=64442940",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "9 Shots",
+   "url": "https://en.wikipedia.org/?curid=47559487",
+   "query": "Frank Dukes",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3614919",
+   "title": "Call Out My Name by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-call-out-my-name-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampling his Oscar-nominated “Earned It” over a slow piano-driven beat from producer Frank Dukes (who collaborated with The Weeknd on his previous effort Starboy), Abel details his struggles to let go of a past relationship.\n\nAbel explains that, although he is aware that his last lover didn’t put as much effort into the relationship as he did (“wasted my time”), he still wishes deep down that she would need him as much as he still needs her.\n\n‘Call Out My Name’ starts out with a sample from composer Nicolás Jaar, from the opening track Killing Time out of his Sirens (2016) album. It plays around the entire track, providing it with its melancholic-atmospheric vibe.",
+   "collected_at": "2026-10-21T09:15:05+00:00"
+  },
+  {
+   "doc_id": "genius-song-54477",
+   "title": "The Birds Pt. 2 by The Weeknd — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-weeknd-the-birds-pt-2-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "After The Weeknd proclaims that the “Thursday girl” foolishly fell in love with a bird, one of the darkest, most eerie songs in Abel’s discography emerges.\n\nA gun being loaded and fired, crying, and the calling of crows are all heard during this song. The Thursday girl appears to shoot something in response to Abel’s proclamation. What she targets is left in ambiguity, although it seems to be The Weeknd himself.\n\nThis song samples Martina Topley Bird’s song, “Sandpaper Kisses”, a song from the soundtrack of the video game Fahrenheit.",
+   "collected_at": "2026-10-21T09:15:06+00:00"
+  },
+  {
+   "doc_id": "genius-song-2866981",
+   "title": "Killing Time by Nicolás Jaar — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Nicolas-jaar-killing-time-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the opening song of Nicolas Jaar’s fourth album and recalls the news item of a 14-year-old Muslim boy, Ahmed Mohamed, being arrested on suspicion of assembling a homemade bomb on September 14 2015. In actuality, this was a clock he had made and had brought it to school to show to his teachers. The incident quickly gained viral status on Twitter with people expressing their utmost outrage and some firing allegations of racial profiling and Islamophobia. Later, then president Barrack Obama, half jokingly showed his support with the following tweet:\n\nhttps://twitter.com/POTUS44/status/644193755814342656\n\nJaar further goes on to commentate on other political issues such as the refugee crisis and how even the seemingly generous Germans are using the working class for economic gain.",
+   "collected_at": "2026-10-21T09:15:07+00:00"
+  },
+  {
+   "doc_id": "genius-song-639914",
+   "title": "Earned It by The Weeknd — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-weeknd-earned-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the best modern R&B voices is featured on the soundtrack for Fifty Shades of Grey. Would it be a complete soundtrack without Abel?\n\nRevealed on August 4th, 2015, “Earned It” is also  featured on Beauty Behind the Madness, The Weeknd’s second studio album.\n\nSet to one of his most upbeat and orchestral instrumentals yet, he dances between classy and lecherous as he woos the one girl he truly loves. This mirrors Christian’s infatuation as he enjoys Ana’s (fleeting) innocence in the film.\n\n“Earned It” became his solo breakout hit, earning him one of spring 2015’s biggest radio singles and  the song won the Best R&B Performance at the 58th Annual Grammy Awards.",
+   "collected_at": "2026-10-21T09:15:07+00:00"
+  },
+  {
+   "doc_id": "genius-song-4431789",
+   "title": "On Top by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-on-top-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“On Top” is an unreleased song by The Weeknd that was originally supposed to appear on a scrapped, upbeat album that he wrote while dating Selena Gomez. The album was later changed to *My Dear Melancholy, as he dealt with the repercussions of heartbreak and solidarity.",
+   "collected_at": "2026-10-21T09:15:07+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-7cb711e2-5980-4396-9390-e3c32d524126",
+   "title": "Call Out My Name by The Weeknd — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/7cb711e2-5980-4396-9390-e3c32d524126",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Call Out My Name (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: The Birds Pt. 2 - The Weeknd: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: r&b, contemporary r&b, alternative r&b)\n- 샘플링: Killing Time - Nicolás Jaar: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: electronic, house)\n- 샘플링: Earned It - The Weeknd: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: r&b, contemporary r&b, alternative r&b)",
+   "collected_at": "2026-10-21T09:15:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14200403",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14200403",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is likely referring to his ex-girlfriend, Selena Gomez, whom he dated from January to October 2017. During this relatively short period, he helped her through her battle with Lupus, even canceling a few shows on his “Legend of the Fall” tour to be by her side.\n\nAccording to an insider:\n\nAbel has been one of her biggest supports. She had been traveling with him on his tour and he was off during her surgery and right after during her recovery.\n\nGomez also consistently appeared on Abel’s social handles. For example, during their vacation to Italy at the end of January, she appeared on his Instagram story.\n\nhttps://da4pli3l5vc0d.cloudfront.net/d2/bf/d2bf9143b7ec6d247f83f40b3688acceec0e788b/h=365/?app=portal&sig=32e6c02246ced33a49cf23e159f829db8847ec486289040623f1a9b19c828901",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14200396",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14200396",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Selena Gomez has consistently struggled with serious health issues due to her Lupus diagnosis.  The ordeal became worse during her relationship with The Weeknd, and she had to go through surgery in order to have a kidney transplant to circumvent eventual death from the disease.\n\nIn this case, the often metaphorical phrase “cut a piece of myself” could also be very literal; fans have theorized that Abel was possibly willing to donate one of his kidneys in order to save his girlfriend’s life.\n\nHer best friend, Francia Raísa, ended up being her kidney donor, but Abel worked his tour around her surgery and cancelled one of his shows on his “Legend of The Fall” tour to be by Selena’s side during the ordeal.",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14200876",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14200876",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel could be referring to his breakup with Selena Gomez: shortly after they broke up, she started dating her ex, Justin Bieber; not giving Abel enough time to get over the relationship.\n\nOn the other hand, Abel was spotted leaving Bella Hadid’s apartment–who he dated previous to Gomez–shortly after, indicating that maybe he didn’t need much time after all.\n\nThese lines also call back to Thursday, where he sings on “The Birds (Part 2)”:\n\nShe said please, mercy me, mercy me\nLet me fall outta love, before you fuck her\n\n“The Birds (Part 2)” was released roughly 6 years before this song. Back then, the Weeknd would  describe himself as somewhat emotionless and would disregard the slightest chances of having a serious relationship. He’d hint that women would be foolish to fall in love with him due to these personality traits. When used in comparison with the current track, a significant change in Abel’s life and his ways is depicted.\n\nThe tables have definitely turned since his Thursday mixtape, in the most ironic of ways. He now finds himself in love with someone, begging her not to leave. He asks her to stay a little longer in order to ease the pain of her future departure, much as the woman on The Birds (Part 2) asked him years ago.\n\nAs painful as this may be for him, it does portray his emotional growth in relation to woman. He allowed himself to care for someone enough to get hurt.",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14200564",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14200564",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A pit stop refers to the pit where a racecar driver stops in the middle of a race to refuel and/or service the vehicle.\n\n\n\nThe Weeknd uses a pit stop as a metaphor to suggest that a girl whom he “put on top” had just used him for her own needs, almost in the same vein that a car refuels at a pit stop. He states that she had not actually been in love with him in the same way he had felt towards her.\n\nThis is most likely a reference to his relationship with fellow singer Selena Gomez. Selena and Abel broke up on October 30, 2017, after 10 months of dating; the very next day photos emerged of Selena reuniting with her former boyfriend Justin Bieber (whom she split in 2015). Hence, Abel would have been Selena’s metaphorical pit stop.",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14200417",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14200417",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is notorious for his sexual escapades. He has not only spoken about his sexual prowess but also how detached he is in sexual situations and relationships. This physical-emotional detachment has been a constant theme in his music since his first mixtape, House of Balloons, and essentially facilitated the underlying plot of his second mixtape Thursday. This is almost as consistent and ever-present as allusions to his myriad drug-fueled adventures.\n\nHowever in “Adaptation” he demonstrates a self-awareness and desire for a meaningful feeling involved relationship:\n\nThen I realized\nShe might have been the one\nI let it go\nFor a little fun\n\nSo while he likely warned her that he was trouble along the lines of his famous line from “The Zone”:\n\nI can’t feel a damn thing\n\nAt his core, Abel does have a capacity to love. So despite saying he didn’t harbor any real feelings towards her, as he admits, he lied.\n\nThis isn’t the first time Abel has boasted about lying either, on “Montreal” he boasts how it comes natural to him,\n\nCuz ain’t nobody feels the way that I feel when I’m alone\nSo if I said that I won’t call\nThe lying comes natural to me",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14401267",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14401267",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this line, The Weeknd places emphasis on the fact that his significant other did not reciprocate a similar interest in the relationship.\n\nMany speculate that he may be referring to his previous partner Selena Gomez, who he had a short but passionate relationship with.\n\nAfter performing this song at Coachella 2018, it is evident this person had a special place in his heart as he started crying towards the outro of the song.",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14209215",
+   "title": "Call Out My Name by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14209215",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd’s Ex Selena Gomez turned 25 years old, on July 22nd of 2017 back when they were still dating. When Selena came on Instagram live to greet her fans, someone asked the singer where Abel (The Weeknd) was during the celebrations, and she revealed that he was actually on his way home to her.\n\nFan: Where is Abel (The Weeknd)?\nSelena Gomez: “Abel’s on his way home”\n\nhttps://www.youtube.com/watch?v=MVUB4NjU9ms\n\nThe Weeknd also shared a similar sentiment on his Instagram stories in which his song, “I Feel It Coming” can be heard and the caption reads, “on my way to you 👑.” He had been in Paris performing and got a flight back immediately to Los Angeles for her.\n\nhttps://twitter.com/laceykennedy/status/888896011627884544",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "wiki-en-56980146",
+   "title": "Call Out My Name",
+   "url": "https://en.wikipedia.org/wiki/Call_Out_My_Name",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Call Out My Name\" is a song by the Canadian singer-songwriter The Weeknd from his debut extended play, My Dear Melancholy (2018). The song was co-written by The Weeknd and producer Frank Dukes, with musician Nicolas Jaar receiving writing credits for the sampling of his 2016 song \"Killing Time\". The song was sent to rhythmic contemporary radio on April 10, 2018, as the EP's only single.\n\n## Composition\nAccording to musicnotes.com, the song is performed in the key of E♭ minor with a tempo of 45 beats per minute in compound duple (68) time. The chords alternate between G♯m and D♯m. The Weeknd's vocals span two octaves, from D♯3 to D♯5.\n\n## Critical reception\nAlexis Petridis of The Guardian called it the least interesting track on My Dear Melancholy: \"it offers up the kind of beige boo-hoo balladry that Sam Smith specialises in, albeit tricked out with more interesting sonic touches: the piano sounding like it was recorded underwater, the rest of the track echoing and ghostly.\"\nIn 2022, Seventeen placed the song on its \"46 Songs About Cheating If You Need To Cry Your Eyes Out\" list.\n\n## Commercial performance\n\"Call Out My Name\" earned the largest first-day Spotify stream count of any song released in 2018. The song was also streamed 6 million times on its first day on Apple Music. The song debuted at number one in his native Canada, Malaysia, Greece, and Slovakia, his first number one debut in the former two; as well as at number four on the US Billboard Hot 100 on the issue dated April 14, 2018, becoming his eighth top ten entry. As of March 2020, the song has been certified 3× platinum in the United States.\nAdditionally, it also reached the top ten in Australia, Czech Republic, Denmark, Germany, Ireland, Lebanon, New Zealand, Norway, Portugal, United Kingdom and Sweden, top twenty, Austria, Finland, Hungary and The Netherlands, top thirty in Belgium (Wallonia), Mexico and Scotland and top forty in the Flemish region of Belgium, France and Italy. The song was certified diamond in Brazil, France and Greece, and multi-platinum in Australia, Canada, New Zealand, Poland and Portugal.\n\n## Music videos\nOn the extended play's release day, The Weeknd uploaded a vertical video to Spotify. A lyric video was released three days later on April 2, 2018, depicting the Weeknd on various television screens. The official music video for \"Call Out My Name\" was released on April 12, 2018, and directed by Grant Singer. As of August 2024, the video has reached 971 million views on YouTube.",
+   "collected_at": "2026-10-21T09:15:08+00:00"
+  },
+  {
+   "doc_id": "wiki-en-56977304",
+   "title": "My Dear Melancholy",
+   "url": "https://en.wikipedia.org/wiki/My_Dear_Melancholy",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Call Out My Name The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "My Dear Melancholy (stylized as My Dear Melancholy,) is the first EP by the Canadian singer-songwriter the Weeknd, released on March 30, 2018, through XO and Republic Records. Primarily produced by Frank Dukes, who serves as executive producer alongside the Weeknd, it features contributions from Gesaffelstein, Mike Will Made It, DaHeala, Skrillex, and Daft Punk's Guy-Manuel de Homem-Christo, among others.\nMy Dear Melancholy is described as a return to the darker style of the Weeknd's earlier work, evident in Trilogy (2012) and Kiss Land (2013). The EP was supported by the single \"Call Out My Name\", which peaked at No. 4 on the US Billboard Hot 100. It received generally favourable reviews and debuted at No. 1 on the US Billboard 200.\nPrior to the creation of My Dear Melancholy, the Weeknd had an album ready for release that had a more upbeat tone. As the circumstances in his life changed, he completely scrapped the project, no longer feeling a connection with it. In March 2018, the American rapper Travis Scott likened new material he had heard from the Weeknd's new project to when he had first heard the artist. Tesfaye suggested that he was in the finishing stages of completing new work, sharing multiple silent videos on Instagram of a recording studio, with the caption \"mastering\". This followed several months of in-studio pictures shared on the platform. On March 28, he hinted at the release of a new album, posting a screenshot of a text-message conversation between creative director La Mar Taylor and himself, concerning a potential release that week. The next day, he shared the album's cover art, alongside its title, My Dear Melancholy.\nFollowing the EP's release, music videos for \"Call Out My Name\" and \"Try Me\" were released through Spotify. During an interview with GQ in 2021, the Weeknd said of the EP, \"I made it in like three weeks. I knew exactly what I wanted to say. I knew how I wanted it to sound—and that was it.\"\nIn a mixed review for Pitchfork, Larry Fitzmaurice wrote that the project \"finds him in limbo between the bleary-eyed vibe of his early mixtapes and the bulletproof pop stylings of his last two albums\", praising the record's production and \"Tesfaye's still-sharp ear for cool, contemporary sounds\", but also criticizing similarities to his earlier work—specifically between \"Call Out My Name\" and \"Earned It\", as well as \"Hurt You\" and \"I Feel It Coming\"—and concluding that \"it's too early in this stage of Tesfaye's career to so obviously attempt to replicate past glories\". Israel Daramola of Spin criticized the album's lyrics as \"mopey\" and \"whiny\" and its production as \"endlessly sludgy and murky\", writing that the album \"is incredibly self-involved and self-pitying, nothing but surface-level introspection that shows a lot of emotion but none of it in the service of anything but the singer's ego\".",
+   "collected_at": "2026-10-21T09:16:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-51790901",
+   "title": "Sirens (Nicolás Jaar album)",
+   "url": "https://en.wikipedia.org/wiki/Sirens_(Nicol%C3%A1s_Jaar_album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Killing Time Nicolás Jaar song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Sirens is the second studio album by composer and electronic music artist Nicolás Jaar, released on September 30, 2016 by Other People. Influenced by Chilean history and politics, as well as his own personal life, Sirens has received acclaim from both independent music and electronic music publications.\nOn December 8, 2017, Sirens Deluxe was issued, featuring three bonus songs woven into the album. Jaar said of this version: \"this deluxe version of the record is what it should have been all along but i got scared of \"coin [In Nine Hands]\" and decided against it at the last minute.. but then i started performing coin at every show... i couldn't get it out of me..everything floats to the surface at some point..\"\n\n## Reception\nAt Metacritic, which assigns a normalised rating out of 100 to reviews from mainstream critics, Sirens received an average score of 79, based on 15 reviews, indicating \"generally favorable reviews\". Jonah Bromwich, writing for Pitchfork, gave Sirens a positive review, stating, \"Sirens is a thoughtful study in contrasts, both musical and political. It's only Nicolas Jaar's second LP, but it is the mark of an enduring electronic composer\"; he gave the album a \"Best New Music\" designation. Nina Corcoran, writing for Consequence of Sound, said, \"Though it seems fleeting, Jaar’s hypnotizing songs cradle you until you reach a point of illumination, a bubble of sound that feels limitless in its elongated, looped second, a dance to softened fragments.\"\nRolling Stone named it the #1 Electronic Album of 2016.\n\n## CD and digital\nSome digital editions include \"Wildflowers\" as a 5:34-long, unsegued bonus track, whereas the pressings listed below include segues in and out of that song.\n\n## Vinyl\nOriginal pressing\n\n\"Mirrors\", \"Killing Time\" and \"Sirens\", together, are the same as \"Killing Time\" on the standard CD pressing.",
+   "collected_at": "2026-10-21T09:16:02+00:00"
+  },
+  {
+   "doc_id": "wiki-en-44958274",
+   "title": "Earned It",
+   "url": "https://en.wikipedia.org/wiki/Earned_It",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Earned It The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Earned It\", alternatively titled \"Earned It (Fifty Shades of Grey)\", is a song by the Canadian singer-songwriter the Weeknd. The song was released as the lead single from the soundtrack to the 2015 film Fifty Shades of Grey and was included on the Weeknd's second studio album Beauty Behind the Madness (2015).\nUnlike the film, which was critically panned, \"Earned It\" was lauded by critics upon release, and peaked at number three on the Billboard Hot 100, becoming the Weeknd's first top five single. The song's popularity earned the soundtrack to Fifty Shades of Grey two concurrent top-ten singles, with Ellie Goulding's \"Love Me like You Do\" also peaking at number three. Its music video was directed by the film's director, Sam Taylor-Johnson, features the film's lead actress, Dakota Johnson, and has the same BDSM theme. The song was nominated for Best Original Song at the 88th Academy Awards and won the Grammy Award for Best R&B Performance at the 58th Annual Grammy Awards. On February 16, 2023, it was certified diamond by the Recording Industry Association of America (RIAA) for selling more than ten million copies in the United States.\n\n## Background\nThe Weeknd was involved in the project very early on. Tom Mackay, a manager at Republic Records, explained: \"He worked on a number of songs for a number of scenes. Some were working and some weren't, but he just kept at it, and kept at it, and kept at it. In the end, he wrote 'Earned It' and it's the biggest song of his career to date. It's the only song that's in the movie twice\". Director Sam Taylor-Johnson said the Weeknd's voice is instantly seductive, which fit the film perfectly. The singer agreed saying the film and his music is like \"a match made in heaven\". An alternative version of the single, with a new slightly long intro, was later included in the Weeknd's album Beauty Behind the Madness (2015).\n\n## Composition\n\"Earned It\" is a chamber pop and R&B song. It is written in the key of D minor with a slow tempo of 40 beats per minute (Largo) in 68 time. There is an alternation between the chords Gm7 and Dm7, and Tesfaye's vocals span two octaves from D3 to D5.\n\n## Critical reception\nCritics praised \"Earned It\" upon release, with Mitchell Bozzetto of Renowned for Sound writing, \"Tesfaye definitely has one of the best modern day R&B voices and it certainly shows in this track, his pitch and tone are spot on which makes this a soothing listen.\" Tom Breihan of Stereogum wrote, \"With its streaking, soundtracky strings, \"Earned It\" almost sounds like it could come from one of the '80s erotic thrillers that clearly inspired Fifty Shades. It's not a great Weeknd song, but it's a pretty interesting career move.\nAndrew Ryce of Pitchfork praised the Weeknd's vocals but said that the song is \"kind of icky\". Kitty Empire of The Guardian called the song \"a genre curveball that nevertheless sat comfortably with the Weeknd's depraved brand identity, cultivated over three mixtapes.\"\nRolling Stone ranked the song at number 39 on its \"50 best songs of 2015\" list: \"The 50 Shades of Grey soundtrack proved Abel Tesfaye's ideal entree into the pop mainstream, though here he eschewed S&M to instead focus on the bottom line, lending his liquid falsetto to the role of affectionate sugar daddy.\"\n\n## Chart performance\nIn the Weeknd's native Canada, \"Earned It\" peaked at number eight on the Canadian Hot 100. \"Earned It\" peaked at number three on the Billboard Hot 100, the second single from the Fifty Shades of Grey soundtrack to enter the top 10, after Ellie Goulding's \"Love Me like You Do\", which also peaked at number three. It became the Weeknd's second top-ten hit, after his collaboration with Ariana Grande on the number seven peaking hit, \"Love Me Harder\" and his highest-selling song on the chart at the time. The song has also been a commercial success overseas, reaching the top ten in 10 other countries, including the United Kingdom, Sweden, Denmark, Switzerland, Spain, Norway and New Zealand, while attaining a top twenty position in countries that include Australia, Germany, and Ireland.\nIn France, the song debuted at number 162 by the end of January 2015, becoming the Weeknd's second entry in the country after \"Love Me Harder\" with Ariana Grande. The following week, the song jumped at number 38, becoming his second top forty. Three weeks later, it reached the top five, peaking at number 2, blocked by \"Uptown Funk\" by Bruno Mars and Mark Ranson, and becoming the Weeknd's highest-charting song at the time, before being surpassed by \"Starboy\" (2016) with Daft Punk next year, which topped the French Singles Chart. The song was later certified gold by the SNEP for over 75,000 units sold.\n\n## Music video\nThe music video, directed by the film's director Sam Taylor-Johnson, was shot at the Palace Theater in Los Angeles. It was released on Vevo and YouTube on January 21, 2015. It includes the BDSM theme as seen in the film. The video shows The Weeknd performing on stage as a group of topless women with black tape over their breasts perform a BDSM-themed burlesque routine behind him. Dakota Johnson makes a cameo appearance in the video.",
+   "collected_at": "2026-10-21T09:16:03+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:16:03+00:00"
+}
