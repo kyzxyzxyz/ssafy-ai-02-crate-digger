@@ -114,6 +114,15 @@ def render_evidence(cited, empty_note="답변에 인용된 근거가 없습니�
 
 def song_header(rec):
     st.markdown(theme.hero(rec), unsafe_allow_html=True)
+    yt = rec.get("youtube_url")
+    c1, c2, c3, _ = st.columns([1.4, 1, 1, 3])
+    play = c1.toggle("▶ 여기서 듣기", key=f"play-{rec['id']}", disabled=not yt,
+                     help=None if yt else "Genius에 등록된 YouTube 영상이 없습니다.")
+    if yt:
+        c2.link_button("YouTube", yt, width="stretch")
+    c3.link_button("Genius", rec["url"], width="stretch")
+    if play and yt:
+        st.video(yt)
 
 
 def run_collect(rec, add_id=None):
@@ -294,11 +303,14 @@ if view == VIEWS[0]:
 
 else:
     from src.service.lineage import build_lineage
+    from src.service.media import fill_youtube
 
     if rec["id"] not in ss.lineages:
         with st.status("샘플 트리 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
             try:
-                ss.lineages[rec["id"]] = build_lineage(rag, rec, songs)
+                tree = build_lineage(rag, rec, songs)
+                fill_youtube(tree["up"] + tree["down"], rag.cfg)  # 듣기 링크가 아직 없는 관계 곡만 Genius로 채운다
+                ss.lineages[rec["id"]] = tree
                 status.update(label="샘플 트리 완성", state="complete")
             except Exception as e:  # noqa: BLE001
                 status.update(label="샘플 트리 생성 실패", state="error")
@@ -310,6 +322,11 @@ else:
             st.markdown(theme.relation_header(r), unsafe_allow_html=True)
             st.markdown(r["how"])
             render_evidence(r["cited"], empty_note="이 관계를 설명하는 근거가 없습니다.")
+            if r.get("youtube_url"):  # 원곡과 선택 곡을 번갈아 들으며 어디를 가져다 썼는지 비교
+                if st.toggle("▶ 듣기", key=f"play-{rec['id']}-{r['key']}"):
+                    st.video(r["youtube_url"])
+            elif r["id"] is not None:
+                st.caption("듣기 링크 없음")
             if r["id"] is not None and not r["in_catalog"]:
                 # 사용자에게는 같은 "살펴보기"로 보이게 하고, 기다려야 하는 곡만 미리 알려 준다
                 st.caption("⏳ 자료 수집 후 열림")

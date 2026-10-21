@@ -97,6 +97,11 @@ def _rel_item(s):
     }
 
 
+def youtube_url(song):
+    """Genius 곡 정보의 media 목록에서 YouTube 영상 주소를 꺼낸다. 없으면 None."""
+    return next((m["url"] for m in song.get("media") or [] if m.get("provider") == "youtube" and m.get("url")), None)
+
+
 def _relations(song, rtype):
     for r in song.get("song_relationships", []):
         if r["relationship_type"] == rtype:
@@ -136,6 +141,7 @@ def build_record(song, seed, cfg, require_samples=True):
         "featured_artists": [a["name"] for a in song.get("featured_artists", [])],
         "full_title": song["full_title"].replace("\xa0", " "),
         "url": song["url"],
+        "youtube_url": youtube_url(song),
         "album": album.get("name"),
         "release_date": song.get("release_date"),
         "release_year": _year(song),

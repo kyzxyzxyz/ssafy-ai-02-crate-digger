@@ -38,7 +38,9 @@
 
 ## 레코드 필드 (`data/songs.json`)
 
-`id`(Genius song id, `song_meta` 청크 ID로 사용), `title`, `artist`, `featured_artists`, `full_title`, `url`, `album`, `release_date`, `release_year`, `genre`(아티스트 단위 지정, Genius는 장르를 주지 않음), `seed_artist`, `language`, `producers`, `writers`, `credits`(Genius 커스텀 크레딧: 믹싱·레이블·보컬 샘플 등), `recording_location`, `pageviews`, `description`(Genius 곡 설명 plain text), `samples` / `interpolates` / `sampled_in`(각 `id, title, artist, url, release_year, pageviews`), `source`, `collected_at`.
+`id`(Genius song id, `song_meta` 청크 ID로 사용), `title`, `artist`, `featured_artists`, `full_title`, `url`, `youtube_url`(듣기 링크, 아래 참고), `album`, `release_date`, `release_year`, `genre`(아티스트 단위 지정, Genius는 장르를 주지 않음), `seed_artist`, `language`, `producers`, `writers`, `credits`(Genius 커스텀 크레딧: 믹싱·레이블·보컬 샘플 등), `recording_location`, `pageviews`, `description`(Genius 곡 설명 plain text), `samples` / `interpolates` / `sampled_in`(각 `id, title, artist, url, release_year, pageviews, youtube_url`), `source`, `collected_at`.
+
+`youtube_url`은 Genius 곡 상세 응답의 `media` 목록 중 `provider: youtube` 영상 주소다(Genius API 약관 범위, 영상은 YouTube 공식 임베드로만 재생). `python scripts/collect_media.py`로 곡과 관계 곡에 채운다: 대상 1,210건(고유 곡 1,104개) 중 1,128건에 링크가 있고, 곡 목록 183곡은 모두 링크가 있다. 응답은 `data/cache/genius/`에 캐시되어 다시 실행해도 호출하지 않는다.
 
 가사는 저장하지 않는다. 곡 상세 응답의 가사 임베드 필드(`embed_content`)는 캐시 단계에서 제거한다.
 

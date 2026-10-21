@@ -45,7 +45,8 @@
         "url": "https://genius.com/Kanye-west-stronger-lyrics",
         "release_year": 2007,
         "pageviews": 1936617,
-        "art_url": "https://images.genius.com/79d34441798a5651085d9e50410b8e30.300x300x1.png"
+        "art_url": "https://images.genius.com/79d34441798a5651085d9e50410b8e30.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=PsO6ZnUZI0g"
       },
       {
         "id": 113105,
@@ -54,7 +55,8 @@
         "url": "https://genius.com/Daft-punk-harder-better-faster-stronger-lyrics",
         "release_year": 2001,
         "pageviews": 323182,
-        "art_url": "https://images.genius.com/615ed9bdf9b82bcf9b69b458d4b38c5f.300x300x1.png"
+        "art_url": "https://images.genius.com/615ed9bdf9b82bcf9b69b458d4b38c5f.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=gAjR4_CbPpQ"
       },
       {
         "id": 530918,
@@ -63,7 +65,8 @@
         "url": "https://genius.com/Daft-punk-around-the-world-harder-better-faster-stronger-lyrics",
         "release_year": 2007,
         "pageviews": 5931,
-        "art_url": "https://images.genius.com/18d1d44c7bca1126360d1403486e8d69.300x300x1.png"
+        "art_url": "https://images.genius.com/18d1d44c7bca1126360d1403486e8d69.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=0fllyJTBsRU"
       }
     ],
     "source": "genius (화면에서 추가)",
@@ -74,7 +77,8 @@
       "url": "https://musicbrainz.org/recording/40c14d4c-ed39-4c3f-8183-b93d62a7e460",
       "checked": 3
     },
-    "mb_only_samples": []
+    "mb_only_samples": [],
+    "youtube_url": "https://www.youtube.com/watch?v=fiD39jo5Yo4"
   },
   {
     "id": 3796301,
@@ -121,7 +125,8 @@
         "url": "https://genius.com/Kendrick-lamar-the-blacker-the-berry-lyrics",
         "release_year": 2015,
         "pageviews": 3632730,
-        "art_url": "https://images.genius.com/846c7dc97076dc22e5e7c0647bf0515f.300x300x1.png"
+        "art_url": "https://images.genius.com/846c7dc97076dc22e5e7c0647bf0515f.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=VdPtVZDspIY"
       },
       {
         "id": 510,
@@ -130,7 +135,8 @@
         "url": "https://genius.com/Kanye-west-power-lyrics",
         "release_year": 2010,
         "pageviews": 2840965,
-        "art_url": "https://images.genius.com/76b41f6929cad58bc1f1da986acb6dd3.300x300x1.jpg"
+        "art_url": "https://images.genius.com/76b41f6929cad58bc1f1da986acb6dd3.300x300x1.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=k8JflBNovLE"
       },
       {
         "id": 90483,
@@ -139,7 +145,8 @@
         "url": "https://genius.com/Kendrick-lamar-collect-calls-lyrics",
         "release_year": 2012,
         "pageviews": 315021,
-        "art_url": "https://images.genius.com/1efc5de2af228d2e49d91bd0dac4dc49.300x300x1.jpg"
+        "art_url": "https://images.genius.com/1efc5de2af228d2e49d91bd0dac4dc49.300x300x1.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=uISmA_o9i8Y"
       },
       {
         "id": 3254,
@@ -148,7 +155,8 @@
         "url": "https://genius.com/Kanye-west-crack-music-lyrics",
         "release_year": 2005,
         "pageviews": 294252,
-        "art_url": "https://images.genius.com/f950b7a07bb95fdd4d1499681c570348.300x300x1.png"
+        "art_url": "https://images.genius.com/f950b7a07bb95fdd4d1499681c570348.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=2tmPSK-w90o"
       },
       {
         "id": 11849823,
@@ -157,7 +165,8 @@
         "url": "https://genius.com/Travis-scott-sheck-wes-and-don-toliver-2000-excursion-lyrics",
         "release_year": 2025,
         "pageviews": 243029,
-        "art_url": "https://images.genius.com/b26d5b8fa2290234f1e8ea0c65a8ca96.300x300x1.png"
+        "art_url": "https://images.genius.com/b26d5b8fa2290234f1e8ea0c65a8ca96.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=dwuYa2DcC-o"
       }
     ],
     "source": "genius (화면에서 추가)",
@@ -168,7 +177,8 @@
       "url": "https://musicbrainz.org/recording/4f5ab6d6-573e-43ff-bd0f-2e1ac430015e",
       "checked": 3
     },
-    "mb_only_samples": []
+    "mb_only_samples": [],
+    "youtube_url": "https://www.youtube.com/watch?v=cozD75RcSRM"
   },
   {
     "id": 90483,
@@ -231,7 +241,8 @@
         "pageviews": null,
         "art_url": "https://images.genius.com/4f90f603cda3d1df55bfd67b3a9fe262.300x298x1.jpg",
         "mb_verified": false,
-        "genres": []
+        "genres": [],
+        "youtube_url": "https://www.youtube.com/watch?v=cozD75RcSRM"
       }
     ],
     "interpolates": [],
@@ -244,7 +255,8 @@
       "url": "https://musicbrainz.org/recording/e0049d71-e65c-463c-8fab-1be555786859",
       "checked": 3
     },
-    "mb_only_samples": []
+    "mb_only_samples": [],
+    "youtube_url": "https://www.youtube.com/watch?v=uISmA_o9i8Y"
   },
   {
     "id": 32771,
@@ -342,7 +354,8 @@
         "release_year": 2001,
         "pageviews": 255370,
         "art_url": "https://images.genius.com/18baf13e5f41e15df357c3a85d673632.300x300x1.jpg",
-        "mb_verified": false
+        "mb_verified": false,
+        "youtube_url": "https://www.youtube.com/watch?v=FPoKiGQzbSQ"
       }
     ],
     "sampled_in": [
@@ -353,7 +366,8 @@
         "url": "https://genius.com/Jax-jones-and-raye-you-dont-know-me-lyrics",
         "release_year": 2016,
         "pageviews": 707248,
-        "art_url": "https://images.genius.com/ad124ac4c67259d1d634638036e8cb61.300x300x1.png"
+        "art_url": "https://images.genius.com/ad124ac4c67259d1d634638036e8cb61.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=WH9C6oLEtOg"
       },
       {
         "id": 10462589,
@@ -362,7 +376,8 @@
         "url": "https://genius.com/Anonymous-ember-xxxflow-lyrics",
         "release_year": 2024,
         "pageviews": 31281,
-        "art_url": "https://images.genius.com/54505fec9e50545a25f7f3285aa7e1c8.300x300x1.png"
+        "art_url": "https://images.genius.com/54505fec9e50545a25f7f3285aa7e1c8.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=A-g-93udkqc"
       },
       {
         "id": 8224734,
@@ -371,7 +386,8 @@
         "url": "https://genius.com/Saintlysilas-get-gone-lyrics",
         "release_year": 2022,
         "pageviews": 12157,
-        "art_url": "https://images.genius.com/503fd49aa665c6502bfecd3455036365.300x300x1.jpg"
+        "art_url": "https://images.genius.com/503fd49aa665c6502bfecd3455036365.300x300x1.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=B6e15AZmgY0"
       },
       {
         "id": 9007805,
@@ -380,7 +396,8 @@
         "url": "https://genius.com/Coi-leray-bops-lyrics",
         "release_year": 2023,
         "pageviews": 12109,
-        "art_url": "https://images.genius.com/ec82394fd0d17f756d3b630305f2b7d7.300x300x1.png"
+        "art_url": "https://images.genius.com/ec82394fd0d17f756d3b630305f2b7d7.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=ttDtl94JNx0"
       },
       {
         "id": 11081394,
@@ -389,7 +406,8 @@
         "url": "https://genius.com/Tom-hengst-and-og-keemo-9k-lyrics",
         "release_year": 2024,
         "pageviews": 11041,
-        "art_url": "https://images.genius.com/8387436db8bf7864139e275698996937.300x300x1.png"
+        "art_url": "https://images.genius.com/8387436db8bf7864139e275698996937.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=UkNpRI5NE9Y"
       }
     ],
     "source": "genius (화면에서 추가)",
@@ -400,7 +418,8 @@
       "url": "https://musicbrainz.org/recording/8c18dfcb-5b66-4fe5-bf8a-0f8c3e1199dc",
       "checked": 3
     },
-    "mb_only_samples": []
+    "mb_only_samples": [],
+    "youtube_url": "https://www.youtube.com/watch?v=3gOHvDP_vCs"
   },
   {
     "id": 25762,
@@ -449,7 +468,8 @@
           "funk",
           "soul",
           "gospel"
-        ]
+        ],
+        "youtube_url": "https://www.youtube.com/watch?v=usYbtBilfaY"
       }
     ],
     "interpolates": [
@@ -461,7 +481,8 @@
         "release_year": 2002,
         "pageviews": 86675,
         "art_url": "https://images.genius.com/3bef90d8c5699f773bdb93a513786c66.300x300x1.png",
-        "mb_verified": false
+        "mb_verified": false,
+        "youtube_url": "https://www.youtube.com/watch?v=gqZzMmFsNzE"
       },
       {
         "id": 3085,
@@ -471,7 +492,8 @@
         "release_year": 1990,
         "pageviews": 30871,
         "art_url": "https://images.genius.com/d344f797b0dbaca8cac9aa138cee3ba3.300x300x1.jpg",
-        "mb_verified": false
+        "mb_verified": false,
+        "youtube_url": "https://www.youtube.com/watch?v=a2KzfTbbs3Y"
       }
     ],
     "sampled_in": [],
@@ -483,7 +505,8 @@
       "url": "https://musicbrainz.org/recording/48f666d3-bf27-4f97-91c2-c26b5164ba0d",
       "checked": 1
     },
-    "mb_only_samples": []
+    "mb_only_samples": [],
+    "youtube_url": "https://www.youtube.com/watch?v=WQRr51LmrR4"
   },
   {
     "id": 7822216,
@@ -569,12 +592,14 @@
         "url": "https://genius.com/The-weeknd-blinding-lights-lyrics",
         "release_year": 2019,
         "pageviews": 3218476,
-        "art_url": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.300x300x1.png"
+        "art_url": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.300x300x1.png",
+        "youtube_url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"
       }
     ],
     "interpolates": [],
     "sampled_in": [],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-21T13:17:23+00:00"
+    "collected_at": "2026-10-21T13:17:23+00:00",
+    "youtube_url": "https://www.youtube.com/watch?v=zdiLkIvdS0c"
   }
 ]
