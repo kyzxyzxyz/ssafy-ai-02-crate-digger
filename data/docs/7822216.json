@@ -1,0 +1,272 @@
+{
+ "song_id": 7822216,
+ "full_title": "Brother by Anuel AA",
+ "queries": [
+  "Brother Anuel AA song",
+  "Blinding Lights The Weeknd song",
+  "LLNM2 Anuel AA album",
+  "Hide Miyabi",
+  "EQ The Equalizer",
+  "Dim Crux"
+ ],
+ "candidates": [
+  {
+   "title": "Headshot (Anuel AA song)",
+   "url": "https://en.wikipedia.org/?curid=77948450",
+   "query": "Brother Anuel AA song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Anuel AA",
+   "url": "https://en.wikipedia.org/?curid=57977435",
+   "query": "Brother Anuel AA song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Anuel AA discography",
+   "url": "https://en.wikipedia.org/?curid=59039276",
+   "query": "Brother Anuel AA song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Karol G",
+   "url": "https://en.wikipedia.org/?curid=55171603",
+   "query": "Brother Anuel AA song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rauw Alejandro",
+   "url": "https://en.wikipedia.org/?curid=62139331",
+   "query": "Brother Anuel AA song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blinding Lights",
+   "url": "https://en.wikipedia.org/?curid=62438875",
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Heartless (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=62440484",
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=63147763",
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "LLNM2",
+   "url": "https://en.wikipedia.org/?curid=70888687",
+   "query": "LLNM2 Anuel AA album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Malo (song)",
+   "url": "https://en.wikipedia.org/?curid=73156088",
+   "query": "LLNM2 Anuel AA album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "El Nene",
+   "url": "https://en.wikipedia.org/?curid=73058538",
+   "query": "LLNM2 Anuel AA album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "3men2 Kbrn",
+   "url": "https://en.wikipedia.org/?curid=73314264",
+   "query": "Hide Miyabi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Desde el Fin del Mundo",
+   "url": "https://en.wikipedia.org/?curid=67493953",
+   "query": "Hide Miyabi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sol María",
+   "url": "https://en.wikipedia.org/?curid=75848861",
+   "query": "Hide Miyabi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Un Verano Sin Ti",
+   "url": "https://en.wikipedia.org/?curid=70678822",
+   "query": "Hide Miyabi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Porque Puedo",
+   "url": "https://en.wikipedia.org/?curid=76791218",
+   "query": "Hide Miyabi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Audio equalization",
+   "url": "https://en.wikipedia.org/?curid=31571727",
+   "query": "EQ The Equalizer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Equalizer (1985 TV series)",
+   "url": "https://en.wikipedia.org/?curid=2031817",
+   "query": "EQ The Equalizer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "EQ",
+   "url": "https://en.wikipedia.org/?curid=184459",
+   "query": "EQ The Equalizer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "RIAA equalization",
+   "url": "https://en.wikipedia.org/?curid=3997452",
+   "query": "EQ The Equalizer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Pultec EQP-1",
+   "url": "https://en.wikipedia.org/?curid=78580364",
+   "query": "EQ The Equalizer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Crux",
+   "url": "https://en.wikipedia.org/?curid=6359",
+   "query": "Dim Crux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Broken Hearts 3",
+   "url": "https://en.wikipedia.org/?curid=81102964",
+   "query": "Dim Crux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Llorando en un Ferrari",
+   "url": "https://en.wikipedia.org/?curid=69368691",
+   "query": "Dim Crux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Las Leyendas Nunca Mueren",
+   "url": "https://en.wikipedia.org/?curid=69078670",
+   "query": "Dim Crux",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5049949",
+   "title": "Blinding Lights by The Weeknd — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-weeknd-blinding-lights-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Blinding Lights” serves as the second single for The Weeknd’s fourth studio album, After Hours. It follows the record’s lead single, “Heartless,” which was released two days prior.\n\nThe track finds Abel in a constant state of distraction that he only gets relief from when in the presence of a significant other, as he sings over an up-tempo electropop instrumental that features large ‘80s-inspired synths and synthwave drums, similar to the sonic direction of his third studio album, Starboy.\n\n“Blinding Lights” was first announced on November 24, 2019, in the trailer for a Mercedes-Benz advertisement. The full commercial debuted minutes after the song’s release and is heavily centered around it. In the ad, The Weeknd drives around in a Mercedes car as the track plays in the background.\n\nThe song leaked on November 26, 2019, a few days before its official release. Abel acknowledged the incident in a tweet, where he confirmed its official release:\n\noh yah… and more new music tonight (in HQ😉)\n\nOn January 21, 2020, the music video was released as a continuation of the visuals from “Heartless,” starting when Abel stopped his manic run through Las Vegas. From there, Abel continues to rip through the city while under the influence of substances. He is seen going to a strip club and driving a Mercedes-Benz AMG-GT.\n\n“Blinding Lights” holds the record for the longest stay on the ranking of all time for a soloist with a 57-week run in the Hot 100’s Top 10, including four weeks at #1, and almost 90 weeks in the chart’s Top 40. It won three Billboard Music Awards for Top Hot 100 Song, Top Radio Song, and Top R&B Song. It was nominated for a Kids' Choice Award. At the 2020 MTV Video Music Awards, The Weeknd took home Video of the Year and Best R&B Video\n\nIn November 2021, the synth-pop anthem made history as the top Billboard Hot 100 song of all time. The Weeknd expressed his gratitude regarding this major milestone:\n\nI don’t think [the success of “Blinding Lights”] has hit me yet. I try not to dwell on it too much. I just count my blessings, and I’m just grateful.\n\nIn 2024, “Blinding Lights” became the first Spotify track to pass the four billion stream mark. In January 2025, Billboard named it the #1 song of the 21st century.",
+   "collected_at": "2026-10-21T13:18:08+00:00"
+  },
+  {
+   "doc_id": "wiki-en-70888687",
+   "title": "LLNM2",
+   "url": "https://en.wikipedia.org/wiki/LLNM2",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "LLNM2 Anuel AA album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "LLNM2 (an abbreviation of \"Las Leyendas Nunca Mueren 2\" in Spanish, meaning \"Legends Never Die 2\") is the fourth solo studio album by Puerto Rican rapper Anuel AA. It was released on December 9, 2022, through Real Hasta la Muerte and Sony Music Latin. Formerly announced as an EP with the title Me Fui de Gira, the project follows his studio album Las Leyendas Nunca Mueren (2021) as its second part.\nAfter the release of his studio album Las Leyendas Nunca Mueren, Anuel AA decided to record a second part of the album. In April 2022 he uploaded a video for his Legends Never Die world tour. Later he announced the name of an upcoming extended play in an Instagram post and announced that it would include six or seven tracks. In multiple Instagram posts Anuel AA confirmed that he unifies Las Leyendas Nunca Mueren 2 and the EP Me Fui de Gira in a full studio album with the name LLNM2.\nThe first single of the album was \"Malo\", a collaboration with Zion and Randy released on July 14, 2022. The second single was \"Mercedes Tintia\", released on August 25, 2022. Following the success of \"Mercedes Tintia\", Anuel released \"Nosotros\" on September 8, 2022, \"Brother\" on September 14, and \"La 2blea\" on September 30. This released was followed by a video of \"El Nene\", a collaboration with Foreign Teck, on October 27, \"Diamantes en Mis Dientes\" with YovngChimi on November 1, and \"Si Yo Me Muero\", with Puerto Rican producer Mvsis, released on November 23, 2022. The last single for the album, \"Hoodie\" with Bryant Myers, was released on December 1, 2022.",
+   "collected_at": "2026-10-21T13:19:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-62438875",
+   "title": "Blinding Lights",
+   "url": "https://en.wikipedia.org/wiki/Blinding_Lights",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Blinding Lights The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Blinding Lights\" is a song by Canadian singer-songwriter the Weeknd, from his fourth studio album, After Hours (2020). The song was released through XO and Republic Records on November 29, 2019, as the album's second single. It is a synth-pop, electropop, dance-pop, new wave, and synthwave track, which lyrically addresses the importance of a partner, and the desire to see them at night. It was written by the Weeknd, Max Martin, Oscar Holter, Belly, and DaHeala, while being produced by the former three.\n\"Blinding Lights\" received universal acclaim by music journalists upon release, with many noting its aesthetic, as well as its callback to the music of the 1980s. The song was a commercial success, topping the record charts in over 40 countries, including his native Canada, making it his most successful single to date. In the United States, \"Blinding Lights\" topped the Billboard Hot 100 for four non-consecutive weeks, earning his fifth number one in the country. It became the song with the most weeks spent in the top five and top ten and the first song to hold a spot in the top ten for an entire year.\nIt was the longest-charting song in history on the Hot 100 for a short period of time, remaining on it for a total of 90 weeks, and was named as the chart's best-performing song of all time on November 23, 2021. It was certified diamond by the Recording Industry Association of America (RIAA) and seven times platinum by the British Phonographic Industry (BPI). According to the International Federation of the Phonographic Industry, it was the best-selling global single of 2020 and the best-selling song overall since 2020 by stream equivalent units. On Spotify, it is the most streamed song of all time, and the first song to surpass four and five billion streams.\nAnton Tammi directed the song's music video, which was filmed over a four-day period shot in the night. Inspired by films such as Fear and Loathing in Las Vegas (1998), Joker (2019), and Casino (1995), it depicts the Weeknd speeding through a city, after getting beaten by bouncers and being forced on the run. \"Blinding Lights\" was performed on television shows such as The Late Show with Stephen Colbert, Jimmy Kimmel Live!, Saturday Night Live, his headlining set at the Super Bowl LV halftime show, and was included on the set list for his After Hours til Dawn Tour. It received several awards and nominations, winning Song of the Year at the 2021 iHeartRadio Music Awards and Juno Awards of 2021.\n\n## Background and development\nIn November 2018, the Weeknd announced at a concert that he was working on his fourth studio album, tentatively referred to as \"Chapter VI\".\nAfter a five-month social media hiatus, the singer-songwriter returned to Instagram on November 20, 2019, and posted six days later on November 26, 2019. He previously announced a project referred to as Chapter VI in June 2019. On November 24, 2019, a Mercedes-Benz commercial first aired on German TV featuring a clip of \"Blinding Lights\". It shows the Weeknd driving a Mercedes-Benz EQC SUV and asking the system to play his new song. The full-length version of the commercial premiered on November 29, alongside the single. In the days after, he took to social media to announce his return to music with the captions \"the fall starts tomorrow night\" and \"Tonight we start a new brain melting psychotic chapter! Let's go!\"\nDuring an interview conducted by Jem Aswad from Variety magazine, the Weeknd discussed his experience working with Swedish songwriter-producer Max Martin, saying: \"Max and I have become literally the best of friends, but I don't do that with many people. It's not that I can't, but a collaboration is a relationship, it's like a marriage, you've gotta build up to it.\" In a Billboard interview, the Weeknd expressed his appreciation for music of the 1980s: \"I've always had an admiration for the era before I was born. You can hear it as far back as my first mixtape that the '80s — Siouxsie and the Banshees, Cocteau Twins — play such a huge role in my sound. Sometimes it helps me create a new sound and sometimes it's just obvious. I'm just glad the world's into it now.\" In an interview with Vanity Fair, the Weeknd said that he initially thought that the song would be a commercial failure.\n\n## Lyrics and composition\nThroughout the song, the Weeknd sings about the rekindling of a relationship and the importance of his partner. He also mentions the city of Las Vegas, Nevada, when he refers to it by its nickname \"Sin City\" in the pre-chorus. In a profile in Esquire magazine, The Weeknd explained that \"'Blinding Lights' [is about] how you want to see someone at night, and you're intoxicated, and you're driving to this person and you're just blinded by streetlights, but nothing could stop you from trying to go see that person, because you're so lonely. I don't want to ever promote drunk driving, but that's what the dark undertone is.\"\nFrom its scale-laddering verses to its tension-filled chorus, the song exhibits the polish and \"melodic math\" for which Max Martin is renowned, according to Chris Molanphy from Slate. The Dorian structure provides a dreamy and euphoric nature to the song while still ultimately resolving to a minor chord. Exclusively in the music video, the song temporarily modulates to D Dorian as the beats per minute drops for 3 and a half measures.\nBillboard staff writer Frank DiGiacomo assessed its qualities, \"The opening drumbeat is a DeLorean [time machine] back to Michael Jackson's 'Beat It'. The amphetamine synth conjures fond memories of leopard-print-era Rod Stewart's 'Young Turks' — or maybe that other guy with the avian hairdo, Mike Score from A Flock of Seagulls? And isn't that spooky B-movie organ from Rockwell's 'Somebody's Watching Me'? Abel Tesfaye's Drambuie-drenched vocals bathe you in euphoria as you bop around your home in an N-95 mask, punching your fist to the 'Hey!-Hey!-Hey!''s, making a magical and much-needed tonic for troubled times\".\nThe genre of the song is generally described as new wave, synth-pop, synthwave and electropop. Audio engineer Şerban Ghenea says he loved working on the Weeknd's crisp-sounding \"Blinding Lights\". \"It was crossing two worlds to make something new that fits today, sonically. The older folks like it because it's a throwback, and then the kids love it because it's a new thing that they never heard before.\"\n\n## Critical reception\n\"Blinding Lights\" received universal acclaim from critics. It was named as the second best song of 2020 by Billboard and the best song of 2020 by Consequence of Sound; the former highlighted its nostalgic appeal, and the latter praised its \"melodic romance waxed over a blockbuster riff\". Variety magazine named \"Blinding Lights\" the Record of the Year: \"The Weeknd's 'Blinding Lights' is indisputably one of the landmark songs of 2020. The piece has a crystalline synth hook straight out of 1985. The record has come to symbolize strength and triumphing over adversity.\" \"Blinding Lights\" was named one of the best songs of 2019 by Stereogum, where editor Chris DeVille complimented the song's '80s aesthetic and vibe, saying that \"the '80s will never die—or, at least, the glamorous neon '80s of our collective imagination\".\nRolling Stone columnist Kory Grow named \"Blinding Lights\" as the fourth best song of 2020: \"With fuzzy synths and hopscotching drum-machine line, 'Blinding Lights' is the best new wave song this side of Duran Duran. In just three minutes, the Weeknd checks off any number of Eighties pop-song signposts—unanswered phone calls, driving fast just to feel something, lights representing loneliness—but the real magic is how his voice and the song's chiming keyboard line lingers in your head well after he injects new life into the greatest Eighties-steeped lyrical cliché of them all: 'I can't sleep until I feel your touch,'\" and editor Jon Dolan praised the \"europhile synth-pop-steeped\" production, \"Blinding Lights\" evokes Depeche Mode and the Human League in its lonely-planet luster. David Smyth of Evening Standard also praised the song, calling it a \"glorious blast of air punching Eighties synth-pop\". Micah Peters from The Ringer selected it as one of the best on the album. The New York Times journalist Lindsay Zoladz named \"Blinding Lights\" one of the best songs of 2020: \"It's a propulsive, modernized bit of '80s pastiche. It's always a blessing when the year's most overplayed pop song happens to be one you wouldn't mind hearing a billion and one times anyway,\" and editor Jon Caramanica added that \"'Blinding Lights' is a sterling song that evokes both an idyllic future and triggers aural sense memories of mega-pop's glory years. 'Blinding Lights' could have been lifted from a found Jazzercise tape from 1986, though the chilly synths have a slightly sinister tinge [and] says a lot about the durability of the Weeknd's early noir—the full commitment to the louche aesthetic he embodied—that even the raging centrist popularity of 'Blinding Lights' can't disinter it.\"\nBen Beaumont-Thomas of The Guardian named \"Blinding Lights\" one of the best songs of 2020: \"It's a titanic pop production from backroom genius Max Martin, who seems to pay homage to his fellow Scandinavians a-ha with the peppy gated drums. Abel Tesfaye himself shows he can slip between genres casually as he does the lovers in his songs, notching up another wedding disco classic.\" When describing the Weeknd's ode to '80s music, Nick Levine of BBC News named \"Blinding Lights\" one of the best songs of 2020: \"Co-written and co-produced with Swedish songwriting genius Max Martin, its synth-pop shimmer manages to feel retro and contemporary at the same time—a tricky thing to pull off. Still, the key to its enduring popularity could lie in its ambiguity. Though 'Blinding Lights'' explosive chorus is one of the year's most familiar and uplifting, there's a dash of darkness baked in that keeps things interesting.\" Editor Makael Wood from Los Angeles Times named \"Blinding Lights\" one of the best songs of 2020: \"The Weeknd's throwback synth-pop smash was so ubiquitous this year that you couldn't avoid hearing it even when you weren't going anywhere. One aspect that kept it from wearing out its welcome: a crisp tempo just a few ticks faster than you're always expecting.\"\nIn 2022, Computer Music wrote, \"The Weeknd's 'Blinding Lights' is probably the most high-profile synth pop tune of the last couple of years, having been number one the world over and shifting as many copies as any synth song. It wears its 80s roots well – those riffs could have come from any a-ha or OMD single – and proves that electronic music, in its purest form, is alive, well and as popular as ever.\"\n\n## Grammys controversy\nDespite having a successful year in 2020 with the critical and commercial success of \"Blinding Lights\" and its parent album, the Weeknd received zero nominations at the 63rd Annual Grammy Awards on November 24, 2020. The gesture spawned much controversy and was a shock to critics, fans, and Tesfaye himself. He responded via social media calling the Grammys \"corrupt\" in popular social media posts. Speculation arose that the announcement of his upcoming Super Bowl performance, as well as the confusion as to whether he should be nominated as pop or R&B, contributed to the snubs in all the categories that he was submitted to. Harvey Mason Jr., interim president of the Recording Academy, responded to the backlash by saying:\n\nWe understand that The Weeknd is disappointed at not being nominated. I was surprised and can empathize with what he's feeling. His music this year was excellent, and his contributions to the music community and broader world are worthy of everyone's admiration. We were thrilled when we found out he would be performing at the upcoming Super Bowl and we would have loved to have him also perform on the Grammy stage the weekend before. Unfortunately, every year, there are fewer nominations than the number of deserving artists. But as the only peer-voted music award, we will continue to recognize and celebrate excellence in music while shining a light on the many amazing artists that make up our global community. To be clear, voting in all categories ended well before The Weeknd's performance at the Super Bowl was announced, so in no way could it have affected the nomination process. All Grammy nominees are recognized by the voting body for their excellence, and we congratulate them all.\nThe Weeknd later made a statement addressing the infamous snub in January 2021, where he said that it felt like \"an attack\", saying \"Look, I personally don't care anymore. I have three GRAMMYs, which mean nothing to me now, obviously...It's not like, 'Oh, I want the GRAMMY!' It's just that this happened, and I'm down to get in front of the fire, as long as it never happens again. I suck at giving speeches anyways. Forget awards shows.\"\n\n## North America\n\"Blinding Lights\" debuted at number 11 on the Billboard Hot 100 on the issue dated December 14, 2019, but fell 41 places to number 52 in its second week. In its 12th week on the chart, the song became the Weeknd's tenth top ten hit by rising to a new peak at number ten. On the issue dated March 28, 2020, the song rose two places to reach number two. The song reached number one on R&B/Hip-Hop Songs on April 4, 2020, leading for 11 non-consecutive weeks. The song also reached number one on R&B Songs chart on March 7, 2020, where it became his seventh number one on the chart, making him the artist with the most number ones on the chart's history and also attaining a record-breaking reign of 48 weeks. On March 30, 2020, the song rose to number one on the Billboard Hot 100, dethroning Roddy Ricch's \"The Box\" on the issue dated April 4, 2020. The single kept at its peak position the following week, becoming the Weeknd's third multi-week leader after \"The Hills\", which topped the chart five years earlier. \"Blinding Lights\" spent four weeks atop the Hot 100 and finished 2020 as the year's top Billboard Hot 100 song. The following year, it ranked at number three on the year-end chart, becoming the first single to finish in the top three on two occasions.\n\"Blinding Lights\" spent 57 weeks in the top ten of the Billboard Hot 100 and 43 weeks in the top five, breaking the record for the most time logged in the region over the chart's 62-year history. On the Digital Song Sales chart, the song peaked at number one for the week of March 23, 2020, and became the Weeknd's fifth Digital Songs number one. The single reached a peak of number one on the Streaming Songs chart on March 30, becoming his first topper on the listing since \"The Hills\" led five years earlier. On April 13, the song reached number one on Pop Songs chart, where it led for 6 non-consecutive weeks, as it slid to number two on the Hot 100. It later rose back up to number one for the two following weeks. On May 18, the song became his first number one on the Adult Pop Songs chart",
+   "collected_at": "2026-10-21T13:19:01+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T13:19:01+00:00"
+}

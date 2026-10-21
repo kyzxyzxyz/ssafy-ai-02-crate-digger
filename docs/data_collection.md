@@ -2,7 +2,7 @@
 
 - 실행일: 2026-10-21
 - 실행: `python scripts/collect_songs.py` (설정: `config.yaml`의 `collect`)
-- 결과: `data/songs.json` **177곡** (목표 100건 이상 충족). 아티스트별 163곡 + 대표 예시 곡 2곡(`include_songs`, 아래 참고) + 이후 추가한 The Weeknd 12곡(`collect_songs.py --append "The Weeknd"`). 화면에서 즉석 추가한 5곡(`songs_added.json`)까지 합치면 182곡
+- 결과: `data/songs.json` **177곡** (목표 100건 이상 충족). 아티스트별 163곡 + 대표 예시 곡 2곡(`include_songs`, 아래 참고) + 이후 추가한 The Weeknd 12곡(`collect_songs.py --append "The Weeknd"`). 화면에서 즉석 추가한 6곡(`songs_added.json`)까지 합치면 183곡
 
 ## 수집 흐름
 

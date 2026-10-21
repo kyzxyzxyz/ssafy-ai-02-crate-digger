@@ -484,5 +484,97 @@
       "checked": 1
     },
     "mb_only_samples": []
+  },
+  {
+    "id": 7822216,
+    "title": "Brother",
+    "artist": "Anuel AA",
+    "featured_artists": [],
+    "full_title": "Brother by Anuel AA",
+    "url": "https://genius.com/Anuel-aa-brother-lyrics",
+    "album": "LLNM2",
+    "release_date": "2022-09-14",
+    "release_year": 2022,
+    "genre": "미지정",
+    "seed_artist": "Anuel AA",
+    "language": "es",
+    "producers": [
+      "Hide Miyabi",
+      "EQ “The Equalizer”",
+      "Dim Crux",
+      "Steven Shaeffer",
+      "Mundito High Class",
+      "Rhys (Producer)"
+    ],
+    "writers": [
+      "Anuel AA",
+      "Halfway",
+      "Dim Crux",
+      "Jason Garcia",
+      "EQ “The Equalizer”",
+      "Hide Miyabi",
+      "Steven Shaeffer"
+    ],
+    "credits": {
+      "Mixing Engineer": [
+        "EQ “The Equalizer”"
+      ],
+      "Vocal Producer": [
+        "Mundito High Class"
+      ],
+      "Keyboards": [
+        "Hide Miyabi"
+      ],
+      "Bass": [
+        "Dim Crux",
+        "Steven Shaeffer"
+      ],
+      "Video Production Company": [
+        "Conteni2 Media Group, LLC"
+      ],
+      "Video Director": [
+        "Truviews",
+        "Anuel AA"
+      ],
+      "Distributor": [
+        "The Orchard"
+      ],
+      "Mastering Engineer": [
+        "Ricardo Sangiao"
+      ],
+      "Copyright ©": [
+        "Real Hasta La Muerte, Inc"
+      ],
+      "Phonographic Copyright ℗": [
+        "Real Hasta La Muerte, Inc"
+      ],
+      "Label": [
+        "Real Hasta La Muerte, Inc"
+      ]
+    },
+    "recording_location": null,
+    "pageviews": 47140,
+    "art_url": "https://images.genius.com/a64b6967c01190010e7f900684f2f27b.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/a64b6967c01190010e7f900684f2f27b.300x300x1.png",
+    "art_colors": [
+      "#4e98bf",
+      "#701414"
+    ],
+    "description": "",
+    "samples": [
+      {
+        "id": 5049949,
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-blinding-lights-lyrics",
+        "release_year": 2019,
+        "pageviews": 3218476,
+        "art_url": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.300x300x1.png"
+      }
+    ],
+    "interpolates": [],
+    "sampled_in": [],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-21T13:17:23+00:00"
   }
 ]

@@ -1,20 +1,20 @@
 # 테스트 결과표 (자동 생성)
 
-- 생성: 2026-10-21 12:17 · `python scripts/verify.py`
+- 생성: 2026-10-21 13:23 · `python scripts/verify.py`
 - 결과: 통과 27 / 실패 0 / 미확인 1 (총 28)
-- 가사 인용 필터가 지운 구절: 8건
+- 가사 인용 필터가 지운 구절: 6건
 
 | ID | 명세 | 확인 항목 | 기대 결과 | 실제 결과 | 판정 |
 |---|---|---|---|---|---|
-| T01 | 4.1 | 로드한 곡 수 = song_meta 청크 수 | 같음 | 곡 182 / 청크 182 | 통과 |
-| T02 | 4.1 | song_meta 재색인 시 청크 수 불변 | 변경 0, 청크 수 동일 | 변경 0, 유지 182, 청크 182→182 | 통과 |
-| T03 | 4.1 | song_docs 재색인 시 청크 수 불변 | 변경·삭제 0, 청크 수 동일 | 변경 0, 삭제 0, 청크 8476→8476 | 통과 |
+| T01 | 4.1 | 로드한 곡 수 = song_meta 청크 수 | 같음 | 곡 183 / 청크 183 | 통과 |
+| T02 | 4.1 | song_meta 재색인 시 청크 수 불변 | 변경 0, 청크 수 동일 | 변경 0, 유지 183, 청크 183→183 | 통과 |
+| T03 | 4.1 | song_docs 재색인 시 청크 수 불변 | 변경·삭제 0, 청크 수 동일 | 변경 0, 삭제 0, 청크 8505→8505 | 통과 |
 | T04 | 4.1 | 곡 1건 색인 텍스트에 속성 포함 (Stronger) | 앨범·발매·프로듀서·작곡·샘플링·장르·설명 요약 | 누락 없음 | 통과 |
 | T05 | 4.2 | 프롬프트 1 검색어 목록 (Stronger) | 곡 자체·샘플링 원곡 검색어 포함 | Stronger Kanye West song / Harder Better Faster Stronger Daft Punk song / Cola Bottle Baby Edwin Birdsong song / Graduation Kanye West album / Kanye West / Copyright infringement lawsuits in music | 통과 |
 | T06 | 4.2 | 프롬프트 2 선별: 색인 vs 버림 (Stronger) | 관련 문서만 선택 | 선택 4: Stronger (Kanye West song)(self), Harder, Better, Faster, Stronger(sample), Edwin Birdsong(sample), Graduation (album)(album) \| 버림 19: Cousins (Kanye West song), Heil Hitler (song), Runaway (Kanye West song), Power (Kanye West song), Discovery (Daft Punk album), Daft Punk discography, Daft Club, I Wonder (Kanye West song)… | 미확인 |
 | T07 | 4.2 | 같은 곡 다시 수집 시 외부 호출 없음 (NF2002) | HTTP 0, LLM 0 | HTTP 0, LLM 0 | 통과 |
 | T08 | 4.2 | 곡 자체 문서 포함 | 설명이 있는 곡은 모두 self 문서 보유 | 170/170곡 self 문서 보유, 위키 self 문서 127곡 | 통과 |
-| T09 | 4.2 | 청크 크기·중복 변경 시 청크 수 변화 | 설정값에 따라 청크 수가 달라짐 | 전체 분할 기준 {'500/100': 15206, '1000/200': 8476, '1500/300': 6457} \| Stronger 실제 색인 1000/200=135, 500/100=249 | 통과 |
+| T09 | 4.2 | 청크 크기·중복 변경 시 청크 수 변화 | 설정값에 따라 청크 수가 달라짐 | 전체 분할 기준 {'500/100': 15263, '1000/200': 8505, '1500/300': 6476} \| Stronger 실제 색인 1000/200=135, 500/100=249 | 통과 |
 | T10 | 4.3 | Top-k 변경 시 근거 목록 변화 (Gold Digger) | k가 클수록 근거가 늘어남 | k=3: 4개 \| k=5: 6개 \| k=10: 11개 | 통과 |
 | T11 | 4.3 | LangGraph 노드 구성 | retrieve, generate 2노드 | retrieve, generate | 통과 |
 | T12 | 4.3 | 답변 근거 번호 = 화면 근거 목록 | 모든 질문에서 일치, 없는 번호 인용 없음 | 3개 질문 중 불일치 0 | 통과 |
@@ -23,12 +23,12 @@
 | T15 | 4.3 | 인용 근거 0개일 때 안내 | cited 0 → 화면에 '인용된 근거가 없습니다' 안내 | cited 0개 (안내 문구는 app.py render_evidence) | 통과 |
 | T16 | 4.4 | 조건 탐색 결과에 조건과 맞지 않는 곡이 없음 | 오답 0 (데이터 기준 정답과 대조) | 「Daft Punk를 샘플링한 곡」 정답 1 / 선별 1 / 오답 0 / 누락 0 · 「James Brown을 샘플링한 90년대 힙합」 정답 2 / 선별 2 / 오답 0 / 누락 0 · 「Mike Dean이 프로듀싱한 곡」 정답 11 / 선별 11 / 오답 0 / 누락 0 · 「Ray Charles 곡을 샘플링한 곡」 정답 1 / 선별 1 / 오답 0 / 누락 0 · 「소울 아티스트의 곡을 샘플링한 한국 힙합」 정답 3 / 선별 3 / 오답 0 / 누락 0 | 통과 |
 | T17 | 4.4 | 특화 기능(샘플링 계보) 결과에 근거 제시 | 설명이 있는 관계는 모두 근거 ≥1 | 관계 13개, 설명 13개, 그중 근거 있음 13개 | 통과 |
-| T28 | 4.5 | F2016 Genius·MusicBrainz 교차 확인 | 교차 확인 표시가 메타·문서·근거 목록에 반영 | MusicBrainz 녹음 168/182곡, Genius 샘플 457개 중 교차 확인 121개, MusicBrainz 문서 청크 169개, Stronger 메타에 교차 확인 표기 True | 통과 |
+| T28 | 4.5 | F2016 Genius·MusicBrainz 교차 확인 | 교차 확인 표시가 메타·문서·근거 목록에 반영 | MusicBrainz 녹음 168/183곡, Genius 샘플 458개 중 교차 확인 121개, MusicBrainz 문서 청크 169개, Stronger 메타에 교차 확인 표기 True | 통과 |
 | T18 | 4.4 | API 키 누락 시 안내 | 키 누락 안내, traceback 없음 | `.env`에 `GMS_API_KEY`가 없습니다. `.env.example`을 참고해 키를 넣은 뒤 앱을 다시 실행하세요. | 통과 |
 | T19 | 4.4 | 색인 없음 안내 | 색인 스크립트 실행 안내 | 색인이 없습니다. scripts/index_song_meta.py와 scripts/index_song_docs.py를 먼저 실행하세요. | 통과 |
 | T20 | 4.4 | 곡을 바꿔도 대화가 섞이지 않음 | 다른 곡 0개, 돌아오면 원래 대화 유지 | Stronger 2개 → Gold Digger 화면 0개 → Stronger 화면 2개 | 통과 |
 | T21 | 4.4 | 답변 생성 중 진행 상태 표시 | st.status 진행 표시 | 답변 완료 · 검색된 근거 6개 | 통과 |
-| T22 | 4.7 | 대표 질문 처리 시간 (NF2001) | 질문당 수 초~20초 이내 | 2.3s, 3.1s, 3.5s | 통과 |
+| T22 | 4.7 | 대표 질문 처리 시간 (NF2001) | 질문당 수 초~20초 이내 | 3.0s, 2.9s, 3.4s | 통과 |
 | T23 | 4.7 | 소스·제출물에 API 키 없음 (NF2003) | 키 값이 든 파일 0, .env는 .gitignore | 키 값이 든 파일 0개 [], .gitignore에 .env 있음 | 통과 |
 | T24 | 4.7 | 화면에 키·프롬프트·traceback 비노출 (NF2004) | app.py가 프롬프트·키를 출력하지 않음, showErrorDetails none | 프롬프트 참조 False, 키 출력 False, showErrorDetails=none | 통과 |
 | T25 | 4.7 | 수집·색인·검색·생성·UI 모듈 분리 (NF2005) | src/collect·store·rag·service + app.py | collect: docs.py, genius_client.py, http_cache.py, musicbrainz.py, songs.py, wikipedia.py \| store: catalog.py, chroma_store.py, song_docs.py \| rag: evidence.py, graph.py, llm.py, prompts.py, safety.py \| service: explore.py, lineage.py, prompts.py, search.py | 통과 |
@@ -45,7 +45,7 @@
 
 ### 이 곡이 샘플링한 원곡은 뭐야? (song_id 525)
 
-Stronger는 Daft Punk의 Harder Better Faster Stronger를 샘플링했습니다[근거 1][근거 3][근거 5]. 또한 Edwin Birdsong의 Cola Bottle Baby도 샘플링했습니다[근거 1].
+Stronger는 Daft Punk의 Harder Better Faster Stronger를 샘플링했습니다[근거 1][근거 3][근거 5]. 또한 Edwin Birdsong의 Cola Bottle Baby도 샘플링했다고 기록되어 있습니다[근거 1][근거 5].
 
 - [근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Stronger — 곡 메타데이터
 - [근거 3] 외부 문서 · Genius 곡 설명 (샘플링 원곡) — Harder Better Faster Stronger by Daft Punk — Genius 곡 설명 (샘플링 원곡)
@@ -53,7 +53,7 @@ Stronger는 Daft Punk의 Harder Better Faster Stronger를 샘플링했습니다[
 
 ### 이 곡 프로듀서는 누구고 어떻게 만들어졌어? (song_id 525)
 
-Stronger의 프로듀서는 Kanye West, MIKE DEAN, Timbaland입니다[근거 1]. Kanye West가 비트를 만들고 오랜 기간 가사를 쓰고 고치는 작업을 반복했습니다[근거 2]. 곡 후반부에는 A-Trak이 4마디 정도의 스크래치 솔로를 넣었습니다[근거 2]. 샘플링한 Daft Punk의 Harder, Better, Faster, Stronger에서 드럼이 들어간 브레이크다운 부분을 샘플로 사용했고, 그 위에 Kanye West가 자신의 드럼을 얹었습니다[근거 3]. 믹싱은 Manny Marroquin이 맡았으며, 샘플을 느리게 하고 잘라 붙이는 과정에서 생긴 글리치를 볼륨 드롭 등으로 수정했습니다[근거 6]. 믹싱 과정에서 샘플이 스테레오 필드에 넓게 퍼지도록 이퀄라이저와 플러그인을 사용해 Kanye West의 보컬이 잘 들리게 했습니다[근거 6].
+Stronger의 프로듀서는 Kanye West, MIKE DEAN, Timbaland입니다[근거 1]. Kanye West가 비트를 만들고 오랜 기간 가사를 쓰고 고치는 작업을 반복했습니다[근거 2]. 곡 후반부에는 A-Trak이 4마디 정도의 스크래치 솔로를 넣었습니다[근거 2]. 샘플링 과정에서 Daft Punk의 Harder, Better, Faster, Stronger의 드럼이 들어간 브레이크다운 부분을 샘플링하고, 그 위에 자신의 드럼을 얹는 방식으로 작업했습니다[근거 3]. 믹싱은 Manny Marroquin이 맡았으며, 샘플을 느리게 하고 잘라 붙이는 과정에서 생긴 글리치를 볼륨 드롭 등으로 수정했습니다[근거 6].
 
 - [근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Stronger — 곡 메타데이터
 - [근거 2] 외부 문서 · Genius 아티스트 검증 주석 (공식 해설) — Stronger by Kanye West — Genius 아티스트 검증 주석 (A-Trak)
@@ -62,7 +62,7 @@ Stronger의 프로듀서는 Kanye West, MIKE DEAN, Timbaland입니다[근거 1].
 
 ### 원곡의 어느 부분을 어떻게 가져다 썼어? (song_id 1267)
 
-Gold Digger는 Ray Charles의 (가사 구절 생략)을 루프 샘플로 사용해 곡의 기본 구조를 만들었습니다[근거 3]. 곡의 도입부에서 Jamie Foxx가 (가사 구절 생략)의 후렴을 인터폴레이션하여 부릅니다[근거 3]. Foxx는 (가사 구절 생략)와 같은 구절을 불렀으며, 이는 원곡의 후렴 부분을 변형한 것입니다[근거 3]. 또한, A-Trak이 (가사 구절 생략)이라는 보컬 스크래치를 코러스에 추가했습니다[근거 3]. 샘플링 방식에 대해선 (가사 구절 생략)의 루프를 중심으로 곡이 구성되었다는 점만 확인되고, 속도나 음높이 조절 등 구체적 가공 방식은 문서에서 확인되지 않습니다. Thunder and Lightning의 "Bumpin’ Bus Stop (Part 1)"도 샘플링되었으나, 어느 부분을 어떻게 썼는지는 문서에서 확인되지 않습니다[근거 1][근거 6].
+Gold Digger는 Ray Charles의 (가사 구절 생략)을 루프 샘플로 사용해 곡의 기본 구조를 만들었습니다[근거 3]. 곡의 도입부에서 Jamie Foxx가 (가사 구절 생략)의 후렴을 인터폴레이션하여 부릅니다[근거 3]. Foxx는 (가사 구절 생략)와 같은 구절을 불렀으며, 이는 원곡의 후렴 부분을 변형한 것입니다[근거 3]. 또한, Thunder and Lightning의 "Bumpin’ Bus Stop (Part 1)"도 샘플링되었으나, 어떤 부분을 어떻게 사용했는지에 대한 구체적인 정보는 문서에서 확인되지 않습니다[근거 1][근거 6].
 
 - [근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Gold Digger — 곡 메타데이터
 - [근거 3] 외부 문서 · 위키백과 — Gold Digger (Kanye West song)
