@@ -56,7 +56,7 @@ html, body { background: #08080c; }
 [data-testid="stSidebarHeader"] { position: absolute; top: .55rem; right: .6rem; height: auto; min-height: 0;
   padding: 0; margin: 0; z-index: 2; }
 [data-testid="stSidebarUserContent"] { padding-top: 1.1rem; }
-.sl-brand { display:flex; align-items:center; gap:.55rem; font-weight:800; font-size:1.25rem; letter-spacing:-.02em; }
+.sl-brand { display:flex; align-items:center; gap:.55rem; font-weight:800; font-size:1.25rem; letter-spacing:-.02em; margin-bottom:.75rem; }
 .sl-side-now { display:flex; gap:.7rem; align-items:center; padding:.6rem; margin:.4rem 0 .2rem;
   border:1px solid var(--line); border-radius:14px; background: rgba(255,255,255,.04); }
 .sl-side-now img { width:52px; height:52px; border-radius:10px; object-fit:cover; }
