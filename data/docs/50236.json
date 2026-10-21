@@ -1,0 +1,472 @@
+{
+ "song_id": 50236,
+ "full_title": "The Party & The After Party by The Weeknd",
+ "queries": [
+  "The Party & The After Party The Weeknd song",
+  "Master of None Beach House song",
+  "House of Balloons album",
+  "Jeremy Rose music producer",
+  "The Weeknd",
+  "Rainer music producer"
+ ],
+ "candidates": [
+  {
+   "title": "House of Balloons",
+   "url": "https://en.wikipedia.org/?curid=31822579",
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trilogy (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=37284162",
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours til Dawn Tour",
+   "url": "https://en.wikipedia.org/?curid=63163166",
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Master of None (song)",
+   "url": "https://en.wikipedia.org/?curid=82937045",
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Master of None",
+   "url": "https://en.wikipedia.org/?curid=47366661",
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beach House (album)",
+   "url": "https://en.wikipedia.org/?curid=9858614",
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Beach House discography",
+   "url": "https://en.wikipedia.org/?curid=54068490",
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beach House",
+   "url": "https://en.wikipedia.org/?curid=8756630",
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "House of Balloons / Glass Table Girls",
+   "url": "https://en.wikipedia.org/?curid=62480993",
+   "query": "House of Balloons album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thursday (album)",
+   "url": "https://en.wikipedia.org/?curid=32793325",
+   "query": "House of Balloons album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Black Balloon (album)",
+   "url": "https://en.wikipedia.org/?curid=6052589",
+   "query": "House of Balloons album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jeremy (song)",
+   "url": "https://en.wikipedia.org/?curid=1728643",
+   "query": "Jeremy Rose music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jeremy Renner",
+   "url": "https://en.wikipedia.org/?curid=4148655",
+   "query": "Jeremy Rose music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "English Rose (album)",
+   "url": "https://en.wikipedia.org/?curid=14228729",
+   "query": "Jeremy Rose music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chad & Jeremy",
+   "url": "https://en.wikipedia.org/?curid=2405997",
+   "query": "Jeremy Rose music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jeremy Olander",
+   "url": "https://en.wikipedia.org/?curid=45137914",
+   "query": "Jeremy Rose music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "The Weeknd",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hurry Up Tomorrow",
+   "url": "https://en.wikipedia.org/?curid=77790446",
+   "query": "The Weeknd",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "The Weeknd",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jack White (music producer)",
+   "url": "https://en.wikipedia.org/?curid=6147674",
+   "query": "Rainer music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Flesh and Blood (Roxy Music album)",
+   "url": "https://en.wikipedia.org/?curid=1298920",
+   "query": "Rainer music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Electronic dance music",
+   "url": "https://en.wikipedia.org/?curid=2924002",
+   "query": "Rainer music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Purple Rain (album)",
+   "url": "https://en.wikipedia.org/?curid=505052",
+   "query": "Rainer music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Rain (entertainer)",
+   "url": "https://en.wikipedia.org/?curid=1536200",
+   "query": "Rainer music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-50236",
+   "title": "The Party & The After Party by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-the-party-and-the-after-party-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this two part song, Abel gives temporary love, sex, and drugs to a girl who desperately wants it. During the party, Abel’s not only willing, but more than happy to serve this girl.\n\nHowever, once he’s got her falling for him, Abel begins to show his true colors during the afterparty. Both the destructive lifestyle he lives and the come down from the drugs he’s taken have a toll on Abel when nobody’s looking.\n\nThe hook samples “Master of None” from Beach House’s 2006 self-titled album.\n\nThe first part is the “party” which was produced by Jeremy Rose, The Weeknd’s early producer. Originally the track was only one part, but after the two split another producer added on the second part, the “after party.” Rose was not compensated nor given credit for his contribution to the song.",
+   "collected_at": "2026-10-21T09:32:05+00:00"
+  },
+  {
+   "doc_id": "genius-song-151233",
+   "title": "Master of None by Beach House — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Beach-house-master-of-none-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song depicts a character who moves from fling to fling, but is left feeling empty. The title refers to the line, “jack of all trades, master of none” referring to his many lays but lack of a true companion. With a kicking kit beat, a flowing melody and dreamy vocals this is a stand-out track on their debut self titled album Beach House.",
+   "collected_at": "2026-10-21T09:32:05+00:00"
+  },
+  {
+   "doc_id": "genius-song-2926619",
+   "title": "Airports by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-airports-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The trend of Weeknd leaks continue with “Airports,” a demo for his March 2011 track, “The Party & The After Party.” The similar verses are accompanied by an eight minute instrumental, indicating that it’s unfinished.",
+   "collected_at": "2026-10-21T09:32:06+00:00"
+  },
+  {
+   "doc_id": "genius-ann-250706",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/250706",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "While not initially known when this song was released, Abel would later elaborate on “birds” in his song “The Birds (Part 1)” from his second mixtape, Thursday.\n\nAbel describes himself as a bird, a free soul and someone who can’t be held down, in this case with serious commitment. This girl’s bad for people like Abel who only want a one-night stand.\n\nShe makes herself appealing by attempting to live the lifestyle of Abel, his friends, and other partygoers. Abel will accept this in the short term, but can’t take her as more than a hookup.\n\nIn addition, Abel may be referring to this girl giving oral sex to a man, a practice in which the person gets on their knees to give the blowjob.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-213256",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/213256",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As heard in “The Party,” the lines of coke are being taken by presumably the girl Abel’s with. She snorts so much cocaine that her nose is always red, like Rudolph the Red Nosed Reindeer.\n\nAbel hints at a possible relationship that he’s ok with, but the girls he attracts are just like him, druggies and not really looking for love. While he may be serious in this instance,  he may never get to introduce this girl to his mother not only because she doesn’t love Abel,  but because she’ll probably die of a drug overdose first.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-238703",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/238703",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This girl’s love for sex and drugs will continue to fuel her energy and feelings towards Abel. He knows she wants both and is more than willing to supply her with them.\n\n“Lines” refer to the lines of cocaine that are being taken at this party. In the second verse, inhaling can be heard rather than the word “ride,” as the song is intertwined somebody sniffing cocaine.\n\nIn addition, there is a gunshot on the chorus the moment he says “I know you know I know you wanna…” which could imply “shooting up”, or taking heroin.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-213261",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/213261",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Other girls don’t understand what Abel sees in this girl, as she’s clearly heartless.\n\nAbel’s addicted to the sex she provides. None of those other girls have gotten her blowjob from a her, they’ve never felt her “love.”",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8411497",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8411497",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Instead of wanting a relationship that both know isn’t real, Abel wants to make this girl feel good for the night by just doing drugs and having sex with her. If she would just give in, he could pleasure her, even if it’s temporary.\n\nThe girl already knows he has the drugs, too. Abel just wants them to take advantage of the time they have together.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2308324",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2308324",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Physically rolling on the floor while having sex with this girl from the party, Abel’s also “rolling” on ecstasy, which he’s used to by now.\n\nHe’ll clean up the mess they’ve made, but only after they’ve tripped some more. Looking at how “gone” he already is, he regrets taking so much ecstasy.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-238754",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/238754",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There is no call important enough to take Abel away from sex and this girl when she’s with him, even his mom.\n\nAbel’s mom probably knows he lives this dangerous life. When she calls him and when he doesn’t pick up, she desperately tries to keep calling. Abel isn’t doing this to hurt his mom as he’s truly addicted to this lifestyle.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-250705",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/250705",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This girl may be popular among others, but Abel’s got what she needs. He know’s that she’ll come to Abel regardless of who she can attract, making Abel the dominant figure of the two.\n\nA paradox exists here in which she has power over many, as “everybody wants her,” yet still falls victim to one person: Abel.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16110962",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16110962",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The entire instrumental of the first part of this song is based around a pitched-up sample of Beach House’s 2006 track “Master of None”, with the chorus being a sample of the vocals from that song’s hook.\n\nhttps://www.youtube.com/watch?v=s2YiUTh9dj4",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1414238",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1414238",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This track begins with the implication that this girl wants drugs and sex, all of which Abel knows all too well.\n\nAbel’s prepared to do both, as he usually is. He’s not going to stop her, as she knows what she wants, unless she wants him to do something differently. Being an adult and making the choice to stay with him, he won’t help her if she decides to back out.\n\nThe phrase “Bout it, bout it” could be a subtle nod to Master P’s “Bout it, Bout it 2.”",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1691546",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1691546",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Louis Vuitton or “Louie V” is a high-end fashion brand.\n\nAbel describes the presumably wealthy (or gold-digging) tattooed female that has come to him for sex and drugs. Her persona is elevated, both literally and mentally as she’s taller than others in her heels. She’s also the center of attention as described in the next lines.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-213267",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/213267",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel’s drownin' from the smoke in the room, but he’s still focused on his girl. If she isn’t reciprocating, he’s going to interpret this as her not interested in him.\n\nIf he feels this way, he’ll “drown” from his wrist by  injecting himself with some other mind altering substance, such as heroin, to take away the pain.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-22571628",
+   "title": "The Party & The After Party by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/22571628",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here in this verse, Abel describes his experiences with having sex with a woman where there can enjoy each other in peace. Abel also says that they can complicate things with an orgy, but can also make do with her.",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "wiki-en-31822579",
+   "title": "House of Balloons",
+   "url": "https://en.wikipedia.org/wiki/House_of_Balloons",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "The Party & The After Party The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "House of Balloons is the debut mixtape by the Canadian singer-songwriter the Weeknd. It was self-released free of charge on March 21, 2011, through his own record label, XO. House of Balloons was commercially reissued in 2012 through Republic Records as the first disc of the Weeknd's compilation album Trilogy, and was reissued in its original version with all samples present in 2021.\nAfter releasing music under aliases in 2009, the Weeknd met with several producers, including Cirkut, Illangelo, and Jeremy Rose in 2010 and 2011 in Toronto, where songs on the mixtape were created. In January 2011, Doc McKinney and Illangelo became the project's primary producers. House of Balloons is an alternative R&B record that incorporates elements of dream pop, electro, rock, pop, and other genres. The lyrics symbolize the Weeknd's experiences in Toronto, and describe drug abuse, sexual encounters, and parties.\nThe Weeknd performed at select venues and music festivals throughout 2011 to promote House of Balloons, and the songs \"Wicked Games\" and \"Twenty Eight\" – the latter a bonus track included in the 2012 reissue – were released as singles. \"Wicked Games\" was the Weeknd's debut single and peaked at 53 on the Billboard Hot 100. In the United States, House of Balloons made its first appearance on the Billboard 200 more than 10 years after its release, peaking at 113, but had more success on Billboard's Top R&B/Hip-Hop Albums chart, peaking at number 37.\nHouse of Balloons received widespread acclaim; music critics praised its dark aesthetic, production, and lyrical content. House of Balloons was shortlisted for the 2011 Polaris Music Prize, and it was frequently listed as one of the best projects of 2011. The Weeknd's anonymity during the project's rollout is attributed to fueling his popularity growth, inspiring artists to use the same approach. House of Balloons is also cited as altering the R&B genre, with its darker production, lyricism, and vocals contrasting with the more-upbeat tone of late-2000s-decade R&B.\nIn 2010, the Weeknd met producer Jeremy Rose through mutual friends in Toronto. After the Weeknd freestyled over some of Rose's instrumentals, Rose asked him if he wanted to work together on a \"dark R&B project\". Their sessions led to the conception of the first part of \"The Party & the After Party\", \"What You Need\", \"Loft Music\", and an early version of \"The Morning\". Rose left the project due to creative differences, but allowed the Weeknd to use the songs they produced under the condition Rose would receive production credits. In December, the Weeknd met Canadian producer Illangelo during one of the latter's daily studio sessions. Their first studio session together led to the creation of an early version of \"Glass Table Girls\" and songs that appear on the Weeknd's second mixtape, Thursday (2011). The Weeknd met producer Cirkut through a mutual friend, and they created \"High for This\" in one day. \"Wicked Games\" was written by the Weeknd and Rainer Millar-Blanchaer, who he met through mutual friends, and they wrote the track in Millar-Blanchaer's home studio.\nRecording for House of Balloons shifted between studios in Toronto, including McKinney's private studio and Illangelo's personal room in Dream House Studios. Illangelo said the constant change in environment turned each song into a \"collage of different equipment\", making mixing each song into one body of work a challenge. According to the Weeknd in a 2016 interview, he frequently used drugs to support himself when he made his earlier projects. Songs from House of Balloons would be lengthy due to the Weeknd speaking his thoughts during recording sessions.\nThe Weeknd found inspiration from 1980s music while creating House of Balloons. He said Deftones heavily inspired the mixtape, alongside his other mixtapes released in 2011, Thursday and Echoes of Silence. In a 2013 interview with Complex, the Weeknd said House of Balloons was not mixed or mastered, attributing the decision to him viewing it as a mixtape rather than an album. He also said 14 tracks were planned for the mixtape before he lent some tracks to the Canadian rapper Drake for Drake's album Take Care (2011).\nHouse of Balloons is categorized as an alternative R&B record that incorporates elements of other genres, such as dream pop, electro, rock, hip-hop, trip hop, lo-fi, pop, and gothic rock. The Weeknd's mixing of genres with samples reflects a movement of black pop/R&B artists interacting with music from white, indie, pop, and rock artists. Symbolizing his experiences in Toronto, House of Balloons explores but does not romanticize the loneliness of partying at night, detailing late-night sexual and drug escapades, the aftermath of partying, and hedonistic fantasies.\nHouse of Balloons opens with an \"eerie, ominous\" ringing sound in \"High for This\", a dark wave and bedroom R&B song that begins with soft, whispered vocals and an echoing instrumental and later takes a darker tone, adding a comman",
+   "collected_at": "2026-10-21T09:32:07+00:00"
+  },
+  {
+   "doc_id": "wiki-en-82937045",
+   "title": "Master of None (song)",
+   "url": "https://en.wikipedia.org/wiki/Master_of_None_(song)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Master of None\" is a song by American dream pop duo Beach House from their debut studio album, Beach House (2006), which was released through Carpark Records. It was released as a promotional single on September 17, 2007, through Bella Union. Written by lead vocalist and keyboardist Victoria Legrand, the song is arranged in a funk-leaning rhythm with supporting instruments including a synthesizer and a guitar.\nTo promote \"Master of None\" and its accompanying album, Beach House released two music videos for the song in January and July 2007. The song has been received well by critics, who complimented its sound atmosphere and considered it a highlight from Beach House. Since its release, the song was sampled by Canadian singer The Weeknd and has also been featured on media such as The Future (2011) and the Netflix-original series of the same name (2015). It has later received certifications in New Zealand and in the United Kingdom.\n\n## Background and composition\nIn 2004, lead vocalist Victoria Legrand moved from her birthplace of Paris to Baltimore after being dissatisfied with theater school, and she later met guitarist Alex Scally in the city, and both would also be in a band at the time: Daggerhearts, which would later disband in 2005 due to \"dysfunctionality\". In spite of this, both members still decided to create music together, and Scally often invited Legrand to his house to hang out or to write music.\nThey began recording their self-titled debut album over a two-day period in 2005 in Scally's basement, which reportedly cost about $1,000. They wrote several songs beforehand during the summer of that year, with the high temperatures at the time making this process \"go slower\". In August 2006, their song \"Apple Orchard\" was featured as the 34th entry on Pitchfork's Infinite Mixtape series, which would help them earn international recognition. \"Master of None\", the fourth track from the band's debut album, has a \"slightly funkier rhythm\" supported by \"radiant\" synthesizers and \"dreamy\" guitars. Legrand's \"most soulful\" voice in the song \"temporarily breaks the album's strangely ritualistic spell\", with the overall track relying on reverb.\n\n## Promotion and release\nBeach House's self-titled debut studio album was released on October 3, 2006, with \"Master of None\" appearing as its fourth track. Three days later, on October 6, Beach House announced on their website that a music video for \"Master of None\" was being filmed, stating that it would feature people from their hometown, Baltimore. In January 2007, the band released said music video for \"Master of None\", which was directed by Justin Durel. They released another video for the track in July 2007, which was directed by Dan Sully and coincided with the official release of their self-titled album in the United Kingdom. The song was later released as a promotional single on September 17, 2007, by Bella Union.\n\n## Reception and legacy\nVicky Eacott from Gigwise named \"Master of None\" as a highlight track from Beach House's self-titled album, additionally calling it \"similarly beautiful and atmospheric\" as its preceding track \"Apple Orchard\". In 2013, John Everhart of Stereogum named \"Master of None\" as the second best Beach House song, stating that \"[Victoria's] magnificent lyrics often get lost in the rather beguiling amalgamation of slide guitars and vintage synthesizers, but dig deeper and they're enigmatic yet engaging\". Max Savage Levenson from Paste named it the third best Beach House song in 2015, complimenting \"its insanely catchy melody\".\n\"Master of None\" was sampled by Canadian singer The Weeknd for his song \"The Party & The After Party\", which is from his debut mixtape House of Balloons (2011). It was also featured on Miranda July's 2011 drama film The Future. The song was later used in the Netflix show of the same name. On July 24, 2025, \"Master of None\" received a gold certification in New Zealand. On April 3, 2026, the song received a silver certification by the British Phonographic Industry (BPI), denoting a total of 200,000 units sold in the United Kingdom based on sales and streaming figures.\n\n## Personnel\nCredits adapted from the liner notes of Beach House.\nBeach House\n\nVictoria Legrand – vocals, various instruments\nAlex Scally – various instruments\nProduction\n\nRob Girardi – recording, mixing\nAdam Cooke – recording\nRusty Santos – mastering\n\n## Primary sources\nIn the text, these references are preceded by a double dagger (‡):\n\n## Works cited\nNewmark, Mike (April 13, 2007). \"Victoria Legrand '03 to perform with Beach House\". The Miscellany News. Vol. 80, no. 19. p. 14. Archived from the original on January 2, 2023. Retrieved April 13, 2026.",
+   "collected_at": "2026-10-21T09:33:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-9858614",
+   "title": "Beach House (album)",
+   "url": "https://en.wikipedia.org/wiki/Beach_House_(album)",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Master of None Beach House song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Beach House is the debut studio album by American dream pop duo Beach House. It was released on October 3, 2006, by Carpark Records in North America, Bella Union in Europe, and Mistletone Records in Australia. After meeting each other in 2004 and later splitting from another band the following year, Daggerhearts, members Victoria Legrand and Alex Scally decided to write a set of songs together, as they wanted to form a band. They would record their debut album on a 4-track recording tape in 2005 over a two-day period in Scally's basement.\nBeach House contains nine tracks, featuring a dream pop and indie pop sound, with influences of lo-fi and shoegaze. The instrumentation throughout consists of slide guitars, organs, tambourines and keyboards, which are performed alongside programmed drum rhythms. \"Apple Orchard\", the album's third track, was featured on music publication Pitchfork's Infinite Mixtape series in August 2006, which helped Beach House and their album gain attention and discussion through music blogs. To further promote the album, the duo released two videos for promotional single \"Master of None\", with the second video accompanying the album's official release in the United Kingdom.\nBeach House received positive reviews from contemporary music critics upon release. Since its release, the album has received reissues on vinyl starting in 2007. They later released their second studio album Devotion in February 2008, which would be their final album with Carpark. In 2010, the band were involved in a copyright dispute with British folk trio Tony, Caro and John, over missing attribution for \"Lovelier Girl\"; this was later resolved after discussions. By April 2012, Beach House had sold a total of 24,000 copies in United States, according to Nielsen Soundscan.\n\n## Background and recording\nIn 2004, Victoria Legrand relocated from Paris to Baltimore after being dissatisfied with theater school. She also moved there because a fellow colleague from Vassar College was also living there. That same year, she met Alex Scally through a mutual friend they refer to as Dirk. They first met at the porch of Scally's family home and Legrand handed him a music CD, and by their second meeting they already began recording in Legrand's basement. They often hung out or recorded music at each other's homes, living about 400 feet away from each other. Aside from bonding over music, both of them also maintained day jobs; Scally worked with his father as a carpenter, while Legrand worked as a waitress at a Mexican restaurant. They were also members of another band at the time, Daggerhearts, which would later disband in 2005 due to \"dysfunctionality\".\nAfter Daggerhearts disbanded, Legrand and Scally both decided to continue writing music together, as they wanted to form a band. Scally regularly invited Legrand to his house to try a variety of organs he had used on 4-track recordings, which were kept in storage. They eventually began recording their first album over a two-day period in 2005 in Scally's basement, relying on a 4-track recording tape. During this time, they had used several organs and a guitar to develop their sound. The budget for the recording process was reportedly about $1,000. The duo wrote their first song, \"Saltwater,\" during a hangout at Scally's house, where he played random chords. He described it as an \"insanely natural thing.\" Inspiration for their band name came from \"House on the Hill,\" one of the songs recorded for the album. Several songs were written during the summer of that year, with the high temperatures at the time making the process \"go slower\".\n\n## Music and lyrics\nBeach House has been described as a dream pop and indie pop record, with influences from lo-fi music, shoegaze and drone-pop. Throughout the entire album, elements of slide guitars and organs are frequently used, adding to these elements with Casiotone keyboards, simple programmed drum beats, and bossa nova-like rhythms, drawing comparisons to the musical style of other bands such as Mazzy Star, Galaxie 500, Spiritualized and Slowdive. Legrand's vocals throughout the album were also likened to Nico and Hope Sandoval. The tempos found in the album's tracks range from mid-tempo to downtempo.\nThe instrumentation of the album's \"lazy, drifting\" opening track, \"Saltwater\", consists of a \"sputtering\", synthetic drum machine, distorted guitars and \"incandescent\", decayed organs. Supported by reverb, Legrand begins singing sentimentally, \"Love you all the time / even though you're not mine\" in the song's chorus. The song abruptly ends as Legrand concludes the song with \"You couldn't lose me if you tried\", before transitioning into the next track, \"Tokyo Witch\", which is supported by a \"silvery\" slide guitar and a tambourine-relying beat, along with Legrand's \"wistful sighing\". \"Apple Orchard\" is a psychedelic track that features Legrand's sweeping, ethereal vocals, with its spacious instrumentation relying on slide guitar elements. The lyrics revolve around the alleviation of an \"exhausted, heartbroken sob\", who is conceded in the arms of an old partner, specifically during the song's final lyrics in which Legrand sings, \"Take your time / you can settle down\". \"Master of None\" has a \"slightly funkier rhythm\" which is supported by \"radiant\" synthesizers and \"dreamy\" guitars, additionally relying on reverb, while Legrand's \"soulful\" voice on the track \"temporarily breaks the album's strangely ritualistic spell\". \"Auburn and Ivory\" is an \"aloof\" track with a waltz rhythm that draws from 1960s psychedelic and classical music influences. It is a \"haunting\" track that heavily relies on harpsichord throughout.\n\n\"Childhood\" is the album's most upbeat track, featuring slight incorporations of country music and percussion elements, including a tambourine. The lullaby-like track relies on a simple drum beat and a \"music hall piano part\" in the middle of the song, with its overall lyrics surrounding one being unrequited in love. The slide guitar on the track resembles the soundtrack for the 2002 video game Super Mario Sunshine, according to Aaron Paskon of Spectrum Culture. \"Lovelier Girl\" is a \"swirling, shimmering\" pop track that further demonstrates the album's psychedelic music influences. It is a cover of British psychedelic folk group Tony, Caro and John's 1972 composition \"The Snowdon Song\", which was instead altered by changing its original key, time signature and lyrics. \"House on the Hill\" has a different programmed percussion sound than the rest of the songs on the album, switching simple beats for \"faint\" metallic clangs. It contains an acoustic guitar and an immense organ. The album's closing track, \"Heart and Lungs\", is a \"hazy\" composition of brighter key notes, ending with extended \"gorgeous\" harmonies that fade out. A \"muffled\" piano-relying hidden track plays after a rough minute of silence following \"Heart and Lungs\". This hidden track was later known as \"Rain in Numbers\", and was featured on the duo's compilation album B-Sides and Rarities (2017).\n\n## Promotion and release\nIn August 2006, before the album's official release, Beach House's song \"Apple Orchard\" was featured as the 34th entry on Pitchfork's Infinite Mixtape series. This would help the duo gain an adequate amount of recognition worldwide. It also lead to them being frequently discussed about on music blogs all over the Internet later that same year. Beach House, their self-titled debut studio album, was released on October 3, 2006, through Carpark Records and Bella Union. Before releasing the album, Scally expected it to sell about 500 copies. Three days later, on October 6, the duo announced on their website that a music video for \"Master of None\" was being filmed, stating that it would also feature people from their hometown, Baltimore. In support of the album, they toured throughout November 2006, including a live performance at Cake Shop NYC on November 1 of that year, which was named as publication Stereogum's third favorite live performance of the year.\nIn January 2007, the band released the official music video for \"Master of None\". Directed by Justin Durel, the video is set at a party, filmed in Scally's basement. Around the same month, it was announced that the duo would be the opening act for band Grizzly Bear's show on March 6, 2007; they later added another opening show for the following day. In February 2007, they announced the album's official release through Mistletone Records in Australia, along with a confirmation that new songs were being written. They released another music video for \"Master of None\", which coincided with the official release of the album in the United Kingdom on July 7, 2007. Around the same month, the duo announced that they would be touring with indie pop band Papercuts on some dates. On July 14, the duo performed at the 2007 Pitchfork Music Festival. A year after the album's release, in October 2007, the album saw an availability on white vinyl by HeartBreakBeat Records. In 2010, the album had a remastered reissue by HeartBreakBeat with a run limited to 1,000 copies on black vinyl. In 2012, a pressing on special edition white vinyl was released through Bella Union. By April of that same year, Beach House had sold 24,000 copies in United States, according to Nielsen Soundscan.\n\n## Reception and legacy\nUpon release, Beach House was received well by contemporary music critics. At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream critics, the album received an average score of 73, based on 14 reviews, indicating \"generally favorable reviews\". Responding positively, Mark Pytlik of Pitchfork said that the album evoked a \"recipe of fairground waltzes, ghosted lullabies, and woodland hymnals\". The website also included the album at number sixteen on their list of the top 50 albums of 2006, additionally including \"Apple Orchard\" as the eighth best song of 2006. MacKenzie Wilson of AllMusic prompted that the album's \"exquisiteness [...] should not go unnoticed\", naming it as one of the \"mystical\" indie pop releases of 2006. Jordan Dowling of Drowned in Sound stated that Beach House \"yearns for a simpler life\", guaranteeing that \"it seems within reach\". Peter Lindblad of Lost at Sea called the album a \"beguiling\" project that \"sounds both summery and autumnal\", further comparing it to the musical style of Yo La Tengo.\nA writer from Almost Cool said \"it sounds like a late summer album,\" and acknowledged its listenability during the winter season, stating that it sound \"dark enough that [...] it will sound nice looking out the window to a dusting of snow\". Bernardo Rondeau of Dusted Magazine said it is \"a dream of an album.\" Jennifer Kelly of PopMatters said that these tracks \"emerge from a dense, nebulous drift of reverbed sound\" and complimented that it is \"so exceptionally well-shaped and unitary\". Sarah Liss of Now called it a \"solid debut,\" while Caroline Sullivan of The Guardian called it \"deeply atmospheric, and occassionally stirring,\" though stated that album highlight \"Auburn and Ivory\" demonstrates that its \"atmosphere isn't enough to carry a whole album.\" Some critics also regarded the impossibility of finding song highlights within the album, including Rich Hughes of The Line of Best Fit, who explained that because of the album's short duration, \"the few highlights that are here are worthy of [the listener's] attention,\" proposing that slight modifications to the overall tempos would have made the album more \"memorable\". In a mixed review, Christian Hoard of Rolling Stone claimed that attempting to find any great moments within the album \"often feels like hard work.\"\nIn 2010, four years after the release of Beach House, specifically around the time during the release of the band's third studio album, Teen Dream (2010), British psychedelic folk trio Tony, Caro and John contacted Beach House over the adaptation of the former's track \"The Snowdon Song\" on the latter's album track \"Lovelier Girl\", where they changed the key and time signature, and altering the lyrics, with no attribution given to the former. After amicable discussions on copyright, the authorship of the \"Lovelier Girl\" version of the song was now jointly attributed to Beach House and Tony Doré of the trio. In 2011, the song \"Master of None\" was sampled by Canadian singer The Weeknd for his song \"The Party & The After Party\" off his 2011 debut mixtape House of Balloons. The song was also used in the Netflix show of the same name, as well as featuring in Miranda July's 2011 German-American drama film The Future. For the album's 20th anniversary, Aaron Paskon of Spectrum Culture contended that the album \"was so successful\" in demonstrating the style of the dream pop genre that \"it changed the very nature of dream-pop itself.\"\n\n## Personnel\nCredits adapted from the liner notes of Beach House.\nBeach House\n\nVictoria Legrand – vocals, various instruments\nAlex Scally – various instruments\nProduction\n\nRob Girardi – recording, mixing\nAdam Cooke – recording\nRusty Santos – mastering\nElizabeth Flyntz – photography\n\n## Primary sources\nIn the text, these references are preceded by a double dagger (‡):\n\n## Works cited\nNewmark, Mike (April 13, 2007). \"Victoria Legrand '03 to perform with Beach House\" (PDF). The Miscellany News. Vol. 80, no. 19. p. 14. Archived from the original on April 30, 2026. Retrieved April 30, 2026.\nRose, Charlie (August 5, 2016). Beach House. Charlie Rose. Archived from the original on November 21, 2017. Retrieved July 4, 2026.{{cite AV media}}:  CS1 maint: ref duplicates default (link)",
+   "collected_at": "2026-10-21T09:33:02+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:33:02+00:00"
+}
