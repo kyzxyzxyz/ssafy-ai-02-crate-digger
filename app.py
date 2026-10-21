@@ -4,6 +4,7 @@
 """
 import logging
 import os
+import time
 from pathlib import Path
 
 import streamlit as st
@@ -118,6 +119,7 @@ def song_header(rec):
 def run_collect(rec, add_id=None):
     """문서 수집·색인을 진행 상태와 함께 실행한다 (F2012). 끝나면 수집된 문서 제목을 세션에 남겨 다음 화면에 보여 준다."""
     from src.service.explore import add_song, collect_and_index
+    started = time.monotonic()
     with st.status("문서 수집 시작", expanded=True) as status:
         def say(msg):
             status.update(label=msg)
@@ -131,9 +133,11 @@ def run_collect(rec, add_id=None):
             status.update(label="문서 수집 실패", state="error")
             friendly_error(e)
             return None
-        status.update(label=f"문서 {len(bundle['docs'])}건 수집·색인 완료", state="complete")
+        elapsed = round(time.monotonic() - started)
+        status.update(label=f"문서 {len(bundle['docs'])}건 수집·색인 완료 · {elapsed}초", state="complete")
     ss.collect_log = {
         "song": rec["full_title"],
+        "elapsed": elapsed,
         "titles": sorted({d["title"] for d in bundle["docs"] if d["source_type"] != "genius_annotation"}),
         "n_ann": sum(d["source_type"] == "genius_annotation" for d in bundle["docs"]),
     }
@@ -143,7 +147,7 @@ def run_collect(rec, add_id=None):
 def show_collect_log():
     log = ss.pop("collect_log", None)
     if log:
-        st.success(f"‘{log['song']}’ 문서 수집·색인 완료")
+        st.success(f"‘{log['song']}’ 문서 수집·색인 완료 · {log['elapsed']}초 걸림")
         with st.expander("수집된 문서 보기"):
             st.markdown("\n".join(f"- {t}" for t in log["titles"]) + f"\n- Genius 주석 {log['n_ann']}건")
 
@@ -308,7 +312,7 @@ else:
             render_evidence(r["cited"], empty_note="이 관계를 설명하는 근거가 없습니다.")
             if r["id"] is not None and not r["in_catalog"]:
                 # 사용자에게는 같은 "살펴보기"로 보이게 하고, 기다려야 하는 곡만 미리 알려 준다
-                st.caption("⏳ 처음 여는 곡 · 자료 준비에 약 30초")
+                st.caption("⏳ 자료 수집 후 열림")
             c1, c2 = st.columns([3, 2])  # "이 곡 살펴보기 →"가 줄바꿈되지 않게 넓게
             if r["id"] is None:  # MusicBrainz에만 있는 관계: Genius 곡이 없어 탐색 불가
                 c1.caption("Genius 기록 없음")
