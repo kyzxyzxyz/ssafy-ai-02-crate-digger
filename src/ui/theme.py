@@ -2,7 +2,6 @@
 
 Streamlit 기본 위젯은 그대로 쓰고 CSS로 감싼다. 색은 Genius가 앨범아트에서 뽑아 둔 대표 색을 강조색으로 쓴다.
 """
-import re
 from html import escape
 
 DEFAULT_ACCENT = "#f5a524"
@@ -317,36 +316,3 @@ def mini_result(r, art, current=False):
     return (f"<div class='sl-mini{' now' if current else ''}' title='{escape(r['reason'], quote=True)}'>{pic}"
             f"<div class='tx'><b>{escape(r['title'])}</b><small>{escape(r['artist'])}{year}</small>"
             f"<div class='why'>{escape(r['reason'])}</div></div><span class='go'>›</span></div>")
-
-
-# 표절·샘플링 루머 판정 배지: 답변 첫 줄이 "판정: 사실 / 거짓 / 문서로 확인 불가"이면 색 배지로 바꿔 보여 준다
-_VERDICT_RE = re.compile(r"^\s*\**\s*판정\s*[:：]\s*\**\s*(사실|거짓|문서로\s*확인\s*불가|확인\s*불가)\s*\**\s*[.。]?\s*(?:\n|$)")
-_VERDICTS = {
-    "거짓": ("거짓", "주장이 근거와 맞지 않습니다", "#22c55e"),
-    "사실": ("사실", "근거가 주장을 뒷받침합니다", "#ef4444"),
-    "불가": ("문서로 확인 불가", "판단할 근거가 문서에 없습니다", "#9ca3af"),
-}
-
-
-def split_verdict(answer):
-    """(배지 HTML 또는 '', 판정 줄을 뺀 답변)."""
-    m = _VERDICT_RE.match(answer or "")
-    if not m:
-        return "", answer
-    key = "불가" if "불가" in m.group(1) else m.group(1)
-    label, desc, color = _VERDICTS[key]
-    badge = (f"<div class='sl-verdict' style='--v:{color}'><span class='dot'></span>"
-             f"<b>판정 · {escape(label)}</b><small>{escape(desc)}</small></div>")
-    return VERDICT_CSS + badge, answer[m.end():].lstrip()
-
-
-VERDICT_CSS = """
-<style>
-.sl-verdict { display:inline-flex; align-items:center; gap:.55rem; padding:.45rem .9rem; margin:.1rem 0 .55rem;
-  border-radius:999px; border:1px solid color-mix(in srgb, var(--v) 70%, transparent);
-  background: color-mix(in srgb, var(--v) 18%, rgba(8,8,12,.6)); }
-.sl-verdict .dot { width:.65rem; height:.65rem; border-radius:50%; background: var(--v); flex:none; }
-.sl-verdict b { color:#fff; font-size:.95rem; }
-.sl-verdict small { color: rgba(255,255,255,.75); font-size:.8rem; }
-</style>
-"""

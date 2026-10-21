@@ -5,7 +5,7 @@
       "section": "4.1",
       "name": "로드한 곡 수 = song_meta 청크 수",
       "expected": "같음",
-      "actual": "곡 166 / 청크 166",
+      "actual": "곡 170 / 청크 170",
       "status": "통과",
       "note": ""
     },
@@ -14,7 +14,7 @@
       "section": "4.1",
       "name": "song_meta 재색인 시 청크 수 불변",
       "expected": "변경 0, 청크 수 동일",
-      "actual": "변경 0, 유지 166, 청크 166→166",
+      "actual": "변경 0, 유지 170, 청크 170→170",
       "status": "통과",
       "note": ""
     },
@@ -23,7 +23,7 @@
       "section": "4.1",
       "name": "song_docs 재색인 시 청크 수 불변",
       "expected": "변경·삭제 0, 청크 수 동일",
-      "actual": "변경 0, 삭제 0, 청크 7746→7746",
+      "actual": "변경 0, 삭제 0, 청크 7853→7853",
       "status": "통과",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "section": "4.2",
       "name": "곡 자체 문서 포함",
       "expected": "설명이 있는 곡은 모두 self 문서 보유",
-      "actual": "155/155곡 self 문서 보유, 위키 self 문서 114곡",
+      "actual": "158/158곡 self 문서 보유, 위키 self 문서 116곡",
       "status": "통과",
       "note": ""
     },
@@ -77,7 +77,7 @@
       "section": "4.2",
       "name": "청크 크기·중복 변경 시 청크 수 변화",
       "expected": "설정값에 따라 청크 수가 달라짐",
-      "actual": "전체 분할 기준 {'500/100': 13892, '1000/200': 7746, '1500/300': 5909} | Stronger 실제 색인 1000/200=135, 500/100=249",
+      "actual": "전체 분할 기준 {'500/100': 14081, '1000/200': 7853, '1500/300': 5995} | Stronger 실제 색인 1000/200=135, 500/100=249",
       "status": "통과",
       "note": ""
     },
@@ -88,7 +88,7 @@
       "expected": "k가 클수록 근거가 늘어남",
       "actual": "k=3: 4개 | k=5: 6개 | k=10: 11개",
       "status": "통과",
-      "note": "k=10에서 추가된 근거: I Got a Woman, Gold Digger (Kanye West song), Gold Digger by Kanye West (Ft. Jamie Foxx) — Genius 커뮤니티 주석, Gold Digger (Kanye West song), Gold Digger by Kanye West (Ft. Jamie Foxx) — Genius 곡 설명"
+      "note": "k=10에서 추가된 근거: Gold Digger (Kanye West song), Gold Digger (Kanye West song), Gold Digger by Kanye West (Ft. Jamie Foxx) — MusicBrainz 샘플링 관계 교차 확인, Gold Digger (Kanye West song), Gold Digger (Kanye West song)"
     },
     {
       "id": "T11",
@@ -158,7 +158,7 @@
       "section": "4.5",
       "name": "F2016 Genius·MusicBrainz 교차 확인",
       "expected": "교차 확인 표시가 메타·문서·근거 목록에 반영",
-      "actual": "MusicBrainz 녹음 154/166곡, Genius 샘플 439개 중 교차 확인 118개, MusicBrainz 문서 청크 159개, Stronger 메타에 교차 확인 표기 True",
+      "actual": "MusicBrainz 녹음 154/170곡, Genius 샘플 441개 중 교차 확인 118개, MusicBrainz 문서 청크 159개, Stronger 메타에 교차 확인 표기 True",
       "status": "통과",
       "note": ""
     },
@@ -203,7 +203,7 @@
       "section": "4.7",
       "name": "대표 질문 처리 시간 (NF2001)",
       "expected": "질문당 수 초~20초 이내",
-      "actual": "1.1s, 1.6s, 1.8s",
+      "actual": "2.3s, 3.0s, 2.3s",
       "status": "통과",
       "note": ""
     },
@@ -257,18 +257,17 @@
     {
       "song_id": 525,
       "question": "이 곡이 샘플링한 원곡은 뭐야?",
-      "answer": "Stronger는 Daft Punk의 Harder Better Faster Stronger를 샘플링했습니다[근거 1][근거 3][근거 5][근거 6]. 또한 Edwin Birdsong의 Cola Bottle Baby도 샘플링했습니다[근거 1]. Daft Punk의 Harder Better Faster Stronger 역시 Cola Bottle Baby를 샘플링한 곡입니다[근거 1].",
+      "answer": "Stronger는 Daft Punk의 Harder Better Faster Stronger를 샘플링했습니다[근거 1][근거 3][근거 5]. 또한 Edwin Birdsong의 Cola Bottle Baby도 샘플링했다고 기록되어 있습니다[근거 1][근거 5].",
       "cited": [
         "[근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Stronger — 곡 메타데이터",
         "[근거 3] 외부 문서 · Genius 곡 설명 (샘플링 원곡) — Harder Better Faster Stronger by Daft Punk — Genius 곡 설명 (샘플링 원곡)",
-        "[근거 5] 외부 문서 · MusicBrainz 교차 확인 (CC0) — Stronger by Kanye West — MusicBrainz 샘플링 관계 교차 확인",
-        "[근거 6] 외부 문서 · 위키백과 — Stronger (Kanye West song)"
+        "[근거 5] 외부 문서 · MusicBrainz 교차 확인 (CC0) — Stronger by Kanye West — MusicBrainz 샘플링 관계 교차 확인"
       ]
     },
     {
       "song_id": 525,
       "question": "이 곡 프로듀서는 누구고 어떻게 만들어졌어?",
-      "answer": "Stronger의 프로듀서는 Kanye West, MIKE DEAN, Timbaland입니다[근거 1]. 이 곡은 Kanye West가 비트를 만들고, 여러 달에 걸쳐 가사를 쓰고 고치는 과정을 거쳐 완성되었습니다[근거 2]. 샘플링은 Daft Punk의 Harder Better Faster Stronger에서 가져왔으며, Kanye West는 원곡의 드럼이 들어간 브레이크다운 부분을 샘플링해 자신의 드럼을 얹는 방식으로 작업했습니다[근거 1][근거 3]. 믹싱은 Manny Marroquin이 맡았고, Kanye West와 함께 여러 번의 세션을 거쳐 곡의 사운드를 다듬었습니다[근거 6]. 믹싱 과정에서는 샘플을 느리게 하고 쪼개면서 생긴 글리치를 볼륨 드롭 등으로 수정했고, 샘플이 스테레오 필드에 넓게 퍼지도록 이퀄라이징과 플러그인을 활용했습니다[근거 6].",
+      "answer": "Stronger의 프로듀서는 Kanye West, MIKE DEAN, Timbaland입니다[근거 1]. Kanye West가 비트를 만들었고, 여러 달에 걸쳐 가사를 쓰고 고쳤습니다[근거 2]. 믹싱은 Manny Marroquin이 맡았으며, Kanye West와 함께 여러 번의 세션을 거쳐 곡의 편곡과 악기 구성을 조정했습니다[근거 6]. 샘플링한 Daft Punk의 Harder, Better, Faster, Stronger에서 드럼이 들어간 브레이크다운 부분을 샘플링해 자신의 드럼을 얹었고, 샘플의 드럼과 자신의 드럼이 겹치는 부분을 해결하는 것이 큰 과제였습니다[근거 3]. 믹싱 과정에서 샘플을 느리게 하고 잘라 붙이면서 생긴 글리치를 볼륨 드롭 등으로 수정했습니다[근거 6]. 곡 후반부에는 A-Trak이 4마디 정도의 스크래치 솔로를 넣었습니다[근거 2].",
       "cited": [
         "[근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Stronger — 곡 메타데이터",
         "[근거 2] 외부 문서 · Genius 아티스트 검증 주석 (공식 해설) — Stronger by Kanye West — Genius 아티스트 검증 주석 (A-Trak)",
@@ -278,11 +277,12 @@
     },
     {
       "song_id": 1267,
-      "question": "이 곡이 Ray Charles 노래 표절이라는데 사실이야?",
-      "answer": "판정: 거짓\n\nGold Digger는 Ray Charles의 I've Got a Woman을 샘플링 및 인터폴레이션한 곡입니다[근거 1]. Ray Charles와 Renald Richard가 작곡가로 크레딧에 등재되어 있습니다[근거 1]. Jamie Foxx가 Ray Charles의 창법을 흉내 내어 도입부를 불렀으며, 이는 원곡의 가사를 반전시킨 형태입니다[근거 5]. 또한, 곡 설명에 따르면 Ray Charles의 I've Got a Woman을 인터폴레이션했다고 명시되어 있습니다[근거 1][근거 6]. 따라서 출처를 밝히지 않고 베낀 표절이 아니라, 원곡을 밝히고 공식적으로 사용한 샘플링 및 인터폴레이션 사례입니다.",
+      "question": "원곡의 어느 부분을 어떻게 가져다 썼어?",
+      "answer": "Gold Digger는 Ray Charles의 (가사 구절 생략)을 루프 샘플로 사용해 곡의 기본 구조를 만들었습니다[근거 3]. 곡의 도입부에서 Jamie Foxx가 (가사 구절 생략)의 후렴을 인터폴레이션해 부르며, 이 부분에서 (가사 구절 생략)라는 구절이 등장합니다[근거 3]. Foxx의 보컬은 원곡의 멜로디와 가사를 일부 변형해 재해석한 것으로, 샘플링과 인터폴레이션이 모두 활용되었습니다[근거 2][근거 3]. 샘플의 사용 방식은 루프 형태로 반복되며, Foxx의 보컬은 원곡의 후렴을 재현하는 역할을 합니다[근거 3]. \"Bumpin’ Bus Stop\"의 샘플링 관계는 확인되지만, 어떤 부분을 어떻게 썼는지는 문서에서 확인되지 않습니다[근거 1][근거 6].",
       "cited": [
         "[근거 1] 항목 메타데이터 · 곡 메타데이터 (Genius·MusicBrainz) — Gold Digger — 곡 메타데이터",
-        "[근거 5] 외부 문서 · Genius 커뮤니티 주석 (커뮤니티 해석) — Gold Digger by Kanye West (Ft. Jamie Foxx) — Genius 커뮤니티 주석",
+        "[근거 2] 외부 문서 · 위키백과 — Gold Digger (Kanye West song)",
+        "[근거 3] 외부 문서 · 위키백과 — Gold Digger (Kanye West song)",
         "[근거 6] 외부 문서 · Genius 커뮤니티 주석 (커뮤니티 해석) — Gold Digger by Kanye West (Ft. Jamie Foxx) — Genius 커뮤니티 주석"
       ]
     },

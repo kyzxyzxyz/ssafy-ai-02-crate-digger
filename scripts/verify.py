@@ -167,7 +167,7 @@ def check_docs(rag, songs):
 # ---------------- 4.3 답변과 근거 ----------------
 
 def check_answers(rag):
-    q = "이 곡이 Ray Charles 노래 표절이라는데 사실이야?"
+    q = "원곡의 어느 부분을 어떻게 가져다 썼어?"
     lists = {}
     for k in (3, 5, 10):
         ev = rag.retrieve({"song_id": GOLD_DIGGER, "question": q, "top_k": k})["evidences"]
@@ -320,7 +320,10 @@ def check_nonfunctional(times):
            ", ".join(f"{t:.1f}s" for t in times), max(times) < 20)
 
     from dotenv import dotenv_values
-    secrets = [v for k, v in dotenv_values(ROOT / ".env").items() if k in ("GMS_API_KEY", "GENIUS_ACCESS_TOKEN") and v]
+    # .env가 없고 환경 변수로만 키를 넣은 경우에도 검사가 빈 목록으로 통과하지 않게 둘 다 본다
+    keys = ("GMS_API_KEY", "GENIUS_ACCESS_TOKEN")
+    secrets = {v for k, v in dotenv_values(ROOT / ".env").items() if k in keys and v}
+    secrets |= {os.environ[k] for k in keys if os.environ.get(k)}
     skip = {".env", "chroma_db", "cache", ".git", "__pycache__"}
     leaked = []
     for p in ROOT.rglob("*"):
