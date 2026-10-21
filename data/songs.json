@@ -9742,7 +9742,7 @@
         "genres": [
           "r&b",
           "contemporary r&b",
-          "soul"
+          "alternative r&b"
         ]
       }
     ],
@@ -10101,7 +10101,7 @@
         "genres": [
           "r&b",
           "contemporary r&b",
-          "soul"
+          "alternative r&b"
         ]
       },
       {
@@ -22177,8 +22177,8 @@
         "mb_verified": false,
         "genres": [
           "electronic",
-          "house",
-          "electro"
+          "downtempo",
+          "house"
         ]
       }
     ],
@@ -25356,7 +25356,7 @@
         "genres": [
           "electronic",
           "house",
-          "dance"
+          "french house"
         ]
       },
       {
@@ -25715,6 +25715,2078 @@
       "mbid": "f42e84ef-f23e-4b8c-b3a1-8f407be68ea5",
       "url": "https://musicbrainz.org/recording/f42e84ef-f23e-4b8c-b3a1-8f407be68ea5",
       "checked": 1
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 2851948,
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "featured_artists": [
+      "Daft Punk"
+    ],
+    "full_title": "Starboy by The Weeknd (Ft. Daft Punk)",
+    "url": "https://genius.com/The-weeknd-starboy-lyrics",
+    "album": "Starboy",
+    "release_date": "2016-09-21",
+    "release_year": 2016,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Daft Punk"
+    ],
+    "writers": [
+      "Guy-Manuel de Homem-Christo",
+      "Thomas Bangalter",
+      "DaHeala",
+      "The Weeknd",
+      "Doc McKinney",
+      "Cirkut"
+    ],
+    "credits": {
+      "Mastered At": [
+        "Sterling Sound"
+      ],
+      "Mixed At": [
+        "MixStar Studios"
+      ],
+      "Copyright ©": [
+        "Republic Records",
+        "XO Records",
+        "Universal Music Group"
+      ],
+      "Phonographic Copyright ℗": [
+        "Republic Records",
+        "XO Records",
+        "Universal Music Group"
+      ],
+      "Vocals": [
+        "The Weeknd"
+      ],
+      "Video Producer": [
+        "Julien LeMaitre"
+      ],
+      "Video Executive Producer": [
+        "Nina Soriano"
+      ],
+      "Video Editor": [
+        "Nick Rondeau"
+      ],
+      "Video Director": [
+        "Grant Singer"
+      ],
+      "Video Colorist": [
+        "Bryan Smaller"
+      ],
+      "Recording Engineer": [
+        "Doc McKinney",
+        "Florian Lagatta",
+        "Josh Smith (Engineer)"
+      ],
+      "Publisher": [
+        "Red Brick Songs",
+        "Mykai Music",
+        "Daft Music",
+        "Cirkut Breaker",
+        "Anthem Entertainment",
+        "New World Music",
+        "Because Music",
+        "Kobalt Music",
+        "Universal Music Group",
+        "Sal and Co LP",
+        "Prescription Songs",
+        "KMR Music Royalties II SCSP",
+        "Concord Music Group"
+      ],
+      "Mixing Engineer": [
+        "John Hanes",
+        "Șerban Ghenea"
+      ],
+      "Label": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Engineer": [
+        "Cirkut"
+      ],
+      "Co-Producer": [
+        "The Weeknd",
+        "Cirkut",
+        "Doc McKinney"
+      ]
+    },
+    "recording_location": "Gang Studio (Paris, FR) & Conway Recording Studios (Los Angeles, CA)",
+    "pageviews": 9775761,
+    "art_url": "https://images.genius.com/e5926fe79d3129ad62d1c06568d4fbea.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/e5926fe79d3129ad62d1c06568d4fbea.300x300x1.png",
+    "art_colors": [
+      "#a10228",
+      "#031446"
+    ],
+    "description": "“Starboy” is The Weeknd’s realization of his mega-stardom. Transforming from mysterious Canadian act to Billboard mainstay. Abel has come a long way, but with negative consequences in his journey to the top, he has developed mixed feelings towards fame.\n\n“Starboy” potentially marks a new era for The Weeknd. On the release date of the song, Abel posted an Instagram picture with the caption “r.i.p ‘@abelxo,’” marking the turn of his character and sound.\n\nThe song features production from French electronic duo Daft Punk, marking the first collaboration between The Weeknd and Daft Punk, and the latter’s first single since “Give Life Back To Music” was released in early-2014. A month before release Abel and Daft Punk had spent time together in the studio, and it was obviously so fruitful he decided to make one of their collaborations the album’s lead single.\n\n“Starboy” is the title track and lead single from The Weeknd’s third studio album, released on November 25th, 2016.",
+    "samples": [
+      {
+        "id": 103667,
+        "title": "Phoenix",
+        "artist": "A$AP Rocky",
+        "url": "https://genius.com/A-ap-rocky-phoenix-lyrics",
+        "release_year": 2013,
+        "pageviews": 961970,
+        "art_url": "https://images.genius.com/6077103e9d38a005bdae189d39d96c17.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "hip hop",
+          "east coast hip hop",
+          "experimental hip hop"
+        ]
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 3134211,
+        "title": "Ebony",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-ebony-lyrics",
+        "release_year": null,
+        "pageviews": 70901,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 3039459,
+        "title": "One Blood Ruby (Seven Black Diamonds #2)",
+        "artist": "Melissa Marr",
+        "url": "https://genius.com/Melissa-marr-one-blood-ruby-seven-black-diamonds-2-annotated",
+        "release_year": 2017,
+        "pageviews": null,
+        "art_url": "https://assets.genius.com/images/default_cover_image.png",
+        "mb_verified": false
+      },
+      {
+        "id": 2475074,
+        "title": "Out Here",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-out-here-lyrics",
+        "release_year": 2016,
+        "pageviews": 72712,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [
+      {
+        "id": 3614927,
+        "title": "Hurt You",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-and-gesaffelstein-hurt-you-lyrics",
+        "release_year": 2018,
+        "pageviews": 957102,
+        "art_url": "https://images.genius.com/b5f70cbec3159d548e3619048bc8414d.300x300x1.png"
+      },
+      {
+        "id": 9615170,
+        "title": "Succubus",
+        "artist": "Ken Carson",
+        "url": "https://genius.com/Ken-carson-succubus-lyrics",
+        "release_year": 2023,
+        "pageviews": 168333,
+        "art_url": "https://images.genius.com/7691b69f0717dacd9c678521d722160a.300x300x1.png"
+      },
+      {
+        "id": 7305204,
+        "title": "Rap Freestyle",
+        "artist": "Fresh Fade",
+        "url": "https://genius.com/Fresh-fade-rap-freestyle-lyrics",
+        "release_year": 2021,
+        "pageviews": 6252,
+        "art_url": "https://www.canva.com/design/DAEskB_NgLc/ImPQcFB35AU-z42kd51jmw/edit"
+      }
+    ],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "ebd8f597-6191-44c1-a40f-c511e31d7842",
+      "url": "https://musicbrainz.org/recording/ebd8f597-6191-44c1-a40f-c511e31d7842",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 3614919,
+    "title": "Call Out My Name",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Call Out My Name by The Weeknd",
+    "url": "https://genius.com/The-weeknd-call-out-my-name-lyrics",
+    "album": "My Dear Melancholy,",
+    "release_date": "2018-03-30",
+    "release_year": 2018,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Frank Dukes"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Frank Dukes",
+      "Nicolás Jaar"
+    ],
+    "credits": {
+      "Mastered At": [
+        "Chris Athens Masters (Austin, TX)"
+      ],
+      "Mixed At": [
+        "Larrabee Sound Studios"
+      ],
+      "Publisher": [
+        "XO Records",
+        "Alma Road Music",
+        "4AD Music",
+        "Beggars Music",
+        "Wintrup Music",
+        "EMI Music Publishing",
+        "EMI Blackwood Music",
+        "Kobalt Music",
+        "KMR Music Royalties II SCSP",
+        "Sony Music Entertainment",
+        "NyanKingMusic",
+        "Big Deal Music",
+        "Words & Music",
+        "Sam Fam Publishing",
+        "Mattitude Music",
+        "MYNY Music"
+      ],
+      "Mastering Engineer": [
+        "Chris Athens"
+      ],
+      "Video Makeup Artist": [
+        "Mo Meinhart"
+      ],
+      "Video Colorist": [
+        "Simon Bourne"
+      ],
+      "Video Executive Producer": [
+        "Nina Soriano"
+      ],
+      "Video Producer": [
+        "Saul Germaine"
+      ],
+      "Label": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Phonographic Copyright ℗": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Video Director": [
+        "Grant Singer"
+      ],
+      "Assistant Mixing Engineer": [
+        "MaddMix",
+        "David Nakaji"
+      ],
+      "Mixing Engineer": [
+        "Jaycen Joshua"
+      ],
+      "Engineer": [
+        "Shin Kamiyama"
+      ]
+    },
+    "recording_location": null,
+    "pageviews": 3487963,
+    "art_url": "https://images.genius.com/b5f70cbec3159d548e3619048bc8414d.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/b5f70cbec3159d548e3619048bc8414d.300x300x1.png",
+    "art_colors": [
+      "#bc4414",
+      "#7f2c0c"
+    ],
+    "description": "Sampling his Oscar-nominated “Earned It” over a slow piano-driven beat from producer Frank Dukes (who collaborated with The Weeknd on his previous effort Starboy), Abel details his struggles to let go of a past relationship.\n\nAbel explains that, although he is aware that his last lover didn’t put as much effort into the relationship as he did (“wasted my time”), he still wishes deep down that she would need him as much as he still needs her.\n\n‘Call Out My Name’ starts out with a sample from composer Nicolás Jaar, from the opening track Killing Time out of his Sirens (2016) album. It plays around the entire track, providing it with its melancholic-atmospheric vibe.",
+    "samples": [
+      {
+        "id": 54477,
+        "title": "The Birds Pt. 2",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-the-birds-pt-2-lyrics",
+        "release_year": 2011,
+        "pageviews": 797283,
+        "art_url": "https://images.genius.com/b0908335b75e06e2448962b292540ee4.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "r&b",
+          "contemporary r&b",
+          "alternative r&b"
+        ]
+      },
+      {
+        "id": 2866981,
+        "title": "Killing Time",
+        "artist": "Nicolás Jaar",
+        "url": "https://genius.com/Nicolas-jaar-killing-time-lyrics",
+        "release_year": 2016,
+        "pageviews": 11453,
+        "art_url": "https://images.genius.com/be23499d108eb232d73cee751824e55e.300x300x1.png",
+        "mb_verified": false,
+        "genres": [
+          "electronic",
+          "house"
+        ]
+      },
+      {
+        "id": 639914,
+        "title": "Earned It",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-earned-it-lyrics",
+        "release_year": 2014,
+        "pageviews": 1843247,
+        "art_url": "https://images.genius.com/9941dddc6eb4bcadc80973a2a65ae31a.300x300x1.png",
+        "mb_verified": false,
+        "genres": [
+          "r&b",
+          "contemporary r&b",
+          "alternative r&b"
+        ]
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 4431789,
+        "title": "On Top",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-on-top-lyrics",
+        "release_year": null,
+        "pageviews": 20648,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "7cb711e2-5980-4396-9390-e3c32d524126",
+      "url": "https://musicbrainz.org/recording/7cb711e2-5980-4396-9390-e3c32d524126",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 5049949,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Blinding Lights by The Weeknd",
+    "url": "https://genius.com/The-weeknd-blinding-lights-lyrics",
+    "album": "After Hours",
+    "release_date": "2019-11-29",
+    "release_year": 2019,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "The Weeknd",
+      "Max Martin",
+      "Oscar Holter"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Max Martin",
+      "Oscar Holter",
+      "DaHeala",
+      "Belly"
+    ],
+    "credits": {
+      "Mastered At": [
+        "The Mastering Palace, NYC"
+      ],
+      "Mixed At": [
+        "MixStar Studios"
+      ],
+      "Video SFX Department": [
+        "Mathematic"
+      ],
+      "Video Steadicam Operator": [
+        "Niels Lindelien"
+      ],
+      "Video Graphic Designer": [
+        "Aleksi Tammi"
+      ],
+      "Keyboards": [
+        "The Weeknd",
+        "Oscar Holter",
+        "Max Martin"
+      ],
+      "Publisher": [
+        "New World Music",
+        "Warner Music Group",
+        "Kobalt Music",
+        "Warner Chappell Music",
+        "Universal Music Group",
+        "Wolf Cousins",
+        "Sal and Co LP",
+        "MXM Music",
+        "KMR Music Royalties II SCSP",
+        "BOTA Music Publishing"
+      ],
+      "Engineer": [
+        "Shin Kamiyama"
+      ],
+      "Mixing Engineer": [
+        "John Hanes",
+        "Șerban Ghenea"
+      ],
+      "Distributor": [
+        "Universal Music Group"
+      ],
+      "Label": [
+        "Republic Records",
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Phonographic Copyright ℗": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Video 3D Team": [
+        "Oscar Böckerman"
+      ],
+      "Video Sound Designer": [
+        "Akseli Soini"
+      ],
+      "Video Colorist": [
+        "Nicke Jacobsson"
+      ],
+      "Video Post-Production Supervisor": [
+        "Alex Ernst"
+      ],
+      "Video Editor": [
+        "Tim Montana",
+        "Janne Vartia"
+      ],
+      "Video 1st Assistant Director": [
+        "Kenneth Taylor"
+      ],
+      "Video Production Designer": [
+        "Adam William Wilson"
+      ],
+      "Video Key Grip": [
+        "Marlow Nunez"
+      ],
+      "Video Gaffer": [
+        "Nizar Najm"
+      ],
+      "Video Director Of Photography": [
+        "Devin “Daddy” Karringten",
+        "Oliver Miller"
+      ],
+      "Video Producer": [
+        "Sarah Park"
+      ],
+      "Video Executive Producer": [
+        "Saskia Whinney"
+      ],
+      "Video Production Company": [
+        "Somesuch"
+      ],
+      "Video Director": [
+        "Anton Tammi"
+      ],
+      "Recording Engineer": [
+        "John Hanes"
+      ],
+      "Programmer": [
+        "The Weeknd",
+        "Oscar Holter",
+        "Max Martin"
+      ],
+      "Mastering Engineer": [
+        "Kevin Peterson",
+        "Dave Kutch"
+      ],
+      "Guitar": [
+        "The Weeknd",
+        "Oscar Holter",
+        "Max Martin"
+      ],
+      "Drums": [
+        "The Weeknd",
+        "Oscar Holter",
+        "Max Martin"
+      ],
+      "Bass": [
+        "The Weeknd",
+        "Oscar Holter",
+        "Max Martin"
+      ],
+      "Assistant Recording Engineer": [
+        "Sean Klein",
+        "Jeremy Lertola",
+        "Cory Bice"
+      ]
+    },
+    "recording_location": "MXM Studios, Los Angeles, CA & Jungle City Studios, New York, NY, USA",
+    "pageviews": 3218472,
+    "art_url": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.300x300x1.png",
+    "art_colors": [
+      "#cc7813",
+      "#7c0d04"
+    ],
+    "description": "“Blinding Lights” serves as the second single for The Weeknd’s fourth studio album, After Hours. It follows the record’s lead single, “Heartless,” which was released two days prior.\n\nThe track finds Abel in a constant state of distraction that he only gets relief from when in the presence of a significant other, as he sings over an up-tempo electropop instrumental that features large ‘80s-inspired synths and synthwave drums, similar to the sonic direction of his third studio album, Starboy.\n\n“Blinding Lights” was first announced on November 24, 2019, in the trailer for a Mercedes-Benz advertisement. The full commercial debuted minutes after the song’s release and is heavily centered around it. In the ad, The Weeknd drives around in a Mercedes car as the track plays in the background.\n\nThe song leaked on November 26, 2019, a few days before its official release. Abel acknowledged the incident in a tweet, where he confirmed its official release:\n\noh yah… and more new music tonight (in HQ😉)\n\nOn January 21, 2020, the music video was released as a continuation of the visuals from “Heartless,” starting when Abel stopped his manic run through Las Vegas. From there, Abel continues to rip through the city while under the influence of substances. He is seen going to a strip club and driving a Mercedes-Benz AMG-GT.\n\n“Blinding Lights” holds the record for the longest stay on the ranking of all time for a soloist with a 57-week run in the Hot 100’s Top 10, including four weeks at #1, and almost 90 weeks in the chart’s Top 40. It won three Billboard Music Awards for Top Hot 100 Song, Top Radio Song, and Top R&B Song. It was nominated for a Kids' Choice Award. At the 2020 MTV Video Music Awards, The Weeknd took home Video of the Year and Best R&B Video\n\nIn November 2021, the synth-pop anthem made history as the top Billboard Hot 100 song of all time. The Weeknd expressed his gratitude regarding this major milestone:\n\nI don’t think [the success of “Blinding Lights”] has hit me yet. I try not to dwell on it too much. I just count my blessings, and I’m just grateful.\n\nIn 2024, “Blinding Lights” became the first Spotify track to pass the four billion stream mark. In January 2025, Billboard named it the #1 song of the 21st century.",
+    "samples": [
+      {
+        "id": 8575131,
+        "title": "Pulsar City Alarm",
+        "artist": "Adams & Fleisner",
+        "url": "https://genius.com/Adams-and-fleisner-pulsar-city-alarm-annotated",
+        "release_year": 1984,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/ee9b773d77f5aecc3697721e9ef9ba93.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": []
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 727466,
+        "title": "The Hills",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-the-hills-lyrics",
+        "release_year": 2015,
+        "pageviews": 11121403,
+        "art_url": "https://images.genius.com/52d66701b1d98c4ecc52bd34f96e1f23.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 622976,
+        "title": "Young Turks",
+        "artist": "Rod Stewart",
+        "url": "https://genius.com/Rod-stewart-young-turks-lyrics",
+        "release_year": 1981,
+        "pageviews": 164217,
+        "art_url": "https://images.genius.com/d05bf134d472ca0da8966270700265b3.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 118904,
+        "title": "Take on Me",
+        "artist": "a-ha",
+        "url": "https://genius.com/A-ha-take-on-me-lyrics",
+        "release_year": 1985,
+        "pageviews": 1756010,
+        "art_url": "https://images.genius.com/56a49c9c16397594bf4141ef8af2b7f5.300x300x1.png",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [
+      {
+        "id": 10111413,
+        "title": "ТЫ МЕНЯ РАЗЛЮБИ (DONT’T YOU LOVE ME)",
+        "artist": "Pepel Nahudi",
+        "url": "https://genius.com/Pepel-nahudi-dontt-you-love-me-lyrics",
+        "release_year": 2024,
+        "pageviews": 65295,
+        "art_url": "https://images.genius.com/4e9a3f534985b079fd8f577dc8758362.300x300x1.png"
+      },
+      {
+        "id": 7822216,
+        "title": "Brother",
+        "artist": "Anuel AA",
+        "url": "https://genius.com/Anuel-aa-brother-lyrics",
+        "release_year": 2022,
+        "pageviews": 47140,
+        "art_url": "https://images.genius.com/a64b6967c01190010e7f900684f2f27b.300x300x1.png"
+      }
+    ],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+      "url": "https://musicbrainz.org/recording/1a67e215-a19e-40c9-9b12-732de134bf5f",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 460183,
+    "title": "Often",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Often by The Weeknd",
+    "url": "https://genius.com/The-weeknd-often-lyrics",
+    "album": "Beauty Behind the Madness",
+    "release_date": "2014-06-24",
+    "release_year": 2014,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "The Weeknd",
+      "Ben Billions"
+    ],
+    "writers": [
+      "Osman İşmen",
+      "DannyBoyStyles",
+      "Ben Billions",
+      "Belly",
+      "Sabahattin Ali",
+      "Ali Kocatepe",
+      "DaHeala",
+      "The Weeknd"
+    ],
+    "credits": {
+      "Engineered At": [
+        "Bota Studios"
+      ],
+      "Mastered At": [
+        "The Mastering Palace, NYC"
+      ],
+      "Mixed At": [
+        "The Nook Recording Studio"
+      ],
+      "Video Production Supervisor": [
+        "Courtney “Fresh” Carreras"
+      ],
+      "Video Producer": [
+        "Sarah Park"
+      ],
+      "Video Director": [
+        "Sam Pilling"
+      ],
+      "Co-Producer": [
+        "DaHeala"
+      ],
+      "Publisher": [
+        "Red Brick Songs",
+        "New World Music",
+        "Warner Music Group",
+        "Downtown Music",
+        "Schofield’s",
+        "Ultra Records",
+        "Warner Chappell Music",
+        "Universal Music Group",
+        "Sal and Co LP",
+        "BMG",
+        "Kobalt Music",
+        "KMR Music Royalties II SCSP",
+        "Give Thanks Publishing",
+        "Billions Enterprises",
+        "BOTA Music Publishing",
+        "Warner-Tamerlane Publishing Corp.",
+        "XO Records",
+        "Median Blue Music"
+      ],
+      "Phonographic Copyright ℗": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Label": [
+        "XO Records",
+        "Republic Records"
+      ],
+      "Mastering Engineer": [
+        "Dave Kutch"
+      ],
+      "Mixing Engineer": [
+        "Jean-Marie Horvat"
+      ],
+      "Recording Engineer": [
+        "DaHeala"
+      ],
+      "Engineer": [
+        "DaHeala"
+      ],
+      "Background Vocals": [
+        "Nükhet Duru"
+      ],
+      "Guitar": [
+        "Brandon Hollemon"
+      ],
+      "Additional Vocals": [
+        "Nükhet Duru"
+      ],
+      "Vocals": [
+        "The Weeknd"
+      ]
+    },
+    "recording_location": "Bota Studios (Toronto, ON)",
+    "pageviews": 2785408,
+    "art_url": "https://images.genius.com/4e62e1ed9dbe22df4d433ce3fef82d27.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/4e62e1ed9dbe22df4d433ce3fef82d27.300x300x1.png",
+    "art_colors": [
+      "#252523",
+      "#62625e"
+    ],
+    "description": "This song was originally released in 2014 along with the stand-alone records “Or Nah (Remix)” and “Drunk in Love (Remix).”\n\nIn July 2015, it was revealed that this song would appear as the fourth track on The Weeknd’s second studio album, Beauty Behind the Madness.\n\nA demo version of the song leaked on March 29, 2018.",
+    "samples": [
+      {
+        "id": 5624588,
+        "title": "Ben Sana Vurgunum",
+        "artist": "Nükhet Duru",
+        "url": "https://genius.com/Nukhet-duru-ben-sana-vurgunum-lyrics",
+        "release_year": 1978,
+        "pageviews": 46238,
+        "art_url": "https://images.genius.com/de0f9addc3c32cf10a7dec9a8e37d6da.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "jazz"
+        ]
+      }
+    ],
+    "interpolates": [],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+      "url": "https://musicbrainz.org/recording/e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 5273521,
+    "title": "After Hours",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "After Hours by The Weeknd",
+    "url": "https://genius.com/The-weeknd-after-hours-lyrics",
+    "album": "After Hours",
+    "release_date": "2020-02-19",
+    "release_year": 2020,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "The Weeknd",
+      "Illangelo",
+      "DaHeala",
+      "Mario Winans"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Belly",
+      "Mario Winans",
+      "DaHeala",
+      "Illangelo"
+    ],
+    "credits": {
+      "Mastered At": [
+        "The Mastering Palace, NYC"
+      ],
+      "Video VFX Artist": [
+        "Mathematic",
+        "Flawless"
+      ],
+      "Video Graphic Designer": [
+        "Aleksi Tammi"
+      ],
+      "Video Animator": [
+        "Oscar Böckerman"
+      ],
+      "Video Sound Designer": [
+        "Anton Ahlberg",
+        "Akseli Soini"
+      ],
+      "Video Colorist": [
+        "Nicke Jacobsson"
+      ],
+      "Video Post-Production Coordinator": [
+        "Jeff Watterson"
+      ],
+      "Video Post-Production Supervisor": [
+        "Alec Ernest"
+      ],
+      "Video Assistant Editor": [
+        "Tim Montana"
+      ],
+      "Video Editor": [
+        "Janne Vartia"
+      ],
+      "Video Assistant Director": [
+        "Dylan Dugas"
+      ],
+      "Video Production Coordinator": [
+        "Danielle Mandel"
+      ],
+      "Video Production Supervisor": [
+        "Greg Epstein"
+      ],
+      "Video 1st Assistant Director": [
+        "Kenneth Taylor"
+      ],
+      "Video Production Designer": [
+        "Miranda Lorenz"
+      ],
+      "Video Key Grip": [
+        "Marlow Nunez"
+      ],
+      "Video Gaffer": [
+        "Mickey Petersen"
+      ],
+      "Video Steadicam Operator": [
+        "Nick Mueller"
+      ],
+      "Video Director Of Photography": [
+        "Devin “Daddy” Karringten",
+        "Oliver Millar"
+      ],
+      "Video Producer": [
+        "Sarah Park"
+      ],
+      "Video Executive Producer": [
+        "Tim Nash",
+        "Saskia Whinney"
+      ],
+      "Video Production Company": [
+        "Somesuch"
+      ],
+      "Video Director": [
+        "Anton Tammi"
+      ],
+      "Additional Production": [
+        "Mario Winans"
+      ],
+      "Publisher": [
+        "New World Music",
+        "Kobalt Music",
+        "Sony Music Entertainment",
+        "Universal Music Group",
+        "Warner Chappell Music",
+        "Sal and Co LP",
+        "KMR Music Royalties II SCSP",
+        "Hear the Art",
+        "Marsky Music",
+        "Janice Combs Music",
+        "EMI Music Publishing"
+      ],
+      "Keyboards": [
+        "The Weeknd",
+        "DaHeala",
+        "Illangelo"
+      ],
+      "Programmer": [
+        "The Weeknd",
+        "DaHeala",
+        "Illangelo"
+      ],
+      "Distributor": [
+        "Universal Music Group"
+      ],
+      "Label": [
+        "Republic Records",
+        "XO Records"
+      ],
+      "Engineer": [
+        "Shin Kamiyama",
+        "DaHeala",
+        "Illangelo"
+      ],
+      "Phonographic Copyright ℗": [
+        "XO Records",
+        "Universal Music Group",
+        "Republic Records"
+      ],
+      "Copyright ©": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Mixing Engineer": [
+        "Illangelo"
+      ],
+      "Mastering Engineer": [
+        "Kevin Peterson",
+        "Dave Kutch"
+      ]
+    },
+    "recording_location": "Conway Recording Studios (Los Angeles, CA) & Malibu Blue Studio (Malibu, CA)",
+    "pageviews": 2654459,
+    "art_url": "https://images.genius.com/942a0c640c9241c40e91fedc7a94ceb6.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/942a0c640c9241c40e91fedc7a94ceb6.300x300x1.png",
+    "art_colors": [
+      "#a47a4d",
+      "#60101a"
+    ],
+    "description": "“After Hours” is the title track and the third promotional single for The Weeknd’s fourth studio album After Hours. The song addresses a failed relationship that ended in heartbreak and serves as an apology letter for his past transgressions, as he desires reconciliation.\n\nAdditionally, the song’s dark vibes and altered vocals over hard-hitting production are reminiscent of styles seen on Abel’s earlier music such as November 2012’s Trilogy. The track is also thematically similar to songs from that era, as he once again details the pain and anguish associated with heartbreak.\n\nOn February 18, 2020, the day before the track’s release, Abel revealed the album’s cover art and teased the track’s release date via social media.",
+    "samples": [
+      {
+        "id": 11260151,
+        "title": "Moonshine",
+        "artist": "Hoomaan",
+        "url": "https://genius.com/Hoomaan-moonshine-lyrics",
+        "release_year": 2024,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/8433ee081401b395f61e87267262ca47.225x225x1.jpg",
+        "mb_verified": false,
+        "genres": []
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 802541,
+        "title": "Baby, Now That I’ve Found You",
+        "artist": "Alison Krauss",
+        "url": "https://genius.com/Alison-krauss-baby-now-that-ive-found-you-lyrics",
+        "release_year": 1995,
+        "pageviews": 20333,
+        "art_url": "https://images.genius.com/a9f648b6de5d6311e1289961f413029d.300x300x1.jpg",
+        "mb_verified": false
+      },
+      {
+        "id": 3949189,
+        "title": "Opr",
+        "artist": "Gesaffelstein",
+        "url": "https://genius.com/Gesaffelstein-opr-annotated",
+        "release_year": 2011,
+        "pageviews": 10110,
+        "art_url": "https://images.genius.com/b771f8fea2ae15582883fde1aaed5724.300x300x1.jpg",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+      "url": "https://musicbrainz.org/recording/be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 62635,
+    "title": "House of Balloons / Glass Table Girls",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "House of Balloons / Glass Table Girls by The Weeknd",
+    "url": "https://genius.com/The-weeknd-house-of-balloons-glass-table-girls-lyrics",
+    "album": "House of Balloons ",
+    "release_date": "2011-03-21",
+    "release_year": 2011,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Doc McKinney",
+      "Illangelo"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Doc McKinney",
+      "Illangelo",
+      "Siouxsie",
+      "Steven Severin"
+    ],
+    "credits": {
+      "Distributor": [
+        "Universal Music Group"
+      ],
+      "Label": [
+        "Republic Records"
+      ],
+      "Publisher": [
+        "XO Music Publishing",
+        "Universal Music Group",
+        "Hi Fi Asset Acquisition",
+        "Anthem Entertainment",
+        "Hear the Art",
+        "Domino Recording Company",
+        "Sony Music Entertainment"
+      ],
+      "Composer": [
+        "Doc McKinney",
+        "Illangelo",
+        "Siouxsie",
+        "Steven Severin"
+      ],
+      "Lyricist": [
+        "The Weeknd"
+      ],
+      "Mastered At": [
+        "Masterdisk"
+      ],
+      "Mixed At": [
+        "Liberty Studios"
+      ],
+      "Phonographic Copyright ℗": [
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "XO Records"
+      ],
+      "Mixing Engineer": [
+        "Illangelo"
+      ],
+      "Assistant Engineer": [
+        "Matthew Acton"
+      ],
+      "Recording Engineer": [
+        "Doc McKinney",
+        "Illangelo"
+      ]
+    },
+    "recording_location": "Site Sound Studios, Toronto, ON",
+    "pageviews": 1996602,
+    "art_url": "https://images.genius.com/da5c113dd66b79605b1a74911dbb4576.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/da5c113dd66b79605b1a74911dbb4576.300x300x1.png",
+    "art_colors": [
+      "#7f7f7f",
+      "#424242"
+    ],
+    "description": "In the first of many two part songs, Abel describes a drug induced party scene, most likely going on in his former house on 65 Spencer, which was one of the many influences for House of Balloons. In an interview with Rolling Stone, Abel shared the party experience that he and his crew had, (which additionally explains the title of the album and song) saying:\n\nWe’d throw these shitty parties and have girls over, and we’d try to make it celebratory, so we’d have balloons\n\nThe second part of the song, “Glass Table Girls,” hones in on the particular drug activity they had at those parties.\n\nThe track samples the 1980 song “Happy House” by Siouxsie and the Banshees.",
+    "samples": [
+      {
+        "id": 1893669,
+        "title": "Happy House",
+        "artist": "Siouxsie and the Banshees",
+        "url": "https://genius.com/Siouxsie-and-the-banshees-happy-house-lyrics",
+        "release_year": 1980,
+        "pageviews": 69107,
+        "art_url": "https://images.genius.com/973be19b7939affdae0873cc98aa8bf9.300x297x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "post-punk",
+          "new wave",
+          "art rock"
+        ]
+      },
+      {
+        "id": 1956559,
+        "title": "Goreez",
+        "artist": "Ebi",
+        "url": "https://genius.com/Ebi-goreez-lyrics",
+        "release_year": 1990,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/2cddfd3f23aa0710de542e7cbf0d2d45.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": []
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 6126524,
+        "title": "Glass Table Girls (Demo)",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-glass-table-girls-demo-lyrics",
+        "release_year": 2010,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 5320525,
+        "title": "XO (Demo)",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-xo-demo-lyrics",
+        "release_year": null,
+        "pageviews": 6256,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 1113,
+        "title": "Drop It Like It’s Hot",
+        "artist": "Snoop Dogg",
+        "url": "https://genius.com/Snoop-dogg-drop-it-like-its-hot-lyrics",
+        "release_year": 2004,
+        "pageviews": 847890,
+        "art_url": "https://images.genius.com/4763993c60e3ec4e9bfd854fa600869a.300x300x1.jpg",
+        "mb_verified": false
+      },
+      {
+        "id": 1893669,
+        "title": "Happy House",
+        "artist": "Siouxsie and the Banshees",
+        "url": "https://genius.com/Siouxsie-and-the-banshees-happy-house-lyrics",
+        "release_year": 1980,
+        "pageviews": 69107,
+        "art_url": "https://images.genius.com/973be19b7939affdae0873cc98aa8bf9.300x297x1.jpg",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": false,
+      "mbid": null,
+      "url": null,
+      "checked": 0
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 2911554,
+    "title": "Sidewalks",
+    "artist": "The Weeknd",
+    "featured_artists": [
+      "Kendrick Lamar"
+    ],
+    "full_title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar)",
+    "url": "https://genius.com/The-weeknd-sidewalks-lyrics",
+    "album": "Starboy",
+    "release_date": "2016-11-25",
+    "release_year": 2016,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Ali Shaheed Muhammad",
+      "Bobby Raps",
+      "Doc McKinney"
+    ],
+    "writers": [
+      "Bobby Raps",
+      "The Weeknd",
+      "Doc McKinney",
+      "Daniel Wilson",
+      "Kendrick Lamar",
+      "Ali Shaheed Muhammad"
+    ],
+    "credits": {
+      "Mastered At": [
+        "Sterling Sound"
+      ],
+      "Mixed At": [
+        "Larrabee Sound Studios"
+      ],
+      "Engineer": [
+        "Josh Smith (Engineer)",
+        "Doc McKinney"
+      ],
+      "Publisher": [
+        "Mykai Music",
+        "New World Music",
+        "Warner Music Group",
+        "Kobalt Music",
+        "Young Rubbish",
+        "Warner Chappell Music",
+        "Top Dawg Entertainment",
+        "KMR Music Royalties II SCSP",
+        "Hard Working Black Folks Publishing",
+        "Cool Abdul Music",
+        "Concord Music Group",
+        "Anthem Entertainment",
+        "Universal Music Group"
+      ],
+      "Phonographic Copyright ℗": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Copyright ©": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Label": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Mixing Engineer": [
+        "Manny Marroquin",
+        "Chris Galland"
+      ],
+      "Assistant Mixing Engineer": [
+        "Jeff Jackson",
+        "Robin Florent"
+      ],
+      "Lyricist": [
+        "The Weeknd",
+        "Kendrick Lamar"
+      ],
+      "Additional Vocals": [
+        "Daniel Wilson"
+      ]
+    },
+    "recording_location": "Conway Recording Studios (Los Angeles, CA)",
+    "pageviews": 1682643,
+    "art_url": "https://images.genius.com/7aa3bebecdfc0a7f9140c479bcb52182.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/7aa3bebecdfc0a7f9140c479bcb52182.300x300x1.png",
+    "art_colors": [
+      "#a10228",
+      "#031446"
+    ],
+    "description": "On “Sidewalks,” Abel and Kendrick use sidewalks as a metaphor for their path from humble beginnings to fame and fortune.\n\nBoth The Weeknd and Kendrick grew up in less-than-ideal settings. Abel was born in Scarborough, Ontario, Canada, an area with one of the highest crime rates in Greater Toronto, while Kendrick grew up in Compton, California, one of the deadliest cities in the world.",
+    "samples": [
+      {
+        "id": 188466,
+        "title": "You Don’t Know My Name",
+        "artist": "Alicia Keys",
+        "url": "https://genius.com/Alicia-keys-you-dont-know-my-name-lyrics",
+        "release_year": 2003,
+        "pageviews": 414401,
+        "art_url": "https://images.genius.com/939a824fa558a2c8c3953878c7262d47.300x300x1.png",
+        "mb_verified": true,
+        "genres": [
+          "r&b",
+          "contemporary r&b",
+          "soul"
+        ],
+        "mb_url": "https://musicbrainz.org/recording/35a824dc-b915-42da-bc02-9582a10f35a0"
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 178685,
+        "title": "Say Say Say",
+        "artist": "Paul McCartney",
+        "url": "https://genius.com/Paul-mccartney-and-michael-jackson-say-say-say-lyrics",
+        "release_year": 1983,
+        "pageviews": 122516,
+        "art_url": "https://images.genius.com/4c484de04ec8bc30423e54d0e55eab0c.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 6344,
+        "title": "I Wanna Rock",
+        "artist": "Luke",
+        "url": "https://genius.com/Luke-i-wanna-rock-lyrics",
+        "release_year": 1992,
+        "pageviews": 115628,
+        "art_url": "https://images.genius.com/c1db044dc36efb3f22ec1b7884652633.300x297x1.jpg",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "926e2884-e53c-433a-ac97-d876a4260c16",
+      "url": "https://musicbrainz.org/recording/926e2884-e53c-433a-ac97-d876a4260c16",
+      "checked": 1
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 2273458,
+    "title": "Tell Your Friends",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Tell Your Friends by The Weeknd",
+    "url": "https://genius.com/The-weeknd-tell-your-friends-lyrics",
+    "album": "Beauty Behind the Madness",
+    "release_date": "2015-08-24",
+    "release_year": 2015,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Kanye West",
+      "MIKE DEAN",
+      "The Weeknd",
+      "Illangelo",
+      "Che Pope",
+      "Noah Goldstein",
+      "Omar Riad"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Kanye West",
+      "Noah Goldstein",
+      "MIKE DEAN",
+      "Illangelo",
+      "Che Pope",
+      "Robert L. Holmes",
+      "Carl Marshall"
+    ],
+    "credits": {
+      "Engineered At": [
+        "Conway Recording Studios",
+        "DaHeala & Co. Mobile Studios"
+      ],
+      "Mastered At": [
+        "Sterling Sound"
+      ],
+      "Mixed At": [
+        "Conway Recording Studios"
+      ],
+      "Video Producer": [
+        "Nina Soriano"
+      ],
+      "Guitar": [
+        "MIKE DEAN"
+      ],
+      "Co-Producer": [
+        "Illangelo",
+        "MIKE DEAN"
+      ],
+      "Additional Production": [
+        "Noah Goldstein",
+        "Omar Riad"
+      ],
+      "Publisher": [
+        "Canadiana Music",
+        "KMR Music Royalties II SCSP",
+        "BMG Talpa Music",
+        "Harlem Music",
+        "Alien Status Music",
+        "Jenelle Rene Music",
+        "New World Music",
+        "Warner Music Group",
+        "Concord Music Group",
+        "Noah Goldstein Music",
+        "Kobalt Music",
+        "Halwill Music",
+        "EMI Music Publishing",
+        "Donda Music",
+        "Sony Music Entertainment",
+        "BMG",
+        "Warner-Tamerlane Publishing Corp.",
+        "Hear the Art",
+        "Primary Wave",
+        "Please Gimme My Publishing",
+        "Papa George Music",
+        "Kaya and Ethan Music",
+        "EMI Blackwood Music"
+      ],
+      "Phonographic Copyright ℗": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Label": [
+        "Universal Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Engineer": [
+        "DaHeala",
+        "Illangelo"
+      ],
+      "Mixing Engineer": [
+        "Illangelo"
+      ],
+      "Recording Engineer": [
+        "Illangelo"
+      ],
+      "Video Director": [
+        "Grant Singer"
+      ],
+      "Additional Vocals": [
+        "Kanye West",
+        "Future"
+      ],
+      "Additional Engineering": [
+        "Joshua Smith"
+      ]
+    },
+    "recording_location": "Conway Recording Studios (Los Angeles, CA) & No Name Studios (CA)",
+    "pageviews": 1630163,
+    "art_url": "https://images.genius.com/7ca7587cc9411d4c2926a3b5c3f8539a.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/7ca7587cc9411d4c2926a3b5c3f8539a.300x300x1.png",
+    "art_colors": [
+      "#252523",
+      "#62625e"
+    ],
+    "description": "“Tell Your Friends” debuted live on stage in Las Vegas, and was followed by the release of a music video just days before Beauty Behind the Madness was due to release. The video also featured visuals for the album’s intro, “Real Life.”\n\nThe song has our Canadian crooner inviting listeners to take a real look at his lifestyle – Abel has nothing to hide. Self destruction, chasing fame, relationships with women and drugs are all major themes throughout the album. The track was produced by Kanye West, who approached Abel first.\n\nEveryone’s a character on my album, and [Kanye’s] production, voice, and input is a character, too. There’s so much detail in his sessions, and he definitely helped craft who I’ve been, subconsciously, for the past few years. To actually be with him and talk to him and work with him, it’s just like coming to life…Kanye needed to be on this album, because I feel like I’m going through what he’s been going through—reinventing himself and pushing the boundaries. And he looks at himself as pop. He says, “I’m a pop artist. You can’t put me in one category.\"\n\nIn addition to producing this track, Kanye also styled Abel for his GQ shoot where he sported the first Yeezy Collection with Adidas.\n\nAlso after much speculation of there being no OVOXO revival,  Drake, the 6 God himself, decided to drop a freestyle remix over top of this song.\n\nThis beat was originally slated for inclusion on Kanye West’s unreleased 2014 album So Help Me God. West later released an unfinished track with this beat called “When I See It” to SoundCloud.",
+    "samples": [
+      {
+        "id": 4346070,
+        "title": "Can’t Stop Loving You",
+        "artist": "Soul Dog",
+        "url": "https://genius.com/Soul-dog-cant-stop-loving-you-lyrics",
+        "release_year": 1976,
+        "pageviews": 5839,
+        "art_url": "https://images.genius.com/5df2c120a5deddc01c40e6bf8d9199c4.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": []
+      },
+      {
+        "id": 4208793,
+        "title": "Not the One",
+        "artist": "The Madd Rapper",
+        "url": "https://genius.com/The-madd-rapper-not-the-one-lyrics",
+        "release_year": 1999,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/4d95840a12b1b243e0571323c72b0af0.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "hip hop"
+        ]
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 8437735,
+        "title": "When I See It (Demo)",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-when-i-see-it-demo-lyrics",
+        "release_year": 2014,
+        "pageviews": 5794,
+        "art_url": "https://images.genius.com/207bd36057bdb49b813870ff46b79f4e.300x300x1.jpg",
+        "mb_verified": false
+      },
+      {
+        "id": 2475088,
+        "title": "Gone (Tell Your Friends Demo)",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-gone-tell-your-friends-demo-lyrics",
+        "release_year": null,
+        "pageviews": 14395,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 2333256,
+        "title": "When I See It",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-when-i-see-it-lyrics",
+        "release_year": 2015,
+        "pageviews": 61781,
+        "art_url": "https://images.rapgenius.com/dabe4f2a22fba2fa73b763d55f04335f.300x300x1.jpg",
+        "mb_verified": false
+      },
+      {
+        "id": 10041897,
+        "title": "Soul Dog",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-soul-dog-lyrics",
+        "release_year": null,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/207bd36057bdb49b813870ff46b79f4e.300x300x1.jpg",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [
+      {
+        "id": 12927337,
+        "title": "ME + YOU",
+        "artist": "The Kid LAROI",
+        "url": "https://genius.com/The-kid-laroi-me-you-lyrics",
+        "release_year": 2026,
+        "pageviews": 65753,
+        "art_url": "https://images.genius.com/9ee27a2a9e0f3f62106632e88d212fa4.300x300x1.png"
+      }
+    ],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "11275af9-c8bf-4e5c-a62c-f5d88074053a",
+      "url": "https://musicbrainz.org/recording/11275af9-c8bf-4e5c-a62c-f5d88074053a",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 152385,
+    "title": "Kiss Land",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Kiss Land by The Weeknd",
+    "url": "https://genius.com/The-weeknd-kiss-land-lyrics",
+    "album": "Kiss Land ",
+    "release_date": "2013-05-17",
+    "release_year": 2013,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Silkky Johnson"
+    ],
+    "writers": [
+      "The Weeknd",
+      "DaHeala",
+      "DannyBoyStyles",
+      "Jack Holkeboer",
+      "Sébastien Tellier"
+    ],
+    "credits": {
+      "Publisher": [
+        "XO Music Publishing",
+        "Universal Music Group",
+        "Hi Fi Asset Acquisition",
+        "CP Music Group",
+        "Schofield’s",
+        "Concord Music Group"
+      ],
+      "Mixed At": [
+        "Mixsuite UK",
+        "Henson Recording Studios"
+      ],
+      "Mastered At": [
+        "Sterling Sound"
+      ],
+      "Video 1st Assistant Director": [
+        "Joe Suarez"
+      ],
+      "Video Art Director": [
+        "Niko Hovartos"
+      ],
+      "Video Production Designer": [
+        "Niko Hovartos",
+        "Andrew Baird"
+      ],
+      "Video Executive Producer": [
+        "Randi Wilens"
+      ],
+      "Video Producer": [
+        "Mary Ann Tanedo"
+      ],
+      "Video Director": [
+        "Andrew Baird"
+      ],
+      "Label": [
+        "CP Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "CP Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Phonographic Copyright ℗": [
+        "CP Music Group",
+        "Republic Records",
+        "XO Records"
+      ],
+      "Assistant Mixing Engineer": [
+        "Matty Green",
+        "Geoff Swan"
+      ],
+      "Mixing Engineer": [
+        "Mark “Spike” Stent"
+      ],
+      "Recording Engineer": [
+        "DaHeala"
+      ],
+      "Co-Producer": [
+        "The Weeknd"
+      ]
+    },
+    "recording_location": "South Beach Studios, Miami, FL",
+    "pageviews": 1404678,
+    "art_url": "https://images.genius.com/65b7f4d648dbf1a77e1dc66b09becd2b.1000x1000x1.jpg",
+    "art_thumb": "https://images.genius.com/65b7f4d648dbf1a77e1dc66b09becd2b.300x300x1.jpg",
+    "art_colors": [
+      "#09e885",
+      "#e4b14e"
+    ],
+    "description": "On “Kiss Land,” The Weeknd discusses his newfound success and subsequent lifestyle. The song’s dark, moody atmosphere serves as the backdrop for the Abel’s conflicted emotions as he wrestles with his desire for pleasure and the consequences of his actions.\n\nThe song was released on May 17, 2013, and an official music video was uploaded to The Weeknd’s official YouTube account on June 26, 2013. In keeping with the song’s highly-sexual themes, the video features Abel alongside several pornstars, who feature more prominently in the extended version of the video.\n\nServing as the lead single to The Weeknd’s debut studio album of the same name, this is The Weeknd’s first release since the compilation project Trilogy, released in November 2012.",
+    "samples": [
+      {
+        "id": 698497,
+        "title": "La Ritournelle",
+        "artist": "Sébastien Tellier",
+        "url": "https://genius.com/Sebastien-tellier-la-ritournelle-lyrics",
+        "release_year": 2003,
+        "pageviews": 49899,
+        "art_url": "https://images.genius.com/5fc3f7f5a4744ab204815741c0b3f35f.300x300x1.png",
+        "mb_verified": true,
+        "genres": [
+          "electronic",
+          "downtempo",
+          "pop"
+        ],
+        "mb_url": "https://musicbrainz.org/recording/7509553c-34a9-4901-812f-8a1ffbf27a83"
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 9695971,
+        "title": "Relate To (Demo)",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-relate-to-demo-lyrics",
+        "release_year": 2025,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 9695946,
+        "title": "Relate To",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-relate-to-lyrics",
+        "release_year": 2023,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [
+      {
+        "id": 4037351,
+        "title": "John Carpenter",
+        "artist": "XXXTENTACION",
+        "url": "https://genius.com/Xxxtentacion-john-carpenter-lyrics",
+        "release_year": 2014,
+        "pageviews": 9418,
+        "art_url": "https://images.genius.com/9c6094d70aa580e0dd7d9ba0ec343a61.300x300x1.jpg"
+      }
+    ],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "ffbfb9b3-9cf2-4a16-bf04-062c37744def",
+      "url": "https://musicbrainz.org/recording/ffbfb9b3-9cf2-4a16-bf04-062c37744def",
+      "checked": 1
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 2273462,
+    "title": "Acquainted",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Acquainted by The Weeknd",
+    "url": "https://genius.com/The-weeknd-acquainted-lyrics",
+    "album": "Beauty Behind the Madness",
+    "release_date": "2015-08-28",
+    "release_year": 2015,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "The Weeknd",
+      "Illangelo",
+      "DaHeala",
+      "Ben Billions",
+      "DannyBoyStyles"
+    ],
+    "writers": [
+      "DannyBoyStyles",
+      "Ben Billions",
+      "DaHeala",
+      "The Weeknd",
+      "Illangelo"
+    ],
+    "credits": {
+      "Mastered At": [
+        "Sterling Sound"
+      ],
+      "Mixed At": [
+        "Conway Recording Studios"
+      ],
+      "Engineered At": [
+        "Jungle City Studios"
+      ],
+      "Mastering Engineer": [
+        "Tom Coyne"
+      ],
+      "Video VFX Artist": [
+        "Mammal Studios"
+      ],
+      "Video Art Director": [
+        "Clovis Chambaret"
+      ],
+      "Video Production Company": [
+        "The Swordfight"
+      ],
+      "Video Wardrobe Stylist": [
+        "Priscila Santiago",
+        "Billy Walsh"
+      ],
+      "Video Director": [
+        "Nabil Elderkin",
+        "Lamar Taylor",
+        "Justin Benoliel"
+      ],
+      "Distributor": [
+        "Universal Music Group"
+      ],
+      "Video Production Designer": [
+        "Tino Shaedler"
+      ],
+      "Video Colorist": [
+        "Brandon Chavez"
+      ],
+      "Video Director Of Photography": [
+        "Paul Cameron"
+      ],
+      "Video Editor": [
+        "Damion Clayton"
+      ],
+      "Video Steadicam Operator": [
+        "Dana Morris"
+      ],
+      "Video Producer": [
+        "Whitney Jackson"
+      ],
+      "Publisher": [
+        "KMR Music Royalties II SCSP",
+        "Sal and Co LP",
+        "Universal Music Group",
+        "CP Music Group",
+        "Sony Music Entertainment",
+        "Kobalt Music",
+        "Hear the Art",
+        "Billions Enterprises"
+      ],
+      "Phonographic Copyright ℗": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Copyright ©": [
+        "XO Records",
+        "Republic Records",
+        "Universal Music Group"
+      ],
+      "Label": [
+        "XO Records",
+        "Republic Records"
+      ],
+      "Vocals": [
+        "The Weeknd"
+      ],
+      "Engineer": [
+        "Illangelo"
+      ],
+      "Recording Engineer": [
+        "Illangelo"
+      ],
+      "Mixing Engineer": [
+        "Illangelo"
+      ]
+    },
+    "recording_location": "Jungle City Studios (New York, NY) ",
+    "pageviews": 1301813,
+    "art_url": "https://images.genius.com/2a2686af6860e2117e64b688d6275251.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/2a2686af6860e2117e64b688d6275251.300x300x1.png",
+    "art_colors": [
+      "#252523",
+      "#62625e"
+    ],
+    "description": "The Weeknd and Illangelo revive a partnership that started when Illangelo produced The Weeknd’s entire Trilogy of mixtapes. He provided no production on The Weeknd’s 2013 debut album Kiss Land. Ben Billions also contributed to the song’s instrumental.\n\nOriginally recorded as “Girls Born in the 90’s”, “Acquainted” was re-recorded and re-titled after it was leaked with the Billboard chart-topper “Can’t Feel My Face” and “In the Night”.",
+    "samples": [
+      {
+        "id": 1913178,
+        "title": "Girls Born in the 90's",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-girls-born-in-the-90s-lyrics",
+        "release_year": 2015,
+        "pageviews": 304518,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false,
+        "genres": [
+          "r&b",
+          "contemporary r&b",
+          "alternative r&b"
+        ]
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 5869795,
+        "title": "Heavenly Creatures (These Girls)*",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-heavenly-creatures-these-girls-lyrics",
+        "release_year": null,
+        "pageviews": 30061,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 262714,
+        "title": "Devil May Cry",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-devil-may-cry-lyrics",
+        "release_year": 2013,
+        "pageviews": 217596,
+        "art_url": "https://images.genius.com/efcc709d9ec40dc8423561d09949d079.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 5838002,
+        "title": "Heavenly Creatures (Demo)",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-heavenly-creatures-demo-lyrics",
+        "release_year": null,
+        "pageviews": 10645,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "98436671-5859-4fc4-b10f-076a3d2b1d71",
+      "url": "https://musicbrainz.org/recording/98436671-5859-4fc4-b10f-076a3d2b1d71",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 50236,
+    "title": "The Party & The After Party",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "The Party & The After Party by The Weeknd",
+    "url": "https://genius.com/The-weeknd-the-party-and-the-after-party-lyrics",
+    "album": "House of Balloons ",
+    "release_date": "2011-03-21",
+    "release_year": 2011,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "Jeremy Rose",
+      "The Weeknd",
+      "Rainer"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Jeremy Rose",
+      "Rainer",
+      "Victoria Legrand",
+      "Alex Scally"
+    ],
+    "credits": {
+      "Publisher": [
+        "XO Music Publishing",
+        "Universal Music Group",
+        "Hi Fi Asset Acquisition",
+        "BMG Chrysalis",
+        "Wolf Tone"
+      ],
+      "Mastered At": [
+        "Masterdisk"
+      ],
+      "Mixed At": [
+        "Liberty Studios"
+      ],
+      "Distributor": [
+        "Universal Music Group"
+      ],
+      "Assistant Recording Engineer": [
+        "Matthew Acton"
+      ],
+      "Label": [
+        "Republic Records"
+      ],
+      "Phonographic Copyright ℗": [
+        "XO Records"
+      ],
+      "Copyright ©": [
+        "XO Records"
+      ],
+      "Recording Engineer": [
+        "Illangelo",
+        "Doc McKinney"
+      ],
+      "Mixing Engineer": [
+        "Illangelo"
+      ]
+    },
+    "recording_location": "Site Sound Studios, Toronto, ON",
+    "pageviews": 1237537,
+    "art_url": "https://images.genius.com/da5c113dd66b79605b1a74911dbb4576.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/da5c113dd66b79605b1a74911dbb4576.300x300x1.png",
+    "art_colors": [
+      "#7f7f7f",
+      "#424242"
+    ],
+    "description": "In this two part song, Abel gives temporary love, sex, and drugs to a girl who desperately wants it. During the party, Abel’s not only willing, but more than happy to serve this girl.\n\nHowever, once he’s got her falling for him, Abel begins to show his true colors during the afterparty. Both the destructive lifestyle he lives and the come down from the drugs he’s taken have a toll on Abel when nobody’s looking.\n\nThe hook samples “Master of None” from Beach House’s 2006 self-titled album.\n\nThe first part is the “party” which was produced by Jeremy Rose, The Weeknd’s early producer. Originally the track was only one part, but after the two split another producer added on the second part, the “after party.” Rose was not compensated nor given credit for his contribution to the song.",
+    "samples": [
+      {
+        "id": 151233,
+        "title": "Master of None",
+        "artist": "Beach House",
+        "url": "https://genius.com/Beach-house-master-of-none-lyrics",
+        "release_year": 2006,
+        "pageviews": 231120,
+        "art_url": "https://images.genius.com/ac7a97c761417d1fb0da1ec7e21bddf2.300x302x1.jpg",
+        "mb_verified": false,
+        "genres": [
+          "indie pop",
+          "pop"
+        ]
+      }
+    ],
+    "interpolates": [
+      {
+        "id": 2926619,
+        "title": "Airports",
+        "artist": "The Weeknd",
+        "url": "https://genius.com/The-weeknd-airports-lyrics",
+        "release_year": 2016,
+        "pageviews": 18534,
+        "art_url": "https://images.genius.com/f81165c1ef2601f62dc1f591c356de99.300x300x1.png",
+        "mb_verified": false
+      },
+      {
+        "id": 151233,
+        "title": "Master of None",
+        "artist": "Beach House",
+        "url": "https://genius.com/Beach-house-master-of-none-lyrics",
+        "release_year": 2006,
+        "pageviews": 231120,
+        "art_url": "https://images.genius.com/ac7a97c761417d1fb0da1ec7e21bddf2.300x302x1.jpg",
+        "mb_verified": false
+      }
+    ],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": false,
+      "mbid": null,
+      "url": null,
+      "checked": 0
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 4212306,
+    "title": "Lost in the Fire",
+    "artist": "The Weeknd",
+    "featured_artists": [],
+    "full_title": "Lost in the Fire by The Weeknd & Gesaffelstein",
+    "url": "https://genius.com/The-weeknd-and-gesaffelstein-lost-in-the-fire-lyrics",
+    "album": "Hyperion",
+    "release_date": "2019-01-11",
+    "release_year": 2019,
+    "genre": "R&B",
+    "seed_artist": "The Weeknd",
+    "language": "en",
+    "producers": [
+      "The Weeknd",
+      "Nate Donmoyer",
+      "DaHeala",
+      "Gesaffelstein"
+    ],
+    "writers": [
+      "The Weeknd",
+      "Belly",
+      "Nate Donmoyer",
+      "Gesaffelstein",
+      "DaHeala"
+    ],
+    "credits": {
+      "Audio Editor": [
+        "Nate Donmoyer"
+      ],
+      "Keyboards": [
+        "DaHeala"
+      ],
+      "Additional Production": [
+        "Nate Donmoyer"
+      ],
+      "Synthesizer": [
+        "Nate Donmoyer",
+        "Mike Levy (Keyboardist)"
+      ],
+      "Percussion": [
+        "Nate Donmoyer"
+      ],
+      "Phonographic Copyright ℗": [
+        "Sony Music Entertainment",
+        "Columbia Records",
+        "Gesaffelstein"
+      ],
+      "Copyright ©": [
+        "Sony Music Entertainment",
+        "Columbia Records",
+        "Gesaffelstein"
+      ],
+      "Video Producer": [
+        "Maëva Tenneroni"
+      ],
+      "Video Director": [
+        "Manu Cossu"
+      ],
+      "Co-Producer": [
+        "The Weeknd"
+      ],
+      "Label": [
+        "Columbia Records",
+        "Sony Music Entertainment",
+        "XO Records",
+        "Republic Records"
+      ],
+      "Mixing Engineer": [
+        "Șerban Ghenea"
+      ],
+      "Recording Engineer": [
+        "Shin Kamiyama",
+        "Chris Kasych",
+        "Nate Donmoyer"
+      ],
+      "Assistant Recording Engineer": [
+        "Chenao Wang",
+        "Collin Kadlec",
+        "John Hanes"
+      ],
+      "Mastering Engineer": [
+        "Bob Ludwig"
+      ],
+      "Programmer": [
+        "DaHeala"
+      ],
+      "Vocals": [
+        "The Weeknd"
+      ]
+    },
+    "recording_location": null,
+    "pageviews": 1215172,
+    "art_url": "https://images.genius.com/dfc7dbea5f0d24c6aba3a696c2a3b039.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/dfc7dbea5f0d24c6aba3a696c2a3b039.300x300x1.png",
+    "art_colors": [
+      "#000000",
+      "#000000"
+    ],
+    "description": "“Lost in the Fire” is a collaboration between French DJ Gesaffelstein and Canadian singer The Weeknd.\n\nOn the song, Abel sings about his tumultuous relationship with girlfriend Bella Hadid, assuring her that he “can’t lose” her again. He also sings, in explicit detail, about his illustrious sex life with Bella and other lovers. The “fire” is the time period between their initial breakup and reconnection.\n\n“Lost in the Fire” found additional interest when lyrics in Abel’s first verse were interpreted as shots at Drake.\n\nThe track was first teased by Gesaffelstein on January 7, 2019. Abel continued to tease the song on his social media over the next three days. The song ultimately debuted on the third episode of The Weeknd’s Beats 1 Radio show Memento Mori, which aired at midnight on January 11, 2019.",
+    "samples": [
+      {
+        "id": 12584907,
+        "title": "chasing harmony",
+        "artist": "Hiro (saburo hiro)",
+        "url": "https://genius.com/Hiro-saburo-hiro-chasing-harmony-lyrics",
+        "release_year": 2025,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/c4569b5d5ecde5661f2c270b84b8abae.300x300x1.jpg",
+        "mb_verified": false,
+        "genres": []
+      }
+    ],
+    "interpolates": [],
+    "sampled_in": [],
+    "source": "genius",
+    "collected_at": "2026-10-21T09:09:35+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "704c3bd0-e889-42bb-9c34-34c2a79a7060",
+      "url": "https://musicbrainz.org/recording/704c3bd0-e889-42bb-9c34-34c2a79a7060",
+      "checked": 3
     },
     "mb_only_samples": []
   }

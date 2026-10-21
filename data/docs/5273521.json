@@ -1,0 +1,450 @@
+{
+ "song_id": 5273521,
+ "full_title": "After Hours by The Weeknd",
+ "queries": [
+  "After Hours The Weeknd song",
+  "Moonshine Hoomaan song",
+  "After Hours (album)",
+  "The Weeknd",
+  "Illangelo",
+  "Mario Winans"
+ ],
+ "candidates": [
+  {
+   "title": "After Hours (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=63147763",
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "After Hours til Dawn Tour",
+   "url": "https://en.wikipedia.org/?curid=63163166",
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Hurry Up Tomorrow",
+   "url": "https://en.wikipedia.org/?curid=77790446",
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (Richard Marx album)",
+   "url": "https://en.wikipedia.org/?curid=82260310",
+   "query": "After Hours (album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours",
+   "url": "https://en.wikipedia.org/?curid=613021",
+   "query": "After Hours (album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (film)",
+   "url": "https://en.wikipedia.org/?curid=613037",
+   "query": "After Hours (album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Seven Hours After Violet",
+   "url": "https://en.wikipedia.org/?curid=78124048",
+   "query": "After Hours (album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "The Weeknd",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "The Weeknd",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Illangelo",
+   "url": "https://en.wikipedia.org/?curid=37595741",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thursday (album)",
+   "url": "https://en.wikipedia.org/?curid=32793325",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "House of Balloons",
+   "url": "https://en.wikipedia.org/?curid=31822579",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Echoes of Silence",
+   "url": "https://en.wikipedia.org/?curid=33222343",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Mario Winans",
+   "url": "https://en.wikipedia.org/?curid=704710",
+   "query": "Mario Winans",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Winans family",
+   "url": "https://en.wikipedia.org/?curid=788539",
+   "query": "Mario Winans",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "I Don't Wanna Know",
+   "url": "https://en.wikipedia.org/?curid=4349307",
+   "query": "Mario Winans",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "CeCe Winans",
+   "url": "https://en.wikipedia.org/?curid=1177907",
+   "query": "Mario Winans",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Vickie Winans",
+   "url": "https://en.wikipedia.org/?curid=5233374",
+   "query": "Mario Winans",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-5273521",
+   "title": "After Hours by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-after-hours-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“After Hours” is the title track and the third promotional single for The Weeknd’s fourth studio album After Hours. The song addresses a failed relationship that ended in heartbreak and serves as an apology letter for his past transgressions, as he desires reconciliation.\n\nAdditionally, the song’s dark vibes and altered vocals over hard-hitting production are reminiscent of styles seen on Abel’s earlier music such as November 2012’s Trilogy. The track is also thematically similar to songs from that era, as he once again details the pain and anguish associated with heartbreak.\n\nOn February 18, 2020, the day before the track’s release, Abel revealed the album’s cover art and teased the track’s release date via social media.",
+   "collected_at": "2026-10-21T09:19:08+00:00"
+  },
+  {
+   "doc_id": "genius-song-802541",
+   "title": "Baby, Now That I've Found You by Alison Krauss — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Alison-krauss-baby-now-that-ive-found-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Baby, Now That I’ve Found You is a cover of a song by The Foundations. It featured on Alison Kraus 1995 album Now That I’ve Found You: A Collection and appeared in the 2001 Australian comedy film The Castle.",
+   "collected_at": "2026-10-21T09:19:09+00:00"
+  },
+  {
+   "doc_id": "genius-song-3949189",
+   "title": "Opr by Gesaffelstein — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Gesaffelstein-opr-annotated",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Opr“ deals as the second song off Gesaffelstein’s 2011 EP Conspiracy Pt.2. It’s a heavy bass-intensive instrumental song with a rough and distorted bass as part of the main drop and is accompanied by mysterious background sounds.\n\nThe beginning of the song was sampled on The Weeknd’s 2020 record After Hours. The two artists share a long collaboration story together including songs such as “Lost in the Fire“ or “Hurt You“.",
+   "collected_at": "2026-10-21T09:19:10+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+   "title": "After Hours by The Weeknd — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/be86feb1-e0c3-4bed-ba52-0cda476f79a7",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 After Hours (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: Moonshine - Hoomaan: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T09:19:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19086789",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19086789",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel expresses to his partner that he wants the commitment of starting a family and having children together. However, to do this, the couple needs to abandon all “protection” methods during intercourse, such as any contraceptives that can be used to stop pregnancy and plan for beginning a family.\n\nThis is not the first time Abel has proposed this act to his lover.  On his March 2011 track “High for This,” he sings:\n\nWe don’t need no protection\nCome alone, we don’t need attention\n\nAbel also expressed the desire to build a family in a similar manner to “After Hours” on his January 2019 track “Lost in the Fire”:\n\nAnd I just want a baby with the right one\n‘Cause I could never be the one to hide one",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19086835",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19086835",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a double entendre, as he alludes to a previous personality and also addresses his fanbase, telling them that he’s back to his old musical identity. This track is heavily reminiscent of the Kiss Land and Trilogy songs. That matches what he said in the song “Privilege” where he said:\n\nBut I'ma drink the pain away, I’ll be back to my old ways\n\nSo, with this track, not only did we got our Trilogy Abel back, but the heartless Weeknd that we all know, specially because he mentioned his darkest hours, his dark times.\n\nhttps://twitter.com/theweeknd/status/1084223727422898176",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19087007",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19087007",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel starts off this track with commentary on his mortality, a theme that has been explored throughout the course of After Hours' emotional rollout. At the end of the music video for the record’s second single “Blinding Lights,” Abel gets into a car crash after his drug-filled bender that was detailed in the music video of the record’s first single, “Heartless.” However, he seemingly addresses the life-threatening events of those lucid videos as a dream that ends with the beginning of this song, nightmares that are stemming from his distress over the relationship that is the subject of “After Hours.”\n\nThis link between existential and relationship anxiety has also surfaced elsewhere in Tesfaye’s discography. Tracks like “Six Feet Under” and “Die for You” from Abel’s November 2016 record Starboy show Tesfaye expressing angst around his mortality coupled with desperation for a significant other.\n\nMay 2015’s “The Hills” presents Abel in a very similar state to that seen in his “nightmares” from this track, with the track’s music video showing a posthumous Abel who is singing from beyond the grave after a fatal car crash. However, the source of his ire on this track is the overall stress from living in the Hollywood Hills and the fame and fast life that comes with it, whereas Abel sees himself torn up over a relationship on “After Hours.”",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19086841",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19086841",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line possibly draws from Abel’s on and off again relationship with the supermodel Bella Hadid. While the two broke up numerous times before, they got back together in August 2018.  The other woman The Weeknd refers to can be Selena Gomez, his girlfriend during the year of 2017.\n\n\n\nAbel was spotted kissing Selena less than three months after breaking up with Bella, and then again, only two weeks after his breakup with Gomez, he was seen leaving Hadid’s NYC apartment.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19086855",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19086855",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel uses the idiom “a house is not a home” to continue portraying the longing he has for his significant other. The proverb is used to represent the emptiness life can have without others in it with you, with a house being made a “home” by the people you share it with and the memories you create in it with them.\n\nThe saying was first popularized by soul singer Dionne Warwick’s 1964 hit track “A House Is Not A Home.” R&B-soul singer Luther Vandross then recorded his own version of the track in August 1981 which became an instant pop hit and further popularized the term.\n\nFurthermore, this line also flows very well into the following chorus of “Without my baby,” further emphasizing that Abel thinks that his love interest on the track will help to make his life complete.\n\nThis line may also be a reference to Abel’s November 2012 track ‘'Twenty Eight,’' where he sings:\n\nThis house is not a home to you\nBut you decide to go ahead and lay down, lay down\n\nHowever, the meaning of the idiom has been flipped from this track, with Abel wanting his significant other in his home on this track compared to the regret he feels for letting his partner in his “home” on “Twenty Eight.”",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19091093",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19091093",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As the song repeatedly connects the themes of the speaker’s mortality to his feelings about his relationship, it’s not surprising that it turns to the classic trope of comparing romantic love to religious experience. An iconic example of such a metaphor is Romeo’s famous seduction of Juliet.\n\nThe line is reminiscent to one from The Weeknd’s 2015 Fifty Shades of Grey soundtrack contribution, “Where You Belong”:\n\nI feel our souls burnin' up when I’m, inside of you",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19086802",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19086802",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is referring to his track “Wasted Times” on My Dear Melancholy, where he sings\n\nI don’t wanna wake up\nIf you ain’t layin' next to me\n\nHe has previously referred to this line on Travis Scott’s “WAKE UP”, singing\n\nI don’t wanna wake up\nI want you spread out on the sheets\n\nThe use of the past-tense here suggests that Tesfaye means for his listener to interpret these references as parts of a continuous narrative.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19091069",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19091069",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "We’ve seen Abel lying several times on his tracks, going back as far as 2011 on “Montreal”:\n\nCause ain’t nobody feels the way that I feel when I’m alone\nSo if I said that I won’t call\nThe lying comes natural to me\n\nAnd most recently on his 2018 track “Call Out My Name”:\n\nI said I didn’t feel nothing, baby, but I lied\n\nIt is a recurring theme throughout The Weeknd’s many albums seeing him lie about his feelings towards girls. However in this instance, it is speculated to be about the same two girls as on “Call Out My Name”, Bella Hadid and Selena Gomez.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19648182",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19648182",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel has a similar line on the opening track “Alone Again:”\n\nI don’t know if I can be alone again (Alone again)\nI don’t know if I can sleep alone again (Alone again)\n\nIn both examples, Abel claims that it is difficult for him to rest because of heartbreak, and possibly also because of drug withdrawal. Being “alone” is a common theme in After Hours, and Abel uses it to describe the pain he’s experienced after breaking up with his lover and realizing that his attempts of being a “better drug-free man” for her failed, and this has given him problems with insomnia.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-20440167",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/20440167",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Despite being surrounded by multiple women, Abel still feels alone as his former partner is no longer with him. This suggests that Abel is unable to move on even when he is getting unwanted female attention. This line alludes to another track on After Hours, “Save Your Tears:”\n\nI saw you dancing in a crowded room\nYou look so happy when I’m not with you",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19714106",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19714106",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "We can see clearly, especially in his lyrics, Abel has difficulties when sleeping. The sleeplessness is appeared in so many tracks in the album. These sleeping problems are known as Insomnia. Based on the previous line, it’s clear that Abel cannot sleep if he’s not with his lover beside him, significantly the famous model Bella Hadid.\n\nHe referenced Insomnia in a previous tweet when he was in the final touches of the album.\n\nhttps://twitter.com/theweeknd/status/1179812028795543554",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19155047",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19155047",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Aside from trying to accept the truth about the status of his relationship, Abel also gives information on how he tries to get rid of his feelings about the girl he loves. As he portrays in the music videos to “Heartless“ and “Blinding Lights“, the first two singles off his 2020 album After Hours as being a drug-filled trip, he shows himself distracted from reality.\n\nThis is not the first time Abel is mentioning that. He had an imprinting past with taking drugs and likes to use certain drug mentions to create a metaphor. One of his most popular wordplays is the chorus of his 2015 record “Can’t Feel My Face“, where he sings:\n\nI can’t feel my face when I’m with you\nBut I love it, but I love it, oh\nI can’t feel my face when I’m with you\nBut I love it, but I love it, oh\n\nWhile directly talking about cocaine, he uses the drug to describe the feeling he gets when he is together with a certain girl. So he is feeling “high“ with that girl. The first line of the chorus can be used in “After Hours”, meaning that not feeling his face feels unreal and not like reality.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19364833",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19364833",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the “After Hours” album, many of the lyrics show Abel’s regrets on his behaviour, specially towards his lover – Bella Hadid. One example can be the “Hardest to Love” song:\n\n‘Cause I’ve been the hardest to love\nYou’re tryna let me go, (Tryna let me go) yeah",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-25601466",
+   "title": "After Hours by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/25601466",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line could be possibly referencing The Weeknd’s song Coming Down where he states:\n\nI always want you when I’m coming down\n\nThis could mean that, in the past, there were times where he was sober again but now he just never does and stays high at all times.",
+   "collected_at": "2026-10-21T09:19:11+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63147763",
+   "title": "After Hours (The Weeknd song)",
+   "url": "https://en.wikipedia.org/wiki/After_Hours_(The_Weeknd_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"After Hours\" is a song by the Canadian singer-songwriter the Weeknd, from his fourth studio album of the same name. The penultimate track, it was originally released as a promotional single from the album on February 19, 2020, before being sent to US rhythmic radio through XO and Republic Records as its third single six days later. The Weeknd wrote and produced the song with Illangelo, DaHeala, and Mario Winans, with Belly receiving additional writing credits.\n\n## Background and release\nOn February 13, 2020, the Weeknd announced the title of the parent album of the same name as After Hours, following the release of the commercially successful singles \"Heartless\" and \"Blinding Lights\". Five days later on February 18, he announced the release date of the promotional single \"After Hours\" and then revealed the cover art of its parent album. Upon the release of \"After Hours\" on February 19, 2020, the release date of its parent album was also revealed.\nAs of July 2026, the audio of the song on YouTube has over 293 million views.\n\n## Composition and lyrics\n\"After Hours\" is a \"dark, swirling\" and \"ominous\" electro and house composition. According to Sheldon Pearce of Pitchfork, the track \"opens with his old signature style - falsetto, echoes, and recurrent tones - until suddenly it erupts into dance production\".\nThe lyrics of the song discuss the Weeknd's regret of ending a relationship with a former lover, and his desire for them to reconcile and to have children. The song proceeds to hear Weeknd taking responsibility for the relationship's demise, promising that if his former lover were to return to him, he would not disappoint her again.\n\n## Critical reception\nCritics compared its sound to the Weeknd's early Trilogy material. Fan reaction was also favorable. In a weekly round up review, the staff from the music news website BrooklynVegan, described the song as being a \"four-on-the-floor banger.\" Shaad D'Souza of The FADER placed the song on his list of \"The 20 best pop songs right now\", stating \"Abel Tesfaye takes a dip into Trilogy territory with this dank and depressive sex fantasy. I love it!\"\n\n## Commercial performance\n\"After Hours\" entered the Billboard Hot 100 at number 77 on the issue dated February 29, 2020, after two days of tracking. The following week it climbed 57 spots up to number 20 on the chart.\nOn the Rolling Stone Top 100 Songs chart, the song debuted at number 43 on the week ending on February 20, 2020. It later rose to number five on the chart, the following week, on the tracking period ending on February 27, 2020.\nIn the singer's native country of Canada, \"After Hours\" reached number 14 on the Canadian Hot 100. In the United Kingdom, the song reached number 20, becoming the Weeknd's 19th top 40 hit in the nation.\n\n## Personnel\nCredits adapted from Tidal.\n\nThe Weeknd – vocals, songwriting, production, keyboards, programming\nBelly – songwriting\nDaHeala – songwriting, production, keyboards, programming\nIllangelo – songwriting, production, keyboards, programming, engineering, mixing\nMario Winans – songwriting, production\nShin Kamiyama – engineering\nDave Kutch – mastering\nKevin Peterson – mastering",
+   "collected_at": "2026-10-21T09:20:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63102806",
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/wiki/After_Hours_(The_Weeknd_album)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "After Hours is the fourth studio album by the Canadian singer-songwriter the Weeknd. It was released on March 20, 2020, by XO and Republic Records. The standard edition of the album contains no guest appearances, but the deluxe edition features Ariana Grande and the remixes edition features Chromatics and Lil Uzi Vert. Production was primarily handled by the Weeknd alongside a variety of producers, including DaHeala, Illangelo, Max Martin, Metro Boomin, and OPN, most of whom the Weeknd had worked with previously.\nPrior to the album's release, the Weeknd confirmed that After Hours would contrast stylistically with its predecessor, Starboy (2016); some music journalists have noted the album reflects an artistic reinvention for the Weeknd, with the introduction of new wave and dream pop influences. The album's title is borrowed from the 1985 film of the same name, while its artwork and aesthetic was inspired by various other films. Thematically, After Hours explores loneliness, self-loathing, and escapism. It is also the first installment in a trilogy of albums, preceding Dawn FM (2022) and Hurry Up Tomorrow (2025).\nAfter Hours was supported by five singles: \"Heartless\", \"Blinding Lights\", the title track, \"In Your Eyes\", and \"Save Your Tears\". The former two reached number one on the Billboard Hot 100, with the latter's remix with Grande also topping the chart. The album opened with first-week sales of 444,000 album-equivalent units in the U.S. and debuted at number one on the Billboard 200, marking the Weeknd's fourth U.S. number-one album. Internationally, it peaked at number one in 20 countries, including Canada and the United Kingdom. The album received generally positive reviews from critics, with praise for its production and cohesion; some critics named it the Weeknd's best work.\n\n## Background and release\nThe Weeknd first teased that he was working on a new album during a performance in November 2018, telling the crowd that \"Chapter VI was coming soon\". He continued to tease the project on January 12, 2019, by tweeting \"no more daytime music\". His post made fans and media outlets believe that he would continue the darker sounds that were present in his first EP My Dear Melancholy (2018). The Weeknd further teased the album on August 6 of that year by tweeting \"album mode full effect\".\nAfter a five-month period of silence, the Weeknd revealed a snippet of the album's second single \"Blinding Lights\" through a Mercedes-Benz commercial. The next day, he teased the album's lead single \"Heartless\", which was released on November 27, 2019; \"Blinding Lights\" was released two days later. In the hours leading up to the release of \"Heartless\", the Weeknd took to social media to tease the album's era, posting \"the fall starts tomorrow night\" and \"Tonight we start a new brain melting psychotic chapter! Let's go!\"\nOn February 13, 2020, the Weeknd revealed the album's title through a short teaser. On February 19, he revealed the album's artwork and release date, and released its title track as a promotional single. On March 17, the Weeknd unveiled After Hours' tracklist. Hours before the album was released, the Weeknd announced that After Hours was dedicated to longtime fan Lance, the host of the XO Podcast who died the night before. On its release day, the album premiered on the eighth episode of the Weeknd's Apple Music 1 radio show Memento Mori. At the same time, the Weeknd hosted a listening session on Spotify. A deluxe edition of the album, containing five remixes, was surprise released on March 23, 2020. An updated deluxe edition, containing three additional tracks, was released on March 30. A remix EP, featuring the deluxe edition's remixes and an additional remix, was released on April 3.\n\n## Composition\nMusically, After Hours has been described as synth-pop, electropop, new wave, synthwave, R&B, and dream pop. The album also contains elements of electro, electro house, trap, drum and bass, liquid funk, and synth-rock. Lyrically, After Hours explores themes of heartbreak, escapism, loneliness, promiscuity, overindulgence, self-loathing and regret.\nWhen asked about the reason behind the album's title, the Weeknd explained to Variety: \"Oh, there are so many reasons for it. The main reason is these are all emotions and thoughts and feelings that I had late at night – [like the video] is all one night and I'm going through all the emotions, after the club, after the fight and after a long day, it's like these are my thoughts from 3 a.m. to 5 a.m.\"\n\n## Artwork and aesthetic\nThe artwork and aesthetic for the album's promotional material has been described as psychedelic and being inspired by various films, such as: Fear and Loathing in Las Vegas (1998), Joker (2019), Casino (1995), and Uncut Gems (2019), with the last film having a cameo appearance by the Weeknd himself. The title of the album was inspired by the 1985 movie of the same name by Martin Scorsese. The Weeknd's physical appearance in the era has been described by journalists as being red-pigmented, with him consistently maintaining a red suit and specific hairstyle throughout all of the album's promotional material, such as its artwork, music videos, teasers, and live performances, with its music videos and live performances used to create a mini story. The album's overall art direction was primarily handled by the Tammi brothers, with its design being handled by Aleksi Tammi. The album's creative direction was handled by the Weeknd's creative director and childhood friend La Mar Taylor.\n\n## Singles\nOn November 27, 2019, the album's lead single, \"Heartless\", was released digitally on music stores and streaming services. The song was noticeably produced by American record producer Metro Boomin. At the time of its release, it was the Weeknd's first solo single since 2018's \"Call Out My Name\" from the EP My Dear Melancholy (2018). The single peaked at number one on the US Billboard Hot 100 and became the Weeknd's fourth song to top the chart, with it also becoming Metro Boomin's second chart topper that he produced. Its music video was released on December 3, 2019.\n\"Blinding Lights\" was released digitally on music stores and streaming services on November 29, 2019, as the album's second single. The song peaked at number one in 22 countries, including the United States and Canada, where it became the Weeknd's fifth number-one single on the Billboard Hot 100 and the Canadian Hot 100 for four and seven weeks respectively. It also became his first number-one single in Germany for ten weeks, United Kingdom for eight weeks, and Australia for eleven weeks, thus making it his biggest hit single to date. Its music video was released on January 21, 2020. It would later become the Billboard No. 1 Song of All Time in 2021.\nThe album's title track was released as a promotional single on February 19, 2020. The song was later sent to US rhythmic radio on February 25, 2020, as the album's third single.\n\"In Your Eyes\" was released to rhythmic contemporary radio on March 24, 2020, as the album's third single. The song peaked at number 16 on the Billboard Hot 100. Its music video was released on March 23, 2020.\n\"Save Your Tears\" was released to contemporary hit radio in Europe as the album's fourth single on August 9, 2020. It was later released to US rhythmic contemporary radio on November 24, 2020. Following the remix with Ariana Grande, the song peaked at number one on the Billboard Hot 100. The music video for the song was released on January 5, 2021.\n\n## Performances\nOn December 5, 2019, the Weeknd performed \"Heartless\" for the first time on The Late Show with Stephen Colbert with \"Blinding Lights\" receiving its debut performance the following day on the same show. Both performances received positive reactions from critics and audiences, and were compared to those done by Michael Jackson and Prince in the past. On January 22, 2020, the Weeknd performed \"Blinding Lights\" on Jimmy Kimmel Live!. His appearance during the performance on the show was inspired by the events that occurred within the aforementioned single's music video, which was released shortly before his live performance. For his performance on the March 7, 2020, episode of Saturday Night Live, He performed a comedic track alongside Kenan Thompson and Chris Redd, made specifically for the show, titled \"On the Couch\", and the songs: \"Blinding Lights\" and the previously unreleased \"Scared to Live\", the latter of which featured electronic musician Oneohtrix Point Never and interpolates \"Your Song\" by Elton John.\nThroughout 2020, various other performances of the album's songs occurred during major televised events like the 2020 MTV Video Music Awards, the 2020 Time 100 primetime event, the American Music Awards of 2020.\n\n## Teaser and short film\nOn February 13, 2020, the Weeknd released a 48-second teaser that announced the album's title. Journalists noted its resemblance to the digital work done in the 2019 film Uncut Gems, which he had a cameo in.\nA self titled short film for the album was first teased on March 3, 2020, with its release occurring on March 4, 2020. It was directed by Anton Tammi and continued the storyline and aesthetics found in the visuals for \"Heartless\" and \"Blinding Lights\". The film is set shortly after the Weeknd's performance of \"Blinding Lights\" on Jimmy Kimmel Live! (dated January 22, 2020) and features various snippets of the tracks from the album as he navigates a subway. It concludes with the Weeknd seemingly murdering a couple in a secluded elevator. The visual was noted by journalists as being inspired by the films Joker and The Shining. In an interview to Variety in 2020, the Weeknd said that films such as Chinatown, Jacobs Ladder, King of Comedy, Trouble Every Day, Possession, Dressed to Kill and After Hours are referred in the short film.\n\n## Promotional singles and other songs\nOn February 18, 2020, the Weeknd announced the release of the album's title track with the reveal of the album's cover art. The promotional single reached the top 20 of various countries worldwide, including the United States, where it peaked at number 20 on the Billboard Hot 100.\nOn April 7, 2020, a music video for the album's closing track \"Until I Bleed Out\" was released. On July 22, 2020, a music video for the album's fifth track \"Snowchild\" was released. On October 22, 2020, a music video for the album's second track \"Too Late\" was released.\n\n## Tour\nOn February 20, 2020, the Weeknd announced the After Hours Tour, set to span North America and Europe. The tour would have originally lasted throughout the latter half of 2020, beginning on June 11 and ending on November 12. The tour was later postponed to 2021, then to 2022, due to the COVID-19 pandemic. Sabrina Claudio, Don Toliver and Black Atlass were set to open the tour.\nOn October 18, 2021, the Weeknd announced that due to arena constraints, the start of tour would be pushed back to the summer of 2022 and would now be held entirely in stadiums. He also announced that the tour would now be called the After Hours til Dawn Stadium Tour, as it also supports his fifth studio album Dawn FM (2022). In 2025, the tour additionally supported his sixth studio album Hurry Up Tomorrow, which was released that year.\n\n## Super Bowl LV halftime show\nOn November 12, 2020, the Weeknd announced that he would be performing during the Super Bowl LV halftime show. The event took place on February 7, 2021. Dave Meyers executive produced the show, while Roc Nation produced and creatively directed. Hamish Hamilton, the event's annual director since 2010, returned to direct the performance.\n\n## Critical reception\nAfter Hours was met with generally positive reviews from contemporary critics. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 80, based on 20 reviews, indicating \"generally favorable reviews\". Aggregator AnyDecentMusic? gave it 7.7 out of 10, based on their assessment of the critical consensus.\nIn a rave review, The New York Times journalist Jon Caramanica complimented After Hours for its \"sparkled trauma, kaleidoscopic emotional confusion, urgent and panting physical release paired with failed-state romantic dyspepsia\". Writing for Consequence, Candace McDuffie stated that as the Weeknd evolves, \"he continues to reinvent himself, and he knows exactly how to leave fans hooked on havoc\", and After Hours proves that he is \"not done with us yet; in fact, he's just getting started\". Exclaim! reviewer Jacob Carey stated that \"After Hours does feel like the Weeknd's very own version of Vegas – a place where overindulgence, self-loathing and promiscuity are not only welcomed, but encouraged\". The Guardian's Michael Cragg praised the \"sense of narrative cohesion\" on the album, saying that its songs \"bleed into each other\", with the Weeknd exploring new sonic influences. He added that After Hours \"feels like the first Weeknd album in a while to offer up a clear, singular vision rather than something frustratingly abstract\". Writing for The Independent, Roisin O'Connor stated that the album eschews the danceability of its predecessor for \"moody introspection\", and called it \"the music you listen to when the party's over\". O'Connor further compared the album to the Weeknd's previous releases, saying that After Hours \"still delves into a sadboy persona but there's a tinge of remorse that runs through, in comparison to the cold and often cruel tone of earlier cuts\". Luke Morgan Britton of NME called it the Weeknd's \"strongest record in some time\", free of featured artists and \"full of probing self-reflection\".\nJon Dolan of Rolling Stone wrote that After Hours \"has its share of pity-partying\", but also displays vulnerability that \"goes beyond the usual too-beautiful-for-the-world sulking\". Dolan explained that the album strikes the best balance between the \"gloomy melodrama\" of the Weeknd's early EPs or his 2018 release My Dear Melancholy and the \"pop slickness\" of his 2016 album, Starboy, at once lachrymose and sleek, cold but plush, like a lavishly ornamented fallout shelter. Writing for Variety, Jem Aswad branded After Hours the \"most fully realized album\" of the Weeknd's career. He characterized the album's musical style as \"ultra-cinematic keyboards, pulsating sub-bass, hard beats (which are seldom danceable), '80s synthesizer flourishes and caverns of echo, all of which contrast with his high, angelic voice\". Aswad concluded that the album tests the balance \"between innovation and commerciality as much as anyone today\". In less favourable reviews, David Smyth of Evening Standard particularly praised the track \"Blinding Lights\", but found the Weeknd to be \"in a bit of a fug\" on the rest of After Hours. Tom Hull rated the album a B grade, finding it \"remarkably consistent, at least until the closer drags its butt\".\n\n## Commercial performance\nOn March 19, 2020, After Hours broke the record for the most global pre-adds for an album in Apple Music history, with over 1.02 million users pre-adding the album to their libraries. It was the second most-streamed album of 2020 on Spotify.\nAfter Hours debuted at number one on the US Billboard 200 with 444,000 album-equivalent units, which included 275,000 pure album sales. It is the Weeknd's fourth number-one album, and marks the biggest first week sales of 2020 for an album at the time. Additionally, after the album's first week of availability, all 14 songs charted on the US Billboard Hot 100, with ten of them in the top 40, led by \"Blinding Lights\" at number one, and \"In Your Eyes\" debuting the highest, at number 16. The album remained at number one on the Billboard 200 in its second week with 138,000 album-equivalent units, of which 47,000 were pure album sales. It is the Weeknd's third consecutive album to top the chart for multiple weeks. In its third week, the album remained at number one on the Billboard 200 with 90,000 album-equivalent units (including 23,000 pure album sales). Becoming the first album to lead for three consecutive weeks since Post Malone's Hollywood's Bleeding (2019). In its fourth week, After Hours earned 75,000 album-equivalent units (including 20,000 pure album sales), remaining at number one on the Billboard 200 chart. It's the first album to notch four consecutive weeks since Drake's Scorpion (2018). After Hours was the fourth best selling album of 2020 with 2.032 million album-equivalent units, including 480,000 pure copies in the US. In 2021, After Hours was the tenth best selling album of the year in the United States, moved 1,281,000 album-equivalent units, including 99,000 pure copies.\nOn December 6, 2022, After Hours was certified triple platinum by the Recording Industry Association of America (RIAA) for earning over three million album-equivalent units in the US.\nThe album debuted at number one on the UK Albums Chart with over 26,000 units sold, making it the Weeknd's second number one on the chart, five years after Beauty Behind the Madness. It also topped the Canadian Albums Chart of the Weeknd's home country, generating 54,000 album-equivalent units, which marked the biggest first-week album sales of the year. It achieved a total of six non-consecutive weeks atop the chart, the most by a Canadian artist since the Weeknd's own Starboy, which led the chart for seven weeks in 2016–2017.\n\n## Grammy controversy\nDespite the major critical success of After Hours, the Weeknd did not receive any nominations for the 63rd Annual Grammy Awards. On November 24, 2020, he responded by calling the Grammys \"corrupt\" in social media posts, announcing the cancellation of his scheduled live performance at the ceremony. Speculation arose over whether the announcement of his then-upcoming Super Bowl performance, as well as the confusion as to whether he should be nominated as pop or R&B, contributed to the snubs in all the categories he was submitted to by his team. Harvey Mason Jr., interim president of the Recording Academy, responded to the backlash by saying:  We understand that The Weeknd is disappointed at not being nominated. I was surprised and can empathize with what he's feeling. His music this year was excellent, and his contributions to the music community and broader world are worthy of everyone's admiration. We were thrilled when we found out he would be performing at the upcoming Super Bowl and we would have loved to have him also perform on the Grammy stage the weekend before. Unfortunately, every year, there are fewer nominations than the number of deserving artists. But as the only peer-voted music award, we will continue to recognize and celebrate excellence in music while shining a light on the many amazing artists that make up our global community. To be clear, voting in all categories ended well before The Weeknd's performance at the Super Bowl was announced, so in no way could it have affected the nomination process. All Grammy nominees are recognized by the voting body for their excellence, and we congratulate them all.\n\nThe Weeknd later remarked in an interview with Billboard that the snub felt like \"an attack\", asserting: \"Look, I personally don't care anymore. I have three GRAMMYs, which mean nothing to me now, obviously [...] It's not like, 'Oh, I want the GRAMMY!' It's just that this happened, and I'm down to get in front of the fire, as long as it never happens again. I suck at giving speeches anyways. Forget awards shows.\" Despite the Recording Academy announcing the elimination of private nominating committees, the Weeknd said that moving forward with his career, he will prevent his major label executives from submitting his work for Grammy consideration.\nThe Weeknd would later perform at the 67th Annual Grammy Awards after being introduced by Mason Jr., who in his introductory speech declared that the Academy had revised its nominating committee in response to the controversy.\n\n## Sample credits\n\"Scared to Live\" contains interpolations from \"Your Song\", written by Elton John and Bernard Taupin.\n\n## Personnel\nCredits adapted from liner notes.",
+   "collected_at": "2026-10-21T09:20:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-63163166",
+   "title": "After Hours til Dawn Tour",
+   "url": "https://en.wikipedia.org/wiki/After_Hours_til_Dawn_Tour",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "After Hours The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The After Hours til Dawn Tour is the seventh concert tour by the Canadian singer-songwriter the Weeknd. It commenced on July 14, 2022, at Lincoln Financial Field in Philadelphia, United States, and is scheduled to conclude on November 5, 2026, at TM Stadium National in Kuala Lumpur, Malaysia. The tour achieved several venue records in Europe and the Americas, and as of 2025, it is one of the most-attended concert tours and one of the highest-grossing concert tours of all time, earning US$1.004 billion across 153 concerts.\nDesigned to promote his fourth studio album, After Hours (2020), the tour was set to run in arena venues from June 11, 2020, in Vancouver, Canada, to November 16 in London, England. However, following the COVID-19 pandemic, they were postponed to 2021 and 2022, respectively, before being cancelled in favour of stadium venues due to the constraint of arenas. The show was continuously revamped to incorporate the release of his fifth and sixth studio albums, Dawn FM (2022) and Hurry Up Tomorrow (2025), respectively. An accompanying concert film and live album, documenting the November 27, 2022, show at SoFi Stadium, were released in 2023.\n\n## Background\nOn February 20, 2020, the Weeknd announced through social media plans to tour North America and Europe later that year in support of his fourth studio album, After Hours (2020). 88Glam, Sabrina Claudio, and Don Toliver were announced as supporting acts for the tour. The following month, additional concerts were announced in select cities due to demand. In May 2020, following raising concerns of the ongoing COVID-19 pandemic and lockdowns, Live Nation announced plans to postpone all concerts to the following year; rescheduled concerts to commence in June 2021 and conclude in November of the same year. Claudio and Toliver were announced to return as supporting acts, with Toliver only performing for concerts in North America; Black Atlass was announced as co-support for Claudio for European concerts, replacing 88Glam. That November, the National Football League announced the Weeknd would headline the Super Bowl LV halftime show on February 7, 2021. On February 3, 2021, four days prior to the halftime show, the Weeknd and Live Nation announced the tour would be postponed a second time due to the continued concern of the pandemic, with 19 new dates added onto the itinerary for 2022. That October, a third postponement was announced, again for 2022, with venue changes from arenas to stadiums. The Weeknd cited ongoing demand and \"constraints of arenas\" for the change of venue type.\nIn January 2022, the Weeknd released his fifth studio album, Dawn FM. Two months later, the newly-retitled After Hours til Dawn Tour was announced, with Doja Cat serving as supporting act. That May, Doja Cat withdrew from the tour as supporting act, citing required surgery on her tonsils. The following month, Snoh Aalegra, Mike Dean, and Kaytranada were announced as the new support acts. During the September 3, 2022, concert at SoFi Stadium in Inglewood, California, the Weeknd abruptly ended the show only three songs in, claiming to have lost his voice; he promised a full refund of the concert, and a \"real show soon\". He subsequently issued a formal apology on his social media accounts. Twenty-four days later, the rescheduled concert was announced, in addition to a second concert at the venue. That November, concerts in Europe and Latin America were announced. Supplemental shows were subsequently announced due to demand.\nOn February 2, 2023, the Weeknd announced that a concert film, titled The Weeknd: Live at SoFi Stadium, would premiere on HBO Max on February 25. Seven days later, HBO dropped the trailer for the film, and announced it would air the concert on the network, in addition to the streaming service. A live album Live at SoFi Stadium followed on March 3 of the same year. That August, concerts in Australia and New Zealand were announced to take place between November and December of the same year, with Chxrry22 and Dean serving as supporting acts. Due to demand, additional concerts in Australia were announced; two weeks prior to the November 20 kick off in Brisbane, the dates were postponed to 2024, citing \"unforeseen circumstances\". In April 2024, it was announced the concerts in New Zealand were cancelled. That August, select concerts in Melbourne and Sydney were announced with Anna Lunoe added as support act, and dates in Brisbane and Auckland cancelled.\nOn January 31, 2025, the same day his sixth studio album Hurry Up Tomorrow released, concerts in North America were announced, with Dean and Playboi Carti as support acts. That September, additional concerts in Europe and Latin America territories were announced for 2026, with Playboi Carti and Anitta announced as supporting acts, respectively. Additional supplementary dates were subsequently announced. In May 2026, concerts in Asia—promoted as the tour's final leg and called \"Live in Asia\"—were announced. Creepy Nuts and Yousuke Yukimatsu will serve as the supporting acts for select concerts. The following month supplemental concerts in select cities were announced. That June, Prince 85 was announced as an additional supporting act for the concerts at Etihad Stadium. Prince 85 later acted as a support act for July 2026 concerts in Amsterdam.\n\n## Stage and aesthetic\nIn a press release to Variety, the After Hours til Dawn Tour \"will see [the Weeknd's] most ambitious production to date reflecting the creative journey that continues to unfold for both [After Hours and Dawn FM], creating worlds within worlds as we have all been watching unfold in various television performances, music videos and short films bringing these first two pieces of his trilogy to life.\" The Weeknd's creative director and childhood friend La Mar Taylor explained in an interview with Variety that the tour would be theatrical and conceptual, saying: \"There is a linear story between After Hours and Dawn FM, and I think the audience will walk away with different interpretations of the show. To us, that's the whole point.\" Taylor described the production as a journey \"through a cosmic cataclysm that has erupted and plagued the earth. The devastation is widespread and will most likely continue till dawn.\"\n\n## North American leg\nThe stage design had three stages: the main stage, showcasing a row of destroyed buildings modeled after the Weeknd's hometown of Toronto, and a screen behind them showing visuals of a futuristic post-apocalyptic skyline; the main stage leads to a catwalk leading into a quadrangular stage, which features an inflatable moon over its edge and also unites the catwalk leading into a circular stage. The show displays the Weeknd performing in all three of these stages, with dancers dressed in red robes which either perform synchronized dance routines or stand motionless. At the start of the show, during \"Alone Again\" and \"Gasoline\", he wears a mask which the Los Angeles Times described as \"creepy\" and makes him resemble \"a victim of some botched plastic-surgery procedure.\" Several times during the show, LED wristbands provided to each attendant by PixMob lit up.\n\n## European leg\nDuring the European leg of the tour, the LED screen was removed in order to place more building statues, making the previous skyline fully physical. The ruined chrome city is described by The Guardian as \"a vast metallic cityscape\" which consists of ruined landmarks such as Toronto's CN Tower and the Empire State Building. The Weeknd's band members play on top of their own individual buildings, with the Weeknd performing half of the setlist wearing a white coat hoodie and his face concealed by an MF Doom-inspired mask, finally removing his mask before \"Faith\". The first leg's rusty orange destroyed buildings were changed to shiny chrome skyscrapers, with this leg intended to follow Dawn FM's overall theme. The walkway consists of a moon which was present in the first leg of the tour with a Hajime Sorayama statue of the robot present in the 10-year anniversary music video for the titular track of \"Echoes of Silence\" added in the middle of the stage.\nFor the 2026 European leg, the stage production was updated with a new 40-foot gold sculpture created by Hajime Sorayama, replacing the smaller silver statue used during earlier legs of the tour. Unlike the 2023 European leg, the LED screen was reintroduced as part of the stage design. The production also featured golden ruins, immersive visuals, lasers and pyrotechnic effects, continuing the tour's dystopian cityscape aesthetic while incorporating visual elements associated with Hurry Up Tomorrow.\n\n## Latin American leg\nThe skyline behind the band members was removed with a 6-meter high LED screen returning from the North American leg to display visuals for specific songs similarly to the first leg of the tour. The buildings remain chrome coloured with the Sorayama statue, and inflatable moon remain on the stage. The Weeknd's outfit was changed to a sleeveless full body camo suit, with his left arm covered in a metallic arm sleeve along with a metallic helmet with a LED visor, which Complex described as \"Robocop-like.\" The show opened with a dark purple skyline as \"La Fama\" played in a remixed, vocoded version, with the Weeknd originally wearing a black overcoat hoodie for the first two tracks, until October 7, 2023.\n\n## 2022\nAs the show begins, dancers appear from below the set's centerpiece. Then, the Weeknd emerges from one of the buildings, with a clear face mask, alongside a car-length coat. The intro begins with what Variety describes as an electro version of the opener from After Hours, \"Alone Again\". Following this, he comes down the stage with the dancers, where the pace of the tour speeds up, as a new-wave take on \"Gasoline\", from Dawn FM, plays. During the end of \"Gasoline\", the clear mask face is taken off, revealing the Weeknd's face, as he grins at the crowd.\nThe Weeknd continues performing songs from Dawn FM immediately after, as \"Sacrifice\" and \"How Do I Make You Love Me?\" come next, which Rolling Stone writes as if the songs were performed to give both After Hours and Dawn FM \"their due\", referring to the first songs in the set list only being songs from those two albums. After \"How Do I Make You Love Me?\" the Weeknd's 2015 song, \"Can't Feel My Face\", begins playing, as the stage gets engulfed in smoke. Following \"Can't Feel My Face\", he performs his own verse from Kanye West's 2021 song \"Hurricane\".\n\n## 2023\nIn 2023, the tour's visual and physical production was reimagined: towering chrome building sculptures formed a crumbling, post-apocalyptic cityscape in place of the LED skyline used in North America. The aesthetic leaned into dystopian and Gotham-style motifs, with smoke, dramatic lighting, and architectural ruin visuals enhancing the thematic continuity of the After Hours and Dawn FM chapters. During the concerts in Europe, the show retained its theatricality with the Weeknd appearing in a chrome mask that concealed his face for early segments before dramatic removal mid-set, heightening the ritualistic reveal. During Latin American dates, the staging was adjusted: the physical cityscape elements remained, but a large LED wall was installed behind the band to project immersive visual content. Costumes became more experimental: Tesfaye wore a sleeveless camo-style suit combined with a metallic arm sleeve and a LED visor helmet, evoking a sci-fi warrior persona. The mask removal remained a dramatic moment in the performance.\n\n## 2024\nWith the 2024 shows, the framework established in 2023 carried forward with refinements for stadium environments. Lighting design was adjusted for open-air venues, widening sight-lines and intensifying backlight effects. New material from Hurry Up Tomorrow was integrated into the show, leading to some rearrangement of transitions and staging flow to accommodate newer songs. The mask/reveal concept persisted as a structural dramatic pivot.\n\n## 2025\nFor the 2025 concerts, the tour had fully evolved into a stadium spectacle emphasizing scale and immersion. Productions featured dramatic set extensions, enhanced lighting rigs, and seamless visual transitions tying together older and newer material. Shows often began with the Weeknd masked, peeling it off at climactic points in the performance to highlight the contrast between persona and artist. In some concerts, the removal carried symbolic weight, underscored by gestures and declarations of identity onstage. The staging embraced maximalism: sweeping runways into the crowd, large LED arrays, choreographed theatrical cues, dynamic costume contrasts, pyrotechnics, and carefully timed reveal moments combined performance, narrative, and visual artistry into a cinematic experience.\n\n## Boxscore\nThe tour surpassed US$148 million in gross sales and sold more than one million tickets in its first leg across North America. According to Variety, the tour generated over $350 million in gross sales by July 2023. In August 2025, Billboard reported the After Hours til Dawn Tour had grossed $635.5 million in revenue and sold 5.1 million tickets since its 2022 launch, becoming the biggest R&B tour in history, beating previous record holders Beyoncé (Renaissance World Tour, 2023) and Bruno Mars (24K Magic World Tour, 2017–2018). By November 2025, the tour had grossed US$1.004 billion with approximately 7.55 million tickets sold, becoming the highest-earning tour by a male solo artist.\nIn their year-end report for 2025, Billboard recognized the tour as the fourth-best tour of the year. Similarly, Pollstar named the tour as the sixth-most lucrative tour of 2025, with an average gross of US$7.3 million based on 42 reported shows. In June 2026, Billboard reported that concerts held that year had exceeded three million attendees and generated US$440 million in ticket sales.\n\n## Philanthropy\nIn March 2022, the Weeknd launched the XO Humanitarian Fund in collaboration with the World Food Programme (WFP) in an effort to bring 44 million \"back from the brink of famine\". As part of this effort, he donated US$500,000 into the fund, and pledged to donate US$1 per every ticket sold from the tour. That June, Binance announced they were donating US$2 million to the Fund, and by November, it was reported US$5 million had been raised and presented to the WFP. In April 2024, via the foundation, he pledged US$2 million to the WFP in an effort to assist Gaza on the ongoing war within the country. In January of the following year, the Weeknd donated US$1 million in relief funds to Los Angeles wildfire relief following the Southern California wildfires that same month; he also teamed up with Global Citizen, and pledged US$1 from every ticket told in his recently announced concert dates to support vulnerable children in various communities. As of November 2025, US$8.5 million had been donated to the XO Humanitarian Fund and Global Citizen.\n\n## July 2022 to June 2023\nThis set list is from the concert in Philadelphia on July 14, 2022. It does not represent all concerts for the tour.\n\n## June to October 2023\nThis set list is from the concert in Dublin on June 28, 2023. It does not represent all concerts for the tour.\n\n## Alterations\nDuring the August 2023 concerts in London, the following alterations were made:\n\n\"Dawn FM\", \"Kiss Land\", \"Tears in the Rain\", \"In Your Eyes\", and \"Moth to a Flame\", respectively, were added to the set list.\n\"Double Fantasy\" was omitted from the set list.\n\n## October 2023 to October 2024\nThis set list is from the concert in Rio de Janeiro on October 7, 2023. It does not represent all concerts for the tour.\n\n## Alterations\nDuring the October 2024 concerts in Australia, the following alterations were made:\n\n\"The Crowd\", \"Wake Me Up\", \"São Paulo\", \"Dancing in the Flames\", \"Too Late\", and \"Open Hearts\", respectively, were added to the set list.\n\"La Fama\" was omitted from the set list.\n\n## May to September 2025\nThis set list is from the concert in Glendale on May 9, 2025. It does not represent all concerts for the tour.\n\n## April to May 2026\nThis set list is from the concert in Mexico City on April 20, 2026. It does not represent all concerts for the tour.\n\n## Since June 2026\nThis set list is from the concert in Manchester on June 11, 2026. It does not represent all concerts for the tour.",
+   "collected_at": "2026-10-21T09:20:02+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:20:02+00:00"
+}

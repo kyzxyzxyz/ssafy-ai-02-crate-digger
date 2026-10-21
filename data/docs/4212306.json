@@ -1,0 +1,328 @@
+{
+ "song_id": 4212306,
+ "full_title": "Lost in the Fire by The Weeknd & Gesaffelstein",
+ "queries": [
+  "Lost in the Fire The Weeknd song",
+  "chasing harmony Hiro (saburo hiro) song",
+  "Lost in the Fire The Weeknd Gesaffelstein song",
+  "Chasing Harmony Hiro song",
+  "Hyperion Gesaffelstein album",
+  "The Weeknd discography"
+ ],
+ "candidates": [
+  {
+   "title": "Lost in the Fire",
+   "url": "https://en.wikipedia.org/?curid=59605846",
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hurry Up Tomorrow",
+   "url": "https://en.wikipedia.org/?curid=77790446",
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In the Lost Lands",
+   "url": "https://en.wikipedia.org/?curid=77643174",
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Durarara!!×2",
+   "url": "https://en.wikipedia.org/?curid=46255812",
+   "query": "chasing harmony Hiro (saburo hiro) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of American films of 1995",
+   "url": "https://en.wikipedia.org/?curid=11730805",
+   "query": "chasing harmony Hiro (saburo hiro) song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gesaffelstein",
+   "url": "https://en.wikipedia.org/?curid=30684602",
+   "query": "Lost in the Fire The Weeknd Gesaffelstein song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hyperion (Gesaffelstein album)",
+   "url": "https://en.wikipedia.org/?curid=59327890",
+   "query": "Lost in the Fire The Weeknd Gesaffelstein song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Gesaffelstein discography",
+   "url": "https://en.wikipedia.org/?curid=59675931",
+   "query": "Lost in the Fire The Weeknd Gesaffelstein song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Lost in the Fire The Weeknd Gesaffelstein song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hiro Shimono",
+   "url": "https://en.wikipedia.org/?curid=1082278",
+   "query": "Chasing Harmony Hiro song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lunar: Eternal Blue",
+   "url": "https://en.wikipedia.org/?curid=3048788",
+   "query": "Chasing Harmony Hiro song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fairy Tail (TV series)",
+   "url": "https://en.wikipedia.org/?curid=50040509",
+   "query": "Chasing Harmony Hiro song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Halloween television specials",
+   "url": "https://en.wikipedia.org/?curid=19872006",
+   "query": "Chasing Harmony Hiro song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in Japanese music",
+   "url": "https://en.wikipedia.org/?curid=81997040",
+   "query": "Chasing Harmony Hiro song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hyperion",
+   "url": "https://en.wikipedia.org/?curid=14193",
+   "query": "Hyperion Gesaffelstein album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Aleph (album)",
+   "url": "https://en.wikipedia.org/?curid=54290420",
+   "query": "Hyperion Gesaffelstein album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wanderlust (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=43456864",
+   "query": "The Weeknd discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by the Weeknd",
+   "url": "https://en.wikipedia.org/?curid=51916787",
+   "query": "The Weeknd discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trilogy (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=37284162",
+   "query": "The Weeknd discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-4212306",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-and-gesaffelstein-lost-in-the-fire-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Lost in the Fire” is a collaboration between French DJ Gesaffelstein and Canadian singer The Weeknd.\n\nOn the song, Abel sings about his tumultuous relationship with girlfriend Bella Hadid, assuring her that he “can’t lose” her again. He also sings, in explicit detail, about his illustrious sex life with Bella and other lovers. The “fire” is the time period between their initial breakup and reconnection.\n\n“Lost in the Fire” found additional interest when lyrics in Abel’s first verse were interpreted as shots at Drake.\n\nThe track was first teased by Gesaffelstein on January 7, 2019. Abel continued to tease the song on his social media over the next three days. The song ultimately debuted on the third episode of The Weeknd’s Beats 1 Radio show Memento Mori, which aired at midnight on January 11, 2019.",
+   "collected_at": "2026-10-21T09:35:04+00:00"
+  },
+  {
+   "doc_id": "genius-song-12584907",
+   "title": "chasing harmony by Hiro (saburo hiro) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Hiro-saburo-hiro-chasing-harmony-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song reflects that mix of disappointment, confusion, and acceptance that comes with seeing someone’s true intentions. It’s not about anger or revenge, but about understanding what happened and moving forward. Through calm melodies and honest emotion, Hiro turned a tough personal experience into something that others who’ve been in the same situation can relate to.",
+   "collected_at": "2026-10-21T09:35:04+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-704c3bd0-e889-42bb-9c34-34c2a79a7060",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/704c3bd0-e889-42bb-9c34-34c2a79a7060",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Lost in the Fire (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: chasing harmony - Hiro (saburo hiro): Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-21T09:35:04+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16208547",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16208547",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd takes a shot at Drake who was accused of hiding his son Adonis on Pusha-T’s scathing May 2018 diss track, “The Story of Adidon”:\n\nYou are hiding a child, let that boy come home\nDeadbeat mothafucka playin' border patrol, ooh\n\nDrake responded on his June 2018 track, “Emotionless”:\n\nI wasn’t hidin' my kid from the world\nI was hidin' the world from my kid\n\nUnlike Drake, who has a child with former pornstar Sophie Brussaux following a one-night stand, The Weeknd wants to make sure he’s with the right woman before having a child.\n\nDespite collaborating early in their careers, Abel and Drake have had an on-and-off feud since 2011. With these shots, Abel may be reigniting their feud after Drake seemingly attempted to get with Abel’s then ex-girlfriend, Bella Hadid. The Weeknd and Bella broke up in November 2016, and Drake and Bella were seen leaving an L.A. nightclub together in June 2017. After that, rumors arose that they were in a secret relationship.\n\nOn June 2018’s “Finesse,” Drake mentions attending New York Fashion Week with two sisters, which is likely a reference to Bella and her sister Gigi, both of whom annually attend the event.\n\nShould I do New York? I can’t decide\nFashion week is more your thing than mine […]\nYou and your sister\nToo hot to handle\n\nBella quickly dispelled any rumors of a relationship with Drake after “Finesse” released:\nhttps://twitter.com/bellahadid/status/1012764155458281473",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16210276",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16210276",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel and supermodel Bella Hadid started dating in May 2015 and broke up in November 2016.\n\nIn January 2017, Abel started dating singer Selena Gomez, but in October 2017, they also broke up, prompting Abel to release his 2018 EP My Dear Melancholy,, where Gesaffelstein has two features.\n\nAfter a year of separation, Abel and Bella rekindled their relationship, and it took a year of not being together for him to realize that he cannot lose her.\n\nhttps://goo.gl/images/FWKziM",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16210292",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16210292",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd petitions his girlfriend, Bella Hadid, to have a threesome with one of her friends. There have been rumors that she is bisexual.\n\nAbel’s music is typically sexually charged, so it’s no surprise he’s been singing about threesomes dating back to some of his earliest work—like on his March 2011 song “The Party & The After Party,” where he sings:\n\nGirl, bring your friends, if you want we can share\n\nThe “fuck you straight” lyric was criticized by some media outlets for being about turning a bisexual or homosexual woman heterosexual. On the other hand, Abel could be singing about a specific threesome where his significant other is having oral sex with another woman while he has sex with her in the same manner that a straight couple would.",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16211153",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16211153",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To “Roll the dice” means to gamble or bet. The Weeknd and Bella Hadid are back together and he’s willing to take the condom off while they have intercourse.\n\nOn his Memento Mori exclusive Apple Music Beats1 radio show, he mentioned he does indeed plan to have a child with Bella.",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16218817",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16218817",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Bella Hadid is unsure of her own sexuality. In 2015, it was rumored that she was seen kissing model Stella Maxwell. Furthermore, in an August 2017 Star Magazine article, it was speculated that Bella and longtime friend and fellow model Kendall Jenner were dating, something that Kendall denied.\n\nCommentators took offence to the idea that being attracted to people of the same gender is “a phase”.",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "genius-ann-16211121",
+   "title": "Lost in the Fire by The Weeknd & Gesaffelstein — Genius 커뮤니티 주석",
+   "url": "https://genius.com/16211121",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is likely a callback to Abel’s 2011 mixtape Thursday and its eponymous track. The concept centered around him spending time with a separate girl each day. On the chorus, he specifically focuses on telling the story of the girl he visits on Thursday:\n\nNot on Monday, Tuesday, Wednesday, Friday, Saturday\nSunday, but on Thursday, Thursday\nNot on Monday, Tuesday, Wednesday, Friday, Saturday\nSunday, but on Thursday, make sure\nYou are thirsty oh, on Thursday, baby",
+   "collected_at": "2026-10-21T09:35:05+00:00"
+  },
+  {
+   "doc_id": "wiki-en-59605846",
+   "title": "Lost in the Fire",
+   "url": "https://en.wikipedia.org/wiki/Lost_in_the_Fire",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Lost in the Fire The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Lost In The Fire\" is a song by French DJ Gesaffelstein and Canadian singer the Weeknd, released on 11 January 2019 as the second single from Gesaffelstein's second studio album, Hyperion (2019). Nate Donmoyer assisted the artists in writing and producing the song, with additional writing from Ahmad \"Belly\" Balshe and Jason \"DaHeala\" Quenneville.\n\n## Background and release\nA couple of months following his two previous featured collaborations with the Weeknd on the tracks \"I Was Never There\" and \"Hurt You\" from the artist's 2018 EP My Dear Melancholy, Gesaffelstein released the lead single \"Reset\" from his second studio album Hyperion. Following the release of the single in November 2018, both artists coincidentally began to independently tease fans about their upcoming projects, with The Weeknd sharing various shots of himself working in the studio through social media platforms and Gesaffelstein sharing images of possible artwork from Hyperion through billboards and his respective social media accounts. A week following New Year's of 2019, both Gesaffelstein and The Weeknd announced a collaborative single titled \"Lost in the Fire\", with both artist's posting more shots of the song's music video until the song's release on 11 January 2019.\n\n## Lyrics and controversies\nCharles Holmes of Rolling Stone described the song's lyrics as being that of \"your straightforward Weeknd song, riding the line between epic love and neurotic lust as he tends to do.\" He also mentions how in the song Tesfaye is mourning the loss of a partner in one verse, while on the next he's promising to sexually satisfy his partner. It's speculated that one of the women the song refers to is model Bella Hadid. The lyrics \"And I just want a baby with the right one/'Cause I could never be the one to hide one\" are perceived by Holmes to be a diss at Drake regarding the controversial reveal of his son that occurred as a result of the rap feud between him and Pusha T. Other authors saw the possibility of the lyrics being a shot at the rapper as well.\nThe second verse of the song, with the lines \"You said you might be into girls, said you're going through a phase / Keeping your heart safe / Well, baby, you can bring a friend / She can ride on top your face / While I fuck you straight\", also caused controversy. The lines were called homophobic and misogynistic, and were accused by some of fetishizing bisexuality and perpetuating the falsehood that a person can be \"turned straight\", while others have instead speculated this is referring to her body being positioned straight during the sexual act, or even both.\n\n## Critical reception\nDespite its controversial lyrics, \"Lost in the Fire\" was met with positive reviews from critics. It was ranked as the 31st best dance song of the first half of 2019 by Billboard. On a statement discussing the single's position on the list, Kat Bein described the song as being a \"steamy, slinky, foul-mouthed bedroom banger built on sci-fi synth work and midnight moods.\" She also compared the song's production to that of Daft Punk and complemented Gesaffelstein's new metallic look in the visuals for the song and its parent album.\n\n## Music videos\nAfter being teased by an 11-second teaser on 7 January 2019, two accompanying music videos were released alongside the single on 11 January 2019. The first of the two was a Spotify-exclusive vertical video, which was placed at the top of the streaming service's own 'Today's Top Hits' playlist following the song's release.\nThe second of the two was the official music video for the single, which was released on Gesaffelstein's YouTube channel like the previously aforementioned teaser. It features the Weeknd performing various dance moves and poses through scenes accompanied by a dark background with Gesaffelstein standing idle alongside him. Critics noted the video as being dark and fashionable. It was directed by Manu Cossu. The song's vertical video was later uploaded to Gesaffelstein's YouTube channel on 11 February 2019.",
+   "collected_at": "2026-10-21T09:35:06+00:00"
+  },
+  {
+   "doc_id": "wiki-en-59327890",
+   "title": "Hyperion (Gesaffelstein album)",
+   "url": "https://en.wikipedia.org/wiki/Hyperion_(Gesaffelstein_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Lost in the Fire The Weeknd Gesaffelstein song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Hyperion is the second studio album by French DJ Gesaffelstein, released on 8 March 2019. The album includes the singles \"Reset\", \"Lost in the Fire\" with the Weeknd, and \"Blast Off\" with Pharrell Williams.\nGesaffelstein promoted the album with \"mysterious\" billboards and social media posts throughout November, with the album's cover art and title being shared on a billboard in Miami in December 2018. The website Dancing Astronaut stated that it was not clear from the billboard whether the entire billboard itself or the included picture of a \"shattering black pane\" was the cover art. The album's release was preceded by the release of three singles, \"Reset\", \"Lost in the Fire\", and \"Blast Off\". The first being released on 29 November 2018, the second being released on 11 January 2019, and the third being released on 1 March 2019.\nUpon release, Hyperion received mixed reviews. In a positive review, Kat Bein from Billboard stated Hyperion as being good, complimenting the album cohesion and experimental tracklist.",
+   "collected_at": "2026-10-21T09:36:01+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:36:01+00:00"
+}

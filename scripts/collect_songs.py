@@ -1,6 +1,7 @@
 """작업 순서 2: config.yaml의 아티스트 목록에서 샘플링 관계가 있는 곡을 모아 data/songs.json을 만든다.
 
 사용법: python scripts/collect_songs.py [아티스트명 ...]   (인자를 주면 해당 아티스트만, 저장하지 않고 미리보기)
+       python scripts/collect_songs.py --append 아티스트명 ...   (해당 아티스트 곡만 수집해 기존 songs.json에 추가)
 API 응답은 data/cache/genius/에 캐시되므로 다시 실행해도 같은 호출을 반복하지 않는다.
 """
 import json
@@ -22,12 +23,19 @@ OUT = ROOT / "data" / "songs.json"
 def main():
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))["collect"]
     seeds = cfg["artists"]
-    preview = sys.argv[1:]
-    if preview:
-        seeds = [a for a in seeds if a["name"] in preview] or [{"name": n, "genre": "미지정"} for n in preview]
+    names = [a for a in sys.argv[1:] if a != "--append"]
+    append = "--append" in sys.argv[1:]
+    if append and not names:
+        print("--append에는 아티스트명이 필요합니다.")
+        return
+    preview = names if not append else []
+    if names:
+        seeds = [a for a in seeds if a["name"] in names] or [{"name": n, "genre": "미지정"} for n in names]
 
     client = GeniusClient(min_interval=cfg["genius_min_interval"])
-    records, seen = [], set()
+    # --append: 기존 곡은 그대로 두고 새 아티스트 곡만 뒤에 붙인다 (전체 재수집 없이)
+    existing = json.loads(OUT.read_text(encoding="utf-8")) if append and OUT.exists() else []
+    records, seen = [], {r["id"] for r in existing}
     for seed in seeds:
         artist = find_artist(client, seed["name"])
         if not artist:
@@ -54,7 +62,7 @@ def main():
                     print(f"  + {rec['title']} <- {src}")
         print(f"{artist['name']} (id={artist['id']}): 후보 {len(songs)}곡 중 {kept}곡 채택 (누적 {len(records)})")
 
-    for item in [] if preview else cfg.get("include_songs", []):
+    for item in [] if names else cfg.get("include_songs", []):
         label = f"{item['title']} - {item['artist']}"
         hit = find_song(client, item["title"], item["artist"])
         if not hit:
@@ -74,6 +82,10 @@ def main():
     if preview:
         return
     enrich_records(records)  # 이미 받아 둔 MusicBrainz 교차 확인 결과를 다시 입힌다 (scripts/collect_musicbrainz.py)
+    if append:
+        print(f"\n추가: {len(records)}곡 (기존 {len(existing)}곡)")
+        print("새 곡 ID:", " ".join(str(r["id"]) for r in records))
+        records = existing + records
     OUT.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
     by_artist = Counter(r["seed_artist"] for r in records)
     print(f"\n저장: {OUT} — 총 {len(records)}곡")

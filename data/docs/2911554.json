@@ -1,0 +1,576 @@
+{
+ "song_id": 2911554,
+ "full_title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar)",
+ "queries": [
+  "Sidewalks The Weeknd song",
+  "You Don’t Know My Name Alicia Keys song",
+  "Starboy The Weeknd album",
+  "Ali Shaheed Muhammad",
+  "Bobby Raps",
+  "Doc McKinney"
+ ],
+ "candidates": [
+  {
+   "title": "Sidewalks (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=52312665",
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Starboy (album)",
+   "url": "https://en.wikipedia.org/?curid=51693903",
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Popular (The Weeknd, Playboi Carti and Madonna song)",
+   "url": "https://en.wikipedia.org/?curid=73930382",
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "You Don't Know My Name",
+   "url": "https://en.wikipedia.org/?curid=3285522",
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "The Diary of Alicia Keys",
+   "url": "https://en.wikipedia.org/?curid=1632900",
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alicia Keys discography",
+   "url": "https://en.wikipedia.org/?curid=3014429",
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs written by Alicia Keys",
+   "url": "https://en.wikipedia.org/?curid=37565034",
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Girlfriend (Alicia Keys song)",
+   "url": "https://en.wikipedia.org/?curid=3285396",
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Starboy (song)",
+   "url": "https://en.wikipedia.org/?curid=51700967",
+   "query": "Starboy The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd in Japan",
+   "url": "https://en.wikipedia.org/?curid=62112766",
+   "query": "Starboy The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ali Shaheed Muhammad",
+   "url": "https://en.wikipedia.org/?curid=1437890",
+   "query": "Ali Shaheed Muhammad",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Adrian Younge",
+   "url": "https://en.wikipedia.org/?curid=38793842",
+   "query": "Ali Shaheed Muhammad",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hot Sex",
+   "url": "https://en.wikipedia.org/?curid=4811951",
+   "query": "Ali Shaheed Muhammad",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jazz Is Dead (record label)",
+   "url": "https://en.wikipedia.org/?curid=72783490",
+   "query": "Ali Shaheed Muhammad",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Tribe Called Quest",
+   "url": "https://en.wikipedia.org/?curid=147462",
+   "query": "Ali Shaheed Muhammad",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby Raps",
+   "url": "https://en.wikipedia.org/?curid=63701036",
+   "query": "Bobby Raps",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby (rapper)",
+   "url": "https://en.wikipedia.org/?curid=43801345",
+   "query": "Bobby Raps",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Crash Out",
+   "url": "https://en.wikipedia.org/?curid=83685585",
+   "query": "Bobby Raps",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gemini!",
+   "url": "https://en.wikipedia.org/?curid=79289874",
+   "query": "Bobby Raps",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quest for Fire (album)",
+   "url": "https://en.wikipedia.org/?curid=73011033",
+   "query": "Bobby Raps",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Doc McKinney",
+   "url": "https://en.wikipedia.org/?curid=30818845",
+   "query": "Doc McKinney",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How I Do",
+   "url": "https://en.wikipedia.org/?curid=35698291",
+   "query": "Doc McKinney",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "House of Balloons",
+   "url": "https://en.wikipedia.org/?curid=31822579",
+   "query": "Doc McKinney",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thursday (album)",
+   "url": "https://en.wikipedia.org/?curid=32793325",
+   "query": "Doc McKinney",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2911554",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-sidewalks-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On “Sidewalks,” Abel and Kendrick use sidewalks as a metaphor for their path from humble beginnings to fame and fortune.\n\nBoth The Weeknd and Kendrick grew up in less-than-ideal settings. Abel was born in Scarborough, Ontario, Canada, an area with one of the highest crime rates in Greater Toronto, while Kendrick grew up in Compton, California, one of the deadliest cities in the world.",
+   "collected_at": "2026-10-21T09:23:05+00:00"
+  },
+  {
+   "doc_id": "genius-song-188466",
+   "title": "You Don't Know My Name by Alicia Keys — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Alicia-keys-you-dont-know-my-name-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“You Don’t Know My Name” is the lead single of Alicia’s second studio album The Diary Of Alicia Keys;  the song won a Grammy Award for Best R&B Song in 2005.\n\nThe track is built around a sample from the 1970s New York group The Main Ingredient’s “Let Me Prove My Love to You”.",
+   "collected_at": "2026-10-21T09:23:06+00:00"
+  },
+  {
+   "doc_id": "genius-song-178685",
+   "title": "Say Say Say by Paul McCartney & Michael Jackson — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Paul-mccartney-and-michael-jackson-say-say-say-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Say Say Say is a collaboration between Paul McCartney and Michael Jackson, two of the most successful and influential musicians of all time. It is found on Paul’s album Pipes of Peace.\n\nAccording to Billboard, “Say Say Say” is the 44th biggest top 100 hit of all time, and according to Rolling Stone readers, this is the 9th best collaboration of all time.",
+   "collected_at": "2026-10-21T09:23:07+00:00"
+  },
+  {
+   "doc_id": "genius-song-6344",
+   "title": "I Wanna Rock by Luke — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Luke-i-wanna-rock-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Released in 1992, “I Wanna Rock” didn’t gain any attention till' the next year when it gain traction and popularity after being released on Luke’s album “I Got Shit on My Mind”. His final release through Atlantic Records.",
+   "collected_at": "2026-10-21T09:23:09+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-926e2884-e53c-433a-ac97-d876a4260c16",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/926e2884-e53c-433a-ac97-d876a4260c16",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Sidewalks (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: You Don’t Know My Name - Alicia Keys: Genius와 MusicBrainz 모두 기록 (원곡 아티스트 장르: r&b, contemporary r&b, soul)",
+   "collected_at": "2026-10-21T09:23:09+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10896065",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10896065",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2007, at age 17, The Weeknd dropped out of high school to pursue music.\n\nAbel’s animosity in these lines seem to be directed at Jeremy “Zodiac” Rose, who was originally credited for producing the three songs “What You Need,” “Loft Music” and “The Morning” on The Weeknd’s first mixtape House of Balloons. Those songs initially got The Weeknd recognized by outlets like The New York Times and Pitchfork and essentially boosted him into stardom.\n\nThe Weeknd and Jeremy parted ways because of what was initially said to be “creative differences.” But in an interview with VICE Jeremy said it was because The Weeknd would not pay him for his production.\n\nIn the same interview, Jeremy claimed that since he was the one who produced those three songs, he was the one who had conceptualized The Weeknd’s sound—basically making The Weeknd.\n\nThe Weeknd challenges Jeremy Rose, or anyone else who claims they “made” him, by saying he’s irreplaceable—a claim that’s supported by his massive album sales and chart performance. Borrowing JAY-Z’s logic, if people made the Weeknd who he is, why can’t they just make another star of his stature?",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903216",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903216",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The video for Paul McCartney and Michael Jackson’s October 1983 song “Say Say Say” depicts the lives of common con-men traveling from street corner to street corner, hustling to stay alive. This ties into the “grinding for success” theme of “Sidewalks.”\n\nThe rhyme scheme is also reminiscent of Lauryn Hill’s verse on The Fugees‘ December 1995 song “Fu-Gee-La,” which also drops a reference to “Say Say Say”:\n\nHey, hey, hey, try to take the crew and we don’t play play\nSay, say, say, like Paul McCartney, not hardly",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10897433",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10897433",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "To “son” someone is to make them seem inferior to you—Abel’s lack of a father figure ensures no one has ever had superiority over him.\n\nAbel was raised by his mother and grandmother in Scarborough, Ontario, and has little recollection of his father, who abandoned the family when Abel was young.\n\nThough Abel has only briefly mentioned his father in his music, he spoke about him in a 2015 Rolling Stone interview following the release of Beauty Behind the Madness:\n\nI saw him vaguely when I was six, and then again when I was 11 or 12, and he had a new family and kids. I don’t even know where he lived—I’d see him for, like, a night. I’m sure he’s a great guy. I never judged him. He wasn’t abusive, he wasn’t an alcoholic, he wasn’t an asshole. He just wasn’t there.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10896288",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10896288",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the 1987 drama The Untouchables, American actor Kevin Costner  plays Eliot Ness, a federal agent in pursuit of the infamous gangster Al Capone (played by Robert De Niro).\n\nKevin Costner’s team gets dubbed “The Untouchables” as they’re the only cops that can’t be bribed and/or intimidated by the mob. Just like no one can touch The Untouchables antagonist, Abel claims no one can touch his flow.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10896060",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10896060",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel placed first on the Forbes 100 Richest Celebrity Newcomers of 2016 list, with a net worth estimated at $55 million. He went from being unknown before releasing 2011’s House of Balloons to selling out an arena tour in 2015.\n\nIn the Bible, Moses was chosen by God to lead the Israelites out of Egypt—Abel believes his rise to fame is similarly miraculous.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903682",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903682",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Starboy” is Jamaican slang for a promiscuous man. Stars are also astronomical objects, just like the sun and moon. There’s also nine planets in the Solar System—likely why Kendrick chose the number nine. Coincidentally, this is the ninth track on the album. Finally, “Starboy” is the title of the album this song appears on.\n\nKendrick depicts the crazy lifestyle a Starboy of Kendrick’s stature lives. Molly mixed with a handful of people makes for a crazy night.\n\nThese lines borrow the lyrics from “I Wanna Rock (Doo Doo Brown)”:\n\nLet me hear you say, “Head, head and more head”\n(Head, head and more head)",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10896664",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10896664",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Lamborghini Aventador is worth around $440,000. Abel rose from his humble beginnings (“grinding on them sidewalks”) to an estimated net worth of $55 million—he’s got more than enough to buy expensive cars.\n\nAbel owns a red Aventador SV Roadster, which made a brief cameo in the video for “Starboy.”",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10897291",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10897291",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Queen Street in Toronto is where Abel rose to fame, performing at a bar called Social. Despite his wealth and success, Abel remembers his humble beginnings.\n\nAbel also repped Queen Street on “King of the Fall” and “Tell Your Friends”:\n\nUsed to roam on Queen, now I sing Queen Street anthems",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-19892565",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/19892565",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Before The Weeknd rose to fame, it can be interpreted that he came from humble beginnings. After dropping out of high school, The Weeknd became homeless for a while. Therefore, this line could be expressing how much he struggled prior to fame, having to survive on the streets of Toronto in order to follow his dreams and become the successful artist he is today; it’s a struggle that was worth the fame.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903752",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903752",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Section.80, good kid, m.A.A.d. city, and To Pimp A Butterfly all feature tracks that “segue” into one another, or blend cohesively.\n\nIt’s likely the “OG” Kendrick mentions is his mentor Dr. Dre, who signed Kendrick to Aftermath Entertainment in 2011. After meeting Dre, his next two albums—good kid, m.A.A.d. city and To Pimp A Butterfly—featured increased thematic cohesion compared to Section.80.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903280",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903280",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick was ranked by Billboard in the top 10 rappers of all time. With critically acclaimed albums like good kid, m.A.A.d. city and To Pimp A Butterfly, it’s easy to see where his accolades come from.\n\nHowever, Kendrick has yet to convince his doubters that he deserves a spot at the top. Some claim he isn’t the “dopest lyricist,” or debate whether or not he’s been in the game long enough to be the greatest.\n\nKendrick Lamar affirms his greatness in his guest verse on Sia’s “The Greatest.”\n\nAyy, I am the greatest\nAyy, this is the proof",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10897354",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10897354",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel has a closed circle of friends, and if you’re not with him, you’re against him. Outside of that circle, he has no respect for the sanctity of relationships—invading them to get with a girl he likes has been a recurring element in his lyrics, like in “King of the Fall”:\n\nMan, your girl so bad, let me get her\nYour girl so bad, let me get her\n\nSometimes the tight bond Abel has with his crew has no bearing on his adulterous ways, though. They are so close that they often share girls with each other:\n\nYou lookin' at my nigga, you can have him too\n‘Cause baby, I ain’t cuffing girl, I hope you knew",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903758",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903758",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick is likely talking about Sherane, his teenage crush who he rapped about on 2012’s good kid, m.A.A.d. city. A “sprung mattress” is one with broken springs from too much sex. “sprung” is also slang for in love.\n\n“Dyke” is lesser-known slang for Dihydrocodeine—semi-synthetic painkiller. “Trippin'” is slang for getting high.\n\n“My name with pay day” is Kendrick saying his name is synonymous with money.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903704",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903704",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick borrows lyrics from Luke’s “I Wanna Rock (Doo Do Brown)”:\n\nI wanna rock, I wanna rock, I wanna rock\n\nKendrick comments on the destructive nature of hustling and gang activity. He previously compared gang life to the era of land ownership and slavery by citing the “40 acres and a mule” proposal for reparations to former slaves on “For Free (Interlude)” and “Wesley’s Theory.”\n\nKendrick abruptly ending the verse and saying nothing after “came from” implies that he “came from nothing” and is a self-made man.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-11009047",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/11009047",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Everyone knows Kendrick was born and raised in Compton, California.\n\nhttps://www.youtube.com/watch?v=CA1EmLFi4OA\n\nCompton has one of the highest murder rates in the world which is why Kendrick refers to his hometown as “murder one”. The frequency of violence in Compton serves as inspiration for Kendrick’s earlier work as well as his more recent work.\n\nIn keeping with the theme of “Sidewalks,” Kendrick reminds the audience of his humble beginnings and how they’ve shaped him.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10906322",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10906322",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Blue Lightning Bolt is a pill containing MDMA. “Flipping” means “selling\"—Kendrick is moving drugs while armed with an AK-47.\n\n\n\nIn real life, Kendrick has escaped such a fate, but he often talks about the gang life in Compton in other songs and interviews.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903748",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903748",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Perhaps referencing 2Pac’s “God Bless the Dead,” Kendrick pays respect to the friends he has lost, possibly to gang violence in Compton. He plans to honor their memory by living life to the fullest.\n\n“Chokes” is slang for necklaces. By wearing his gold chains to bed, Kendrick will be constantly reminded of his successes.\n\nUnlike Abel, whose affinity for drugs is well-documented, Kendrick only gets high “off life\"—he’s rapped about abstaining from marijuana and subsequently said in interviews that he only occasionally smokes weed:\n\nYou know the thing when I said I didn’t smoke, it was a trendy thing going around saying, you know, everybody’s like ‘the weed heads’. I just said I wasn’t a weed head… I feel good time to time.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903457",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903457",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick references gold diggers, who use sex to manipulate and get rich.\n\nThe Weeknd tackles the problems of achieving great wealth on Starboy, noting the disturbing elements of his newfound fame. In a Beats 1 interview, he mentioned how “Starboy” had an influence on Kendrick’s verse:\n\nI played him songs, the “Starboy” theme, of course, which he incorporated in his verse.\n\nThe alliteration here is reminiscent of a line that 2Pac used on Me Against the World, an album which Kendrick has cited as one his 25 favorite albums of all time.\n\nFurthermore, the run of plosive P’s recalls lines from Kendrick’s prior songs “Bitch, Don’t Kill my Vibe” and “The Jig Is Up (Dump'n)”.",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10903800",
+   "title": "Sidewalks by The Weeknd (Ft. Kendrick Lamar) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10903800",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Kendrick has evolved from being a troubled youth on the streets of Compton to an international superstar.\n\nOn Kendrick’s second studio album, good kid, m.A.A.d city, he discussed his loss of innocence:\n\nEvery time you clock in the morning, I feel you just want to kill\nAll my innocence while ignoring my purpose to persevere as a better person\n\nOn his third album To Pimp A Butterfly, he rapped about how fame caused him to lose touch with his roots:\n\nBut if you pick destiny over rest in peace then be an advocate\nTell your homies especially to come back home",
+   "collected_at": "2026-10-21T09:23:10+00:00"
+  },
+  {
+   "doc_id": "wiki-en-52312665",
+   "title": "Sidewalks (The Weeknd song)",
+   "url": "https://en.wikipedia.org/wiki/Sidewalks_(The_Weeknd_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Sidewalks\" is a song by Canadian singer-songwriter the Weeknd, featuring American rapper Kendrick Lamar, from his third studio album Starboy (2016). The song was written by both artists alongside Doc McKinney, Daniel Wilson, Robert John Richardson, and Ali Shaheed Muhammad, being produced by McKinney, Bobby Raps and Muhammad. The song sampled the song \"Fu-Gee-La\" by Fugees.\nIt was one of the tracks off Starboy to be featured in the short film Mania. The song features additional vocals by Daniel Wilson and is the first collaboration between the Weeknd and Lamar. The song was commercially successful, reaching the Top 30 in the United States and the United Kingdom. The song is certified Platinum by Recording Industry Association of America.\n\n## Commercial performance\nLike the rest of the tracks from Starboy, \"Sidewalks'\" charted on the Billboard Hot 100, reaching number 27. It reached the top five on the R&B Songs chart and the Top 20 on the Hot R&B/Hip-Hop Songs chart. The song also charted and peaked at number 14 on the Canadian Hot 100, reaching the Top 20.",
+   "collected_at": "2026-10-21T09:24:02+00:00"
+  },
+  {
+   "doc_id": "wiki-en-51693903",
+   "title": "Starboy (album)",
+   "url": "https://en.wikipedia.org/wiki/Starboy_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Sidewalks The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Starboy is the third studio album by the Canadian singer-songwriter the Weeknd, released on November 25, 2016, through XO and Republic Records. It features guest appearances from Daft Punk, Lana Del Rey, Kendrick Lamar, and Future. As the album's executive producers, the Weeknd and Doc McKinney enlisted a variety of producers such as Diplo, Cashmere Cat, Metro Boomin, Frank Dukes, and Labrinth, among others.\nStarboy was supported by eight singles, including the US Billboard Hot 100 number-ones \"Starboy\" and \"Die for You\" (which topped the chart following a remix with Ariana Grande), and the top-five single \"I Feel It Coming\". It received generally favorable reviews from critics and debuted at number one on the US Billboard 200 with 348,000 album-equivalent units (209,000 of which were pure sales), becoming the Weeknd's second consecutive number-one album. It also debuted at number one on Billboard's Canadian Albums Chart. Starboy won Best Urban Contemporary Album at the 60th Annual Grammy Awards in 2018, marking the Weeknd's second win in that category. As of April 2022, the album is certified four-times platinum by the Recording Industry Association of America (RIAA). In 2023, the Weeknd released a deluxe version that contains three additional previously remixed releases: \"Starboy\" (Kygo remix), \"Die For You\" (with Ariana Grande), and \"Reminder\" (featuring ASAP Rocky and Young Thug).\nAfter the commercial success of his previous album Beauty Behind the Madness (2015), the Weeknd hinted at the release of his third studio album on March 12, 2016, with an Instagram post calling it the next \"chapter\" to his music. He further revealed in an interview with Vogue that he had been working with the same team that helped produce his debut mixtape, House of Balloons (2011). On July 15, the executive vice president of Republic Records Wendy Goldstein confirmed during an interview with Billboard that the Weeknd would be collaborating with French electronic duo Daft Punk. On September 7, the Weeknd revealed during an interview with VMan that the album was in production and was influenced by Prince, the Smiths, Talking Heads and Bad Brains. He later revealed the album's overall theme and additional influences during his own interview with Billboard: The vibe on Starboy comes from that hip-hop culture of braggadocio from Wu-Tang and 50 Cent, the kind of music I listened to as a kid. Bragging just sounds good, man. I was a teenager when I saw Scarface, and even though it was unbelievable, it's kind of cool Tony Montana could survive all those gunshots and not feel them.\nPrimarily a R&B and pop album, Starboy incorporates elements of new wave, disco, dance-punk, electro-rock, electropop, electro-dance, 2-step, trap, and disco-house. Lyrical themes include celebrity extravagance, braggadocio, romance and materialism.\nOn September 21, 2016, the album's lead single, \"Starboy\", was released digitally on music stores and streaming services. The song features guest appearances from French electronic duo Daft Punk. The music video for the song premiered on September 28. The song peaked at number one on the US Billboard Hot 100.\n\"Die for You\" was released to rhythmic contemporary radio on September 19, 2017, as the album's seventh single in the United States. The song peaked at number 43 on the Billboard Hot 100 during its original run and achieved a new peak of number six in January 2023. Following a remix with Ariana Grande, the song peaked at number one on the Billboard Hot 100 in March 2023. Directed by Christian Breslauer, the music video of \"Die For You\" was surprise-released in 2021, as part of the 5th anniversary of Starboy's release.\nThe Weeknd was a musical guest on the season 42 season premiere of Saturday Night Live. He promoted the album by performing both \"Starboy\" and \"False Alarm\" and starred in a brief cameo on the \"Weeknd Update\" sketch, where he acknowledged his new haircut. On November 20, 2016, the Weeknd sang \"Starboy\" at the 2016 American Music Awards. Four days later, the Weeknd appeared on The Tonight Show Starring Jimmy Fallon to perform both \"I Feel It Coming\" and \"Starboy\". On December 6, he performed at the 2016 Victoria's Secret Fashion Show on CBS. On February 12, 2017, the Weeknd and Daft Punk performed at the 2017 Grammy Awards.\nOn November 23, 2016, the Weeknd released a 12-minute-long short film in promotion of the album, directed by Grant Singer, who also directed the \"Starboy\" music video. Named Mania, it features the songs such as \"All I Know\" featuring Future, \"Sidewalks\" featuring Kendrick Lamar, \"Secrets\", \"Die for You\", \"Party Monster\" and \"I Feel It Coming\" featuring Daft Punk. It stars French model Anais Mali as the female protagonist.\nThe Weeknd announced dates for the first leg of the Starboy: Legend of the Fall Tour in support of Starboy on October 31, 2016, which begun on February 17, 2017.\nStarboy was met with generally favorable reviews. At Metacritic, which assigns a normalized rati",
+   "collected_at": "2026-10-21T09:24:02+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3285522",
+   "title": "You Don't Know My Name",
+   "url": "https://en.wikipedia.org/wiki/You_Don%27t_Know_My_Name",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "You Don’t Know My Name Alicia Keys song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"You Don't Know My Name\" is a song recorded by American singer-songwriter Alicia Keys for her second studio album The Diary of Alicia Keys (2003). Written by Keys, Kanye West and Harold Lilly, its production, handled by the former two, is based on a sample of the 1975 song \"Let Me Prove My Love to You\", written by J. R. Bailey, Mel Kent and Ken Williams, and performed by the Main Ingredient. \"You Don't Know My Name\" was released as the lead single from The Diary of Alicia Keys on November 10, 2003, by J Records.\n\"You Don't Know My Name\" became Keys' third top-ten hit in the United States, peaking at number three on the Billboard Hot 100, as well as topping the Hot R&B/Hip-Hop Songs for eight consecutive weeks. Critically acclaimed, the song won a Grammy Award for Best R&B Song and a Soul Train Music Award for Best R&B/Soul Single, Female. It was sampled on rapper Lil Wayne's 2008 song \"Comfortable\", featuring Babyface and produced by West.\n\n## Background\n\"You Don't Know My Name\" was written by Alicia Keys, Kanye West and Harold Lilly for her second studio album, The Diary of Alicia Keys (2003), while production was overseen by Keys and West. The song samples several portions from the 1975 song \"Let Me Prove My Love to You\" as performed by American soul and R&B group the Main Ingredient, including the vocal backgrounds and the piano, itself an interpolation of Frédéric Chopin's piano etude Winter Wind. Due to the sample, J. R. Bailey, Mel Kent and Ken Williams are also listed as songwriters. \"You Don't Know My Name\" marked the first collaboration between Keys and West. Lyrically, the song captures a woman's frustration and heartache as she yearns for a man’s recognition and affection, reflecting the struggles of pursuing someone who may not feel the same way. Introducing this song at a concert in Manchester, England, in 2012, Alicia Keys explained: \"It's about that feeling you have when you see somebody that you really, really like, or at least you think you do. And you're trying to figure out, 'how am I supposed to say anything to this person? How am I supposed to introduce myself and get the story started?' It's not an easy thing to do. So maybe you could say something like this.\"\n\n## Critical reception\nIn a review for The Diary of Alicia Keys, Denise Boyd from BBC Music noted that \"You Don't Know My Name\" was \"clearly the stand-out track. This is Alicia Keys at her best, sweet and soulful with a hint of the tickling piano keys – pure pleasure.\" In a critical review of The Diary of Alicia Keys, Mark Anthony Neal from PopMatters called the song the album's \"singular moment of brilliance.\" He found that it was \"another example of the real-deal hype surrounding Chi-town producer Kanye West [...] that could make Isaac Hayes, Teddy Pendergrass, David Porter and the late Barry White all blush praise. Choosing the song as the lead single is both a testament to J's faith in Keys as a pop artist and an admission that \"You Don't Know My Name\" is as good as pop-soul gets.\" Today described \"You Don't Know My Name\" as \"vastly appealing retro-soul as Keys is both bold and coy, calling a man who has caught her eye to plead her romantic case.\"\nJim Cooper, writing for SFGate, remarked: \"On \"You Don't Know My Name,\" Keys' rich voice floats over sweet Burt Bacharach-influenced strings and cascading harmonies. And even though she throws in a cheap spoken-word thing halfway through, it still ranks right alongside the previous record's hair-raising moments like \"A Woman's Worth\" and \"Rock Wit U\".\" Billboard  noted: \"If this single is any indication of what's to come [on The Diary of Alicia Keys, fans will be thrilled [...] With creamy harmonizing on background vocals and cascading piano riffs, the Keys- and Kanye West- produced midtempo track is reminiscent of '60s-era ballads [...] While Keys' dialogue during the bridge is a little forced, the girl-next-door lyric and sweet sentiment more than compensate. Mainstream and adult R&B radio stations will undoubtedly jump on this one, based on Keys' solid track record and they won't be sorry.\"\n\n## Rankings\nBlender placed the song at number 37 on its list of the 100 best songs of 2004. Pitchfork ranked \"You Don't Know My Name/Will You Ever Know It? (Reggae Remix)\" at number twenty-three on their list of Top 50 Singles of 2004. \nIn August 2025, the song was ranked at number 85 on Billboard's list of Top R&B/Rap Songs of the 21st Century.\n\n## Music video\nA music video for \"You Don't Know My Name\" was directed by Chris Robinson and Andrew Young. Filming took place in the Harlem neighborhood in Upper Manhattan, New York City, particularly inside the Pan Pan Diner at the corner of 135th Street and Lenox Avenue. It depicts Keys as a restaurant waitress, while rapper Yasiin Bey plays Michael Harris, her love interest. Taneisha Smith, one of Keys' partners from her former girl group, who co-wrote on several tracks on The Diary of Alicia Keys, was supposed to play the video's second character but due to her pregnancy her role was taken over by actress Melyssa Ford.\nThe visuals follows Keys working at a café. One day, Keys meets a man (played by Yasiin Bey) in the café, and she falls in love with him. Later on, Keys is at a house party where she runs into that same man when a fight is about to break out, and the scene resembles the house party scene in the movie Cooley High. Later in the video, Keys imagines getting the courage to call him and to tell him about her feelings. However, at the end of the movie, she remembers his order but there is no other recognition and the scene ends with his card still being in the bowl and Keys staring out the window since she will never be able to reveal her true feelings for the man.",
+   "collected_at": "2026-10-21T09:24:03+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:24:03+00:00"
+}

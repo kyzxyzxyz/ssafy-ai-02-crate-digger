@@ -2,7 +2,7 @@
 
 - 실행일: 2026-10-21
 - 실행: `python scripts/collect_docs.py` → `python scripts/index_song_docs.py`
-- 결과: 165곡 전부 수집(실패 0), `song_docs` 컬렉션 **7,145청크** (chunk_size 1000, overlap 200)
+- 결과: 182곡 전부 수집(실패 0), `song_docs` 컬렉션 **8,476청크** (chunk_size 1000, overlap 200)
 
 ## 수집 흐름 (곡 1건)
 

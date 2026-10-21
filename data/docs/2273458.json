@@ -1,0 +1,626 @@
+{
+ "song_id": 2273458,
+ "full_title": "Tell Your Friends by The Weeknd",
+ "queries": [
+  "Tell Your Friends The Weeknd song",
+  "Can’t Stop Loving You Soul Dog song",
+  "Not the One The Madd Rapper song",
+  "Beauty Behind the Madness The Weeknd album",
+  "Kanye West",
+  "Music copyright infringement"
+ ],
+ "candidates": [
+  {
+   "title": "Tell Your Friends (song)",
+   "url": "https://en.wikipedia.org/?curid=53662855",
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Tell Your Friends",
+   "url": "https://en.wikipedia.org/?curid=49107442",
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by the Weeknd",
+   "url": "https://en.wikipedia.org/?curid=51916787",
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hound Dog (song)",
+   "url": "https://en.wikipedia.org/?curid=785473",
+   "query": "Can’t Stop Loving You Soul Dog song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Black Dog (Led Zeppelin song)",
+   "url": "https://en.wikipedia.org/?curid=887184",
+   "query": "Can’t Stop Loving You Soul Dog song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Can't Help Falling in Love",
+   "url": "https://en.wikipedia.org/?curid=1359467",
+   "query": "Can’t Stop Loving You Soul Dog song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Fall-Off",
+   "url": "https://en.wikipedia.org/?curid=57168771",
+   "query": "Can’t Stop Loving You Soul Dog song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How to Rob",
+   "url": "https://en.wikipedia.org/?curid=7454655",
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Deric Angelettie",
+   "url": "https://en.wikipedia.org/?curid=58123055",
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Ice-T",
+   "url": "https://en.wikipedia.org/?curid=14709",
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blu (rapper)",
+   "url": "https://en.wikipedia.org/?curid=16881466",
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "2026 in hip-hop",
+   "url": "https://en.wikipedia.org/?curid=81842250",
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Weeknd in Japan",
+   "url": "https://en.wikipedia.org/?curid=62112766",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Madness Fall Tour",
+   "url": "https://en.wikipedia.org/?curid=47990495",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Prisoner (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429258",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In the Night (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429240",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West",
+   "url": "https://en.wikipedia.org/?curid=523032",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Graduation (album)",
+   "url": "https://en.wikipedia.org/?curid=2294060",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Runaway (Kanye West song)",
+   "url": "https://en.wikipedia.org/?curid=28850216",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Views of Kanye West",
+   "url": "https://en.wikipedia.org/?curid=72396881",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kanye West presidential campaigns",
+   "url": "https://en.wikipedia.org/?curid=64464842",
+   "query": "Kanye West",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Contributory copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=53984289",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Copyright infringement",
+   "url": "https://en.wikipedia.org/?curid=18948365",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Legal aspects of file sharing",
+   "url": "https://en.wikipedia.org/?curid=11852565",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Music copyright infringement in China",
+   "url": "https://en.wikipedia.org/?curid=17206895",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cox Communications, Inc. v. Sony Music Entertainment",
+   "url": "https://en.wikipedia.org/?curid=80361366",
+   "query": "Music copyright infringement",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2273458",
+   "title": "Tell Your Friends by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-tell-your-friends-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Tell Your Friends” debuted live on stage in Las Vegas, and was followed by the release of a music video just days before Beauty Behind the Madness was due to release. The video also featured visuals for the album’s intro, “Real Life.”\n\nThe song has our Canadian crooner inviting listeners to take a real look at his lifestyle – Abel has nothing to hide. Self destruction, chasing fame, relationships with women and drugs are all major themes throughout the album. The track was produced by Kanye West, who approached Abel first.\n\nEveryone’s a character on my album, and [Kanye’s] production, voice, and input is a character, too. There’s so much detail in his sessions, and he definitely helped craft who I’ve been, subconsciously, for the past few years. To actually be with him and talk to him and work with him, it’s just like coming to life…Kanye needed to be on this album, because I feel like I’m going through what he’s been going through—reinventing himself and pushing the boundaries. And he looks at himself as pop. He says, “I’m a pop artist. You can’t put me in one category.\"\n\nIn addition to producing this track, Kanye also styled Abel for his GQ shoot where he sported the first Yeezy Collection with Adidas.\n\nAlso after much speculation of there being no OVOXO revival,  Drake, the 6 God himself, decided to drop a freestyle remix over top of this song.\n\nThis beat was originally slated for inclusion on Kanye West’s unreleased 2014 album So Help Me God. West later released an unfinished track with this beat called “When I See It” to SoundCloud.",
+   "collected_at": "2026-10-21T09:26:04+00:00"
+  },
+  {
+   "doc_id": "genius-song-8437735",
+   "title": "When I See It (Demo) by Kanye West (Ft. Drake & The Weeknd) — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-when-i-see-it-demo-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Version of “When I See It” from the 10th of May 2014. features The Weeknd and Drake, and a crazy Mike Dean outro. Leaked by Jabba on October 2nd, 2022.\n\nThis song was intended for Yeezus II and was continued to be worked on during the So Help Me God Era.\n\nThis became “Tell Your Friends”.",
+   "collected_at": "2026-10-21T09:26:10+00:00"
+  },
+  {
+   "doc_id": "genius-song-2475088",
+   "title": "Gone (Tell Your Friends Demo) by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-gone-tell-your-friends-demo-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is the original demo version of The Weeknd’s 2015 track “Tell Your Friends,” from his third studio album Beauty Behind The Madness. During the song, Abel encourages his listeners to “tell their friends” about his music, and make sure they know about the themes of sex, money, and drugs, that he includes in it.",
+   "collected_at": "2026-10-21T09:26:10+00:00"
+  },
+  {
+   "doc_id": "genius-song-2333256",
+   "title": "When I See It by Kanye West — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Kanye-west-when-i-see-it-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“When I See It” was a surprise release on October 19th, 2015 on Soundcloud. Although Kanye has had an account for several years (according to Complex), this was the first time he ever uploaded any music on the service. The song was uploaded privately 14 days before being made public. At the same time, Kanye also released a new mix of his song “Say You Will (Ft. Caroline Shaw),” originally from 2008’s 808s and Heartbreak.\n\nThe verse was originally hidden as the bridge on The Weeknd’s “Tell Your Friends.” The vocals are heavily distorted by a vocoder but the length of each rendition is an identical 65 seconds. The similarities in melody also become obvious once you listen to the songs side by side. This is why the lyrics are over the “Tell Your Friends” beat, which Kanye produced.",
+   "collected_at": "2026-10-21T09:26:11+00:00"
+  },
+  {
+   "doc_id": "genius-song-12927337",
+   "title": "ME + YOU by The Kid LAROI — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/The-kid-laroi-me-you-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "ME + YOU is the first track of BEFORE I FORGET, the track was revealed on a billboard that revealed the rest of the album’s track list.",
+   "collected_at": "2026-10-21T09:26:11+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-11275af9-c8bf-4e5c-a62c-f5d88074053a",
+   "title": "Tell Your Friends by The Weeknd — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/11275af9-c8bf-4e5c-a62c-f5d88074053a",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Tell Your Friends (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: Can’t Stop Loving You - Soul Dog: Genius에만 기록, MusicBrainz에는 없음\n- 샘플링: Not the One - The Madd Rapper: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: hip hop)",
+   "collected_at": "2026-10-21T09:26:11+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659483",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659483",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd calls on his listeners to spread the word about him—he wants us to tell our friends about the drugs, the sex, the hair and of course, the music. In the past, Abel was one to keep things on the low-low, but his quest to become the biggest star in the world means giving up some of the mystery. What’s more, he’s making apostles of us all.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670155",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670155",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel started off releasing free mixtapes such as House of Balloons, which received acclaim from media critics across the web. Now he’s making tracks with Kanye West, so he’s come a long way.\n\nNow that Abel is famous, he’s the center of attention, especially back home in Toronto. His fame even changes the dynamic at his own grandmother’s funeral, someone he was very close to; she helped raise him. Friends and family are so intrigued and overwhelmed by his fame, they’re inadvertently becoming impolite in delicate situations, just to capture their celebrity encounter.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670241",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670241",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd is known for “rocking” clothes with darker colors and camo prints – never white. His disclusion of that color is similar to way a racist would segregate a certain color.\n\n A few weeks before releasing this song, he was interviewed by GQ Magazine and commented on his aesthetic:\n\nThe camo, the army look, the black boots, the nonchalant kind of vagrant look.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8007071",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8007071",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This bridge contains distorted vocals from Kanye West. He released the undistorted verse on October 19th, 2015 via Soundcloud on a song entitled “When I See It” along with a remix of “Say You Will” featuring Caroline Shaw.\n\nThe vocals are heavily distorted by a vocoder but the length of each rendition is exactly 65 seconds. The similarities in melody also become obvious once you listen to the songs side by side.\n\nKanye’s utilized the vocoder before, most prominently on his 2010 My Beautiful Dark Twisted Fantasy track “Runaway”.\n\nSince Kanye produced the song, it’s likely his verse was already on the track, so rather than cutting it out, Abel decided to keep it. This explains why Kanye is credited as a writer on the song.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670286",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670286",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd ends thrilling nights by doing lines of coke, having sex and smoking weed. These activities are all par for the course with Abel, and now he’s got a girl who’s to get down with him (and tell her friends).\n\nAll my hoes are trained, I make all of them swallow",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670970",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670970",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Air Jordans are expensive basketball shoes that are becoming increasingly more popular as they become collectables. People have even been killed for them.\n\nThe Weeknd and his friend, La Mar C Taylor, used to rob people for their Jordans just to buy girls cocaine to numb their face with. Some people who use too much cocaine actually need to “fix” their nose with reconstructive surgery.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670658",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670658",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The sample used for this track is very similar to the one used on GZA’s intro to ProTools, unironically called “Intromental.”\n\nThe original sample for both tracks stems from the 1976 Soul Dog song, “Can’t Stop Loving You.” The producers mainly loop the first chords of the song, sprinkling in other aspects of the instrumental throughout.\n\nhttps://youtu.be/EO6_S5wRchY\n\nInterestingly enough, Kanye had already sampled Soul Dog’s “Can’t Stop Loving You” fifteen years ago on The Madd Rapper’s “Not The One.” Looks like Ye owes Carl Mashall at least two songs!\n\nThe guitar solo was played by Kanye West’s right hand man, Mike Dean.\n\nhttps://twitter.com/ILLANGELO/status/636286351319650308",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659588",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659588",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "XO is Abel’s label and crew, many of whom are still trapping and committing crimes. While he was arrested for knocking down a cop in Las Vegas earlier in 2015, he usually lets his crew handle those situations. As he sung on “Might Not”:\n\nNot really the type to let a nigga talk back but I'mma let it slide cause my niggas too violent",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7680166",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7680166",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the past, Abel has had to warn girls not to fall in love with him, and halted those who’ve rushed him into sex. He’s now being warned about the very same thing, as he won’t find love, not even in the sky; especially if he continues to cheat on girls he claims to love and sleep with girls that are already in relationships. Considering his inability to stay committed, he’s better off being acquaintances instead of partners with women.\n\nThis reluctant pursuit of romantic companionship is a prominent theme throughout this project. The initial lines of the album has Abel admitting he wasn’t made for love. His mother even chimes in giving detail to why he’ll never find long-term happiness with a woman.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659455",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659455",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is originally from Toronto’s Scarborough district, a place nothing like California. Back on House of Balloons, Abel said “Cali is the mission,” now he’s made it and the mission is past tense. He’s made a habit of spending time in Miami too. M.I.A. is of course also a military term that stands for “missing in action\"—there are always mixed feelings with our Abel!\n\nWhile The Weeknd first intended to become famous out West, he’s now determined to go worldwide. In “The Morning”, he sings:\n\nOrder plane tickets\nCali is the mission\nVisit every month like I’m split life living\n\nSince Abel’s made it to Cali and back, he can sit back and take a ride in his expensive G-Class.\n\nIt’s also worth noting that Scarborough is a relatively low-income district, and the further west you go (towards downtown), the richer the average inhabitant gets. So while Abel made it all the way to Miami and LA, his journey from East to West Toronto is just as symbolic.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670202",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670202",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel borrows a line from Lil Wayne, who famously said, we are not the same, I am a Martian.\" Like Wayne, The Weeknd sets himself apart from everyone else around—he isn’t from another planet, but he takes real risks on this one. The second line is more ambiguous—is Abel scared of where his own recklessness might take him, or of taking the safe path like everyone else?",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659605",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659605",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel gives his girls a “fix” of what they want — he assures us that even with his evolving sound, he can still deliver for the fans who’ve been addicted to his music since Trilogy.\n\nIn connection to the hook, The Weeknd explains that his fashion sense and lifestyle haven’t changed as much as we would expect of a rising star. He still does drugs, and he’s still the mysterious figure who likes camouflage print.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659543",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659543",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Similar to Abel’s line in “King of the Fall”:\n\nDriving by the streets we used to walk through like a triumph\n\nThe Weeknd compares his old days of walking with his current success. Abel is originally from the East End of Toronto, but the West End is where the hip bars, clubs, and restaurants are. It’s also where Abel lived when he was making his first three mixtapes.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7659383",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7659383",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Even back on Trilogy, Abel was always team no chaser—he chases after the money instead.\n\n\n\nA “chaser” is usually a non-alcoholic drink that’s consumed directly after drinking hard liquor.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7685894",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7685894",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd likens the release of Beauty Behind the Madness to a villain making his latest kill. He knows his past projects Trilogy and Kiss Land were killers too, and reminds everyone that this isn’t his first piece of action.\n\nThis could also be taken from a different perspective. Both Drake and Abel hail from Toronto. The 6 God currently reigns in his kingdom of the 6 and his OVO crew is taking the city over. By not taking up on Drake’s offer to sign to OVO, The Weeknd appears as a villain to his city.\n\n\n\nIt should also be noted that in a 2015 interview with Pitchfork, The Weeknd stated that he loves villains:\n\nI love villains—they’re the best characters in movies, right? The Joker is my favorite villain of all time: You don’t know his past, you just know what his plans are.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670350",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670350",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Contrasting the previous lines, Abel’s now successful enough where he can have any girl he chooses. By not working a typical nine to five job and making millions of dollars on music, the XO Crew can afford to smoke, drink, pop and snort whatever they want to, whenever they want to.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670224",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670224",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd used to roam Queen Street in Toronto when he had no home to go to. Yet now he sings about his life for us all to consume, and always makes sure we know that he cares about the town that raised him.",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670170",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670170",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 2010-2011, Abel was only known as “The Weeknd.” There was no article, Wikipedia page, Twitter, Instagram, iTunes section, or anything that could identify this mysterious singer further than his stage name; Abel liked it that way. As his 3 YouTube-released tracks became bigger and more popular, his bio finally broke to the Internet.\n\nAbel shares a similar message in “In Vein”, where he sings:\n\nCan’t nobody stop me, used to be homeless\nNow that penthouse at the Ritz where my home is",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7686810",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7686810",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd keeps playing with his persona, hitting every note we’ve come to love him for. He insists he is going to spend every single dollar on his self-destructive lifestyle, especially drugs and women. As he’s said before on “The Fall”:\n\nI got show money baby\nI wanna show you how I blow money baby\nI wanna show you how I throw money baby\nI’m a kid, so it’s hard for me to hold money, baby",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8035601",
+   "title": "Tell Your Friends by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8035601",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Wrong place, right time” – meaning a fortunate outcome that is undeserved. Kanye’s been chasing a girl (maybe Kim?) all summer but can’t catch a break.\n\nKanye first spotted Kim when she was still Paris Hilton’s assistant. During an interview with Ryan Seacrest in 2014, he said:\n\nI just knew I wanted her to be my girl for a long time. I remember I saw a picture of her and Paris Hilton, and I remember telling my boy [Don C], ‘Have you seen that girl Kim Kar-dijon?’",
+   "collected_at": "2026-10-21T09:26:13+00:00"
+  },
+  {
+   "doc_id": "wiki-en-53662855",
+   "title": "Tell Your Friends (song)",
+   "url": "https://en.wikipedia.org/wiki/Tell_Your_Friends_(song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Tell Your Friends The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Tell Your Friends\" is a song by Canadian singer-songwriter the Weeknd from his second studio album, Beauty Behind the Madness (2015). The Weeknd co-wrote the song with Kanye West, Che Pope, Illangelo, Mike Dean, and Noah Goldstein, co-producing it with Pope, West, Omar Riad, Illangelo, Dean, and Goldstein. The track samples \"Can't Stop Loving You\" by Soul Dog, with its writers Carl Marshall and Robert Holmes receiving songwriting credits. A live remix of the song with American rapper Nas was performed at the 2016 Met Gala Ball. In November 2015, American rapper Fabolous released his remix of the song, which appeared on his mixtape, Summertime Shootout.\n\n## Background\n\"Tell Your Friends\" originated as a demo by Kanye West, titled \"When I See It\". West released his version as a single on his SoundCloud account on October 19, 2015, alongside a remix of the song \"Say You Will\".\n\n## Music video\nThe music video for \"Tell Your Friends\", directed by Grant Singer, was released on August 24, 2015. The music video also features another track from Beauty Behind the Madness, \"Real Life\" which is played at the end of the video while the Weeknd is driving out into the night. As of February 2025, the video has surpassed over 80 million views.\n\n## Synopsis\nThe video begins with the Weeknd walking into foreground holding a shovel, appearing to be burying himself, supposedly the previous iteration of himself of the Kiss Land era. He sticks the shovel in the sand and starts to walk away from where he is buried while performing to the song. A weird looking skinny man approaches his direction before getting shot by the Weeknd. The Weeknd gets closer standing over him, looks down at the body and shoots him again. Another song, \"Real Life\", plays at the end of the video as he walks back to where his car is parked. The Weeknd then gets into the car and starts driving out into the night.",
+   "collected_at": "2026-10-21T09:27:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47197344",
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/wiki/Beauty_Behind_the_Madness",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Beauty Behind the Madness is the second studio album by Canadian singer-songwriter the Weeknd. It was released on August 28, 2015, through XO and Republic Records. It features guest appearances from Labrinth, Ed Sheeran and Lana Del Rey. The album was executively produced by the Weeknd, DaHeala and Illangelo, and includes production from Kanye West, Stephan Moccio, Ben Billions, DannyBoyStyles, Max Martin, and Ali Payami, among others.\nFive singles were released from Beauty Behind the Madness, including two US Billboard Hot 100 number-ones: \"The Hills\" and \"Can't Feel My Face\". The album also includes the Academy Award-nominated track \"Earned It\", which served as the lead single from the soundtrack to Fifty Shades of Grey. Beauty Behind the Madness received generally positive reviews from critics and debuted at number one in several countries. It marked the Weeknd's first number-one album in the United States, earning 412,000 album-equivalent units in its first week. It was the tenth best-selling album of 2015, according to the International Federation of the Phonographic Industry, with 1.5 million copies sold worldwide. At the 58th Annual Grammy Awards in 2016, Beauty Behind the Madness won Best Urban Contemporary Album and was nominated for Album of the Year.\nRepublic's A&R team also sent the Weeknd to work on the soundtrack to the 2015 film, Fifty Shades of Grey, during its early stages of development. In 2014, with parts of the film changing, its director, Sam Taylor-Johnson, wanted a song sung by a male artist for the end credits. This led to the Weeknd writing the song \"Earned It\", with Stephan Moccio, Jason \"DaHeala\" Quenneville, and Ahmad \"Belly\" Balshe, in October. Moccio would produce two other tracks from Beauty Behind the Madness, \"Real Life\" and \"Angel\". According to Moccio, the chords from \"Real Life\" were taken from the 1954 jazz standard \"Misty\". Moccio presented \"Angel\", which had pre-recorded vocals from American singer Maty Noyes, to the Weeknd, who liked the track.\nThe Weeknd also executive produced the album with Illangelo, who he worked with on his first three mixtapes, and DaHeala. Illangelo attained production credits for 7 of the 14 tracks on the album, producing \"Dark Times\" and \"Prisoner\" alone. For the rest of his production, Illangelo applied finishing touches, which required either major or minor effort. British singer Labrinth had already arranged the track \"Losers\" prior to sending it to Illangelo. \"Tell Your Friends\" was produced by American rapper Kanye West, with Illangelo's work on the song mainly being add-ons and recording the Weeknd's vocals. \"The Hills\", recorded at the Weeknd's home studio, was heavily built off of a demo produced by their mutual friend, Emmanuel \"Mano\" Nickerson.\nBeauty Behind the Madness has been described by critics as a noticeable shift from the Weeknd's alternative R&B background to a more mainstream pop-oriented sound; with some of his original elements remaining intact. In addition to its alt-R&B and pop sonics, Beauty Behind the Madness incorporates elements of disco, funk, soul, art rock, blues, and trap. Influences of Michael Jackson's Thriller (1982) and Bad (1987) are also present throughout the album. Lyrical themes include romance, success, loneliness, self-loathing, and independence.\nBeauty Behind the Madness was met with generally positive reviews. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 74, based on 26 reviews. Aggregator AnyDecentMusic? gave it 6.9 out of 10, based on their assessment of the critical consensus.\nSheldon Pearce of The A.V. Club said, \"It expertly and carefully closes the gap between the Weeknd's perception and his reality\". Greg Kot of the Chicago Tribune said, \"He's aiming for harder truths, creating pop that also works as a commentary on choice and consequence\". Mackenzie Herd of Exclaim! said, \"Beauty Behind the Madness proves that the Weeknd can thrive in the mainstream, and while the lyrics aren't overtly profound, he's proven that he is more versatile than previously thought, which is perhaps of greater importance at this stage in his career\". Kyle Anderson of Entertainment Weekly said, \"Anyone looking for a collection of homages to the King of Pop will be disappointed. Those masterpieces [\"Can't Feel My Face\" and \"In The Night\"] are outliers, and they end up making Madness' missteps all the more jarring.... In the middle of those two poles lies a series of bass-heavy throb-and-moan blasts with the signature oddness (shape-shifting melodies, twitchy percussion) that makes the Weeknd a compelling artist\". April Clare Welsh of NME said, \"He may have softened his edge, upped the production and pulled in the stars, but the Weeknd remains an outsider\". Andrew Ryce of Pitchfork said, \"In the end, enjoying the Weeknd requires a certain suspension of disbelief, and that remains true on Beauty Behind the Madness. You rea",
+   "collected_at": "2026-10-21T09:27:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-58123055",
+   "title": "Deric Angelettie",
+   "url": "https://en.wikipedia.org/wiki/Deric_Angelettie",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Not the One The Madd Rapper song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Deric Michael Angelettie (born July 31, 1968), also known by his stage names D-Dot, Papa Dot, and the Madd Rapper, is an American record producer. He served as executive producer and A&R for the album No Way Out (1997) by Puff Daddy & the Family, which won a Grammy Award. He has since done so for three other albums nominated for the award, and won the BMI Urban Award in 2001.\nWhile attending Howard University in the late 1980s, Angelettie and Ron \"Amen-Ra\" Lawrence formed the hip hop duo Two Kings in A Cipher, who signed with RCA Records to release their debut album, From Pyramids to Projects (1991). He joined Bad Boy Records' production team The Hitmen by 1995, after which he was credited on releases for artists including the Notorious B.I.G., Jay-Z, and Mary J. Blige, among others. He served as the team's de facto \"Captain\" by the time he produced the label's 1997 singles \"Hypnotize\" by Notorious B.I.G. and \"It's All About The Benjamins\" by Diddy.\nAs a recording artist, he created an alter ego, The Madd Rapper, to guest perform on B.I.G.'s second album, Life After Death (1997). Angelettie signed with Columbia Records to release his debut studio album as the character, Tell Em Why U Madd (1999), which contained guest appearances from then-unknown rappers 50 Cent (on the song \"How to Rob\") and Kanye West—the latter of whom Angelettie managed.\nOutside of music, Angelettie is the founder of Crazy Cat Catalogue and Crazy Cat Cinemas. He has appeared on and produced the titlular song for MTV's reality show Making The Band 1 & 2. He co-hosted the television series Hip-Hop Hold 'Em on UPN, and served as a consultant for the 2009 film Notorious, due to his personal connection with the film's subject. He was an associate producer for the 2018 film Steps-The Movie, which was executive produced by Shaquille O'Neal.\n\n## Early career\nDuring his time at Howard University from 1986 to 1989, Angelettie and colleague Ron \"Amen-Ra\" Lawrence formed the conscious hip hop duo, Two Kings in a Cipher, in 1988. Two years later, they signed with RCA Records and Bahia, and released their debut single, \"Movin 'On 'Em\" shortly after. Their debut studio album, From Pyramids to Projects (1991) was met with positive critical reception despite failing to chart, and the duo was dropped from RCA in 1993.\nAngelettie began his work with Bad Boy Records in 1993 as an intern, and within five years, was named the unofficial captain of the label's in-house production team, the Hitmen. He has also served as VP of A&R during his time with the label. He was the sole credited producer of label boss Sean Combs' 1997 single \"It's All About the Benjamins\", and co-produced the Notorious B.I.G's \"Hypnotize\"—the rapper's final single released before his death—along with Lawrence earlier that year. Outside of the label, he amassed credits for other artists including Lil' Kim, Nas, Jay-Z, Outkast, and Busta Rhymes. During this time, Angelettie met and subsequently managed then-unknown rapper Kanye West during his time with Roc-A-Fella Records in 1999.\n\n## Later career\nAngelettie's \"The Madd Rapper\" persona debuted with a skit on the Notorious B.I.G.'s Life After Death in 1997. His debut studio album, Tell 'Em Why U Madd, was released by Angelettie's label, Crazy Cat Catalogue in a joint venture with Columbia Records in 1999; it contained guest appearances from Eminem, Raekwon, Diddy, Ma$e, Busta Rhymes,  and then-unknown rappers 50 Cent and West.\nOn November 19, 1998, Angelettie was charged with participating in the assault of Blaze Magazine editor Jesse Washington. Washington claimed that the assault occurred due to him publishing a photograph, taken with Angelettie's consent, which revealed the Madd Rapper's identity. The editor and Angelettie settled the case out of court.\nIn 2000, due to legal issues with Mothers Against Drunk Driving (MADD), the stage name was changed to simply Mad Rapper.\nAngelettie later appeared on MTVʼs reality show Making the Band 1 & 2, co-hosted Hip-Hop Hold 'Em  on UPN, and served as a consultant for the 2009 film Notorious by Fox Broadcasting Company and Searchlight Pictures. He founded Connect the Dots in 2006, a management and strategy company with clients such as record producer Stevie J. Angelettie has since co-written the film House of Bodies in 2014, served as a producer for the film Steps the following year, and executive produced Complex's documentary, Rules To This Sh!t in 2021.\n\n## Personal life\nAngelettie's background includes being born and raised an only child in Brooklyn, New York, to an African-American father Eric Angelettie and a Puerto Rican mother, Dr. Noemi Angelettie-Wallace. He graduated from Samuel J Tilden High School in 1986 and then later attended Howard University in Washington, D.C., but dropped out in 1989 to pursue his music career. He is married to author Lisa Angelettie and is a father to four daughters.\n\n## Studio albums (as an artist)\nTwo Kings in a Cipher\n\nFrom Pyramids to Projects (1991), Bahia Entertainment/RCA\nMadd Rapper\n\nTell 'Em Why U Madd (1999), Crazy Cat/Columbia\nMad Rapper\n\nAppreciate the Hate - Vol #2 (2013)\nAppreciate the Hate - Vol #3 (2019)\nFire Sign - the EP (2020)\n\n## Filmography\nBehind the Music (2001) - Angelettie\nDriven (Lil' Kim) (2003) - Angelettie\nMaking the Band (1 & 2) (2004) - Angelettie, music producer\nHip-Hop Hold 'Em (2006) - host\nE! True Hollywood Story (2006) - Angelettie\nLife After Death: The Movie (2007) - Angelettie\nNotorious (2009) - music consultant\nRules to This Shit (2019) - executive producer\nSteps - The Movie (2021) - associate producer\nNeutralize (2021) - producer",
+   "collected_at": "2026-10-21T09:27:02+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:27:02+00:00"
+}

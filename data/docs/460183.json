@@ -1,0 +1,408 @@
+{
+ "song_id": 460183,
+ "full_title": "Often by The Weeknd",
+ "queries": [
+  "Often The Weeknd song",
+  "Ben Sana Vurgunum Nükhet Duru song",
+  "Beauty Behind the Madness The Weeknd album",
+  "Ben Billions",
+  "Often The Weeknd production",
+  "Often The Weeknd sample"
+ ],
+ "candidates": [
+  {
+   "title": "Often",
+   "url": "https://en.wikipedia.org/?curid=47197419",
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Hurry Up Tomorrow",
+   "url": "https://en.wikipedia.org/?curid=77790446",
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Kiss Land",
+   "url": "https://en.wikipedia.org/?curid=39413480",
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nükhet Duru",
+   "url": "https://en.wikipedia.org/?curid=29433656",
+   "query": "Ben Sana Vurgunum Nükhet Duru song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Işın Karaca discography",
+   "url": "https://en.wikipedia.org/?curid=13372571",
+   "query": "Ben Sana Vurgunum Nükhet Duru song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd in Japan",
+   "url": "https://en.wikipedia.org/?curid=62112766",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Madness Fall Tour",
+   "url": "https://en.wikipedia.org/?curid=47990495",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Prisoner (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429258",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In the Night (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429240",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ben Billions",
+   "url": "https://en.wikipedia.org/?curid=73066462",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Painting Pictures",
+   "url": "https://en.wikipedia.org/?curid=53344471",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Billions episodes",
+   "url": "https://en.wikipedia.org/?curid=49688102",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Billions (TV series)",
+   "url": "https://en.wikipedia.org/?curid=46814775",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Infamous (producer)",
+   "url": "https://en.wikipedia.org/?curid=9053982",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Often The Weeknd production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours til Dawn Tour",
+   "url": "https://en.wikipedia.org/?curid=63163166",
+   "query": "Often The Weeknd production",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-460183",
+   "title": "Often by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-often-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song was originally released in 2014 along with the stand-alone records “Or Nah (Remix)” and “Drunk in Love (Remix).”\n\nIn July 2015, it was revealed that this song would appear as the fourth track on The Weeknd’s second studio album, Beauty Behind the Madness.\n\nA demo version of the song leaked on March 29, 2018.",
+   "collected_at": "2026-10-21T09:18:05+00:00"
+  },
+  {
+   "doc_id": "genius-song-5624588",
+   "title": "Ben Sana Vurgunum by Nükhet Duru — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Nukhet-duru-ben-sana-vurgunum-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Nükhet Duru bu parçada Sabahattin Ali‘nin aşık olduğu Hanit Hanım'a yazmış olduğu; “Eskisi Gibi” adlı şiirini seslendirmiştir. Parçanın bestesini “Ali Kocatepe” yapmıştır.",
+   "collected_at": "2026-10-21T09:18:06+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+   "title": "Often by The Weeknd — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/e5dd9ecb-3fd1-4e85-9c4b-521ec87c8840",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Often (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: Ben Sana Vurgunum - Nükhet Duru: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: jazz)",
+   "collected_at": "2026-10-21T09:18:06+00:00"
+  },
+  {
+   "doc_id": "genius-ann-6708364",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/6708364",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a sample of Turkish singer Nükhet Duru’s 1978 song, “Ben Sana Vurgunum” (I Am in Love with You), where Duru sings a poem written by Turkish poet Sabahattin Ali. Translated to English, she says:\n\nEach day goes on for years\nI’m tired of going alone\n\nhttps://youtu.be/E0lI5169AYM?t=15\n\nIn an interview with Hürriyet Daily News, Duru said:\n\nThe Weeknd found me on my website and loved all of my songs. He found “Ben Sana Vurgunum” appropriate since it has an erotic melody.\n\nThe sample provides a dichotomy: The Weeknd is singing how he is not alone and often having sex while Duru is singing about her loneliness. However, he might be doing this to deal with his own loneliness—he has no one to share his life with and it makes him empty inside, so he hides behind drugs and sex.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351386",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351386",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Weeknd downplayed the “make that pussy rain” line in an interview with Rolling Stone saying\n\nI mean, no girl has ever actually rained…I don’t want to sound like that guy where sex is not an obstacle. But I’ve had a lot of sex.\n\nFrom “Kiss Land” to “Initiation” to pretty much any of his songs, Abel “often” paints a picture of his sexual experiences.\n\nDespite her lack of sexual experience, this girl’s more than willing to jump at the opportunity of just one night with Abel. This isn’t the first time he’s had a good girl fall prey to his charm.\n\n“Wave,” “rain,” and all things aquatic have an affinity with a drug fuelled sexual experience. From the “surfboard” sex position popularized by Beyonce’s song “Drunk In Love” (which he remixed), to riding the “wave” of a molly/ecstasy induced high, Abel’s telling us he’s great at pleasing her in bed.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351467",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351467",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Though he may be a young god in his city, Abel’s “god” is the cocaine in his pocket.\n\nThe white drug is a stimulant that he often enjoys, but his high comes with side effects like a flushed face as red as Satan’s and some nausea.\n\n\n\nYeah I’m always on that okey dokey\nThem white boys know the deal\nAin’t no fuckin' phony\n\nThe line “my God white” is layered; there has always been talk among the hip-hop community that Jesus Christ was a man of colour. Abel as a black man is flipping this script, although only as a clever tongue-in-cheek drug reference.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3354529",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3354529",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The high pitched vocals heard throughout are sampled from a Turkish song “Ben Sana Vurgunum” by Nükhet Duru.\n\nhttps://www.youtube.com/watch?v=E0lI5169AYM\n\nThe line that repeats is: “Seneler sürer her günüm, Yalnız gitmekten yorgunum.”\n\nThis translates to: “Each day takes years, I’m tired of walking alone.”",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351302",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351302",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This girl wants to ride in Abel’s Mercedes G-Class. “Matic” refers to a specific system or model of Benz. The latest edition retails for over $100k.\n\nHere’s a look at Weeknd’s G-Wagon in the video for “King Of The Fall”:\n\n\n\nAbel’s whip is a 2014 G63 AMG V8-BITurbo 4matic.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351314",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351314",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is definitely not a man of commitment, and once business is done and his needs are met, he likes having solitude. However tonight he feels like having more fun–a threesome. Two chicks is better than one, right?\n\n\n\nThreesome, trying to have a threesome\nLook at my watch ‘bout three somethin’\n\nThis opening also serves to parallel the sampled poem, as Abel isn’t feeling the desire for loneliness this time around.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351366",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351366",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is not like other stars who get caught on camera sleeping with random women. He has already made it clear that he is not interested in girls hanging around just to snap pictures and leave. If that is what they are there for, they can go.\n\nhttps://filepicker-images.genius.com/494c402878b3df3943927c4a8e458f893f24c06521795359b5d64955f0e865f7%2Fmhryx4jy8q\n\nA woman named Kate uploaded this photo to Instagram. It shows Abel asleep beside her at the Landmark Hotel in London.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351441",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351441",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The morning is almost upon them and the girl is still there ready to undertake round 2.\n\nAbel’s really trying to get some, considering he’s already thought about how she’s gonna feel when the sun rises:\n\nBetter slow down\nShe’ll feel it in the morning\n\nAbel also references the end of the night in “XO / The Host” with some dark-eerie vocals:\n\nGirl, the night’s almost done",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351332",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351332",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel is from Scarborough, Ontario—a district of eastern Toronto.\n\nHe is one of the most iconic members of its budding music scene that includes the likes of Drake, Deadmau5, Sean Leon, and Sway Clarke II.\n\n\n\nNot only is he known for being a “god” musically, but he also claims to be  renowned in his sexual prowess with the Toronto ladies—ready to “kill the pussy”.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351349",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351349",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel couldn’t care less if you’ve gotten down with her, because he fucked her first.\n\nHe also doesn’t care if he shares with a friend, which he’s made clear in past works such as “Enemy” and “Initiation.” He just smokes “sour diesel” (potent strain of weed, also known as “loud”) and goes onto the next girl.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351355",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351355",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel and his crew have been touring clubs worldwide and they are finally back in Toronto. He uses a play on the sexual innuendo “going down,” culminating into a metaphor for the girl giving oral sex to Abel, for a substantial amount of time.\n\nI haven’t been around my town in a long while",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3351436",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3351436",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Drinking in general causes you to need to urinate; hence, change bladder.\n\nIn addition, orgasms are more intense with a full bladder. Sex with Abel’s so good this girl leaves her man to be with him.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "genius-ann-32272078",
+   "title": "Often by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/32272078",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel has become so popular that the girls want to fuck him simply because of his status in music.\n\nThis is similar to lines off Abel’s feature on Rick Ross' song “In Vein”, in which he acknowledges his newly found stardom.\n\nShe wanna buy a dream, I said I don’t sell it\nBut she can rent it for a night, I don’t mind, open wide\n‘Cause all this fame, I earned it, I might as well use it\n\nThis line can also be interpreted as Abel being curious of the power he now holds by being famous. As we’ve seen in previous songs, The Weeknd is no stranger to having girls do his own bidding.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47197419",
+   "title": "Often",
+   "url": "https://en.wikipedia.org/wiki/Often",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Often\" is a song by the Canadian singer-songwriter the Weeknd. It was released on July 31, 2014, as the lead single from his second studio album, Beauty Behind the Madness (2015). The song contains a sample from \"Ben Sana Vurgunum\" by Turkish singer Nükhet Duru.\n\"Often\" peaked within the top 60 on the Billboard Hot 100 and the top 70 of the Canadian Hot 100. The song won two awards at the 2015 Much Music Video Awards, Video of the Year and Best Director.\n\n## Background\nThe Weeknd initially released \"Often\" exclusively on the streaming service SoundCloud on June 25, 2014. The song was officially released on Apple Music a month later, on July 31.\n\n## Composition & lyrics\nAccording to the sheet music published by Songs Music Publishing at Musicnotes.com, \"Often\" is written in the key of G minor, and follows a tempo of 68 beats per minute. The Weeknd's vocal range spans from F4 to G5.\nThe lyrics of the song primarily explore the theme of sex, with Stereogum saying that the Weeknd sings about \"how good [he] is at fucking,\" but that he makes it sound like an \"absolutely exhausting burden.\"\n\n## Critical reception\nJustin Davis of Complex said that the Weeknd was \"less dour and a little more excited on this song in comparison with most of the releases from his debut studio album, Kiss Land (2013), and \"Often\" turns him back to his more lyrical days with a stronger delivery.\" April Clare Welsh of NME stated the Weeknd \"sounds like R Kelly on Viagra, spoiling a track that's seductive enough on its own with lines like 'Baby I can make that pussy rain often.'\"\n\n## Commercial performance\nIn the United States, \"Often\" debuted at number 97 on the US Billboard Hot 100 chart on the week of November 1, 2014. On the week of February 7, 2015, the song peaked at number 59. The song spent a total of 20 weeks on the chart. On December 7, 2016, the single was certified triple platinum by the Recording Industry Association of America (RIAA) for combined sales and streaming equivalent units of over three million units in the United States.\nIn Canada, the song debuted at number 95 on the Canadian Hot 100 chart on the week of November 1, 2014. On the week of February 28, 2015, it peaked at number 69 on the chart. The song spent a total of 20 weeks on the chart. The single was certified gold by Music Canada for sales of over 40,000 copies in Canada.\n\n## Music video\nA music video for \"Often\" was released on August 21, 2014. It depicts the Weeknd in a hotel room, accompanied by several women in various implicit states of undress.\n\n## Remixes\nThe official remix features additional verses from Rick Ross and Schoolboy Q. Another remix, by Norwegian record producer and DJ Kygo was also released.",
+   "collected_at": "2026-10-21T09:18:07+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47197344",
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/wiki/Beauty_Behind_the_Madness",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Often The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Beauty Behind the Madness is the second studio album by Canadian singer-songwriter the Weeknd. It was released on August 28, 2015, through XO and Republic Records. It features guest appearances from Labrinth, Ed Sheeran and Lana Del Rey. The album was executively produced by the Weeknd, DaHeala and Illangelo, and includes production from Kanye West, Stephan Moccio, Ben Billions, DannyBoyStyles, Max Martin, and Ali Payami, among others.\nFive singles were released from Beauty Behind the Madness, including two US Billboard Hot 100 number-ones: \"The Hills\" and \"Can't Feel My Face\". The album also includes the Academy Award-nominated track \"Earned It\", which served as the lead single from the soundtrack to Fifty Shades of Grey. Beauty Behind the Madness received generally positive reviews from critics and debuted at number one in several countries. It marked the Weeknd's first number-one album in the United States, earning 412,000 album-equivalent units in its first week. It was the tenth best-selling album of 2015, according to the International Federation of the Phonographic Industry, with 1.5 million copies sold worldwide. At the 58th Annual Grammy Awards in 2016, Beauty Behind the Madness won Best Urban Contemporary Album and was nominated for Album of the Year.\nRepublic's A&R team also sent the Weeknd to work on the soundtrack to the 2015 film, Fifty Shades of Grey, during its early stages of development. In 2014, with parts of the film changing, its director, Sam Taylor-Johnson, wanted a song sung by a male artist for the end credits. This led to the Weeknd writing the song \"Earned It\", with Stephan Moccio, Jason \"DaHeala\" Quenneville, and Ahmad \"Belly\" Balshe, in October. Moccio would produce two other tracks from Beauty Behind the Madness, \"Real Life\" and \"Angel\". According to Moccio, the chords from \"Real Life\" were taken from the 1954 jazz standard \"Misty\". Moccio presented \"Angel\", which had pre-recorded vocals from American singer Maty Noyes, to the Weeknd, who liked the track.\nBeauty Behind the Madness has been described by critics as a noticeable shift from the Weeknd's alternative R&B background to a more mainstream pop-oriented sound; with some of his original elements remaining intact. In addition to its alt-R&B and pop sonics, Beauty Behind the Madness incorporates elements of disco, funk, soul, art rock, blues, and trap. Influences of Michael Jackson's Thriller (1982) and Bad (1987) are also present throughout the album. Lyrical themes include romance, success, loneliness, self-loathing, and independence.\nOn June 26, 2014, the Weeknd announced the King of the Fall Tour, which spanned North America in September and October of that year. Schoolboy Q and Jhené Aiko appeared as supporting acts. The tour was announced the day after the Weeknd uploaded the single \"Often\" on SoundCloud. On August 20, 2015, he announced The Madness Fall Tour, his first arena tour, in support of the album.\nThe first single, \"Often\", was released on July 31, 2014, after appearing on streaming services the previous month. The song peaked at number 59 and number 69 on the US Billboard Hot 100 and Canadian Hot 100, respectively.\nBeauty Behind the Madness was met with generally positive reviews. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 74, based on 26 reviews. Aggregator AnyDecentMusic? gave it 6.9 out of 10, based on their assessment of the critical consensus.\nSheldon Pearce of The A.V. Club said, \"It expertly and carefully closes the gap between the Weeknd's perception and his reality\". Greg Kot of the Chicago Tribune said, \"He's aiming for harder truths, creating pop that also works as a commentary on choice and consequence\". Mackenzie Herd of Exclaim! said, \"Beauty Behind the Madness proves that the Weeknd can thrive in the mainstream, and while the lyrics aren't overtly profound, he's proven that he is more versatile than previously thought, which is perhaps of greater importance at this stage in his career\". Kyle Anderson of Entertainment Weekly said, \"Anyone looking for a collection of homages to the King of Pop will be disappointed. Those masterpieces [\"Can't Feel My Face\" and \"In The Night\"] are outliers, and they end up making Madness' missteps all the more jarring.... In the middle of those two poles lies a series of bass-heavy throb-and-moan blasts with the signature oddness (shape-shifting melodies, twitchy percussion) that makes the Weeknd a compelling artist\". April Clare Welsh of NME said, \"He may have softened his edge, upped the production and pulled in the stars, but the Weeknd remains an outsider\". Andrew Ryce of Pitchfork said, \"In the end, enjoying the Weeknd requires a certain suspension of disbelief, and that remains true on Beauty Behind the Madness. You really have to buy into his bad-guy persona.... For newcomers, there's a whole world to explore, and on Beauty Behind the Madness it's richer and sm",
+   "collected_at": "2026-10-21T09:18:08+00:00"
+  },
+  {
+   "doc_id": "wiki-en-29433656",
+   "title": "Nükhet Duru",
+   "url": "https://en.wikipedia.org/wiki/N%C3%BCkhet_Duru",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Ben Sana Vurgunum Nükhet Duru song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Nükhet Duru (born 19 May 1954) is a Turkish singer.\n\n## Career\nShe started singing at Florya Deniz Club in Istanbul in 1971. She released her first 45 album Aklımda Sen Fikrimde Sen – Karadır Kaşların in 1974. It was followed by many singles like Beni Benimle Bırak – Cambaz- Harp ve Sulh-Gerisi Vız Gelir (1975), with which she won a Golden Plate. Her first LP album Bir Nefes Gibi was released in 1977. In that same year, Duru was awarded the \"Most Successful Female Singer of the Year\". In 1978, she participated in a song contest with Modern Folk Trio, which was held in Seoul, and won first place. In the 1980s, she began singing Turkish Traditional music. Besides as a pop and Turkish traditional music singer, Duru has performed on TV programs, musicals, films and TV dramas. She has received many awards.\nHer 1978 song Ben Sana Vurgunum was heavily sampled by The Weeknd in his song \"Often\" from his 2015 album, \"Beauty Behind the Madness\".\nDuru released a new studio album, Hikayesi Var, in 2020. In the album she voiced duets with different artists, including Sıla, Kenan Doğulu, Mabel Matiz, Evrencan Gündüz, Funda Arar, Kalben, Zeynep Bastık, Ceylan Ertem, Sena Şener, Rubato and Ata Demirer.\nOn 14 February 2020, it was announced that director Mu Tunc is working on a new documentary film based on Duru's career.\n\n## 45rpms, EPs and singles\nAklımda Sen Fikrimde Sen - Karadır Kaşların (1975)\nBeni Benimle Bırak - Gerisi Vız Gelir (1976)\nHer Şey Yolunda Şimdi - İki Damla Gözyaşı (1976)\nCanım Yandı - Haydi Uzatma Arkadaş (1977)\nCambaz - Haydi Hayat (1977)\nHarp ve Sulh - Bir İnsan Doğdu (1977)\nAnılar - Güneş (1978)\nDostluğa Davet - Takalar (1978) (with Modern Folk Üçlüsü)\nPortofino - Yıldızlar (1979)\nNe Oldu Bize - Al Gönlümü Diyar Diyar Sürükle (1983)\nRemix-1 (1998)\nRemix-2 (1998)\nNükhet Duru '99 (1999)\nDurup Dururken (2008)\nİlk 2 (2010)\nMavi Düşler (2018)\nKalbim Ege'de Kaldı (2020)\nKapıldım Gitti (2021)\nUzunlar (2021)\nDeğmesin Ellerimiz (2022)\nOlasılık (2023) (with Devrim Ekiz)\nAklım Seferde (2025)\n\n## Studio albums\nBir Nefes Gibi (1976)\n Melankoli (1978)\n Sevgili Çocuklar (1979)\n Nükhet Duru IV (1979)\n Nükhet Duru 1981 (1981)\n Aşıksam Ne Farkeder? (1982)\n Her Şey Yeni (1984)\n Sevda (1985)\n Nadide (1986)\n Çek Halatı Gönlüm (1987)\n Benim Yolum (1989)\n Aç Gözünü Adamım (1991)\n Aman Tanrım! (1992)\n Nükhet Duru (1994)\n Gümüş (1996)\n Mühür (1997)\n Cahide - Bu Bir Efsane (1998)\n Bana Rağmen (2001)\n Muhteşem İkili (2004) (with Cenk Eren)\n ...Gece Saat On İki (2006)\n Tam Zamanında (2012)\n Aşkın N Hali (2015)\n Hikayesi Var (2020)\n\n## Compilation and live albums\nEn Sevilen Şarkılarıyla Nükhet Duru (1979)\nBenim Şarkılarım (1988)\nNükhet Duru Klasikleri (1993)\nNükhet Duru'dan Bir Nefes Gibi'ler (1998)\nSevgiyle Elele (2006) (with Surp Vartanants Choir, in Cenk Taşkan's name)\nEn İyileriyle Nükhet Duru 1981-1982 (2008)\nNükhet Duru Sahnede (2014)\n\n## TV series\n1993: Umut Taksi\n2000: Dadı\n2000: Şemsi Paşa Pasajı\n2001: Baş Belası\n2001: Yeni Hayat\n2002: Bayanlar Baylar\n2002: Deliboran Destanı\n2004: Avrupa Yakası\n2004: Çemberimde Gül Oya\n2005: Eylül\n2015: Arka Sokaklar\n2016: Şahane Damat\n2020: Menajerimi Ara\n2022: Aslında Özgürsün\n2023: Tetikçinin Oğlu\n\n## Film\n1971: Şerefimle Yaşarım\n1973: Dağdan İnme\n1973: Yemin\n1975: Ayıkla Beni Hüsnü\n1976: Kader Bağlayınca\n1982: Düşkünüm Sana\n2005: Keloğlan Kara Prens'e Karşı\n2015: Düğün Dernek 2: Sünnet\n\n## Television programs\n1995: Bir Nükhet Duru Gecesi\n1996: Sarışının Adı Esmerin Tadı (With Sibel Can)\n2007: Duru Muhabbetler\n2009: Akşama Doğru Nükhet Duru",
+   "collected_at": "2026-10-21T09:18:09+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:18:09+00:00"
+}

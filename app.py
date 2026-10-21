@@ -17,7 +17,7 @@ from src.ui import theme
 
 ROOT = Path(__file__).resolve().parent
 VIEWS = ["💬 대화", "🧬 샘플링 계보"]  # 조건 탐색은 사이드바
-EXAMPLES = ["이 곡이 샘플링한 원곡은 뭐야?", "이 곡 프로듀서는 누구고 어떻게 만들어졌어?", "이 곡이 원곡 표절이라는데 사실이야?"]
+EXAMPLES = ["이 곡이 샘플링한 원곡은 뭐야?", "이 곡 프로듀서는 누구고 어떻게 만들어졌어?", "원곡의 어느 부분을 어떻게 가져다 썼어?"]
 
 st.set_page_config(page_title="Crate Digger", page_icon="💿", layout="wide")
 
@@ -109,14 +109,6 @@ def render_evidence(cited, empty_note="답변에 인용된 근거가 없습니�
             icon = "🗂️" if e["kind"] == "항목 메타데이터" else "📄"
             title = f"[{e['title']}]({e['url']})" if e.get("url") else e["title"]
             st.markdown(f"**[근거 {e['n']}]** {icon} `{e['kind']}` · {e['source']}  \n{title}")
-
-
-def render_answer(text):
-    """답변이 "판정: …"으로 시작하면(표절·샘플링 루머 질문) 판정을 색 배지로 바꿔 보여 준다."""
-    badge, body = theme.split_verdict(text)
-    if badge:
-        st.markdown(badge, unsafe_allow_html=True)
-    st.markdown(body)
 
 
 def song_header(rec):
@@ -259,7 +251,7 @@ if view == VIEWS[0]:
     for msg in history:
         with st.chat_message(msg["role"]):
             if msg["role"] == "assistant":
-                render_answer(msg["content"])
+                st.markdown(msg["content"])
                 render_evidence(msg["cited"])
             else:
                 st.markdown(msg["content"])
@@ -289,7 +281,7 @@ if view == VIEWS[0]:
                     status.update(label="답변 생성 실패", state="error")
                     friendly_error(e)
             if result.get("answer"):
-                render_answer(result["answer"])
+                st.markdown(result["answer"])
                 render_evidence(result["cited"])
                 history += [{"role": "user", "content": question, "cited": []},
                             {"role": "assistant", "content": result["answer"], "cited": result["cited"]}]

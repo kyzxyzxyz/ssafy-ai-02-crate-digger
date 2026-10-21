@@ -1,0 +1,404 @@
+{
+ "song_id": 2273462,
+ "full_title": "Acquainted by The Weeknd",
+ "queries": [
+  "Acquainted The Weeknd song",
+  "Girls Born in the 90's The Weeknd song",
+  "Beauty Behind the Madness The Weeknd album",
+  "Illangelo",
+  "DaHeala",
+  "Ben Billions"
+ ],
+ "candidates": [
+  {
+   "title": "Acquainted",
+   "url": "https://en.wikipedia.org/?curid=47429227",
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/?curid=47197344",
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "The Weeknd discography",
+   "url": "https://en.wikipedia.org/?curid=33300560",
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In the Night (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429240",
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by the Weeknd",
+   "url": "https://en.wikipedia.org/?curid=51916787",
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blinding Lights",
+   "url": "https://en.wikipedia.org/?curid=62438875",
+   "query": "Girls Born in the 90's The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd",
+   "url": "https://en.wikipedia.org/?curid=31329803",
+   "query": "Girls Born in the 90's The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Walker Hayes",
+   "url": "https://en.wikipedia.org/?curid=29003793",
+   "query": "Girls Born in the 90's The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Max Martin",
+   "url": "https://en.wikipedia.org/?curid=640575",
+   "query": "Girls Born in the 90's The Weeknd song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Weeknd in Japan",
+   "url": "https://en.wikipedia.org/?curid=62112766",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Madness Fall Tour",
+   "url": "https://en.wikipedia.org/?curid=47990495",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Prisoner (The Weeknd song)",
+   "url": "https://en.wikipedia.org/?curid=47429258",
+   "query": "Beauty Behind the Madness The Weeknd album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Illangelo",
+   "url": "https://en.wikipedia.org/?curid=37595741",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Thursday (album)",
+   "url": "https://en.wikipedia.org/?curid=32793325",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "House of Balloons",
+   "url": "https://en.wikipedia.org/?curid=31822579",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Echoes of Silence",
+   "url": "https://en.wikipedia.org/?curid=33222343",
+   "query": "Illangelo",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "DaHeala",
+   "url": "https://en.wikipedia.org/?curid=49241496",
+   "query": "DaHeala",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kiss Land",
+   "url": "https://en.wikipedia.org/?curid=39413480",
+   "query": "DaHeala",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "After Hours (The Weeknd album)",
+   "url": "https://en.wikipedia.org/?curid=63102806",
+   "query": "DaHeala",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ben Billions",
+   "url": "https://en.wikipedia.org/?curid=73066462",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Painting Pictures",
+   "url": "https://en.wikipedia.org/?curid=53344471",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Billions episodes",
+   "url": "https://en.wikipedia.org/?curid=49688102",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Billions (TV series)",
+   "url": "https://en.wikipedia.org/?curid=46814775",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Infamous (producer)",
+   "url": "https://en.wikipedia.org/?curid=9053982",
+   "query": "Ben Billions",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-2273462",
+   "title": "Acquainted by The Weeknd — Genius 곡 설명",
+   "url": "https://genius.com/The-weeknd-acquainted-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd and Illangelo revive a partnership that started when Illangelo produced The Weeknd’s entire Trilogy of mixtapes. He provided no production on The Weeknd’s 2013 debut album Kiss Land. Ben Billions also contributed to the song’s instrumental.\n\nOriginally recorded as “Girls Born in the 90’s”, “Acquainted” was re-recorded and re-titled after it was leaked with the Billboard chart-topper “Can’t Feel My Face” and “In the Night”.",
+   "collected_at": "2026-10-21T09:30:07+00:00"
+  },
+  {
+   "doc_id": "genius-song-1913178",
+   "title": "Girls Born in the 90's by The Weeknd — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/The-weeknd-girls-born-in-the-90s-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Women born in the 90s' are now the well-known models and the young adults of this generation. Abel talks about how these women tend to hold onto anybody that makes it big.\n\nAbel will continue to get hurt for hanging onto these beautiful girls, for they are heartless and only want him because he is next.\n\nAlthough this song did not make it on to Beauty Behind The Madness, it was re-recorded and re-titled as “Acquainted.” The original lyrics from this version appeared as the outro to “Acquainted.”",
+   "collected_at": "2026-10-21T09:30:08+00:00"
+  },
+  {
+   "doc_id": "genius-song-5869795",
+   "title": "Heavenly Creatures (These Girls)* by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-heavenly-creatures-these-girls-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Heavenly Creatures (These Girls)” is one of The Weeknd’s unreleased songs. He dropped this and some other songs during the Episode 9 of MEMENTO MORI (radio that Abel hosts) on August 15, 2020.",
+   "collected_at": "2026-10-21T09:30:08+00:00"
+  },
+  {
+   "doc_id": "genius-song-262714",
+   "title": "Devil May Cry by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-devil-may-cry-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The Weeknd’s long awaited solo track for The Hunger Games: Catching Fire movie that was released on November 11, 2013. This is The Weeknd’s second contribution to The Hunger Games: Catching Fire soundtrack, the first being a collaboration with Sia on “Elastic Heart”.",
+   "collected_at": "2026-10-21T09:30:09+00:00"
+  },
+  {
+   "doc_id": "genius-song-5838002",
+   "title": "Heavenly Creatures (Demo) by The Weeknd — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/The-weeknd-heavenly-creatures-demo-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song leaked on August 5, 2020. It’s rumored to be a scrapped track from The Weeknd’s debut album, Kiss Land. The track details Abel tempting to  an innocent, pure Christian girl, Hannah, into being like Evelyn, a nihilistic promiscuous woman. The song features the same mood and production associated in the Kiss Land era, as well as some lyrics from Acquainted.\n\nOn August 14, 2020, a slightly different version was released on The Weeknd’s Memento Mori Radio show. That version features a rock style sound and some different lyrics.",
+   "collected_at": "2026-10-21T09:30:09+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-98436671-5859-4fc4-b10f-076a3d2b1d71",
+   "title": "Acquainted by The Weeknd — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/98436671-5859-4fc4-b10f-076a3d2b1d71",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Acquainted (The Weeknd)의 샘플링 관계를 확인한 결과.\n- 샘플링: Girls Born in the 90's - The Weeknd: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: r&b, contemporary r&b, alternative r&b)",
+   "collected_at": "2026-10-21T09:30:09+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7669790",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7669790",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "There’ve been instances where Abel has completely  rejected the idea of being emotionally involved with someone, claiming he’d rather be enemies than lovers. He’s reinforced this idea in songs like “The Hills” and “Often,” suggesting “real love” isn’t suited for him. Even during this time of unexpected closeness, he tries to mute his feelings by using the emotionless term “acquainted” to describe the relationship.\n\nHe acknowledges that he’s usually more comfortable disregarding women after sex, and focus on himself (I’d rather be complacent), but can’t help contemplating the possibility of love. In an item with The New York Times, he gave inconclusive answers when pressed about his love situation; this adds to the suspicion that he’s edging towards a meaningful relationship.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670962",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670962",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Lyrics deriving from the original version of the song that was leaked alongside “Can’t Feel My Face” and “In The Night” on May 26. To many fans' surprise, “Girls Born In the 90s” didn’t make the cut for the album. However, it was presumed that it would only be re-titled as “Acquainted,” rather than being both re-titled and re-recorded.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670636",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670636",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Even though The Weeknd has tended to not get attached to women who come his way, he’s starting to put more time into his relationship with Bella Hadid.\n\nDuring an interview with The New York Times, when asked if he was “in love,” he replied:\n\nI don’t know, to be honest with you. I don’t think so. Maybe. It’s no, it’s yes, it’s maybe. It’s [the album] about me being who I am and stepping out of my comfort zone to try to feel something else besides what I’ve been feeling the past four years.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670198",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670198",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Similar to his shift in intent during “The Party & The After Party”, Abel gravitates towards a woman he wants but doesn’t need, thus entering a dangerous zone of drug overuse and impulsive sex.\n\nThis female figure could also symbolize the mainstream music industry The Weeknd has entered by achieving international pop stardom. On this interpretation, the people warning him could be representative of his core fans who are urging him to stay true to his origins.\n\nThe Weeknd has enjoyed enormous commercial success with his theme track for Fifty Shades of Grey and his appearances on high profile pop songs. He’s attempted to refrain from going down the pop route with darker releases such as “The Hills”, but has since given us the Max Martin-produced “Can’t Feel My Face”, which is aimed at a mainstream audience.\n\nThe Weeknd predicted this shift four years prior to this track’s release, and pleaded with his fans to still listen to him regardless of his musical direction.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7695230",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7695230",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel and his mother have shared emotional exchanges in the past; these have stemmed from his rock-star lifestyle and inability to stay in a relationship.\n\nHe blames this on his chaotic ragtime of touring and even his heritage. His mother’s echoed request for “someone real” may refer to a suitable partner for her son, but also acts as a plea for him to find true happiness within himself.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7670678",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7670678",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Abel hasn’t been this invested in a woman before, not even those he’s claimed to love. Indulging in these feelings could  have repercussions on his career, distracting him and causing him emotionally damaging distress (as he wasn’t made for love).\n\nProbably my and my manager’s biggest fear is if this kid falls in love, we’re done, we’re finished",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7695317",
+   "title": "Acquainted by The Weeknd — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7695317",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Instead of yearning for just sex, Abel is looking for emotional stability and support from this woman. This infatuation has distracted him from his hectic career and excessive drug use.\n\nThis is notably the first time The Weeknd has romantically referred to a woman as “babe,” which adds fuel to the idea that he’s dating Bella Hadid. He’s happily willing to progress at her pace which subtly refers to the change in his musical direction. He’s putting more emphasis and time on creating hit records that’ll help him become the biggest Pop Star in the world.",
+   "collected_at": "2026-10-21T09:30:10+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47429227",
+   "title": "Acquainted",
+   "url": "https://en.wikipedia.org/wiki/Acquainted",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Acquainted\" is a song by the Canadian singer-songwriter the Weeknd, from his second studio album, Beauty Behind the Madness (2015). It was sent to urban contemporary stations on November 17, 2015, by XO and Republic Records, serving as the album's fifth single. He wrote and produced the song with DaHeala, DannyBoyStyles, Illangelo, and Ben Billions.\n\n## Background and promotion\nIn May 2015, multiple tracks from the Weeknd were leaked, including a song titled \"Girls Born in the '90s\", which was the original version of \"Acquainted\". Following this, the song was heavily reworked before the release of Beauty Behind the Madness.\nAfter being released on August 28, 2015, as the sixth track from Beauty Behind the Madness, the song was promoted to urban contemporary radio on November 17, 2015, serving as the album's fifth and final single, and would be further promoted to the rhythmic contemporary format on February 16, 2016. The song was later intended to impact contemporary hit radio on April 12, 2016, but its release never occurred.\n\n## Composition and lyrics\nThe song is written in the key of G minor with a moderate tempo of 106 beats per minute in common time. The song alternates between the chords Gm and F, and the vocals span from F3 to C6.\nThe song has the Weeknd sing about vulnerability relating to whether a commitment to real love might be a risk worth taking, and questionably hints at something more than just sex.\n\n## Music video\nThe music video was directed by Australian filmographer Nabil Elderkin. Production commenced on February 9, 2016, but the video was never officially released.",
+   "collected_at": "2026-10-21T09:31:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-47197344",
+   "title": "Beauty Behind the Madness",
+   "url": "https://en.wikipedia.org/wiki/Beauty_Behind_the_Madness",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Acquainted The Weeknd song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Beauty Behind the Madness is the second studio album by Canadian singer-songwriter the Weeknd. It was released on August 28, 2015, through XO and Republic Records. It features guest appearances from Labrinth, Ed Sheeran and Lana Del Rey. The album was executively produced by the Weeknd, DaHeala and Illangelo, and includes production from Kanye West, Stephan Moccio, Ben Billions, DannyBoyStyles, Max Martin, and Ali Payami, among others.\nFive singles were released from Beauty Behind the Madness, including two US Billboard Hot 100 number-ones: \"The Hills\" and \"Can't Feel My Face\". The album also includes the Academy Award-nominated track \"Earned It\", which served as the lead single from the soundtrack to Fifty Shades of Grey. Beauty Behind the Madness received generally positive reviews from critics and debuted at number one in several countries. It marked the Weeknd's first number-one album in the United States, earning 412,000 album-equivalent units in its first week. It was the tenth best-selling album of 2015, according to the International Federation of the Phonographic Industry, with 1.5 million copies sold worldwide. At the 58th Annual Grammy Awards in 2016, Beauty Behind the Madness won Best Urban Contemporary Album and was nominated for Album of the Year.\nRepublic's A&R team also sent the Weeknd to work on the soundtrack to the 2015 film, Fifty Shades of Grey, during its early stages of development. In 2014, with parts of the film changing, its director, Sam Taylor-Johnson, wanted a song sung by a male artist for the end credits. This led to the Weeknd writing the song \"Earned It\", with Stephan Moccio, Jason \"DaHeala\" Quenneville, and Ahmad \"Belly\" Balshe, in October. Moccio would produce two other tracks from Beauty Behind the Madness, \"Real Life\" and \"Angel\". According to Moccio, the chords from \"Real Life\" were taken from the 1954 jazz standard \"Misty\". Moccio presented \"Angel\", which had pre-recorded vocals from American singer Maty Noyes, to the Weeknd, who liked the track.\nBeauty Behind the Madness has been described by critics as a noticeable shift from the Weeknd's alternative R&B background to a more mainstream pop-oriented sound; with some of his original elements remaining intact. In addition to its alt-R&B and pop sonics, Beauty Behind the Madness incorporates elements of disco, funk, soul, art rock, blues, and trap. Influences of Michael Jackson's Thriller (1982) and Bad (1987) are also present throughout the album. Lyrical themes include romance, success, loneliness, self-loathing, and independence.\n\"Acquainted\" was serviced to US urban contemporary radio on November 17, 2015, as the album's fifth and final single. It was also serviced to US rhythmic contemporary on February 16, 2016. The song peaked at number 60 on the Billboard Hot 100.\nBeauty Behind the Madness was met with generally positive reviews. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 74, based on 26 reviews. Aggregator AnyDecentMusic? gave it 6.9 out of 10, based on their assessment of the critical consensus.\nSheldon Pearce of The A.V. Club said, \"It expertly and carefully closes the gap between the Weeknd's perception and his reality\". Greg Kot of the Chicago Tribune said, \"He's aiming for harder truths, creating pop that also works as a commentary on choice and consequence\". Mackenzie Herd of Exclaim! said, \"Beauty Behind the Madness proves that the Weeknd can thrive in the mainstream, and while the lyrics aren't overtly profound, he's proven that he is more versatile than previously thought, which is perhaps of greater importance at this stage in his career\". Kyle Anderson of Entertainment Weekly said, \"Anyone looking for a collection of homages to the King of Pop will be disappointed. Those masterpieces [\"Can't Feel My Face\" and \"In The Night\"] are outliers, and they end up making Madness' missteps all the more jarring.... In the middle of those two poles lies a series of bass-heavy throb-and-moan blasts with the signature oddness (shape-shifting melodies, twitchy percussion) that makes the Weeknd a compelling artist\". April Clare Welsh of NME said, \"He may have softened his edge, upped the production and pulled in the stars, but the Weeknd remains an outsider\". Andrew Ryce of Pitchfork said, \"In the end, enjoying the Weeknd requires a certain suspension of disbelief, and that remains true on Beauty Behind the Madness. You really have to buy into his bad-guy persona.... For newcomers, there's a whole world to explore, and on Beauty Behind the Madness it's richer and smarter than ever\".\nJon Dolan of Rolling Stone said, \"If the sound has widened and even brightened in spots, the Weeknd still rocks a serious Eeyore vibe for much of Beauty Behind the Madness\". Harley Brown of Spin said, \"Beauty Behind the Madness is front-loaded with fresh directions for the Weeknd that achieve the impossible: make it sound like he's actually e",
+   "collected_at": "2026-10-21T09:31:01+00:00"
+  }
+ ],
+ "collected_at": "2026-10-21T09:31:01+00:00"
+}
