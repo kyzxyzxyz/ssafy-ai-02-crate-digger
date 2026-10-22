@@ -1,0 +1,298 @@
+{
+ "song_id": 188442,
+ "full_title": "Ghosts by Michael Jackson",
+ "queries": [
+  "Ghosts Michael Jackson song",
+  "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+  "Ghosts (Michael Jackson album)",
+  "Teddy Riley",
+  "Michael Jackson",
+  "Ghosts Michael Jackson copyright"
+ ],
+ "candidates": [
+  {
+   "title": "Ghosts (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=5945743",
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Michael Jackson's Ghosts",
+   "url": "https://en.wikipedia.org/?curid=2493274",
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "HIStory (song)",
+   "url": "https://en.wikipedia.org/?curid=4454824",
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "D.S. (song)",
+   "url": "https://en.wikipedia.org/?curid=19042689",
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ghost (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=599421",
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/?curid=1224845",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Fred Thomas (bassist)",
+   "url": "https://en.wikipedia.org/?curid=61715534",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "We Can't Be Stopped",
+   "url": "https://en.wikipedia.org/?curid=4107386",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Beat Dis",
+   "url": "https://en.wikipedia.org/?curid=23253032",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jabo Starks",
+   "url": "https://en.wikipedia.org/?curid=3614145",
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blood on the Dance Floor: HIStory in the Mix",
+   "url": "https://en.wikipedia.org/?curid=587395",
+   "query": "Ghosts (Michael Jackson album)",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "Ghosts (Michael Jackson album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Ultimate Collection (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1876559",
+   "query": "Ghosts (Michael Jackson album)",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Teddy Riley",
+   "url": "https://en.wikipedia.org/?curid=462642",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Guy (band)",
+   "url": "https://en.wikipedia.org/?curid=461371",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "New jack swing",
+   "url": "https://en.wikipedia.org/?curid=384496",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Level II (Blackstreet album)",
+   "url": "https://en.wikipedia.org/?curid=8699696",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dangerous (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=19042900",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=14995351",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Death of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=23404081",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jackson family",
+   "url": "https://en.wikipedia.org/?curid=3337457",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael (2026 film)",
+   "url": "https://en.wikipedia.org/?curid=70014183",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Health and appearance of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=18546298",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of unreleased songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24725346",
+   "query": "Ghosts Michael Jackson copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Saul Zaentz",
+   "url": "https://en.wikipedia.org/?curid=628230",
+   "query": "Ghosts Michael Jackson copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Farris Smith",
+   "url": "https://en.wikipedia.org/?curid=58165988",
+   "query": "Ghosts Michael Jackson copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freeee (Ghost Town, Pt. 2)",
+   "url": "https://en.wikipedia.org/?curid=57636052",
+   "query": "Ghosts Michael Jackson copyright",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-188442",
+   "title": "Ghosts by Michael Jackson — Genius 곡 설명",
+   "url": "https://genius.com/Michael-jackson-ghosts-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The song was made for the film “Ghost”. The movie was based around a whole neighborhood coming to this haunted house to find that Michael Jackson is a Ghost and he haunts them for his own little game. There are many other songs made from Michael Jackson for this short Film.",
+   "collected_at": "2026-10-22T04:24:29+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-db02db8e-fbfb-408f-b9ac-9742cea8761a",
+   "title": "Ghosts by Michael Jackson — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/db02db8e-fbfb-408f-b9ac-9742cea8761a",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Ghosts (Michael Jackson)의 샘플링 관계를 확인한 결과.\n- 샘플링: Damn Right, I Am Somebody - Fred Wesley & The J.B.’s: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-22T04:24:29+00:00"
+  },
+  {
+   "doc_id": "wiki-en-5945743",
+   "title": "Ghosts (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/wiki/Ghosts_(Michael_Jackson_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Ghosts Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Ghosts\" is a 1997 song by American singer Michael Jackson, written, composed and produced by Jackson and Teddy Riley. It was released as part of \"HIStory\" / \"Ghosts\", a double A-side single with remixes of the song \"HIStory\" from Jackson's 1995 album as the second single from Blood on the Dance Floor: HIStory in the Mix. The music video for the song was a five-minute clip taken from a longer film, Michael Jackson's Ghosts. The song was a top-five hit in the UK and Belgium.\n\n## Production, music and commentary\n\"Ghosts\" was one of the five new tracks on the album. It was written, composed, and produced by Michael Jackson and Teddy Riley. The song was originally developed during sessions for Jackson's 1995 album, HIStory: Past, Present and Future, Book I. It did not make the final cut, but it would be featured in the short film of the same name. After HIStory, additional work on the song took place in late August 1995 at the Hit Factory with René Moore and engineers Bruce Swedien and Rob Hoffman when doing remixes of Jackson's songs. Whilst developing music for the Ghosts short film, the song was revisited and further developed in March/April 1996 at Record One and later in the same Summer at the Record Plant studio before the movie's release.\nInstruments played on the track include a guitar and piano. Michael's vocals are dramatic and operatic. Jackson's vocal range on the song is E3-A5, the song is in the key of E dorian and at 103 BPM. The Washington Post noted, \"'Ghosts' is another new jack swing collaboration with Teddy Riley for a similarly short film. It is a bit unsettling, particularly when Jackson spits out this line: 'Who gave you the right to shake my family tree?'.\" Tom Sinclair of Entertainment Weekly, also highlighted those particular lyrics, speculating that \"armchair psychologists will have a field day with the words\".\nThe Dallas Morning News described \"Ghosts\" as an angry tale of a back-stabbing woman. Michael Saunders of The Boston Globe said that album cuts like \"Is It Scary\" and \"Ghosts\" \"trample well-trodden ground\". Sonia Murray of The Atlanta Journal and The Atlanta Constitution said of the track, \"'Ghosts' pounds with funk until Jackson's weak vocals come in. Anthony Violanti of The Buffalo News said \"'Ghosts'...[is] programmed plastic soul that makes you wonder how someone as talented as Jackson can churn out such tracks\". Jim Farber of New York Daily News said that \"Ghosts\" and \"Is It Scary\" \"boast a few innovative sounds but no real melodies\". Roger Catlin of The Hartford Courant stated, \"The most intriguing pairing is 'Ghosts' and 'Is It Scary' in which he asks those who've only read about him in tabloids if he seems monstrous.\"\nJennifer Clay of Yahoo! Music noted that \"Ghosts\" sounded like material from the Thriller era. A longtime commentator on Jackson's public life, J. Randy Taraborrelli, gave a retrospective analysis of the album in the biography, The Magic & the Madness. Taraborrelli explained, \"Several of the other songs on Blood are also memorable. 'Ghosts' stands out, perhaps because it's so evocative of Michael's spell-binding Ghosts long-styled video...it's classic, must-see Michael Jackson.\"\n\n## Short film\nThe music video for \"Ghosts\" was a five-minute cut-down of the short film of the same name, which Jackson unveiled at the Cannes Film Festival as part of the album promotion. It was released theatrically in the US in October 1996 and made its UK debut the following May at the Odeon Leicester Square in London. It was released on video cassette in most parts of the world. The music video won the Bob Fosse Award for Best Choreography in a Music Video.\nWritten by Jackson and Stephen King and directed by Stan Winston, the short film was inspired by the isolation the singer felt after he was accused of child sexual abuse in 1993. It centers on the Maestro (Jackson), who is nearly chased out of his town by the residents and the mayor (also played by Michael Jackson, who deliberately resembles Tom Sneddon, a prosecutor in the 1993 and 2005 accusations) because they believe him to be a \"freak\". The film includes several songs and music videos from the albums HIStory and Blood on the Dance Floor: HIStory in the Mix. At over 38 minutes long, it held the Guinness World Records for the longest music video until 2013, when it was eclipsed by Pharrell Williams' \"Happy\". The short version is included in Michael Jackson's Vision.\n\n## Chart performance\n\"HIStory\" / \"Ghosts\" generally did well in music charts worldwide, having charted within the top-ten and top-twenty in multiple countries. The song's highest peak position was in Italy, charting at number three. In the Netherlands, Belgium and Sweden \"HIStory\" / \"Ghosts\" spent seventeen to eighteen weeks on the charts. In Australia \"HIStory\" / \"Ghosts\" peaked at forty-three before falling off the chart. The single did not appear on any United States Billboard charts.\n\n## Remixes\nMousse T mixes\n\n\"Ghosts\" (Mousse T's Club Mix) – 6:03\n\"Ghosts\" (Mousse T's Club Mix TV) – 6:03\n\"Ghosts\" (Mousse T's Radio Rock) – 4:25\n\n## Personnel\nWritten, composed and produced by Michael Jackson with Teddy Riley\nOpera voice by Michael Jackson\nHarmonizing by Michael Jackson\nFront and background vocals Michael Jackson\nEngineered by Teddy Riley and Eddie DeLena\nMixed by Dave Way\nSolo and background vocals, vocal arrangement and piano by Michael Jackson\nTeddy Riley, Brad Buxer and Doug Grigsby: Keyboards and synthesizers\nMatt Carpenter, Doug Grigsby, Andrew Scheps, Rob Hoffman and Alex Breuer: Drum programming\nAdditional engineering by Bobby Brooks, Matt Forger, Andrew Scheps, Armand Volker and Albert Boekholt\nAssistant engineers: Tony Black, Mike Scotell, Greg Collins, Gerd Krenz, Patrick Ulenberg, Paul Dicato, Andy Strange, Rob Hoffman and Tom Bender",
+   "collected_at": "2026-10-22T04:24:30+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1224845",
+   "title": "The J.B.'s",
+   "url": "https://en.wikipedia.org/wiki/The_J.B.%27s",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Damn Right, I Am Somebody Fred Wesley & The J.B.’s song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "The J.B.'s (sometimes punctuated The JB's or The J.B.s) was James Brown's band from 1970 through the early 1980s. On records, the band was sometimes billed under alternate names such as Fred Wesley and the JBs, The James Brown Soul Train, Maceo and the Macks, A.A.B.B., Fred Wesley and the New JBs, The First Family, and The Last Word. In addition to backing Brown, the J.B.'s played behind Bobby Byrd, Lyn Collins, and other singers associated with the James Brown Revue, and performed and recorded as a self-contained group. In 2015, they were nominated for induction into the Rock and Roll Hall of Fame but failed to be inducted and can be considered for Musical Excellence in the future. They have been eligible since 1995.\n\n## The \"original\" J.B.'s\nThe J.B.'s were formed in March 1970 after most of the members of Brown's previous band walked out on him over a pay dispute. (Brown's previous bands of the 1950s and 1960s had been known as The James Brown Band and The James Brown Orchestra.) The J.B.'s initial lineup included bassist William \"Bootsy\" Collins and his brother, guitarist Phelps \"Catfish\" Collins, formerly of the obscure funk band The Pacemakers; Bobby Byrd (founder of the original Famous Flames singing group) (organ), and John \"Jabo\" Starks (drums), both holdovers from Brown's 1960s band; three inexperienced horn players, Clayton \"Chicken\" Gunnells, Darryl \"Hasaan\" Jamison, and Robert McCollough; and conga player Johnny Griggs. This version of the J.B.'s played on some of Brown's most intense funk recordings, including \"Get Up (I Feel Like Being a) Sex Machine\", \"Super Bad\", \"Soul Power\", and \"Talkin' Loud and Sayin' Nothing\". They also accompanied Brown on a European tour (during which they recorded the long-delayed live album Love Power Peace), performed on the Sex Machine double LP, and released two instrumental singles, the much-sampled \"The Grunt\" and \"These Are the J.B.'s\".\n\n## Later configurations\nIn December 1970, trombonist Fred Wesley rejoined James Brown's organization to lead the J.B.'s. Other former Brown sidemen, including Maceo Parker and St. Clair Pinckney, eventually followed his lead, while the Collins brothers and most of the rest of the \"original\" J.B.'s left Brown to join George Clinton's Parliament-Funkadelic collective. Wesley and Parker left in 1975. Brown continued to bill his backing band as the J.B.'s into the mid-1980s, when he changed their name to the Soul Generals, or Soul G's.\n\n## Recordings\nIn addition to backing Brown on stage and on record during this era, the J.B.'s also recorded albums and singles on their own, sometimes with Brown performing on organ or synthesizer. Their albums were generally a mixture of heavy funk tracks and some more jazz-oriented pieces. Nearly all of the J.B.'s recordings were produced by Brown, and most were released on his own label, People Records. The band scored a number of chart hits in the early 1970s, including \"Pass the Peas\", \"Gimme Some More\", and the #1 R&B hit, \"Doing It to Death\". Credited to \"Fred Wesley & the J.B.'s\", \"Doing It to Death\" sold over one million copies and was awarded a gold disc by the RIAA in July 1973.\nSome of the J.B.'s releases have unusual characteristics. The 1974 album Breakin' Bread is unique in that most of the songs have a Fred Wesley spoken reminiscence dubbed onto the beginning of the song, each time over a canned backing track. It is in sharp contrast to James Brown's real-time dominance of the proceedings on the classic Doing It to Death LP.  A similar oddity is encountered on the other 1974 album, Damn Right I Am Somebody, where that album have been spliced onto the beginnings of most of the other songs. Under the name A.A.B.B., the group released a single, \"Pick up the Pieces One by One\", which reached #108 on the U.S. chart in 1975. Both the song and the name—which stood for \"Above Average Black Band\"—were a tribute to and tongue-in-cheek reply to the then-popular Scottish funk group the Average White Band (also known as AWB) and its #1 hit single \"Pick Up the Pieces\". The J.B.'s final single for Brown's People label, 1976's \"Everybody Wanna Get Funky One More Time\", features a rare hornless arrangement.\nAs funk music gave way in popularity to disco in the 1970s, the group's material and arrangements changed accordingly, but their chart success declined along with Brown's own.\nLike most of James Brown's music, the recorded output of the J.B.'s has been heavily mined for samples by hip hop DJs and record producers.\n\n## The JB Horns\nDuring the 1980s and 1990s, Maceo Parker and Fred Wesley intermittently toured under the name The JB Horns, sometimes with other former Brown sidemen such as Alfred \"Pee Wee\" Ellis. The JB Horns recorded several albums for the Gramavision label, which were later reissued by Rhino Records. They also recorded an album under this name with producer Richard Mazda called I Like It Like That.\nThe JB Horns are also associated with The Horny Horns, staple members of P-Funk and Bootsy's Rubber Band, which was led by Fred Wesley and included Maceo, as well as Rick Gardner and Richard \"Kush\" Griffith on trumpets.\n\n## Reunion\nA version of the J.B.'s including Fred Wesley, Bootsy Collins, Pee Wee Ellis, Bobby Byrd, and Clyde Stubblefield assembled to record the 1999 \"reunion\" album Bring the Funk on Down, dedicated to the memory of St. Clair Pinckney. The album was released in Japan by P-Vine Records, and in 2002 it was reissued in the U.S. by Instinct Records.\nA reunion of the original J.B.'s rhythm section, with Bootsy and Phelps Collins, Clyde Stubblefield, and Jabo Starks, and supplemented by Bernie Worrell, recorded the Superbad movie soundtrack. They went on to perform the first tribute concert remembering James Brown.\n\n## Albums\nFood for Thought (1972)\nDoing It to Death (1973)\nDamn Right I Am Somebody (1974) – as \"Fred Wesley & the J.B.'s\"\nBreakin' Bread (1974) – as \"Fred & the New J.B.'s\"\nHustle with Speed (1975)\nJam II Disco Fever (1978)\nGroove Machine (1979)\nBring the Funk On Down (1999)\n\n## Singles\n1970\n\"The Grunt, Pt 1\" / \"Pt 2\"\n\"These Are the J.B.'s, Pt 1\" / \"Pt 2\"\n1971\n\"My Brother, Pt 1\" / \"Pt 2\"\n\"Gimme Some More\" / \"The Rabbit Got The Gun\"\n1972\n\"Pass the Peas\" / \"Hot Pants Road\"\n\"Givin' Up Food For Funk, Pt 1\" / \"Pt 2\"\n\"Back Stabbers\" / \"J.B. Shout\"\n1973\n\"Watermelon Man\" / \"Alone Again (Naturally)\"\n\"Sportin' Life\" / \"Dirty Harri\"\n\"Doing It to Death\" / \"Everybody Got Soul\"\n\"You Can Have Watergate\" / \"If You Don't Get It The First Time...\"\n\"Same Beat, Pt 1\" / \"Pt 2\"\n1974\n\"Damn Right I Am Somebody, Pt 1\" / \"Pt 2\"\n\"Rockin' Funky Watergate, Pt 1\" / \"Pt 2\"\n\"Little Boy Black\" / \"Rockin' Funky Watergate\"\n\"Breakin' Bread\" / \"Funky Music is My Style\"\n1975\n\"Makin' Love\" / \"Rice 'n' Ribs\"\n\"(It's Not the Express) It's the J.B.'s Monaurail, Pt 1\" / \"Pt 2\"\n\"Thank You for Lettin' Me Be Myself and You Be Yours Pt 1\" / \"Pt 2\"\n\"Pick up the Pieces One by One\" / \"C.O.L.D.\" (A.A.B.B.)\n1976\n\"All Aboard The Soul Funky Train\" / \"Thank You for Lettin'... Pt 1\"\n\"Everybody Wanna Get Funky One More Time, Pt 1\" / \"Pt 2\"\n1977\n\"Music For The People\" / \"Crossover\" – as the J.B.'s International\n\"Nature, Pt 1\" / \"Pt 2\" – as the J.B.'s International\n1978\n\"Disco Fever, Pt 1\" / \"Pt 2\" – as the J.B.'s International\n\n## CD compilations\nFunky Good Time: The Anthology (2 CD) (1995)\nFood for Funk (1997)\nPass the Peas: The Best of the J.B.'s (2000)\n\n## Members through the years as (THE JB's, THE JB's international and The Soul Generals)\nFred Wesley (1968–1975, 1983)\nMaceo Parker (1964–1969, 1973–1975, 1984–1988)\nJimmy Nolen (1965–1969, 1972–1983)\nFred Thomas (1971–1975, 1980–1983, 1993–2006)\nJohn \"Jabo\" Starks (1966–1975)\nClyde Stubblefield (1966–1970)\nBootsy Collins (1970–1971)\nPhelps Collins (1970–1971)\nSt. Clair Pinckney (1962–1999)\nJohnny Griggs (1971–1979, 1984–1988)\nSweet Charles Sherrell (1969–1979, 1983–1997)\nPee Wee Ellis (1965–1969)\nBernard Odum (1959–1968, 1994-1997)\nHearlon \"Cheese\" Martin (1970–1975)\nDarryl \"Hassan\" Jamison (1970–1971, 1972–1975)\nJerone \"Jassan\" Sanford (1971–1975, 1978–1983)\nClayton \"Chicken\" Gunnells (1970–1971)\nRobert \"Chopper\" McCollough (1970)\nJimmy Parker (1971–1975)\nIke Oakley (1972–1974)\nRussel Crimes (1971–1978)\nRobert Lee Coleman (1971, 1976)\nBobby Roach (1970–1972)\nJohn Morgan (1971–1975)\nHollie Farris (1976–1994, 2001–2006)\nJoe Poff (1976–1981, 1986, 1991)\nMelvin Parker (1964–1969, 1976–1977)\nTyrone Jefferson (1976–1980, 1984, 1991–2006)\nTony Cook (1976–1993, 2005–2006)\nDavid Weston (1976–1982)\nKeith Jenkins (1994–2006)\nJeff Watkins (1994–2006)\nArthur Dickson (1978–1998)\nRon Laster (1978–2006)\nRobert \"Mousey\" Thompson (1993–2006)\nAaron Purdie (197?–198?)\nErik Hargrove (1998–2005)\nJerry Pondixter (1978–1983, 1992–2005)\nGeorge \"Spike\" Nealy (1991–2006)\nRay Brundidge (1998–2006)\nDamon Wood (1999–2006)\nRobert \"The Plaster\" (2006)\nJimmy Lee Moore (1984–2001)\nJoe Collier (1981–2000)\nLarry Moore (1984–1992)\nTodd Owens (1992–2001)\nLeroy Harper Jr. (1991–1993, 1997–2006)\nSir Waldow Weathers (1993–2006)\nGeorge \"Haji Ahkba\" Dickerson (1984–1988)\nTony Jones (1984–1988, 1994, 1997–2001)\nJ? Jackson (1991–1994)\nDarryl Brown (1999–2006)",
+   "collected_at": "2026-10-22T04:24:31+00:00"
+  },
+  {
+   "doc_id": "wiki-en-587395",
+   "title": "Blood on the Dance Floor: HIStory in the Mix",
+   "url": "https://en.wikipedia.org/wiki/Blood_on_the_Dance_Floor:_HIStory_in_the_Mix",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Ghosts (Michael Jackson album)",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Blood on the Dance Floor: HIStory in the Mix is a remix album by the American singer Michael Jackson. It was released on May 20, 1997, by Epic Records, and is the second album also released by MJJ Productions, Jackson's record label. The album comprises eight remixes of songs from Jackson's ninth studio album,  HIStory: Past, Present and Future, Book I (1995), and five new songs that failed to make previous albums. Jackson was involved primarily with the production of the new material; the remixes were produced by other artists. Blood on the Dance Floor: HIStory in the Mix incorporates R&B, pop, industrial, hip hop, house, funk and new jack swing. It concerns themes such as drug addiction, sex, relationships, and paranoia.\nThough Blood on the Dance Floor received minimal promotion by Jackson's standards, particularly in the United States, the short film Michael Jackson's Ghosts, two singles (\"Blood on the Dance Floor\" and \"Ghosts\"), a promotional single (\"Is It Scary\"), and a music video were issued as promotion.  Although initial sales in the United States were seen as disappointing for Jackson, it reached number one throughout Europe, including in France, Belgium, Spain, the UK, and New Zealand. Michael Jackson's Ghosts premiered at the Cannes Film Festival, as part of the Blood on the Dance Floor promotion. The short film, also considered the official music video for \"Ghosts\", won the Bob Fosse Award for Best Choreography in a Music Video.\nThe album was produced while Jackson was preoccupied with the HIStory World Tour. He reportedly was impressed by Euro-dance remixes in Munich, some of which he personally financed to be extended in order to be included in the album, and Trinidadian beat-music. Thus, the songs were produced in a variety of countries that included Sweden, Switzerland and Germany. The album comprises eight remixes of songs from HIStory—\"Scream\", \"Money\", \"2 Bad\", \"Stranger in Moscow\", \"This Time Around\", \"Earth Song\", \"You Are Not Alone\", and \"HIStory\"—and five new songs—\"Blood on the Dance Floor\", \"Morphine\", \"Superfly Sister\", \"Ghosts\", and \"Is It Scary\".\nThe 23-page album booklet contains the lyrics to \"Blood on the Dance Floor\", \"Stranger in Moscow\" and \"HIStory\". The eight remixes from HIStory are given additional titles such as \"Flyte Tyme Remix\" and \"Tee's In-House Club Mix\". The booklet contains many images from the HIStory World Tour and Ghosts film. Towards the end of the booklet, Jackson pays respect to friends such as Elizabeth Taylor and Elton John, his family, employees and fans.\nAt the Cannes Film Festival, Jackson premiered the film Ghosts as part of the album promotion. It was released theatrically in the United States in October 1996 and, in the UK, debuted at the Odeon Leicester Square in May 1997. The UK event attracted fans, media and business organizations. It was released on cassette in most parts of the world. The film was written by Jackson and Stephen King and directed by Stan Winston. The story was based loosely on the events and isolation Jackson felt after he was accused of child sexual abuse in 1993. In the plot, the Maestro—played by Jackson—is nearly chased out of his town by the residents and the mayor—who deliberately looks very similar to Tom Sneddon—because they believe him to be a \"freak\". The film had similar imagery and themes to that of Thriller. It features many special effects and dance moves choreographed to original music, which Jackson himself authored. The film includes several songs and music videos from the albums HIStory and Blood on the Dance Floor: HIStory in the Mix. Ghosts is over thirty-eight minutes long and previously held the Guinness World Record for the world's longest music video. It won the Bob Fosse Award for Best Choreography in a Music Video.\nBlood on the Dance Floor was also promoted with the singles \"Blood on the Dance Floor\" and \"HIStory\" / \"Ghosts\" and music videos. The video for \"Blood on the Dance Floor\" premiered on Top of the Pops. It centered on Susie seducing Jackson in a courtship dance, before opening a switchblade. The lead single peaked at number one in several countries, including the United Kingdom. The double A-side \"HIStory\" / \"Ghosts\" was promoted with a video for each song. \"HIStory\" was set in a nightclub, in a futuristic era, and recalled Jackson's filmography. \"Ghosts\" was a five-minute clip taken from the much longer film Ghosts. The double A-side would become a top-five hit in the United Kingdom, but did not chart as highly elsewhere.\nJim Farber of New York Daily News labeled the album's theme, \"Predatory women, jealous underlings and the evil media continue to obsess him. He's once again playing the victim—the world's most powerless billionaire, it seems—mewling about forces conspiring against his heavenly self.\" He said of the lead single, \"[Jackson] coughs up a series of strangulated mutters and munchkin hiccups in lieu of a vocal, while its chilly, faux-industrial music proves as appealing as a mi",
+   "collected_at": "2026-10-22T04:24:33+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:24:33+00:00"
+}

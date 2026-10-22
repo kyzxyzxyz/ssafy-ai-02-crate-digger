@@ -593,14 +593,27 @@
         "release_year": 2019,
         "pageviews": 3218476,
         "art_url": "https://images.genius.com/34c1c35ca27a735e6e5f18611acb1c16.300x300x1.png",
-        "youtube_url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"
+        "youtube_url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ",
+        "mb_verified": false,
+        "genres": [
+          "r&b",
+          "contemporary r&b",
+          "alternative r&b"
+        ]
       }
     ],
     "interpolates": [],
     "sampled_in": [],
     "source": "genius (화면에서 추가)",
     "collected_at": "2026-10-21T13:17:23+00:00",
-    "youtube_url": "https://www.youtube.com/watch?v=zdiLkIvdS0c"
+    "youtube_url": "https://www.youtube.com/watch?v=zdiLkIvdS0c",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "caf32c8d-ea31-4940-a3d6-a3b17d475f37",
+      "url": "https://musicbrainz.org/recording/caf32c8d-ea31-4940-a3d6-a3b17d475f37",
+      "checked": 1
+    },
+    "mb_only_samples": []
   },
   {
     "id": 59512,
@@ -680,7 +693,8 @@
         "url": "https://genius.com/Kanye-west-power-lyrics",
         "release_year": 2010,
         "pageviews": 2841282,
-        "art_url": "https://images.genius.com/76b41f6929cad58bc1f1da986acb6dd3.300x300x1.jpg"
+        "art_url": "https://images.genius.com/76b41f6929cad58bc1f1da986acb6dd3.300x300x1.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=k8JflBNovLE"
       },
       {
         "id": 104944,
@@ -689,10 +703,64 @@
         "url": "https://genius.com/Ateyaba-4d-lyrics",
         "release_year": 2012,
         "pageviews": 11797,
-        "art_url": "https://images.genius.com/1583e47415c17c007f18416d1d5ff2e0.300x300x1.jpg"
+        "art_url": "https://images.genius.com/1583e47415c17c007f18416d1d5ff2e0.300x300x1.jpg",
+        "youtube_url": "https://www.youtube.com/watch?v=F5WfvHOugBs"
       }
     ],
     "source": "genius (화면에서 추가)",
-    "collected_at": "2026-10-22T00:02:08+00:00"
+    "collected_at": "2026-10-22T00:02:08+00:00",
+    "musicbrainz": {
+      "found": true,
+      "mbid": "0805f6b9-2e9f-4901-bfe2-f7841ecef172",
+      "url": "https://musicbrainz.org/recording/0805f6b9-2e9f-4901-bfe2-f7841ecef172",
+      "checked": 3
+    },
+    "mb_only_samples": []
+  },
+  {
+    "id": 3122236,
+    "title": "2 Chainz Freestyle | LA Leakers Freestyle #017",
+    "artist": "2 Chainz",
+    "featured_artists": [],
+    "full_title": "2 Chainz Freestyle | LA Leakers Freestyle #017 by 2 Chainz",
+    "url": "https://genius.com/2-chainz-2-chainz-freestyle-la-leakers-freestyle-017-lyrics",
+    "youtube_url": "https://www.youtube.com/watch?v=M__6mCMAEEw",
+    "album": "LA Leakers Freestyles",
+    "release_date": "2017-06-13",
+    "release_year": 2017,
+    "genre": "미지정",
+    "seed_artist": "2 Chainz",
+    "language": "en",
+    "producers": [
+      "Mike WiLL Made-It"
+    ],
+    "writers": [
+      "2 Chainz"
+    ],
+    "credits": {},
+    "recording_location": null,
+    "pageviews": 11400,
+    "art_url": "https://images.genius.com/9587b06c594235ce075a0ab6f42a9ab4.900x900x1.jpg",
+    "art_thumb": "https://images.genius.com/9587b06c594235ce075a0ab6f42a9ab4.300x300x1.jpg",
+    "art_colors": [
+      "#7f7f7f",
+      "#424242"
+    ],
+    "description": "",
+    "samples": [
+      {
+        "id": 3035222,
+        "title": "DNA.",
+        "artist": "Kendrick Lamar",
+        "url": "https://genius.com/Kendrick-lamar-dna-lyrics",
+        "release_year": 2017,
+        "pageviews": 6733923,
+        "art_url": "https://images.genius.com/f3f77222e1b615e0a10354ea6282ff22.300x300x1.png"
+      }
+    ],
+    "interpolates": [],
+    "sampled_in": [],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-22T04:24:54+00:00"
   }
 ]

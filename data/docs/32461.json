@@ -1,0 +1,451 @@
+{
+ "song_id": 32461,
+ "full_title": "Jam by Michael Jackson (Ft. Heavy D)",
+ "queries": [
+  "Jam Michael Jackson song",
+  "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+  "Dangerous Michael Jackson album",
+  "Michael Jackson",
+  "Teddy Riley",
+  "Michael Jackson copyright controversies"
+ ],
+ "candidates": [
+  {
+   "title": "Jam (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=3943758",
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Scream (Michael Jackson and Janet Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=1685844",
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Invincible (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1023623",
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Dangerous (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=19042900",
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Dangerous (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=23107127",
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Let a Woman Be a Woman - Let a Man Be a Man",
+   "url": "https://en.wikipedia.org/?curid=40225376",
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Dyke and the Blazers",
+   "url": "https://en.wikipedia.org/?curid=7785192",
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Wilson Pickett",
+   "url": "https://en.wikipedia.org/?curid=165712",
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "How You Like Me Now?",
+   "url": "https://en.wikipedia.org/?curid=40225157",
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Livin' Like Hustlers",
+   "url": "https://en.wikipedia.org/?curid=1785531",
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "Dangerous Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blood on the Dance Floor x Dangerous",
+   "url": "https://en.wikipedia.org/?curid=56519857",
+   "query": "Dangerous Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Ultimate Collection (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1876559",
+   "query": "Dangerous Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=14995351",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Death of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=23404081",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jackson family",
+   "url": "https://en.wikipedia.org/?curid=3337457",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael (2026 film)",
+   "url": "https://en.wikipedia.org/?curid=70014183",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Health and appearance of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=18546298",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Teddy Riley",
+   "url": "https://en.wikipedia.org/?curid=462642",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Guy (band)",
+   "url": "https://en.wikipedia.org/?curid=461371",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "New jack swing",
+   "url": "https://en.wikipedia.org/?curid=384496",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Level II (Blackstreet album)",
+   "url": "https://en.wikipedia.org/?curid=8699696",
+   "query": "Teddy Riley",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "This Is It (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=24455427",
+   "query": "Michael Jackson copyright controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Last Days of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=57447192",
+   "query": "Michael Jackson copyright controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Artificial intelligence and copyright",
+   "url": "https://en.wikipedia.org/?curid=73455792",
+   "query": "Michael Jackson copyright controversies",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-32461",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 곡 설명",
+   "url": "https://genius.com/Michael-jackson-jam-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The fourth single from Michael’s 8th solo album Dangerous, “Jam” calls upon society at large to come together to build a world of cooperation, love and positivity. The song features a New Jack Swing groove, engineered by producer extraordinaire Teddy Riley.\n\nThe short film for this song continued the trend of star-studded cameos for this album’s videos, this time starring the G.O.A.T. Michael Jordan.\n\nJam was also the opening song for Michael’s Dangerous World Tour, across countries, in 1992-1993.",
+   "collected_at": "2026-10-22T04:24:36+00:00"
+  },
+  {
+   "doc_id": "genius-song-2057808",
+   "title": "Let a Woman Be a Woman - Let a Man Be a Man by Dyke & The Blazers — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Dyke-and-the-blazers-let-a-woman-be-a-woman-let-a-man-be-a-man-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Sampled in over 200 songs, “Let a Woman Be a Woman – Let A Man Be A Man” became a sampling staple in early hip hop thanks to the breakbeat after the line “Some people don’t like the way Sally walk” which lined up to the sound effect of a firetruck, giving it its unique sound.\n\nWell known songs that sampled it include “Jam” by Michael Jackson (1992), “If My Homie Calls” by 2Pac (1991), “Rusty” by Tyler, the Creator ft. Earl Sweatshirt and Domo Genesis (2013), “Sally” by Stetsasonic (1988), where the entire song centers around the “Sally” line and sample, and “Welcome to the Terrordome” by Public Enemy (1989). Outside of hip-hop, the sample appears in “Jack-Ass” by Beck (1996) and “How You Like Me Now?” by The Heavy (2009).",
+   "collected_at": "2026-10-22T04:24:36+00:00"
+  },
+  {
+   "doc_id": "genius-song-154",
+   "title": "I Wish by Skee-Lo — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Skee-lo-i-wish-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“I Wish” I had another hit! Skee-Lo’s debut single and signature song became an international hit, reaching the top 30 in several countries around the world including a #13 peak in the US in September 1995. It remains his only song to appear on the Hot 100, thereby earning him the label of one-hit wonder. One could say Skee-Lo is the Dexter Green of rap: an arguably minor, albeit unforgettable romantic figure.\n\nSkee-Lo wrote the bulk of this song’s lyrics, sans music, during a study session in college. He added music after hearing the horn section “in the middle of an old, ugly record”. Soon after, he came up with the chorus lines after doing a freestyle in a parking lot.\n\nIn contrast to the bravado of most popular rap songs at the time, where rappers brag about their strength, their success with ladies, their slick cars, and overall flyness, this song’s lyrics are completely self-deprecating. Throughout the song, Skee-Lo openly laments a variety of personal and financial shortcomings that he blames for his failed attempts at getting a girlfriend.\n\nSkee-Lo claims he never made a cent from the first five years of success of this song. In protest to his record label, he put his entire career on hold:\n\n…they took all the profits. So I refused to shoot any more videos, promote or record music. I’m not their slave. I wasn’t working for free.",
+   "collected_at": "2026-10-22T04:24:36+00:00"
+  },
+  {
+   "doc_id": "genius-song-31751",
+   "title": "Jam Session by Heavy D, The Notorious B.I.G. & TROO-KULA — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Heavy-d-the-notorious-big-and-troo-kula-jam-session-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "https://m.youtube.com/watch?v=eOoSx30NGw8\n\nThe late great over weights Heavy D and Notorious B.I.G. trade NBA basketball inspired rhymes with a verse from Troo-Kula at the end for the NBA Jam Sessions soundtrack produced by Jesse West.",
+   "collected_at": "2026-10-22T04:24:36+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-8b909a51-639c-42c0-b6fe-1e7c4df80f24",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/8b909a51-639c-42c0-b6fe-1e7c4df80f24",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Jam (Michael Jackson)의 샘플링 관계를 확인한 결과.\n- 샘플링: Let a Woman Be a Woman - Let a Man Be a Man - Dyke & The Blazers: Genius에만 기록, MusicBrainz에는 없음",
+   "collected_at": "2026-10-22T04:24:36+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3375784",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3375784",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael ain’t talking about marmalade. There are two concurrent meanings at play:\n\n\nJam refers to being rendered useless by obstructions and difficulties, most popularly used when talking about traffic jams. When a printer jams, for instance, it becomes inoperable. In this case, Michael’s saying that all his problems aren’t weighing him down – he’s able to carry the incredibly heavy weight of the world he outlined in the first verse.\nA more superficial reading can take “jam” to refer to dancing, which is a significant part of Michael’s routine and image.\n\n\n\nIt seems likely that these two meanings were intended – Michael clearly intends to invoke the first meaning, whilst the dancing inference would either be intentional or at least acknowledged.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-737076",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/737076",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Before this collaboration, Heavy D was featured in Janet Jackson’s song “Alright” in January 1990.\n\nLater on that year, he teamed up with Guy on their track “Do Me Right” later on that year.\n\nHe worked with Michael on this jam (no pun intended) in 1991.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-431689",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/431689",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael implores all nations to come together and fix the problems that plague the world.\n\nNotice the use of “we” here – this suggests togetherness, a virtue Michael claims is all but dead. The worlds nations, united together, can “maybe somehow” work things out through cooperation alone. It’s no sure-fire plan, but it’s better than the current state of affairs.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-701813",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/701813",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael is saying he just wants “you” to recognize him for who he truly is. He is the temple, meaning he is peaceful and spiritual. “You” can’t hurt Michael because he’s jamming and at peace.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-431700",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/431700",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael asked for a favour, yet people aren’t even kind enough to help out – they’re too consumed with their own needs and wants to even entertain helping others.\n\nThis is a continuation of the lyric that precedes it – just as he implores the countries of the world must come together, Michael observes a social rift between individuals and “neighbors” that he wishes to repair.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-737009",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/737009",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Baby boomers are a group of people born in the 20 years following World War II. By the time this song was released in 1991, the baby boomers would have been full-fledged adults, most likely with children",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-431691",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/431691",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "He’s disturbed by the people surrounding him so he feels the need  to step back from these people as they just refuse to leave him alone.\nHe instead takes action himself, by taking out some time alone to find himself",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-5106968",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/5106968",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "MJ asks two rhetorical questions: what’s happening to us? Have we grown cynical?\n\nThe questions paint Michael as acutely aware of both how things are and how things were – through the lyrics of the song, he attempts to alter the way things seem like they soon will be.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-664741",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/664741",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This lyric makes explicit reference to Jackson’s 1987 mega-hit “Smooth Criminal.”\n\nHeavy D paints Jackson as the titular “smooth criminal” – a calm and “relaxed” operator, perhaps similar to Hollywood’s romanticised image of a criminal.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "genius-ann-10729821",
+   "title": "Jam by Michael Jackson (Ft. Heavy D) — Genius 커뮤니티 주석",
+   "url": "https://genius.com/10729821",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here comes “the man” – the man being MJ. Jackson’s first called “the man,” but soon after referred to as “my man.” This is a quip from Heavy D that flaunts this collaboration, effectively name-dropping his incredibly famous friend through use of the possessive.\n\nThe “big boy” lyric which follows carries with it two meanings:\n\n\nHeavy’s a “big boy,” which could be interpreted as an act of humility before Michael. After having called Michael “the man,” Heavy is hesitant to put himself on the same level.\nHeavy D is the “big boy,” as he’s noticeably overweight.\n\n\n\n\n\nHeavy D, left, with Michael Jackson, center\n\nHe’s “moving up,” as evidenced by his featuring spot on a Michael Jackson joint. In 1991, MJ is at his peak – he’s released “Thriller” and “Bad” in the decade earlier, and he’s not yet tainted by the now-infamous accusations. It’s truly the peak of Heavy D’s career. Heavy goes on to chart the progression of his success in a later lyric.",
+   "collected_at": "2026-10-22T04:24:37+00:00"
+  },
+  {
+   "doc_id": "wiki-en-3943758",
+   "title": "Jam (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/wiki/Jam_(Michael_Jackson_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Jam\" is a song by the American singer and songwriter Michael Jackson, released in June 1992 by Epic Records as the fourth single from his eighth album, Dangerous (1991). It was co-written and co-produced by Jackson with René Moore, Bruce Swedien and Teddy Riley.\n\"Jam\" is a new jack swing song whose bridge features a rap verse performed by Heavy D (of the group Heavy D & the Boyz). The music video of the song featured NBA basketball legend Michael Jordan. The song was also featured on the Chicago Bulls (Jordan's team at the time)'s 1992 NBA Championship video \"Untouchabulls\" and was also used in many promotional ads of the NBA. \n\"Jam\" was a Top 40 hit across the world, peaking at number 26 on the US Billboard Hot 100. It received generally positive reviews by critics and received two Grammy Award nominations. The song re-entered the UK Singles Chart in 2006, reaching number 22. In the same year, it also reached number one in Spain.\nIt also appears as the second track on his 2009 This Is It compilation album. The single was re-released in 2006 as part of Jackson's Visionary: The Video Singles collection campaign, and it was remixed to the Cirque du Soleil's Immortal World Tour, releasing that remix on the soundtrack album.\n\n## Background\n\"Jam\" began as a fast-paced experimental demo titled \"Time Marches On\" recorded by Bruce Swedien and René Moore for the latter's planned solo album. The track underwent multiple early iterations in the studio, with the looped drum beat being slowed down and further built up with elements including Swedien's sleigh bells. Swedien and Moore presented the finished beat to Jackson, who loved it and decided to use it for Dangerous. Jackson later gave the drum beat to Teddy Riley, who further embellished it with keyboards, horn stabs and guitar parts to develop the final backing track, and Jackson wrote the lyrics.\n\n## Critical reception\n\"Jam\" was generally well received by music critics. Larry Flick from Billboard magazine wrote that the song \"is fortified with brassy horns, a funky bass line, and a rap cameo by Heavy D. Jackson's signature squeals and whoops are at home within an urgent groove that seems to goad him to the point of catharsis.\" Andrew Smith from Melody Maker described it as \"lean\" and \"spikey\". Pan-European magazine Music & Media commented, \"Get in the groove with the most funky track on the Dangerous album.\" An editor from People Magazine felt Jackson \"captures the outer style but not the energizing spirit of hip-hop.\" \nAlan Light from Rolling Stone praised the song, adding that it \"addresses Jackson's uneasy relationship to the world and reveals a canny self-awareness that carries the strongest message on Dangerous.\" He wrote further, \"Though it initially sounds like a simple, funky dance vehicle, Jackson's voice bites into each phrase with a desperation that urges us to look deeper. He is singing as 'false prophets cry of doom' and exhorts us to 'live each day like it's the last'. The chorus declares that the miseries of the world 'ain't too much stuff' to stop us from jamming. To Jackson, who insists that he comes truly alive only onstage, the ability to 'Jam' is the sole means to find 'peace within myself', and this hope rings more sincere than the childlike wishes found in the ballads.\" Ted Shaw from The Windsor Star noted that Jackson's voice is treated electronically on the track, \"which establishes the thematic thrust in lyrics that call for brotherly love.\"\n\n## Retrospective response\nIn a 2016 retrospective review, Chris Lacy from Albumism said that on \"Jam\", Jackson \"explains that jamming (the joy of music and dance) is his preferred method of temporarily escaping worldly issues.\" AllMusic editor Stephen Thomas Erlewine cited the song as an example of \"professional craftsmanship at its peak\" and called it \"blistering.\" Adam Gilham of Sputnikmusic described the track as a perfect album opener and rated it \"5/5\".\n\n## Music video\nThe accompanying music video for \"Jam\" takes place within an abandoned indoor basketball court, where Jackson teaches basketball legend Michael Jordan how to dance, and in return, Jordan teaches Jackson how to play basketball. Special effects have Jackson throwing a basketball through a window and scoring in the hoop in the opposite room, as well as Jackson scoring by tossing the ball behind him and kicking the ball into the hoop with his heel. The extended versions of the video include Jackson teaching Jordan how to do the physically complicated moonwalk dance technique (known as the slide step). The rap groups Kris Kross and Naughty by Nature made a cameo appearance, as does Heavy D (who performs a rap during the bridge).\nThe video was included on Dangerous: The Short Films and Michael Jackson's Vision. The music video was directed by David Kellogg and was filmed on April 20, 1992, in Chicago, Illinois. The music video premiered on Fox on June 19, 1992, at 9:30 p.m. EST.\n\n## Live performances\nJackson performed \"Jam\" as the opening number throughout his Dangerous World Tour. He also performed it at the Royal Brunei Concert in 1996, which turned out to be the last live performance of the song. A portion of the song was performed at the start of the 1993 Super Bowl halftime show. The song was prepared for the This Is It concert series, with a snippet of \"Another Part of Me\", however the shows were cancelled due to Jackson's death.\n\n## Track listings and formats\nJam - Remastered Version, UK CD, Single Epic – (658360 6), Epic – (31-658360-20), Europe Single \tEpic – (658360 6), Epic – (31-658360-20) & South Korea Epic – (CPL-1307) /Australia Cassettes, Singles Epic – (658228 4)\n\"Jam\" (Remastered Version) – 5:38\n\"Wanna Be Startin' Somethin'\" – 6:02\n\"Beat It\" – 4:18\n\"In the Closet\" – 6:32\n\"Remember the Time\" – 4:00\n\"Rock with You\" (Remix) – (Nico Miseria & Sandro Jeeawock) – 3:08\n\"Come Together\" – 4:02\nJam (UK CD single 6583602)\n\"Jam\" (7\" Edit) – 4:10\n\"Jam\" (Roger's Jeep Mix) – 5:54\n\"Jam\" (Atlanta Techno Dub) – 5:16 (incorrectly listed on insert as \"Atlantan Techno Mix\")\n\"Wanna Be Startin' Somethin'\" (Brothers in Rhythm House Mix) – 7:40\nJam (US CD single 49K74334)\n\"Jam\" (Roger's Jeep Radio Mix) – 3:57\n\"Jam\" (Silky 7\" Mix) – 4:17\n\"Jam\" (Roger's Club Mix) – 6:20\n\"Jam\" (Atlanta Techno Mix) – 6:06\n\"Rock with You\" (Masters at Work Remix) – 5:29\nJam (US promo CD single ESK6754)\n\"Jam\" (Roger's Jeep Radio Mix) – 3:57\n\"Jam\" (Teddy's Jam) – 5:48\n\"Jam\" (7\" Edit) – 4:10\n\"Jam\" (MJ's Raw Mix) – 4:24\n\"Jam\" (Teddy's 12\" Mix) – 5:42\n\"Jam\" (Roger's Jeep Mix) – 5:54\n\"Jam\" (Percapella) – 5:29\n\"Jam\" (Radio Edit Without Rap) – 4:44\nJam (US VHS promo single ESK8880)\n\"Jam\" (music video) – 8:00\nJam (2006 DualDisc single ESK4583)\nCD side\n\n\"Jam\" (7\" Edit) – 4:10\n\"Jam\" (Silky 12\" Mix) – 6:28\nDVD side\n\n\"Jam\" (music video) – 8:00",
+   "collected_at": "2026-10-22T04:24:38+00:00"
+  },
+  {
+   "doc_id": "wiki-en-19042900",
+   "title": "Dangerous (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/wiki/Dangerous_(Michael_Jackson_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Jam Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Dangerous is the eighth studio album by the American singer Michael Jackson, released through Epic Records on November 21, 1991. It was released four years after Jackson's previous album, Bad (1987). Jackson departed from longtime collaborator Quincy Jones, instead co-producing the album with Bill Bottrell, Teddy Riley, and Bruce Swedien. The album features guest appearances from Heavy D, Princess Stéphanie of Monaco, Slash, and Wreckx-n-Effect. The album incorporates new jack swing, pop,  R&B, and hip-hop. Jackson wrote or co-wrote most of the songs, centered on topics like lust, unity, social issues, and self-improvement.\nDangerous is considered an artistic change for Jackson, with a more socially conscious material and a broader range of sounds and styles, including underground sounds. It features industrial, funk, electronic, gospel, classical, and rock. Nine singles from the album premiered between November 1991 and December 1993, including one exclusively released outside North America (\"Give In to Me\"). In support of the album, Jackson embarked on the Dangerous World Tour, which grossed $100 million.\nDangerous was generally a critical success, with praise for its artistic leap compared to Jackson's previous albums. It debuted at number one on the US Billboard Top Pop Albums chart and remained there for four consecutive weeks. It also reached number 1 in fourteen other countries. In 1992, it became Jackson's third consecutive album to become the year's best-selling album worldwide. \"Black or White\" reached number one on the Billboard Hot 100, and \"Remember the Time\", \"In the Closet\", and \"Will You Be There\" reached the top ten.\nDangerous is one of the best-selling albums of all time, having sold 32 million copies worldwide, and is certified 8× platinum in the United States. It has been included in several best-album lists and received numerous awards, including Best Engineered Album, Non-Classical at the 1993 Grammy Awards and Favorite Pop/Rock Album and Favorite Soul/R&B Song (for \"Remember the Time\") at the 1993 American Music Awards. It has since been credited by critics as Jackson's final \"classic\" album and his most artistically ambitious work.\nFor over two years starting in June 1989, recording took place primarily at Record One in Sherman Oaks, Los Angeles, where Jackson arranged for executive control for $4,000 per day. Most work proceeded with three producers – Bill Bottrell, Bruce Swedien, and Bryan Loren – at three different studios with Jackson. Bottrell co-wrote and produced tracks such as \"Give In to Me\" and \"Black or White\", and received writing credits for \"Dangerous\" and production credits for \"Who Is It\". He had been forced out of the production of Bad by Jones, but Jackson brought him back for Dangerous, for which he was known as the \"rock guy\". Bottrell introduced Jackson to classically-trained keyboardist Brad Buxer, who was originally hired as a technician for his expertise in electronic equipment. Buxer recalled: \"Musically speaking, we were on the same wavelength; we spoke the same language.\" The Jackson–Buxer partnership continued for 20 years.\nJackson discovered new jack swing, which featured a more aggressive and urban sound, after reaching out to producers Antonio \"L.A.\" Reid and Kenny \"Babyface\" Edmonds. In early 1991, Jackson hired producer Teddy Riley, who had been a pioneer of the new jack swing genre. Initially recording at Record One, Riley moved to nearby Larrabee Sound Studios after a few weeks, because other producers were working at Sherman Oaks. Unlike Loren, Riley wanted Dangerous to sound different from Jackson's earlier work, and Jackson admired Riley for bringing in contemporary styles. Jackson challenged Riley to create new instrumentation without relying on stock synth and drum machine sounds. Riley further developed the tracks \"Jam\" and \"Dangerous\", and also contributed his own song ideas, such as \"Remember the Time\" and \"In the Closet\". \"Dangerous\" was originally recorded with Bottrell, but Jackson was not satisfied until improvements were made. Riley said that he brought Jackson's music back to its \"barest forms\" of R&B and funk.\nIn mid-1991, Jackson had finished the track listing, which includes several tracks that he recorded with Riley, such as \"Remember the Time\", \"Dangerous\", and \"In the Closet\". He had planned for \"In the Closet\" to be a duet with pop singer Madonna, but Princess Stéphanie of Monaco was featured on the track instead. The meeting with guitarist Slash took more than a year to co-ordinate and the two collaborated on \"Give In to Me\". Swedien recalled recording sessions lasting up to 18 hours. On one occasion, he ordered Jackson not to leave the studio until he sang the vocals for the track \"Keep the Faith\" all the way through: \"This was scary but he did it. He didn't leave the studio until dawn.\"\nJackson spent $10 million to record Dangerous. Executives at Epic set a deadline for the album, wanting it released before Thanksgiving Day,",
+   "collected_at": "2026-10-22T04:24:38+00:00"
+  },
+  {
+   "doc_id": "wiki-en-40225376",
+   "title": "Let a Woman Be a Woman - Let a Man Be a Man",
+   "url": "https://en.wikipedia.org/wiki/Let_a_Woman_Be_a_Woman_-_Let_a_Man_Be_a_Man",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Let a Woman Be a Woman - Let a Man Be a Man Dyke & The Blazers song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Let a Woman Be a Woman - Let a Man Be a Man\" is a 1969 song by Dyke and the Blazers. The song was written by bandleader Arlester Christian. Itself containing a sample of City Catastrophe by Jac Holzman, its drum break has been sampled upwards of 200 times, and has proven to be a common breakbeat.\n\n## Sampling\nAccording to the sampling website database WhoSampled.com, \"Let a Woman Be a Woman\" is on the Sampled in More Than 200 Songs list and was on the Most Sampled Tracks list at #100 with more than 180 songs sampling, until being knocked off by the Fairlight CMI digital synthesizer sampled for the \"ORCH5\" orchestra hit sample, itself sampling the Philharmonia Orchestra's Firebird Suite by Igor Stravinsky. Nonetheless, it is one of the most sampled singles primarily due to the breakbeat after the line \"Some people don't like the way Sally walk\" which lined up to the sound effect of a firetruck, giving it its unique sound. The songs sampling include \"If My Homie Calls\" by 2Pac (1991), \"Rusty\" by Tyler, the Creator ft. Earl Sweatshirt and Domo Genesis (2013), \"Sally\" by Stetsasonic (1988), where the entire song centers around the \"Sally\" line and sample, \"Welcome to the Terrordome\" by Public Enemy (1989), and even outside of hip-hop with \"Jack-Ass\" by Beck (1996) and \"How You Like Me Now?\" by The Heavy (2009).\n\n\n== References ==",
+   "collected_at": "2026-10-22T04:24:39+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:24:39+00:00"
+}

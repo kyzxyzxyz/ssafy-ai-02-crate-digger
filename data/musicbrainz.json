@@ -3183,6 +3183,125 @@
     }
    ],
    "sampled_by": []
+  },
+  "1644": {
+   "found": true,
+   "mbid": "d0caf45a-58d5-40f6-b09d-276d5e7661a3",
+   "url": "https://musicbrainz.org/recording/d0caf45a-58d5-40f6-b09d-276d5e7661a3",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "6224": {
+   "found": true,
+   "mbid": "05650b5f-774d-4667-b16d-6b9f2af13876",
+   "url": "https://musicbrainz.org/recording/05650b5f-774d-4667-b16d-6b9f2af13876",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1777": {
+   "found": true,
+   "mbid": "a7bb396b-8819-4843-b4d7-c9bee8a7910a",
+   "url": "https://musicbrainz.org/recording/a7bb396b-8819-4843-b4d7-c9bee8a7910a",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "3807766": {
+   "found": true,
+   "mbid": "5b4e4136-b739-4771-825d-7ec39558fc09",
+   "url": "https://musicbrainz.org/recording/5b4e4136-b739-4771-825d-7ec39558fc09",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "101077": {
+   "found": true,
+   "mbid": "8bda14f1-c84a-49f5-ba8a-c2a26339df10",
+   "url": "https://musicbrainz.org/recording/8bda14f1-c84a-49f5-ba8a-c2a26339df10",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "1862": {
+   "found": true,
+   "mbid": "914749ee-20c8-41dd-9068-7b074fa9c2a3",
+   "url": "https://musicbrainz.org/recording/914749ee-20c8-41dd-9068-7b074fa9c2a3",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "418714": {
+   "found": true,
+   "mbid": "bd744206-d157-4b4f-94a7-ab33a0b20179",
+   "url": "https://musicbrainz.org/recording/bd744206-d157-4b4f-94a7-ab33a0b20179",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "116090": {
+   "found": true,
+   "mbid": "18da8251-aba9-496e-a28c-d6c07499de87",
+   "url": "https://musicbrainz.org/recording/18da8251-aba9-496e-a28c-d6c07499de87",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "108127": {
+   "found": true,
+   "mbid": "d5478941-47ed-44e6-9b3d-73320c2e63ba",
+   "url": "https://musicbrainz.org/recording/d5478941-47ed-44e6-9b3d-73320c2e63ba",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "188442": {
+   "found": true,
+   "mbid": "db02db8e-fbfb-408f-b9ac-9742cea8761a",
+   "url": "https://musicbrainz.org/recording/db02db8e-fbfb-408f-b9ac-9742cea8761a",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "32461": {
+   "found": true,
+   "mbid": "8b909a51-639c-42c0-b6fe-1e7c4df80f24",
+   "url": "https://musicbrainz.org/recording/8b909a51-639c-42c0-b6fe-1e7c4df80f24",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
+  },
+  "188437": {
+   "found": true,
+   "mbid": "640f8c14-eff1-4f55-88cb-bf673f935bd1",
+   "url": "https://musicbrainz.org/recording/640f8c14-eff1-4f55-88cb-bf673f935bd1",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": [
+    {
+     "mbid": "9f6d647d-484a-4c18-9252-3a9a3d0cc68d",
+     "title": "Anthony Fantano",
+     "artist": "Pop Up!",
+     "url": "https://musicbrainz.org/recording/9f6d647d-484a-4c18-9252-3a9a3d0cc68d"
+    }
+   ]
+  },
+  "7822216": {
+   "found": true,
+   "mbid": "caf32c8d-ea31-4940-a3d6-a3b17d475f37",
+   "url": "https://musicbrainz.org/recording/caf32c8d-ea31-4940-a3d6-a3b17d475f37",
+   "checked": 1,
+   "samples": [],
+   "sampled_by": []
+  },
+  "59512": {
+   "found": true,
+   "mbid": "0805f6b9-2e9f-4901-bfe2-f7841ecef172",
+   "url": "https://musicbrainz.org/recording/0805f6b9-2e9f-4901-bfe2-f7841ecef172",
+   "checked": 3,
+   "samples": [],
+   "sampled_by": []
   }
  },
  "artist_genres": {
@@ -4375,6 +4494,21 @@
    "r&b",
    "contemporary r&b",
    "alternative r&b"
+  ],
+  "Dyke & The Blazers": [],
+  "Fucked": [
+   "metal"
+  ],
+  "Heatwave": [
+   "funk",
+   "soul",
+   "disco"
+  ],
+  "MJ’s Team": [],
+  "Yes": [
+   "progressive rock",
+   "symphonic prog",
+   "rock"
   ]
  },
  "artist_tags": {
@@ -6308,6 +6442,30 @@
    "pop",
    "2010s",
    "2020s"
+  ],
+  "Dyke & The Blazers": [],
+  "Fucked": [
+   "sludge",
+   "grind",
+   "metal",
+   "death metal"
+  ],
+  "Heatwave": [
+   "funk",
+   "soul",
+   "disco",
+   "classic pop and rock"
+  ],
+  "MJ’s Team": [],
+  "Yes": [
+   "progressive rock",
+   "symphonic prog",
+   "rock",
+   "art rock",
+   "progressive pop",
+   "progressive",
+   "psychedelic rock",
+   "classic rock"
   ]
  }
 }

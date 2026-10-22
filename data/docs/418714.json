@@ -1,0 +1,381 @@
+{
+ "song_id": 418714,
+ "full_title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake",
+ "queries": [
+  "Love Never Felt So Good Michael Jackson song",
+  "Workin’ Day and Night Michael Jackson song",
+  "Love Never Felt So Good Michael Jackson & Justin Timberlake song",
+  "Xscape Michael Jackson album",
+  "Timbaland",
+  "J-Roc"
+ ],
+ "candidates": [
+  {
+   "title": "Love Never Felt So Good",
+   "url": "https://en.wikipedia.org/?curid=42640338",
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Never Felt So Good",
+   "url": "https://en.wikipedia.org/?curid=24049475",
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Chicago (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=42807914",
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Xscape (album)",
+   "url": "https://en.wikipedia.org/?curid=42359502",
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "This Is It (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=24455427",
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Working Day and Night",
+   "url": "https://en.wikipedia.org/?curid=18688949",
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Off the Wall",
+   "url": "https://en.wikipedia.org/?curid=19043622",
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson: One",
+   "url": "https://en.wikipedia.org/?curid=38605953",
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Immortal (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=33296062",
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Justin Timberlake discography",
+   "url": "https://en.wikipedia.org/?curid=10429878",
+   "query": "Love Never Felt So Good Michael Jackson & Justin Timberlake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Justin Timberlake videography",
+   "url": "https://en.wikipedia.org/?curid=37620375",
+   "query": "Love Never Felt So Good Michael Jackson & Justin Timberlake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "FutureSex/LoveSounds",
+   "url": "https://en.wikipedia.org/?curid=5632489",
+   "query": "Love Never Felt So Good Michael Jackson & Justin Timberlake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson albums discography",
+   "url": "https://en.wikipedia.org/?curid=2411518",
+   "query": "Xscape Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Slave to the Rhythm (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=42832596",
+   "query": "Xscape Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Loving You (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=42809135",
+   "query": "Xscape Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland",
+   "url": "https://en.wikipedia.org/?curid=401017",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland discography",
+   "url": "https://en.wikipedia.org/?curid=3104358",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Justin Timberlake",
+   "url": "https://en.wikipedia.org/?curid=69323",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Timbaland & Magoo",
+   "url": "https://en.wikipedia.org/?curid=1569606",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Shock Value (Timbaland album)",
+   "url": "https://en.wikipedia.org/?curid=8248330",
+   "query": "Timbaland",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J-Roc",
+   "url": "https://en.wikipedia.org/?curid=32030387",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "J-Roc (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=36885585",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Trailer Park Boys",
+   "url": "https://en.wikipedia.org/?curid=437332",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Trailer Park Boys characters",
+   "url": "https://en.wikipedia.org/?curid=8740244",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Roc Nation",
+   "url": "https://en.wikipedia.org/?curid=22523101",
+   "query": "J-Roc",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-418714",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 곡 설명",
+   "url": "https://genius.com/Michael-jackson-and-justin-timberlake-love-never-felt-so-good-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Premiered on the iHeart Music Awards by L.A Reid & Usher. “Love Never Felt So Good”, featuring Justin Timberlake), was the first single released off of Michael Jackson’s second posthumous album, Xscape.\n\nThis album was executively produced by Timbaland. The version performed at the iHeart Music Awards did not have Timberlake’s’s parts in it.\n\nA solo version of the song has been released the same day but has been taken down by Vevo soon after. Whether the solo version will appear on the album remains unknown.",
+   "collected_at": "2026-10-22T04:23:59+00:00"
+  },
+  {
+   "doc_id": "genius-song-188107",
+   "title": "Workin' Day and Night by Michael Jackson — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Michael-jackson-workin-day-and-night-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Working Day and Night” is a song by American recording artist Michael Jackson. It is the third track from his fifth studio album, Off the Wall (1979). The song was written and produced by Jackson. Despite not being released as a single, it has been played often on the radio and in films, becoming one of Jackson’s most popular songs. He also performed the song live. It is also featured on the video game Michael Jackson: The Experience. The song has been sampled by several artists. It was remixed and released on the remix/soundtrack album, Immortal, in 2011. In 2014, producer Timbaland sampled percussion and breaths from the song in the duet version of “Love Never Felt So Good” (with Justin Timberlake); the duet was released as a single from Xscape.",
+   "collected_at": "2026-10-22T04:23:59+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-bd744206-d157-4b4f-94a7-ab33a0b20179",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/bd744206-d157-4b4f-94a7-ab33a0b20179",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Love Never Felt So Good (Michael Jackson)의 샘플링 관계를 확인한 결과.\n- 샘플링: Workin’ Day and Night - Michael Jackson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, dance-pop, disco)",
+   "collected_at": "2026-10-22T04:23:59+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7338472",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 아티스트 검증 주석 (DJ Cassidy)",
+   "url": "https://genius.com/7338472",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": true,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "작성자: DJ Cassidy (Genius 검증 아티스트, 본인 설명)\nI haven’t been a huge fan of albums that come out after an artist dies. You know, it just doesn’t have their stamp on it, so it’s never going to be what it would have been if the person was alive. But “Love Never Felt So Good” was a great record. It was definitely one of my top five songs from the last five years.",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3233122",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3233122",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Through this relationship with this woman, Michael feels as if he is in an emotional roller coaster trying to figure out if this woman is his true love. Now that he knows, he proclaims to this woman that the feeling of love is the best feeling in the world.",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3153872",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3153872",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The intro and the bridge of the song are very reminiscent to other Justin’s work. This kind of little bridges can be heard on his hit song Love Stoned (I think that she knows) or more recent Don’t Hold the Wall.",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3153893",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3153893",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "JT’s verse is very similar to Michael’s. Most of the lines are practically the same but the order of them is mixed up. MJ also doesn’t sing oh baby, love never felt so good in his verse and through the thick and thin but otherwise the lyrics are the same.\n\nThe verse talks about Justin’s huge love for the girl, a love that’s bigger and better than any kind of love he ever felt.",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3232475",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3232475",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Achieving love is considered one of the most enjoyable experiences ever. Even though MJ has been in love many times, it’s almost like a new experience, this love is so powerful.\n\nThis could also be a reference to the 1980 Stephanie Mills song “Never Knew Love Like This Before”",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3153843",
+   "title": "Love Never Felt So Good by Michael Jackson & Justin Timberlake — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3153843",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A lot of people showed their disappointment when they found out that Justin Timberlake would be featured on Michael Jackson’s song because the two have never worked together.\n\nIt is evident that Justin Timberlake takes much inspiration for his music from the late King of Pop though, the best example being his album The 20/20 Experience which many critics compared to MJ’s Off the Wall (sonically speaking).\n\nOn 20/20 Experience, “True Blood” samples Vincent Price’s Laugh (from Thriller). On “Take Back the Night”, JT croons “Take it over!” as the Brass Section plays their part… A Reference to Jackson 5’s “Shake Your Body (Down to the Ground)”.\n\nFurther, One of NSYNC’s Last Songs, “Gone”, was written by Justin Timberlake, but even he confirmed, he wanted it to be a duo between MJ and the other *NSYNC members. MJ simply wanted it to be just him and JT, but JT refused, and recorded it with just NSYNC. By MJ refusing to record, he launched JT’s solo career.\n\nIt is also a fact that JT’s debut album which was written by Pharrell Williams was meant to be given to Michael Jackson himself. For unkown reasons, he never recorded the songs but he did say that they were wondeful.",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "wiki-en-42640338",
+   "title": "Love Never Felt So Good",
+   "url": "https://en.wikipedia.org/wiki/Love_Never_Felt_So_Good",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Love Never Felt So Good\" is a song by American singer and songwriter Michael Jackson, released posthumously on May 2, 2014. The song, reworked from a 1980 demo track originally composed by Jackson and Canadian singer-songwriter Paul Anka, was the first single released from Jackson's second posthumous album, Xscape.\nTwo versions of the single were developed. The first was a solo version produced by American record producer John McClain and Dutch record producer Giorgio Tuinfort. The second version was a duet featuring fellow American singer Justin Timberlake, produced by American record producers Timbaland and J-Roc, which received positive reviews from music critics. Its accompanying music video premiered on May 14, 2014, on The Ellen DeGeneres Show. In the video, Timberlake appears with a crowd of young dancers, who reference Jackson's most known dance moves, interspersed with archival footage of the pop singer's many short films. The song is the second collaboration between Jackson and Anka to be released since Jackson's death in 2009—the first being \"This Is It\".\nThe duet version of \"Love Never Felt So Good\" charted within the top ten in eighteen international charts, reaching the top spot in five countries. Michael Jackson became the first artist in history to have a top 10 single on the US Billboard Hot 100 in five different decades when \"Love Never Felt So Good\" reached number 9 on May 31, 2014 (six decades if his Jackson 5 tenure is included). It spent eight weeks on top of the US Adult R&B Songs. The song also charted at number 8 on the UK Singles Chart.\n\n## Background\nThe original demo was conceived and recorded during a two-week collaborative stint between Jackson and Anka in 1980, around the same time as \"This Is It\" (originally titled \"I Never Heard\") and \"Don't Matter to Me\". The original version only featured Jackson's vocals, finger snaps and a piano, played by Anka. The song was later recorded by Johnny Mathis, with revised lyrics by Anka and Kathleen Wakefield. The Mathis version was included on his 1984 album, A Special Part of Me. In 2006, Jackson's demo leaked online.\nIn 2010, the co-executor of the estate of Michael Jackson, John McClain, and Dutch composer, Giorgio Tuinfort, remixed the track to be considered for Michael, the first posthumous album of Jackson's unreleased material. The track was ultimately not selected for the Michael album.\nIn 2014, after being left on the cutting room floor for four years, the McClain/Tuinfort version of the track was selected as the first track on the Xscape album. Yet another version of the track—co-produced by Timbaland with J-Roc and featuring vocals from Justin Timberlake—was included as a bonus track on the deluxe version of Xscape. The version featuring Timberlake also includes sampled percussion and breaths from Jackson's 1979 song \"Working Day and Night\".\n\n## Release\nOn April 30, 2014, it was revealed that \"Love Never Felt So Good\" would be unveiled at the iHeartRadio Music Awards on May 1, 2014, as the album's first single. During the awards show, the song premiered with a tribute by American R&B singer Usher. The digital download for the single became available on iTunes at 0:01 EDT on May 2, 2014, on both its album version and duet version with Justin Timberlake. The release date of the single to urban radio stations was confirmed as May 6, 2014, though actually the single hit the radios on May 2. On May 10, 2014, a Fedde Le Grand remix was announced and world-premiered by Danny Howard on his BBC Radio 1 show Dance Anthems. The remix was released on May 19, 2014.\n\n## Critical reception\nUpon its release, \"Love Never Felt So Good\" received positive reviews from critics. Surprised by the quality of the song, Aisha Harris from Slate magazine wrote that Timberlake's version \"sounds like an outtake from Off the Wall\" and further commented: \"If producers are going to put out more MJ music, let's hope it continues to sound this good.\" Chris Richards of The Washington Post called the solo Jackson rendition \"terrific. It's airy, sweet, funky and pretty much impossible to dislike,\" but panned the Timberlake remix, which he commented \"surfaces all the grody feelings that came rushing in 2010 with Jackson's first posthumous album, Michael.\" \nGavin Edwards from Rolling Stone said, \"even if it isn't on a par with Jackson's best work, it sounded like it could have easily been the sixth single off Bad, which is more impressive than it sounds.\"\nStephanie Chase from Contactmusic said, \"It's not groundbreaking or an exceptional example of his artistry, but it gives a good indication that Xscape could serve as a fitting tribute to Jackson and his legacy. Jon O'Brien from Yahoo! commented: \"the classy disco-soul of this single could easily have been lifted from Off the Wall or Thriller.\"\n\"Love Never Felt So Good\" also got praised by musician DJ Cassidy, who told the song had a positive impact on him.\n\nI haven't been a huge fan of albums that come out after an artist dies. You know, it just doesn't have their stamp on it, so it's never going to be what it would have been if the person was alive. But \"Love Never Felt So Good\" was a great record. It was definitely one of my top five songs from the last five years.\n\n## Commercial performance\nThe single debuted on the UK Singles Chart at No. 27 in the issue dated May 4, 2014, after just 24 hours on sale. It reached number one in South Korea, Denmark, Israel, South Africa, and Germany and Belgium's respective urban charts.\nIn the United States, the single sold more than 90,000 downloads from the debut date of May 2, 2014, to May 4, 2014, and drew 52 million all-format radio audience impressions since its first plays that Friday. With the Clear Channel's promotional synergy after the premiere of the song on the iHeartRadio Music Awards, the song received hourly plays on May 2, 2014, on the company's pop, adult and R&B/hip-hop stations, greatly contributing to its airplay, which made the song debut on the following Billboard radio charts: Adult R&B Songs (No. 1), Adult Contemporary (No. 2), R&B/Hip-Hop Airplay (No. 4) and Adult Pop Songs (No. 21). The song made splashy debuts at No. 20 on the Billboard Hot 100 and No. 6 on Billboard Hot R&B/Hip-Hop Songs from 80,000 downloads sold, 34 million audience impressions from 358 radio stations, and 1.9 million US streams, which made it Jackson's highest-charting entry since the 2002 single \"Butterflies\".\nAfter its first full week on sale, the song reached No. 6 on Billboard's Digital Songs chart with sales of 101,000 copies, but the whole week radio audience impressions reduced 36% to 22 million which caused the song to drop to No. 38 on Radio Songs, and lowered the song's Hot 100 position to No. 22 in its second week on the chart. In its third week, the song rose to No. 9, becoming Jackson's first top-ten hit since 2001's \"You Rock My World\". Jackson also became the first act in the Hot 100's history to score top ten hits in five different decades, as he has done for each decade from the 1970s to the 2010s. The single then topped the US Billboard Top Adult R&B Songs chart for 8 weeks. \"Love Never Felt So Good\" has since been certified platinum by the Recording Industry Association of America (RIAA). As of 2018, the song has sold 1.11 million copies in the country.\nCounting Jackson's entire chart career in addition to his solo career, the 2010s is actually his sixth decade with a single charted (not peaking) in the US Top 10, as The Jackson 5 single \"I Want You Back\" first reached the Top 10 the week of December 27, 1969, on its way to a number one peak in late January 1970; however, Jackson was not credited on that single as an individual artist.\nIn 2014, \"Love Never Felt So Good\" was ranked as the 78th most popular song of the year (2014) on the Billboard Hot 100.\n\n## Music videos\nThe music video for the duet debuted in the morning on May 14, 2014, which was regarded as \"a careful visual tribute of the late pop singer's lasting legacy on future generations.\" It was directed by Rich Lee and Justin Timberlake. A crowd of young dancers lip-synced and Justin Timberlake sang along and made some memorable moves from Michael Jackson's classic music videos or live shows. Clips from the following music videos appeared in the \"Love Never Felt So Good\" music video (in order of appearance):\n\nA month later, a music video for the solo version was uploaded to the official Michael Jackson YouTube channel. The audio track, although very similar, is not the same as the album version of the track. It features a different bass track, a different guitar track, an electric piano, a flute, reworked snaps and claps, and slight changes in mixing in regards to audio panning. Minor changes to the song's form were also done including the harmony to the second verse being altered. The music video featured clips from the duet version, as well as clips from other Michael Jackson music videos, such as \"Dirty Diana\", \"Rock With You\" and \"You Rock My World\", along with some of Jackson's live performances, such as \"Billie Jean\".\n\n## Live performance\nThe song was performed live at the iHeartRadio Music Awards on May 1, 2014. Fellow American singer Usher danced across the stage, moonwalked, and hopped on a table to spin during the play of the song. Other dancers dressed in Jackson's style performed his signature moves in front of digital backdrops flashing graffiti and brick walls.\n\n## Personnel\nLyrics written by Michael Jackson\nPiano written by Paul Anka\nOriginal piano by Paul Anka\nVocal arrangement by Michael Jackson\nProduced by Michael Jackson\nRhythm arrangement by Michael Jackson\nFeatured and additional background vocals by Justin Timberlake\nKeyboard by Paul Anka\nHorns by The Regiment Horns\nPercussion by Terry Santiel\nGuitars by Elliott Ives and Mike Scott\nBass by Mike Scott",
+   "collected_at": "2026-10-22T04:24:00+00:00"
+  },
+  {
+   "doc_id": "wiki-en-42359502",
+   "title": "Xscape (album)",
+   "url": "https://en.wikipedia.org/wiki/Xscape_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Love Never Felt So Good Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Xscape is a posthumous compilation album by the American singer-songwriter Michael Jackson. It was released on May 9, 2014, by Epic Records, MJJ Music and Sony Music Entertainment, four years after the release of Michael (2010). L.A. Reid, chairman of Epic Records, curated and served as executive producer for the album, enlisting Timbaland to lead a team of record producers, including Jerome \"J-Roc\" Harmon, Rodney Jerkins, Stargate, and John McClain, to remix and \"contemporize\" eight selected tracks, which were originally recorded between 1980 and 1999. The standard version of Xscape features the eight reworked tracks, while the deluxe version also includes the original versions of the songs, a bonus remix, and two videos.\nThe album was preceded by the release of its lead single, \"Love Never Felt So Good\", which includes a newly recorded version featuring Justin Timberlake. It reached number nine on the Billboard Hot 100 in the US, giving Jackson his first posthumous top ten and his first top ten since \"You Rock My World\" in 2001. \"Love Never Felt So Good\" became Jackson's highest-charting single on the Hot 100 since his final number one, \"You Are Not Alone\", in 1995. A second single, \"A Place with No Name\", was released later that year. Xscape was promoted across the Sony group of companies; Sony Mobile used a snippet of \"Slave to the Rhythm\" in their advertising campaign for the Xperia Z2 mobile phone. A Pepper's ghost illusion of Jackson performed \"Slave to the Rhythm\" at the 2014 Billboard Music Awards in May 2014.\n\"Love Never Felt So Good\" was co-written by Canadian singer-songwriter Paul Anka and was originally recorded in 1980 as a demo with Anka on the piano. The song was also recorded by American entertainer Johnny Mathis. The duet version of the song with Justin Timberlake samples percussion and breaths from Jackson's 1979 song \"Working Day and Night\".\nOn April 30, it was announced that \"Love Never Felt So Good\" would be the first single released from the album. It was unveiled at the iHeartRadio Music Awards The following day. It was co-written by Canadian singer-songwriter Paul Anka. The single was simultaneously released in two versions – a solo version and a duet version that features Justin Timberlake. The single became available on iTunes on May 2, 2014, and was released to urban radio stations on May 6, 2014. On May 4, the track \"Chicago\" became available to Music Unlimited subscribers, being followed by \"Loving You\", \"A Place with No Name\", \"Slave to the Rhythm\", and \"Do You Know Where Your Children Are\" in the succeeding days.\n\"Love Never Felt So Good\" marked Jackson's 49th Hot 100 entry, peaking at number nine. Jackson became the first solo artist to have a single reach the top 10 in six different decades.",
+   "collected_at": "2026-10-22T04:24:01+00:00"
+  },
+  {
+   "doc_id": "wiki-en-18688949",
+   "title": "Working Day and Night",
+   "url": "https://en.wikipedia.org/wiki/Working_Day_and_Night",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "Workin’ Day and Night Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Working Day and Night\" is a song by the American recording artist Michael Jackson. It is the third track from his fifth studio album, Off the Wall (1979). The song was written by Jackson and produced by Quincy Jones, with Jackson in the role of co-producer. Despite not being released as a single, Jackson performed the song live for his first two solo tours. It is also featured on the video game Michael Jackson: The Experience. The song has been sampled by several artists. It was remixed and released on the remix/soundtrack album, Immortal, in 2011. In 2014, producer Timbaland sampled percussion and breaths from the song in the duet version of \"Love Never Felt So Good\" (with Justin Timberlake); the duet was released as a single from Xscape.\n\n## Background\n\"Working Day and Night\" was written by Michael Jackson and recorded for his studio album Off the Wall issued in August 1979.  This song was released  the B-side for \"Rock with You\" in the US, and B-side for \"Off the Wall\" in the UK. The song has a tempo of 128 beats per minute, making it one of Jackson's fastest songs.\n\n## Live performances\n\"Working Day and Night\" was performed by the Jacksons on the Triumph Tour in 1981 and Victory Tour in 1984. The song was performed live on Jackson's Bad World Tour during 1987–1989, and the first two legs of the Dangerous World Tour in 1992. The song was rehearsed for the third leg of the tour in 1993, but was ultimately removed from the setlist.\nA live version, recorded at one of the Jacksons' 1981 Madison Square Garden concerts, was included on live album, The Jacksons Live!, later edited and released as the album's second single in November 1981. Record World said that \"An energetic bass riff transports the exciting vocal interaction, while horn spice gives added radio appeal.\" In 2001, the original demo recording of the song was released as a bonus track on the expanded, special edition of Off the Wall. The live performance video at Jackson's Dangerous World Tour in Bucharest, Romania on October 1, 1992, was featured on the DVD in his box set The Ultimate Collection in 2004, and a live concert DVD, Live in Bucharest: The Dangerous Tour, in 2005. In 2012, a live audio and video version of the song performed during the Bad World Tour was released on the deluxe edition of Bad 25 and the concert DVD Live at Wembley July 16, 1988. The song was remixed and released on the soundtrack to Cirque du Soleil's Michael Jackson: The Immortal World Tour, Immortal, in 2011. The song has also been used for the Michael Jackson: One production.\n\n## Official versions\nAlbum version – 5:12\nOriginal demo from 1978 – 4:10\nImmortal version – 3:36\nLive at Triumph Tour (The Jacksons) – 6:53\nLive at Wembley July 16, 1988 (from the Bad World Tour, available on the deluxe edition of Bad 25) – 5:55\n\n## Covers and samples\nIn 1983, George Duke sampled the song for the \"Overture\" of the album Guardian of the Light.\nIn 1999, Will Smith sampled the song on his track \"Can You Feel Me\" for his album Willennium.\nIn 1989, Richie Rich sampled the song for his single \"Salsa House\", from the album I Can Make You Dance.\nIn 2009, Jackson's sister Janet Jackson sampled the song for her single \"Make Me\" from her greatest hits album Number Ones.\nIn 2014, Timbaland sampled percussion and breaths from the song for the duet version of Jackson's posthumous song \"Love Never Felt So Good\", which features American recording artist Justin Timberlake for the record Xscape.\n\n\n== References ==",
+   "collected_at": "2026-10-22T04:24:02+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:24:02+00:00"
+}

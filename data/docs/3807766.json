@@ -1,0 +1,371 @@
+{
+ "song_id": 3807766,
+ "full_title": "Don't Matter to Me by Drake & Michael Jackson",
+ "queries": [
+  "Don’t Matter to Me Drake song",
+  "It Don’t Matter To Me Michael Jackson song",
+  "Scorpion Drake album",
+  "Noah '40' Shebib",
+  "Nineteen85",
+  "Sampling controversies in music"
+ ],
+ "candidates": [
+  {
+   "title": "Don't Matter to Me",
+   "url": "https://en.wikipedia.org/?curid=57790356",
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Thank Me Later",
+   "url": "https://en.wikipedia.org/?curid=23031540",
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake–Kendrick Lamar feud",
+   "url": "https://en.wikipedia.org/?curid=76722647",
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake (musician)",
+   "url": "https://en.wikipedia.org/?curid=21466444",
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Drake Bell",
+   "url": "https://en.wikipedia.org/?curid=683150",
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "It Don’t Matter To Me Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Invincible (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1023623",
+   "query": "It Don’t Matter To Me Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scream (Michael Jackson and Janet Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=1685844",
+   "query": "It Don’t Matter To Me Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Freddie Jackson",
+   "url": "https://en.wikipedia.org/?curid=995745",
+   "query": "It Don’t Matter To Me Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scorpion (Drake album)",
+   "url": "https://en.wikipedia.org/?curid=57145976",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Drake albums discography",
+   "url": "https://en.wikipedia.org/?curid=53613442",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Scorpion (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=618869",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jaded (Drake song)",
+   "url": "https://en.wikipedia.org/?curid=57785800",
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "40 (music producer)",
+   "url": "https://en.wikipedia.org/?curid=25499788",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Donald Shebib",
+   "url": "https://en.wikipedia.org/?curid=4445863",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Over My Dead Body (song)",
+   "url": "https://en.wikipedia.org/?curid=36816022",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nothing Was the Same",
+   "url": "https://en.wikipedia.org/?curid=38484036",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Toronto sound (hip-hop)",
+   "url": "https://en.wikipedia.org/?curid=63387938",
+   "query": "Noah '40' Shebib",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Nineteen85",
+   "url": "https://en.wikipedia.org/?curid=40687442",
+   "query": "Nineteen85",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Views (album)",
+   "url": "https://en.wikipedia.org/?curid=48982820",
+   "query": "Nineteen85",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "OVO Sound",
+   "url": "https://en.wikipedia.org/?curid=34010837",
+   "query": "Nineteen85",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hearts Sold Separately",
+   "url": "https://en.wikipedia.org/?curid=80571522",
+   "query": "Nineteen85",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "To Be Eaten Alive",
+   "url": "https://en.wikipedia.org/?curid=75162233",
+   "query": "Nineteen85",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Sampling (music)",
+   "url": "https://en.wikipedia.org/?curid=18935758",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lists of legal issues",
+   "url": "https://en.wikipedia.org/?curid=56717671",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Kanye West samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=78710051",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/?curid=84550949",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": true,
+   "relation": "other"
+  },
+  {
+   "title": "Who I Smoke",
+   "url": "https://en.wikipedia.org/?curid=77794801",
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-3807766",
+   "title": "Don't Matter to Me by Drake & Michael Jackson — Genius 곡 설명",
+   "url": "https://genius.com/Drake-and-michael-jackson-dont-matter-to-me-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Don’t Matter to Me” is a collaboration between Drake and the King of Pop, Michael Jackson. It is MJ’s first posthumous release to contain previously unheard vocals since 2014’s Xscape.\n\nDrake and MJ sing about a broken relationship. After expressing concerns for his girl in the first verse, Drake says that there is no chance for them to rekindle their relationship.",
+   "collected_at": "2026-10-22T04:23:30+00:00"
+  },
+  {
+   "doc_id": "genius-song-9377231",
+   "title": "It Don’t Matter To Me by Michael Jackson (Ft. Paul Anka) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Michael-jackson-it-dont-matter-to-me-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Don’t Matter To Me” was a song recorded by Michael Jackson in 1980. It came from the same session as Love Never Felt So Good and I Never Heard. Although the original version hasn’t been released, it most likely features Jackson’s fingersnaps and vocals while Paul Anka plays the piano.\n\nDrake picked up the song 38 years later and was released on his fifth studio album Scorpion, however Jackson’s vocals are noticeably autotuned. The said autotune gained controversy around the Michael Jackson fanbase.",
+   "collected_at": "2026-10-22T04:23:30+00:00"
+  },
+  {
+   "doc_id": "genius-song-5004839",
+   "title": "To Feel Things by Drake — Genius 곡 설명 (인터폴레이션 원곡)",
+   "url": "https://genius.com/Drake-to-feel-things-lyrics",
+   "source_type": "genius_song",
+   "relation": "interpolation",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“To Feel Things” is an unreleased demo of Drake’s 2018 track “Don’t Matter To Me,” featuring different background vocals and a different instrumental to the officially released version of the track. The demo does not feature Michael Jackson’s vocal feature that appeared on the officially released track.\n\nThe track surfaced on the internet on November 7th, 2019.",
+   "collected_at": "2026-10-22T04:23:30+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-5b4e4136-b739-4771-825d-7ec39558fc09",
+   "title": "Don't Matter to Me by Drake & Michael Jackson — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/5b4e4136-b739-4771-825d-7ec39558fc09",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Don’t Matter to Me (Drake)의 샘플링 관계를 확인한 결과.\n- 샘플링: It Don’t Matter To Me - Michael Jackson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, dance-pop, disco)",
+   "collected_at": "2026-10-22T04:23:30+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14878508",
+   "title": "Don't Matter to Me by Drake & Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14878508",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In 1983, Paul Anka and Michael Jackson linked up for a recording session for an ultimately shelved collaboration. Jackson’s vocals from the session remained unused until shortly after his death, when their song “This is It” appeared as the title track on Jackson’s first posthumous album. The pop star’s second posthumous album Xscape also featured a recording from this session: “Love Never Felt So Good.”\n\nPaul Anka also has writing credits on “Don’t Matter to Me,” and he confirmed that Jackson’s “Don’t Matter to Me” vocals came from this same session.",
+   "collected_at": "2026-10-22T04:23:31+00:00"
+  },
+  {
+   "doc_id": "genius-ann-18761776",
+   "title": "Don't Matter to Me by Drake & Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/18761776",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On The Weeknd’s August 2011 song, “The Zone,” Drake also expressed his concern for his girl doing drugs:\n\nI thought taking drugs just ain’t you, be you\nYeah girl, just be you",
+   "collected_at": "2026-10-22T04:23:31+00:00"
+  },
+  {
+   "doc_id": "wiki-en-57790356",
+   "title": "Don't Matter to Me",
+   "url": "https://en.wikipedia.org/wiki/Don%27t_Matter_to_Me",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Don’t Matter to Me Drake song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Don't Matter to Me\" is a song by Canadian rapper Drake and American singer-songwriter Michael Jackson, from the former's fifth studio album Scorpion (2018). It was playlisted by BBC Radio 1 on July 6, 2018. With Jackson's vocals being used posthumously, the song was set to be released to US rhythmic radio on July 10, 2018, alongside \"In My Feelings\". However, its release in the country was cancelled when Republic Records decided to solely push \"In My Feelings\" to rhythmic and contemporary hit radio stations in the US. Commercially, the song has reached No. 1 in Sweden and Greece as well as the top 10 in Australia, Canada, the Czech Republic, Ireland, the Netherlands, New Zealand, Norway, Portugal, Slovakia, Switzerland, the United Kingdom, and the United States.\nJackson's vocals were taken from part of an unreleased 1980 session between Jackson and Canadian singer-songwriter Paul Anka. The songs \"Love Never Felt So Good\" and \"This Is It\" (a.k.a. \"I Never Heard\") also came from the same session. In 2025, snippets of Paul Anka's 2013 rework began circulating online featuring more unreleased vocals from Michael Jackson.\n\n## Critical reception\nThe song received generally positive reviews from music critics. Brendan Klinkenberg of Rolling Stone said, \"[the song] opens like most Drake songs, with gloomy, atmospheric synths and Drake singing sweetly to an ex-lover. Then Jackson comes in; even with some digital quivering added to his vocals, he's unmistakeable. While the \"featuring Michael Jackson\" billing would feel like an unnecessary flourish in almost any scenario, it's close to earned here.\" Larry Fitzmaurice of Entertainment Weekly thought \"[the song] makes great melodic hay out of a headline-grabbing posthumous Michael Jackson feature.\" Roisin O'Connor of The Independent deemed it \"hauntingly beautiful\", however, she felt Jackson's voice \"is controversially auto-tuned to the point that it sounds more like one of his biggest imitators, The Weeknd.\" NME's Luke Morgan Britton described the song as \"a clear-cut power move, rather than artistic posthumous collaboration,\" and considered it as an example of \"cases of Drake doing things because he can, rather than because he should.\" The Hollywood Reporter's Jonny Coleman felt the song \"is as unsettling as a Tupac hologram, but ultimately not as offensive. It sounds like a Weeknd B-side but is weird enough to break up some of the exhaustion of listening to [Scorpion] in one sitting.\" Dean Van Nguyen of The Irish Times said, \"Jackson's segment is lovely, his vocal loop floating over the warm ‘n’ woozy orchestration which comes off as a kind of downbeat version of \"Liberian Girl\". Unfortunately, Drake is the worst thing about the song, his depressed coos sounding formless and without conviction.\"\n\n## Commercial performance\nIn the United Kingdom, \"Don't Matter to Me\" debuted at number two on the UK Singles Chart, dated July 12, 2018, behind George Ezra's \"Shotgun\". It serves as Drake's 15th top-ten song and Michael Jackson's 44th top ten on the chart.\nIn the United States, the song debuted at number nine on the US Billboard Hot 100, making it Drake's 31st top-ten song and Jackson's 30th top ten on the chart. It stands as Jackson's second posthumous top-ten entry, tying the peak of his duet with Justin Timberlake, \"Love Never Felt So Good\" (2014).\n\n## Personnel\nCredits adapted from the album's liner notes and Tidal.\n\nNoel Cadastre – recording\n40 – production, recording\nNoel \"Gadget\" Campbell – mixing\nHarley Arsenault – mixing assistance\nGreg Moffet – mixing assistance\nRonald Moonoo – mixing assistance\nMichael Jackson – vocals\nNineteen85 – production",
+   "collected_at": "2026-10-22T04:23:31+00:00"
+  },
+  {
+   "doc_id": "wiki-en-24034188",
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Michael_Jackson",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "It Don’t Matter To Me Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "American singer-songwriter Michael Jackson recorded songs for ten studio albums, two posthumous studio albums, seventy-two compilation albums, three soundtrack albums, one live album and seven remix albums.\nJackson debuted on the professional music scene at age five as a member of the Jackson 5. The group set a chart record when its first four singles—\"I Want You Back\" (1969), \"ABC\" (1970), \"The Love You Save\" (1970), and \"I'll Be There\" (1970)—peaked at number one on the Billboard Hot 100. As Jackson began to emerge as a solo performer in the early 1970s, he maintained ties to the Jackson 5 and Motown. Between 1972 and 1975, Michael released four solo studio albums with Motown: Got to Be There (1972), Ben (1972), Music & Me (1973), and Forever, Michael (1975). \"Got to Be There\" and \"Ben\", the title tracks from his first two solo albums, became successful singles, as did a cover of Bobby Day's \"Rockin' Robin\". In June 1975, the Jackson 5 signed with Epic Records, a subsidiary of CBS Records, and released six more albums between 1976 and 1984. Michael, the group's lead songwriter during this time, wrote hits such as \"Shake Your Body (Down to the Ground)\" (1979), \"This Place Hotel\" (1980), and \"Can You Feel It\" (1980). Jackson's fifth solo album, Off the Wall (1979), co-produced by Jackson and Quincy Jones. Songwriters for the album included Jackson, Rod Temperton, Stevie Wonder, and Paul McCartney. Off the Wall was the first solo album to generate four top 10 hits in the United States: \"Off the Wall\", \"She's Out of My Life\", and the chart-topping singles \"Don't Stop 'Til You Get Enough\" and \"Rock with You\". This album helped Jackson win three awards at the American Music Awards and a Grammy Award for his solo efforts. Jackson recorded with Queen singer Freddie Mercury from 1981 to 1983, including a demo of \"State of Shock\", \"Victory\", and \"There Must Be More to Life Than This\". Jackson went on to record the single \"State of Shock\" with Mick Jagger for the Jacksons' album Victory (1984). In 1982, Jackson combined his interests in songwriting and film when he contributed the song \"Someone in the Dark\" to the storybook for the film E.T. the Extra-Terrestrial. The song, with Jones as its producer, won a Grammy for Best Recording for Children in 1983.\nJackson's sixth album, Thriller, was released in late 1982. The album earned Jackson seven Grammys and eight American Music Awards. Thriller was the first album to have seven Billboard Hot 100 top 10 singles, including \"Billie Jean\", \"Beat It\", and \"Wanna Be Startin' Somethin'\". Jackson's seventh album Bad (1987) produced nine singles with seven charting in the United States. Five of these singles (\"I Just Can't Stop Loving You\", \"Bad\", \"The Way You Make Me Feel\", \"Man in the Mirror\", and \"Dirty Diana\") reached number one on the Billboard Hot 100, a record for most number-one Hot 100 singles from any one album. In 1991, he released his eighth album, Dangerous, co-produced with Teddy Riley. The album produced four top ten singles on the Billboard Hot 100, including one number-one hit \"Black or White\", \"Remember the Time\", \"In the Closet\" and \"Will You Be There\" which produced and performed by Jackson the theme for the film Free Willy. In 1993, Jackson composed most of the music for the video game Sonic the Hedgehog 3 (1994). In June 1995, Jackson released his ninth album, HIStory: Past, Present and Future, Book I, a double album. The first disc, HIStory Begins, is a 15-track greatest hits album. The second disc, HIStory Continues, contains 13 original songs and two cover versions. The album features hits like \"Scream\", a duet with Jackson's youngest sister Janet Jackson, \"Earth Song\", \"They Don't Care About Us\", and \"You Are Not Alone\". \"You Are Not Alone\" holds the Guinness World Record for the first song ever to debut at number one on the Billboard Hot 100 chart. Jackson worked with collaborators including Teddy Riley and Rodney Jerkins to produce his tenth solo album, Invincible (2001). Invincible spawned two singles, \"You Rock My World\" and \"Cry\".\nMichael Jackson's recorded music also encompasses providing background vocals for other artists like Diana Ross, Stevie Wonder, La Toya Jackson, Rebbie Jackson, Janet Jackson, Barry Gibb, and 3T. He collaborated with singers and musicians including the Jackson 5, Paul McCartney, and Freddie Mercury.",
+   "collected_at": "2026-10-22T04:23:32+00:00"
+  },
+  {
+   "doc_id": "wiki-en-57145976",
+   "title": "Scorpion (Drake album)",
+   "url": "https://en.wikipedia.org/wiki/Scorpion_(Drake_album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Scorpion Drake album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Scorpion is the fifth studio album by Canadian rapper Drake. It was released on June 29, 2018, by Cash Money Records, Republic Records, and Young Money Entertainment. Scorpion is a double album consisting of 25 tracks. Its first disc is primarily hip hop, while its second disc has been described as R&B and pop. It was executive produced by Drake, alongside frequent collaborator 40 and manager Oliver El-Khatib. Scorpion features guest appearances from Jay-Z and Ty Dolla Sign, as well as posthumous appearances from Michael Jackson and Static Major.\nScorpion was supported by the singles \"God's Plan\", \"Nice for What\", \"I'm Upset\", \"Don't Matter to Me\", \"In My Feelings\", \"Nonstop\", and \"Mob Ties\". All seven singles reached the top twenty on the US Billboard Hot 100, with three of them reaching number one: \"God's Plan\", \"Nice for What\", and \"In My Feelings\". In its first day of release, Scorpion broke Spotify's one-day global record for album streams with 132.45 million streams. It also broke Apple Music's single-day record with 170 million streams, breaking Drake's own record set with More Life.\nScorpion received lukewarm reviews from critics, with praise directed at the quality of its tracks but criticism directed at the album's length as a whole. Despite this, it performed well commercially, debuting atop the US Billboard 200 with 732,000 album-equivalent units, of which 160,000 came from pure sales. As of January 2019, Scorpion was certified five times platinum by the Recording Industry Association of America (RIAA). The album received five nominations at the 2019 Grammy Awards, including Album of the Year, and \"God's Plan\" won Best Rap Song. The album also won Drake a second Top Billboard 200 Album of his career at the 2019 Billboard Music Awards, among other awards.\nDrake announced the album on Instagram on April 16, 2018, followed by the announcement of its release date on June 14. Two days before release, Scorpion was confirmed to be a double album, Drake's first, after a promotional billboard alluded to the format. The double album consists of a rap-oriented side and an R&B-oriented side, the two genres that Drake focuses on.\nPrior to the album's release, Drake became engaged in a rivalry with American rapper Pusha T. In May 2018, after Drake released a diss track titled \"Duppy Freestyle\" in response to Pusha T's album Daytona, Pusha T released \"The Story of Adidon\" which alleged that Drake had a secret child. Scorpion finally addressed the rumor, and later Drake admitted to having a son named Adonis, with French porn actress Sophie Brussaux. In response to Pusha T's diss track, critics highlighted that the album's title, Scorpion, was a response to Drake's critics.\nLyrically, Scorpion sees Drake rap about topics that have been common in his discography, including claustrophobia caused by his fame, complications of relationships, and boasting about his rise from the \"underdog\" to a prominent figure in music. The production features twisted soul samples, ambient, quiet storm, R&B, pop, electronica, and trap.\nOn January 19, 2018, Drake released the two-track extended play Scary Hours. It included the singles \"Diplomatic Immunity\" and \"God's Plan\", the latter of which served as the lead single to Scorpion after debuting at number one on the US Billboard Hot 100. Following this, Drake released the album's second single \"Nice for What\" on April 6, which also charted in the same position. On May 26, the third single \"I'm Upset\" was released. On July 6, the song \"Don't Matter to Me\" was sent to British contemporary hit radio as the album's fourth single. On July 10, the song \"In My Feelings\" was sent to the US rhythmic and contemporary hit radio as the album's fifth single. The song later went on to become the third song off the album to reach number one on the US Billboard Hot 100. \"Nonstop\" was released to rhythmic radio in the US as the album's sixth single on July 31. \"Mob Ties\" was released to urban contemporary airplay in the US as the album's seventh single on January 6, 2019.\nScorpion was met with lukewarm reviews from critics. At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 67, based on 26 reviews, indicating \"generally favorable reviews\". Aggregator AnyDecentMusic? gave it 6.1 out of 10, based on their assessment of the critical consensus.\nIn a mixed review, Andy Hutchins of Time said, \"[the] ponderous choice to cleave the overstuffed Scorpion into Sides A and B results in two uneven suites of songs.\" while \"a long-frustrating inability to self-edit mars [the album].\" NME's Luke Morgan Britton noted a \"lack of quality control\", and felt the album \"simply doesn't need to be\" 25-track long. Jamieson Cox of Pitchfork described Scorpion as a \"fascinating, flawed album\". He praised the consistency of the album's individual songs for a \"bloated streaming-era release\", especially those included on side B, as well as",
+   "collected_at": "2026-10-22T04:23:33+00:00"
+  },
+  {
+   "doc_id": "wiki-en-84550949",
+   "title": "List of Drake samples and sampling disputes",
+   "url": "https://en.wikipedia.org/wiki/List_of_Drake_samples_and_sampling_disputes",
+   "source_type": "wikipedia",
+   "relation": "other",
+   "verified": false,
+   "query": "Sampling controversies in music",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Throughout his career, Canadian rapper Drake has incorporated samples and interpolations of other artists' music into his songs, from the mixtape Comeback Season (2007) to the 2026 albums Iceman, Maid of Honour and Habibti. In 2015, Complex wrote that Drake is \"by no means known as a sample-based rapper\", but credited his producers Noah \"40\" Shebib and Boi-1da with finding obscure sample loops and reworking popular songs into new instrumentals.\nIn 2019, a year after the release of Scorpion, a musician named Samuel Nicholas III, who performs as Sam Skully, filed a copyright-infringement lawsuit against Drake over \"In My Feelings\" and \"Nice for What\". Nicholas alleged that elements of his 2000 track \"Roll Call (Instrumental)\" had been sampled in both songs, which were produced by BlaqNmilD (Adam J. Pigott). Both songs spent more than eight weeks at number one on the Billboard Hot 100. Nicholas had twice filed the same claims before, and both earlier cases were dismissed because he did not pursue them in court.",
+   "collected_at": "2026-10-22T04:23:34+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:23:34+00:00"
+}

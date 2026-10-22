@@ -1,0 +1,477 @@
+{
+ "song_id": 108127,
+ "full_title": "Scream by Michael Jackson & Janet Jackson",
+ "queries": [
+  "Scream Michael Jackson song",
+  "In the Closet Michael Jackson song",
+  "The Knowledge Janet Jackson song",
+  "Scream Michael Jackson and Janet Jackson song",
+  "HIStory Michael Jackson album",
+  "Jimmy Jam and Terry Lewis"
+ ],
+ "candidates": [
+  {
+   "title": "Scream (Michael Jackson and Janet Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=1685844",
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Scream (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=55147583",
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Childhood (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=4598647",
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Paris Jackson",
+   "url": "https://en.wikipedia.org/?curid=23528038",
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "HIStory: Past, Present and Future, Book I",
+   "url": "https://en.wikipedia.org/?curid=587388",
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "In the Closet",
+   "url": "https://en.wikipedia.org/?curid=2501601",
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "sample"
+  },
+  {
+   "title": "Dangerous (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=19042900",
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jam (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=3943758",
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=14995351",
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Janet Jackson",
+   "url": "https://en.wikipedia.org/?curid=60070",
+   "query": "The Knowledge Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "State of the World (song)",
+   "url": "https://en.wikipedia.org/?curid=2932602",
+   "query": "The Knowledge Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Janet Jackson's Rhythm Nation 1814",
+   "url": "https://en.wikipedia.org/?curid=417201",
+   "query": "The Knowledge Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Janet Jackson: Las Vegas",
+   "url": "https://en.wikipedia.org/?curid=77679467",
+   "query": "The Knowledge Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Janet Jackson: Metamorphosis",
+   "url": "https://en.wikipedia.org/?curid=60090080",
+   "query": "The Knowledge Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "If (Janet Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=1685851",
+   "query": "Scream Michael Jackson and Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Janet Jackson singles discography",
+   "url": "https://en.wikipedia.org/?curid=2616902",
+   "query": "Scream Michael Jackson and Janet Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=29478049",
+   "query": "HIStory Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson albums discography",
+   "url": "https://en.wikipedia.org/?curid=2411518",
+   "query": "HIStory Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Invincible (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/?curid=1023623",
+   "query": "HIStory Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimmy Jam and Terry Lewis",
+   "url": "https://en.wikipedia.org/?curid=1064800",
+   "query": "Jimmy Jam and Terry Lewis",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jimmy Jam and Terry Lewis production discography",
+   "url": "https://en.wikipedia.org/?curid=8967316",
+   "query": "Jimmy Jam and Terry Lewis",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs written by Jimmy Jam and Terry Lewis",
+   "url": "https://en.wikipedia.org/?curid=49397729",
+   "query": "Jimmy Jam and Terry Lewis",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Alexander O'Neal",
+   "url": "https://en.wikipedia.org/?curid=460648",
+   "query": "Jimmy Jam and Terry Lewis",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jam & Lewis: Volume One",
+   "url": "https://en.wikipedia.org/?curid=67909014",
+   "query": "Jimmy Jam and Terry Lewis",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-108127",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 곡 설명",
+   "url": "https://genius.com/Michael-jackson-and-janet-jackson-scream-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Scream” was the lead single from Michael Jackson’s ninth studio album, HIStory, Past, Present and Future, Book 1. Released on May 31, 1995, the single–a duet between Michael and younger sister Janet–was a world-wide smash. The track was written, composed, and produced by Jimmy Jam & Terry Lewis in collaboration with the two Jacksons.\n\n“Scream” is an uptempo, hard-edged amalgam of dance-pop, new jack swing, and r&b. Lyrically it’s an angry rebuttal to the tabloid coverage of the child sexual abuse accusations made against Michael Jackson in 1993.\n\nThe single, buttressed by Mark Romanek’s iconic (and at the time most expensive) music video, was a world-wide smash.",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-song-188398",
+   "title": "In the Closet by Michael Jackson (Ft. Princess Stéphanie of Monaco) — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Michael-jackson-in-the-closet-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“In The Closet” is a love song from Michael’s 8th solo album, Dangerous. It’s about a woman who Michael loves, but, due to the problems in his life, can’t exactly publicly exhibit his feelings. He’s therefore keeping their relationship “in the closet.”\n\nRolling Stone Magazine called the track “ the steamiest, most unambiguously sexual song [Jackson had] ever sung.”\n\n\n\nJackson originally intended to have Madonna feature on the track, and took her out for dinner three times in early 1991. On the failed collaboration, Madonna commented:\n\n“I think all he wanted was a provocative title, and ultimately he didn’t want the content of the song to live up to the title.”\n\nEngineer Rob Disner recalls approaching Michael after the meetings:\n\n“When I asked Michael later about her visit he said that she ‘scared’ him,”\n\nJournalist Jeff Weiss argues that “the creative union most likely fizzled due to major stylistic divergences.”\n\nShe was replaced by Princess Stephanie of Monaco, who used her seductive speaking voice in lieu of Madonna-esque vocals.",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-song-1696193",
+   "title": "The Knowledge by Janet Jackson — Genius 곡 설명 (샘플링 원곡)",
+   "url": "https://genius.com/Janet-jackson-the-knowledge-lyrics",
+   "source_type": "genius_song",
+   "relation": "sample",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“The Knowledge” is one of the social statements on Janet Jackson’s Rhythm Nation 1814. It addresses the importance of education (in different ways) and it goes with the album’s title track, as well as “State of the World” and “Livin' In a World (They Didn’t Make It)” as the “social commentary” part of the record.",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-song-188424",
+   "title": "Tabloid Junkie by Michael Jackson — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Michael-jackson-tabloid-junkie-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "On this song, Michael addresses people that believe everything the media says, and sings about their lies and how ignorant the media is.",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-song-32591",
+   "title": "Monster by Jason Malachi (Ft. 50 Cent) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jason-malachi-monster-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Monster is surrounded by controversy over authenticity. The track is one of the many provided by Eddie Cascio which vocals sound unlike anything Michael had recorded. Michael’s own mother and children also raised questions over the vocals.\n\nIt is highly suspected someone else, namely Michael Jackson sound alike Jason Malachi, recorded the vocals to this track.\n\nAs of July 5th, 2022, this track has been removed from streaming services because ‘'the continuing conversation about the tracks is distracting the fan community and casual Michael Jackson listeners from focusing their attention where it should be – on Michael’s legendary and deep music catalog.’'",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-song-1194588",
+   "title": "Runaway by Janet Jackson — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Janet-jackson-runaway-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Runaway” is the lead single from Janet Jackson’s first greatest hits collection Design of a Decade 1986/1996. The single showed up just on the heels of “Scream,” her larger-than-life collaboration with brother Michael Jackson in May 1995.\n\nIn contrast to that, “Runaway” is a sunshiny, escapist romantic pop song in the vein of “When I Think of You” or “Escapade.” The largely green-screen-shot music video shows Janet in exotic garb with hair in an updo, and a gold chain connecting jewelry in her nose and ear piercings as she dances with her dancers in unusual locales the world-over. The single notched top 10 entries on Billboard’s R&B, Dance, Pop, and Adult Contemporary Charts.",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-d5478941-47ed-44e6-9b3d-73320c2e63ba",
+   "title": "Scream by Michael Jackson & Janet Jackson — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/d5478941-47ed-44e6-9b3d-73320c2e63ba",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Scream (Michael Jackson)의 샘플링 관계를 확인한 결과.\n- 샘플링: In the Closet - Michael Jackson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, dance-pop, disco)\n- 샘플링: The Knowledge - Janet Jackson: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: pop, dance, r&b)",
+   "collected_at": "2026-10-22T04:24:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3293050",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3293050",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This represented the first time Michael Jackson explicitly used profanity in a song. The use of “fucking” was considered unusual for Jackson, considering his appeal with the younger audience.\n\n“This Time Around” and “They Don’t Care About Us”, both from HIStory: Past, Present and Future, also contained profanity, but in the latter they were edited into noises after the controversy surrounding the song.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4858871",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4858871",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael’s fear, frustration and confusion shown in earlier songs has evolved into a rage that is completely different (yet unsurprising) to the tender, uplifting façade he’s clung to throughout his career.\n\nIn a 1995 article, Jon Pareles of The New York Times observed:\n\n… fear has turned to aggression. The music has polarized; it’s either clipped, choppy and electronic or glossy and sumptuous, only occasionally trying to combine the two. Most of the time, Jackson sounds as if he’s singing through clenched teeth, spitting out words in defiance of any and all persecutors\n\nThe use of words such as “injustice”, “schemes”, “lies” and “system” don’t seem coincidental. They tie in to the paranoid, vindictive and maudlin personality Michael displays through HIStory: Past, Present and Future, Book I. He doesn’t just feel targeted by individual people or select figures in the media, he’s lashing out at the entire industry.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4858340",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4858340",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song can be seen as a more aggressive follow up to Jackson’s “Leave Me Alone” from his 1987 album, Bad, with both primarily directed towards the tabloid press.\n\nIn 1993 Michael was accused of child molestation, and although he was never charged with wrongdoing, the scrutiny led to tabloids using sensational headlines to draw attention to biased and unfounded stories. Michael went on record to reply, deeming them “disgusting”. As well that, it was during this period that he begun a relationship with Lisa Marie Presley, which only intensified the attention.\n\nMichael and Janet used “Scream” as an outlet to vent their growing frustration\n\n\n\nWhile Janet didn’t face nearly as much scrutiny during this period, the pressures of being a huge figure in music in her own right, combined with the moral support she provided to her brother throughout his trial and in light of the abuse allegations regarding her parents made by her sister La Toya.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3284177",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3284177",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Celebrities are frequently targeted by unusual and often vicious stories created, or sensationalized in the tabloids and social media. Although many people may wish to reply to every every rumour or lie, it’s not practical to do so (PR teams often stop their talent from such actions) and so they are left to cope in private.\n\nAs Kanye West said in 2011:\n\n Even though the media tries to lie to you every day I just wanna say I thank ya’ll for standing by me and supporting me even when they said my career was over.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2251991",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2251991",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Father please have mercy” twists slightly on the saying “Lord, Have Mercy” which in itself is at the heart of the Jesus Prayer, “Lord Jesus Christ, have mercy on me a sinner”.\n\nAccording to Fr. Richard Rohr, “Lord, have mercy” seeks validation only from God and is a prayer for detachment from the self, both mind and heart, and its endless games of self-validation.\n\nIt may also be read as a call to Michael and Janet’s father Joe Jackson, who was accused by both Michael and La Toya Jackson of multiple forms of abuse during their childhood. Joe later spoke about these accusations and his discipline in an interview with Oprah.\n\nDuring the final chorus, this line is changed to “Brother, please have mercy”.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3256440",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3256440",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "MJ claims how he is sick to death of newspapers constantly twisting stories to sell more. An example of this is when a photograph surfaced of MJ in a hyperbaric oxygen chamber and the media reported that Jackson slept in it to prolong his youth.\n\n\n\nMichael repeatedly rubbished all of these allegations and discussed similar topics in “Leave Me Alone”.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3284185",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3284185",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As mentioned above, both Michael and Janet had to deal with sensational headlines regarding themselves and their family. Tabloids, or people telling stories to the media, resort to such tactics in order to gain attention and/or money – this is how they “find their pleasure”.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-33504500",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/33504500",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael Jackson and his sister Janet wrote the song in his New York apartment in 1993. Janet’s Lifetime documentary showed the footage. She said they were “throwing around melodies.”\n\nJanet told Michael that each one would write their respective verse. Defining her collaboration:\n\nIt was his song, and I was there to support him. Listening to his verse first and then just having that support for all. Or at least, hoping that I was.\n\nHer lines originally described the Los Angeles Police Department abusing a man. Michael encouraged Janet to display the passion behind the words:\n\nYour first line. When you come in, people are going to wait; you kill it. […] That’s why you gotta be the ‘boom,’ gotta have passion and fire in it.\n\n“Scream” reached #1 on  Billboard’s Dance Club Songs.\n\n Janet Jackson (left) and Michael Jackson (right) in his New York apartment",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3256456",
+   "title": "Scream by Michael Jackson & Janet Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3256456",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael Jackson suffered an awful lot at the hands of the media, due to the lengthy space between his albums it allowed the media to focus more on his personal life than his professional one. In an interview with Oprah Winfrey, MJ takes a few minutes to settle the score on false stories the media had published about him – this includes stories of the elephant man’s bones to sleeping in oxygens chambers.\nhttps://www.youtube.com/watch?v=wN1dTHdckzg\nIt is these sorts of stories that inspired Michael to write songs such as ‘Scream’ and ‘Privacy’ – this can even be seen in his second posthumous album ‘Xscape’.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "wiki-en-1685844",
+   "title": "Scream (Michael Jackson and Janet Jackson song)",
+   "url": "https://en.wikipedia.org/wiki/Scream_(Michael_Jackson_and_Janet_Jackson_song)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Scream\" is a song by American singers and siblings Michael and Janet Jackson. It was released as the lead single of Michael Jackson's ninth studio album, HIStory: Past, Present and Future, Book I (1995). It was released as a double A-side with \"Childhood\", a solo song by Michael. The single was released on May 29, 1995.\n\"Scream\" is an aggressive, retaliatory song directed at the tabloid media and their coverage of the child sexual abuse accusations made against Michael Jackson in 1993. It was written, composed and produced by Jimmy Jam and Terry Lewis, Michael Jackson, and Janet Jackson; Michael played many of the instruments. It incorporates elements of dance-pop, electronic, electronic rock, funk, and R&B. Recording for \"Scream\" took place at the Hit Factory in New York City in October 1994 and at Flyte Tyme Studios in Edina, Minnesota in December 1994. The song was leaked to radio stations early, despite Epic Records' attempt to keep it off air until the release date.\nGenerally well received amongst critics, it has been compared favorably to other songs by Michael Jackson. The corresponding music video remains one of his most critically acclaimed; it won three MTV Video Music Awards and the Grammy Award for Best Music Video. At a cost of $7 million, it was listed in the Guinness World Records as the most expensive music video ever made; however, director Mark Romanek has refuted the claim, saying that there were two other music videos from the same era which cost \"millions more\" than the video for \"Scream\".\n\"Scream\" would become the first single in the 37-year history of Billboard to debut in the top five on the US Billboard Hot 100, peaking at number five. Elsewhere, it topped the charts in Italy, New Zealand, and Spain while reaching the top five in Australia, Belgium, France, the Netherlands, Norway, Switzerland, and the United Kingdom. Michael performed \"Scream\" on his 1996–1997 HIStory World Tour. Following his death in 2009, Janet performed the song at the 2009 MTV Video Music Awards and on her 2011 Number Ones, Up Close and Personal as a tribute to him, the 2015–2016 Unbreakable World Tour, and on several dates of her 2017–2018 State of the World Tour. It was also included on her 2023–2024 Together Again Tour, and subsequent Las Vegas residency.\n\n## Background\n\"Scream\" is a song primarily directed at the tabloid press. As far back as the late 1980s, Jackson and the press had a difficult relationship. In 1986, the tabloids ran a story claiming that Jackson slept in a hyperbaric oxygen chamber to slow the aging process; he was pictured lying down in a glass box. When Jackson bought a pet chimpanzee called Bubbles, it was reported as evidence of increasing detachment from reality. It was reported that Jackson had offered to buy the bones of Joseph Merrick (the \"elephant man\"). However, Jackson stated the story is untrue in both an interview with Oprah and an interview with Martin Bashir in Take Two – The Footage You Were Never Meant to See. Still, these stories inspired the pejorative nickname \"Wacko Jacko\", which Jackson acquired the following year and would come to despise. He stopped leaking untruths to the press, so the media began making up their own stories.\nIn 1989, Jackson released the song and music video \"Leave Me Alone\", a song about his perceived victimization at the hands of the press. The video shows Jackson poking fun not only at the press but also the situation he was in. In the video, there are images of shrines to his friend Elizabeth Taylor, newspapers with bizarre headlines, Jackson dancing with the bones of Merrick, and an animated nose with a scalpel chasing it across the screen.\nIn 1993, the relationship between Jackson and the press came to a head when he was accused of child sexual abuse. Although never charged with a crime, Jackson was subject to intense media scrutiny while the criminal investigation took place. Complaints about the coverage and media included using sensational headlines to draw in readers and viewers when the content itself did not support the headline, accepting stories of Jackson's alleged criminal activity in return for money, accepting confidential, leaked material from the police investigation in return for money paid, deliberately using pictures of Jackson's appearance at its worst, a lack of objectivity and using headlines that strongly implied Jackson's guilt. At the time, Jackson said of the media reaction, \"I will say I am particularly upset by the handling of the matter by the incredible, terrible mass media. At every opportunity, the media has dissected and manipulated these allegations to reach their own conclusions.\"\nJackson began taking Valium, Xanax, and Ativan to deal with the stress of the allegations made against him. Jackson's health had deteriorated to the extent that he canceled the remainder of his tour and went into rehabilitation. Jackson booked the whole fourth floor of a clinic and was put on Valium IV to wean him from painkillers. A few months after the allegations became news, Jackson had lost approximately 10 lb (4.5 kg) in weight and had stopped eating. The singer's spokesperson told reporters that Jackson was \"barely able to function adequately on an intellectual level\". While in the clinic, Jackson took part in group and one-on-one therapy sessions.\nWhen Jackson left the U.S. to go into rehabilitation, the media showed him little sympathy. The Daily Mirror held a \"Spot the Jacko\" contest, offering readers a trip to Disney World if they could correctly predict where the entertainer would appear next. A Daily Express headline read, \"Drug Treatment Star Faces Life on the Run\", while a News of the World headline accused Jackson of being a fugitive. These tabloids also falsely alleged that Jackson had traveled to Europe to have cosmetic surgery that would make him unrecognizable on his return. Geraldo Rivera set up a mock trial, with a jury made up of audience members, even though Jackson had not been charged with a crime.\n\"Scream\" / \"Childhood\" and HIStory were Jackson's first releases since the allegations, and the press was waiting to see if the album would sell well. One analyst for SoundScan expressed the opinion that the press were out of touch with the public when it came to Jackson; the public liked him, while the press did not. He believed that \"naysayers\" in the media would be left surprised with the commercial reception to the HIStory campaign.\nThe David Morales remix of \"Scream\" was released as a single in the United Kingdom on June 24, 1995, peaking at number 43 and dropping to number 57 a week later. It remained on the charts for only two weeks.\nIn 1997, \"Scream\" was remixed for Jackson's remix album Blood on the Dance Floor: HIStory in the Mix. Entitled \"Scream Louder\" (Flyte Tyme remix), the remix used elements from the Sly and the Family Stone song \"Thank You (Falettinme Be Mice Elf Agin)\". Another official remix was produced by Naughty by Nature, called the \"Naughty\" remix, having a new urban R&B instrumental beat and a rap verse by Treach.\n\n## Album booklet\nIn the HIStory: Past, Present and Future, Book I album booklet, there's an image of Gottfried Helnwein's 1981 watercolor \"Das Lied / The Song\", which is an image of a distressed child huddled in the corner of a room, screaming up at the ceiling. Jackson's handwritten lyrics to \"Scream\" were scrawled on the wall beside the child. Towards the end of the booklet is a copy of a child's letter to the President of the United States, Bill Clinton, asking him to end war, pollution, and to stop the negative press reports about Jackson.\n\n## Production\nJanet Jackson wanted to be involved with the project as a show of sibling support. It was the first time they had worked together since 1984, when Michael provided backing vocals on \"Don't Stand Another Chance\". Janet said that it was \"very fun\" working with her brother again and that seeing her brother's work was \"interesting\". \"Scream\" was written, composed and produced by the Jackson siblings, with Jimmy Jam and Terry Lewis.\nIt was the first time Michael Jackson had worked with Jam and Lewis, although Janet had worked with them successfully on numerous occasions. The album was created with the intention of following half R&B and half pop/rock themes, the same themes that brought Jackson success on his prior album, Dangerous. Jackson was credited for playing instruments such as keyboard, synthesizer, guitar, drums and percussion on the single and album. \nIn the song, Jackson tells the media to stop pressuring him and to stop misrepresenting the truth. Jon Pareles of The New York Times observed, \"fear has turned to aggression. The music has polarized; it's either clipped, choppy and electronic or glossy and sumptuous, only occasionally trying to combine the two. Most of the time, Jackson sounds as if he's singing through clenched teeth, spitting out words in defiance of any and all persecutors\". He believed that \"Scream\" had a similar sound to the music of Janet's acclaimed Rhythm Nation. The media noted that \"Scream\" and other songs from the album contained vulgar words absent from previous albums. \"Scream\" incorporates elements of pop, R&B, hip-hop, funk and rock.\n\n## Leaking of \"Scream\"\nTwo weeks before the official release of \"Scream\", Jackson happened to hear it on a Los Angeles radio station. The station was playing \"Scream\" once an hour until served with a cease and desist order from Epic Records. Two other stations in Philadelphia also received similar orders. All involved denied that Epic leaked them the song early. The song had been a closely guarded secret by the label and most staff members were not allowed access to a copy.\nThough they potentially faced legal action, the Los Angeles radio station programmer noted that, \"some things are more important... The record company was furious, lawyers were involved and the situation got hairy... But on a release as big as Michael Jackson's, there's no way we're going to wait if we receive a leak. It's a once-in-a-lifetime opportunity because his security is really insane.\"\n\n## Critical reaction\nStephen Thomas Erlewine of AllMusic retrospectively expressed the opinion that the song \"improved on the slamming beats of his earlier single 'Jam,'\" a song that received critical acclaim in its own right, as the recipient of two Grammy nominations: Best R&B Vocal Performance and Best R&B Song. Deepika Reddy of The Daily Collegian wrote, \"The lyrics to the album's debut single and video 'Scream' are for the first time in Jackson's convoluted career, painfully direct. He sings 'Stop pressuring me/Stop pressuring me/It makes me want to scream' with a force and resentment that's new and surpassing.\" \"'Scream' and 'Tabloid Junkie' have a raw aspect that Jackson hasn't approached since a near-miss with 'Billie Jean.'\"\nMusic & Media noted \"the sound of radio interference and frenzied swingbeat.\" Tim Jeffery from Music Week's RM Dance Update gave it four out of five, stating that it is \"obviously a chart hit\". Another RM editor, James Hamilton deemed it a \"typically yelped and for once genuine pain filled jitterer duetted with sister Janet.\" James Hunter of Rolling Stone said that, \"the excellent current single 'Scream' or the first-rate R&B ballad 'You Are Not Alone' – manage to link the incidents of Jackson's infamous recent past to universal concepts like injustice or isolation. When he bases his music in the bluntness of hip-hop, Jackson sketches funky scenarios denouncing greed, blanket unreliability and false accusation.\" He went on to say of 'Scream' and 'Tabloid Junkie', \"[these] two adventurous Jam and Lewis thumpers work completely: Jackson's slippery voice is caught in mammoth funk-rock constructions. They're reminiscent of Janet Jackson's hits, in which Jam and Lewis allow space for lush vocal harmonies taken from the Triumph-era Jacksons; the choruses of 'Tabloid Junkie' in particular sing out with quick-voiced warnings about the failings of media truth.\"\nPatrick MacDonald of The Seattle Times called 'Scream' the best song on the album. He continued, \"The refrain of \"Stop pressurin' me!\" is compelling, and he spits out the lyrics with drama and purpose. The song has bite and infectious energy.\" MacDonald did, however, consider the use of profanity unnecessary. Tony Cross from Smash Hits gave it a top score of five out of five, writing, \"This really is dangerous. Just like 'Black & White' went in the face of Michael's \"white\" look, so 'Scream' goes in the face of everyting you'd expect. Police sirens, anger (Stop questioning me — you know you make me wanna scream), his sister's small but vital contribution (I was disgusted by the injustice). This is Michael fighting back. And he's delivered what could be a knock-out blow. Incredible.\" Richard Harrington of The Washington Post, however, called it \"dull and musically uninvolved.\" He was also of the opinion that it sounded like 'Jam' from 1991, thus dated. 'Scream' was nominated for \"Best Pop Collaboration with Vocals\" at the 1996 American Music Awards, and shortly afterward it gained a Grammy nomination for \"Best Pop Collaboration with Vocals\".\n\n## Commercial reception of \"Scream\"\n\"Scream\" was a worldwide hit. In the US it was the first song in the 37-year history of Billboard to debut at number five, where it peaked. The single was certified platinum by the RIAA and sold 700,000 copies domestically. It reached number one in Italy, Spain, and New Zealand, number two in Australia and Norway and number three in the UK. It became a top five hit in every major music market. A remix of \"Scream\" was also issued in the UK which charted at number 43 and in 2009 re-entered the UK charts at number 70.\n\n## Production\nThe 4:47-minute music video for \"Scream\" was filmed in May 1995 and was directed by Mark Romanek with choreography by Travis Payne, LaVelle Smith Jr, Tina Landon, Sacha Lucashenko, and Sean Cheesman, and the production being designed by Tom Foden. Jackson did not create the \"concept\" for the video, which he had often done in the past, but left it to Romanek. Jackson later described the making of \"Scream\" as a collaborative effort. The song and its accompanying video are a response to the backlash Jackson received from the media in 1993.\nFoden commented, \"Mark had written the treatment and the general idea was that Michael and Janet were on this large spacecraft. And they were alone... They were getting away from Earth, and the different sets were the different environments on the spacecraft where they could have a little bit of fun and where they could relax.\" Production of the music video's 13-piece set was restricted to a one-month period and was produced by Foden and art directors Richard Berg, Jeff Hall, and Martin Mervel. Foden described the assignment as a \"military operation\", explaining, \"The idea was to give each of the art directors three sets: a complicated one, a not-so-complicated one, and one of the smaller, easier vignettes.\"\nThe visual effects were created by Visualist Ash Beck, CGI artist Richard \"Doc\" Baily and Alex Frisch. Typography in the video was designed by P. Scott Makela.  Jackson was happy to work with his sister again, explaining that as they still had a passion for dancing it reminded him of \"old times.\" Janet Jackson revealed on her 2022 self-titled documentary film that the two worked separately on set (Michael working nights and Janet working days) and that his team limited her access to the soundstage when Michael was filming which she attributed to an effort to keep things competitive between them. She also stated the video was supposed to be filmed over three days, and was \"supposed to cost a lot less.\"\nIn the video, Janet Jackson takes on a darker persona, previously unseen in her own music videos. Jim Farber of the New York Daily News described her as \"Sporting a thick thatch of wig hair, and eyes darkened by coal-black makeup... sullen and arty... Janet, however, never looked tougher, or more in control.\" The video has influences of Japanese sci-fi anime; in the background screens, several clips can be seen of the television series Zillion (1987) and Babel II (OVA, 1992), and the films Vampire Hunter D (1985) and Akira (1988).\n\n## Synopsis\nThe video begins with a sign showing the siblings' names which splits away to reveal a logo of the song's title. The scene then changes to a spacecraft traveling past Earth before the camera zooms in inside. The lights come on and reveal Michael and Janet inside individual capsules. During this sequence, the song's intro, a soundtrack of noise music with heavy sub-bass, uncharacteristic for the song's style, is heard. Suddenly, the spacecraft zooms out through the outer part of the galaxy, causing Michael and Janet to grimace in pain, and the song starts when Michael screams and slams his hands on his capsule's lid, shattering it.\nIn the first verse, Michael is seen in a room where he is floating in zero gravity. Then, Michael is shown in a room with several guitars where he breaks one while Janet sings the next verse. Then, it shows Michael dancing on the wall while Janet looks at her nails before playing a game of tag. Then, it shows Michael and Janet in the gallery using a remote control to switch between artwork such as Andy Warhol's Self-Portrait, Jackson Pollock's Number 32, and René Magritte's The Son of Man. Next, it shows both Michael and Janet in the media room, where they are playing a video game, which Michael wins. Then, Janet sports a skimpy bikini in some scenes while at the core of the craft, grabs at her breasts, gives the camera a middle finger, and simulates male urination. Michael is shown taking controls into some kind of observation room. (In outtakes to the music video, there is a still color photograph of Michael also giving the camera a middle finger.)\nMichael is then seen wearing a black robe in a white room where he is meditating before screaming, which breaks the glass above him. The scene then shifts, showing Michael and Janet performing a dance breakdown. Then, it cuts back to the media room where Janet is dancing with Michael being seen on the television screen while Janet does the same thing with Michael. Then, Michael is seen playing a tennis game where he is using a robotic orb to break jars.\n\n## Reception\nThe video premiered in June 1995, on MTV and BET and the next evening on ABC's Primetime Live during Diane Sawyer's interview with Jackson and Lisa Marie Presley. The interview was broadcast to approximately 64 million viewers. The video is one of Jackson's most critically acclaimed. Heather Phares of Allmusic described the video as a \"stylish, interstellar clip.\" James Hunter of Rolling Stone called it a contemporary video, \"in which Michael and his sister Janet jump around like '90s fashion kids trapped in a spaceship stolen from a Barbarella film set.\" Jim Farber called it a \"supercool black-and-white clip... The clip's great allure is that neither of the siblings look quite real. While the visuals hold barely any connection to the lyric, and seem to have no clear point, the weird look captivates.\" He was of the opinion that while Michael Jackson outshines his sister in the vocals, it is Janet Jackson who gives the better performance in the music video.\nIn 1995, Scream gained 11 MTV Video Music Award nominations—more than any other music video—including Best Video of the Year and won Best Dance Video, Best Choreography, and Best Art Direction. In reaction, Jackson stated that he was \"very honored\", explaining that he had worked \"very hard\" and was \"very happy\" with the reception up to that point. It was also given a Billboard Music Award for best Pop/Rock video. A year later, it won a Grammy for Best Music Video, Short Form; shortly afterward Guinness World Records listed it as the most expensive music video ever made at a cost of $7 million, although it was later refuted by the director. In 2001, VH1 placed \"Scream\" at number nine on their list of the 100 greatest music videos.\n\n## Influence\n\"Scream\" was a creative influence on other music videos such as the 1999 release of the award-winning \"No Scrubs\" by TLC. This influence was also present on the 2008 release of \"Shawty Get Loose\" by Lil Mama and Chris Brown. Reacting to the comparisons made between the videos, Mama explained, \"I feel honored, because that was one of the initial goals, and I feel that it was executed well.\" She added that the emulation was intentional and that Brown was the only logical choice to step into Michael Jackson's role. Ciara and Nicki Minaj's music video for their single \"I'm Out\" was heavily influenced by the video by referencing the all-white scenery and attire. Tyga's 2018 music video \"Dip\", also featuring Minaj, was also heavily influenced by the \"Scream\" video.\n\n## MTV Video Music Awards tribute\nIn September 2009, Janet Jackson performed \"Scream\" on the 2009 MTV Video Music Awards as part of a medley tribute to Michael Jackson, who died three months earlier. MTV General Manager Stephen Friedman stated \"[t]his is not something that just came together—we've been in talks with [Janet] for a while... We felt there was no one better than Janet to anchor it and send a really powerful message.\" She worked with several world-renowned choreographers, including Dave Scott, Cris Judd, Brian Friedman, Wade Robson, Tyce Diorio, Travis Payne, Jeri Slaughter, Laurie Ann Gibson, Mia Michaels and Tina Landon, with her personal creative director, Gil Duldulao, coordinating the performance.\nGil Kaufman of MTV commented \"[w]earing a black-and-white, skintight leather dress with matching pants, Janet busted some of her and Michael's signature moves, flawlessly re-creating her late brother's steps as they were projected on the screen behind her.\" Michael Slezak of Entertainment Weekly commented, \"she worked that stage harder than an underpaid assistant doin' overtime, and as tributes go, this was as energetic as it was heartfelt.\"\n\n## Impact and legacy\nUpon its release, \"Scream\" debuted at number 5 on the Billboard Hot 100 chart, becoming the first song to enter the chart within the top 5. The previous record for highest debut was held by the Beatles' \"Let It Be\", which entered the chart at number 6 in March 1970.\nIn 1995, Scream gained 11 MTV Video Music Award nominations—more than any other music video—including Best Video of the Year and won Best Dance Video, Best Choreography, and Best Art Direction. In reaction, Jackson stated that he was \"very honored\", explaining that he had worked \"very hard\" and was \"very happy\" with the reception up to that point. It was also given a Billboard Music Award for best Pop/Rock video. A year later, it won a Grammy for Best Music Video, Short Form; shortly afterward Guinness World Records listed it as the most expensive music video ever made at a cost of $7 million, although this was later refuted by the director. In 2001, VH1 placed \"Scream\" at number nine on their list of the 100 greatest music videos.\nDespite being known as Scary Movie throughout its production, the 1996 film Scream, directed by Wes Craven, changed its name to Scream after Harvey Weinstein heard Jackson's song on the radio.\n\n## Personnel\nProduced and arranged by Jimmy Jam, Terry Lewis, Michael Jackson, and Janet Jackson\nRecorded and mixed by Bruce Swedien and Steve Hodge\nMichael Jackson – lead and backing vocals, guitars, percussion\nJanet Jackson – lead and backing vocals\nJimmy Jam and Terry Lewis – keyboards, percussion\n\n## Cover versions\nIn 2011, Patrick Stump of Fall Out Boy covered the song in an a cappella mash-up tribute to Jackson along with Jackson's \"Billie Jean\", \"Man in the Mirror\", \"Thriller\", and several other Jackson songs over pre-recorded backing vocals.\nIn 2013, by Christina Aguilera on The Voice.\n\"Scream\" was also covered in Glee's Season 3 episode \"Michael\", with Michael's section sung by Artie Abrams (Kevin McHale) and Janet's section sung by Mike Chang (Harry Shum Jr.). The video was also re-created for the dream sequence.",
+   "collected_at": "2026-10-22T04:24:20+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2501601",
+   "title": "In the Closet",
+   "url": "https://en.wikipedia.org/wiki/In_the_Closet",
+   "source_type": "wikipedia",
+   "relation": "sample",
+   "verified": false,
+   "query": "In the Closet Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"In the Closet\" is a song by the American singer Michael Jackson, released on April 13, 1992, by Epic Records, as the third single from his eighth album, Dangerous (1991). It was written and produced by Jackson and Teddy Riley. It was intended as a duet between Michael Jackson and Madonna, but instead features female vocals by \"Mystery Girl\", who was later revealed to be Princess Stéphanie of Monaco. \nIn the US, \"In the Closet\" was the album's third consecutive Top 10 single, reaching number six on the US Billboard Hot 100. It also became its second number-one R&B single. It reached number eight on the UK singles Chart, number one in Greece and number two in Italy and Spain. In 2006, it re-entered the UK chart, reaching number 20. Its music video was directed by Herb Ritts and features the British supermodel Naomi Campbell.\n\n## Background\n\"In the Closet\" was conceived as a duet between Jackson and Madonna. She said in a 1992 interview that she worked on some lyrical ideas, but when she presented them to Jackson, he decided they were too provocative and they decided not to continue.\n\"In the Closet\" is about keeping a relationship secret between lovers. \"In the closet\" is an English idiom used when one is not open about an aspect of one's life, particularly in regard to sexual orientation. Despite the song's suggestive name, its lyrics do not allude to hidden sexual orientation but rather a concealed relationship; \"Don't hide our love / Woman to man.\" The New York Times stated, \"Only Jackson would use that title for a heterosexual love song...\" The female vocal was credited to \"Mystery Girl\" who was later revealed to be Princess Stéphanie of Monaco.\n\n## Critical reception\nIn a retrospective review, Chris Lacy from Albumism described \"In the Closet\" as a \"hormone-soaked dance track\". AllMusic editor Stephen Thomas Erlewine wrote that this song is fine and there's a lot to be said for professional craftsmanship at its peak and he highlighted it. Upon the release, Larry Flick from Billboard magazine felt the third single from Dangerous \"proves to be his strongest single to date.\" He added, \"Jackson's signature whoops and whispers are put at home within an intense and unusual jack-swing/funk arrangement. The track is brightened by an immediately memorable, sing-along chorus. Of course, much speculation surrounds the identity of the \"mystery girl\" who chats and groans in the background. Any ideas?\" Clark and DeVaney from Cash Box commented, \"Okay, we heard this song when the album first came out, except it only was the one mix, this CD single contains seven mixes of various lengths totaling almost 45 minutes of the same whispering, whining, heavy breathing and mouth noises that seem to make perfect sense when considering it's Michael Jackson doing a song called 'In the Closet'. To find out what the hell it's all about, we'll have to watch the video premiere on Fox after The Simpsons.\"\nAmerican essayist and music journalist Robert Christgau observed of the parent album, \"he's hawking the most credible sex-and-romance of his career. 'In the Closet' implores his mystery woman to keep their—get this—'lust' behind closed doors. Soon he's going wild, or fabricating desperate nostalgia for their used-to-be.\" The Daily Vault's Michael R. Smith called it a \"tongue-firmly-in-cheek hit\". Pan-European magazine Music & Media stated that the song \"is aimed at fast footwork reminiscent of his sister Janet's style.\" A reviewer from People Magazine complimented the \"catchy chorus\" as an \"appealing element\". Alan Light of Rolling Stone said \"we get repressed lust in the titillatingly titled (and determinedly heterosexual)\" song. He added that it has a \"snaky, unexpected bridge.\"\n\n## Music video\nThe accompanying sepia colored music video for \"In the Closet\" was directed by Herb Ritts and features Jackson performing sensual dance routines with supermodel Naomi Campbell. Princess Stéphanie of Monaco doesn't appear in the video; her vocals were re-recorded by Campbell for the video. The short film was shot in late February and early March 1992 just northwest of Bombay Beach a small town on the Salton Sea in the Colorado Desert of California, and premiered on April 23, 1992. The video was later published by Vevo on YouTube in 2010.\n\n## Personnel\nPersonnel are adapted from the album Dangerous.\n\nProduced by Teddy Riley and Michael Jackson\nRecorded and mixed by Bruce Swedien and Teddy Riley\nLead and background vocals, and vocal arrangement by Michael Jackson\nDuet vocals by Mystery Girl (Princess Stéphanie of Monaco)\nRhythm arrangement, synthesizer arrangement, keyboards, and synthesizers by Teddy Riley",
+   "collected_at": "2026-10-22T04:24:21+00:00"
+  },
+  {
+   "doc_id": "wiki-en-587388",
+   "title": "HIStory: Past, Present and Future, Book I",
+   "url": "https://en.wikipedia.org/wiki/HIStory:_Past,_Present_and_Future,_Book_I",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "HIStory: Past, Present and Future, Book I, often referred to simply as HIStory, is a double album by the American singer and songwriter Michael Jackson, released on June 20, 1995. It consists of the greatest hits album HIStory Begins and Jackson's ninth studio album, HIStory Continues. It was Jackson's fifth album released through Epic Records and the first on his label, MJJ Productions.\nHIStory debuted at number 1 on the Billboard 200 and in nineteen other countries. The first single, a double A-side of \"Scream\" (a duet between Jackson and his sister Janet) and \"Childhood\", reached the top five of the Billboard Hot 100. \"You Are Not Alone\" became the first song to debut at number one on the Hot 100 and was Jackson's final US number-one single. \"Earth Song\" and \"They Don't Care About Us\", and \"Stranger in Moscow\" were also released as singles. \"They Don't Care About Us\" drew controversy over accusations of antisemitism, which Jackson denied.\nHIStory sold more than 20 million copies worldwide, making it one of the best-selling albums of all time, and was certified eight-times platinum by the Recording Industry Association of America. It received generally favorable reviews, though it was viewed as a regression from Jackson's previous releases. HIStory was nominated for five Grammy Awards at the 1996 Grammy Awards, including Jackson's third Album of the Year nomination. It won Best Music Video – Short Form for \"Scream\". To promote the album, Jackson embarked on the HIStory World Tour, his third and final concert tour as a solo artist. It grossed $165 million, making it the highest-grossing solo concert tour of the 1990s. Disc one was also re-released as a standalone compilation album titled Greatest Hits: HIStory, Volume I in 2001.\nSimilarly to Thriller and Bad, HIStory contains lyrics that deal with paranoia. Several of the album's 15 new songs pertain to the child sexual abuse allegations made against him in 1993 and Jackson's perceived mistreatment by the media, mainly the tabloids. Two of the album's new tracks are covers. The genres of the songs on the album span R&B, pop, and hip hop with elements of hard rock (\"D.S.\") and funk rock (\"Scream\"), and ballads. The lyrics pertain to isolation, greed, environmental concerns, injustice. \"Scream\" is a duet with Jackson's sister Janet; with \"spitting\" lyrics about injustice.\n\"Money\" was interpreted as being directed at Evan Chandler, the father of the boy who accused Jackson of child sexual abuse. The lyrics of \"Childhood\" pertain to Jackson's childhood. Similar to \"Scream\", the lyrics to \"They Don't Care About Us\" pertain to injustice, as well as racism. In \"This Time Around\", Jackson asserts himself as having been \"falsely accused\". The song includes a guest rap by the Notorious B.I.G. (a.k.a. Biggie Smalls). \"Earth Song\" was described as a \"slow blues-operatic\", and its lyrics pertain to environmental concerns. On HIStory, Jackson covered Charlie Chaplin's \"Smile\" and the Beatles' \"Come Together\".\nFive singles were released from HIStory. \"Scream\"/\"Childhood\" was the first single released in May 1995. \"Scream\" was sung and performed by Jackson and his sister Janet Jackson. The single had the best ever debut at number five—where it peaked, on the Billboard Hot 100. The song received a Grammy nomination for \"Best Pop Collaboration with Vocals\". The music video for \"Scream\" is one of Jackson's most critically acclaimed videos, receiving numerous awards. With a US$9 million music video production budget, \"Scream\" is the most expensive music video ever made as of 2025.\n\"You Are Not Alone\" was the second single released from HIStory. Having debuted at number one on the Billboard Hot 100 on September 2, 1995, it became the first song to debut at number one on the chart, succeeding the record previously held from Jackson's \"Scream\" single. \"You Are Not Alone\" was released in August 1995, and it topped the charts in various international markets, including the United Kingdom, France, and Spain. The song was seen as a major artistic and commercial success.\nTwo other music videos from HIStory have been influential. Jackson's \"Stranger In Moscow\" music video influenced the advertising campaign for International Cricket Council Champions Trophy 2004, which featured \"a series of smart outdoor ads and a classy TV spot\". The television commercial was inspired by \"Stranger In Moscow\"s video where \"the maiden in black splash about in the rain, with kids playing cricket for company\". \"Scream\" was a creative influence on other music videos such as \"No Scrubs\" (1999) by TLC. This influence was also present on the 2008 release of \"Shawty Get Loose\" by rapper Lil Mama.\nHIStory received generally favorable reviews by critics. In a glowing review, Jon Pareles of The New York Times praises HIStory Continues as \"meticulous, sumptuous, [and] musically ingenious\". James Hunter of Rolling Stone gave HIStory four-out-of-five stars and found that it \"unfolds in Jackson's outraged response t",
+   "collected_at": "2026-10-22T04:24:21+00:00"
+  },
+  {
+   "doc_id": "wiki-en-55147583",
+   "title": "Scream (Michael Jackson album)",
+   "url": "https://en.wikipedia.org/wiki/Scream_(Michael_Jackson_album)",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Scream Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Scream is a compilation album by American singer-songwriter Michael Jackson, released on September 29, 2017. The album compiles songs around a Halloween theme. It is the eleventh release by Sony and/or Motown since Jackson's death on June 25, 2009.\n\n## Background\nA 17-second teaser was released on Michael Jackson's official Facebook page and YouTube Vevo page on September 6, 2017, just after a 3D version of the 1983 \"Thriller\" short film premiered in Venice, Italy. Later that day, the album was classified as a \"Halloween album\" with mysterious theme songs. The track \"Blood on the Dance Floor x Dangerous (The White Panda Mash-up)\" was released digitally on September 6, 2017. Another track, \"Thriller (Steve Aoki Midnight Hour Remix)\" was released digitally on September 29, but this remix was not included on the album.\n\n## Critical reception\nThe album received generally mixed reviews. Some reviews criticized the album's tracklist. Joel Garcia from Evo News highlighted that few songs actually are Halloween-related, while other songs (\"Leave Me Alone\", \"Scream\", \"Unbreakable\", among others) have little to nothing to do with the theme of the album: \"[The rest of the songs] are instead about either failed relationships or Jackson’s thoughts on the media.\" Andy Kellman from AllMusic described the album as a \"trivial gimmick\" and wrote that the majority of the track list was \"forced into the program, chosen for tenuous, superficial reasons\" like song titles. Kellman called the mash-up by The White Panda \"forgettable\". \nChuck Campbell from Knoxnews praised the hits included on Scream but called the included album cuts from Dangerous and Invincible \"derivative and lazy\". In contrast, Dan Weiss from Consequence of Sound praised the album's inclusion of lesser known songs and felt that it was cohesive despite also describing it as a \"cash-grab\".\n\n## Commercial performance\nIt debuted at number 28 in France, selling 3,300 units. In the United States, it debuted with 14,000 units, including 11,000 from pure album sales, in its first week of release, charting at number 33 on the Billboard 200.",
+   "collected_at": "2026-10-22T04:24:22+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:24:22+00:00"
+}

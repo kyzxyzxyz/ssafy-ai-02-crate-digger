@@ -1,0 +1,514 @@
+{
+ "song_id": 1777,
+ "full_title": "Man in the Mirror by Michael Jackson",
+ "queries": [
+  "Man in the Mirror Michael Jackson song",
+  "Fucked Fucked song",
+  "Bad Michael Jackson album",
+  "Michael Jackson",
+  "Quincy Jones",
+  "Man in the Mirror copyright lawsuit"
+ ],
+ "candidates": [
+  {
+   "title": "Man in the Mirror",
+   "url": "https://en.wikipedia.org/?curid=2501479",
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Man in the Mirror: The Michael Jackson Story",
+   "url": "https://en.wikipedia.org/?curid=6393703",
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "List of songs recorded by Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=24034188",
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bad (album)",
+   "url": "https://en.wikipedia.org/?curid=586840",
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=14995351",
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fucked Up (song)",
+   "url": "https://en.wikipedia.org/?curid=84249081",
+   "query": "Fucked Fucked song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fucked Up",
+   "url": "https://en.wikipedia.org/?curid=4157907",
+   "query": "Fucked Fucked song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fuck",
+   "url": "https://en.wikipedia.org/?curid=5575722",
+   "query": "Fucked Fucked song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fuck the Pain Away",
+   "url": "https://en.wikipedia.org/?curid=13862937",
+   "query": "Fucked Fucked song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Fuck You (CeeLo Green song)",
+   "url": "https://en.wikipedia.org/?curid=28483859",
+   "query": "Fucked Fucked song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bad (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=1782176",
+   "query": "Bad Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bad 25",
+   "url": "https://en.wikipedia.org/?curid=35890294",
+   "query": "Bad Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Speed Demon (Michael Jackson song)",
+   "url": "https://en.wikipedia.org/?curid=23681718",
+   "query": "Bad Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael Jackson albums discography",
+   "url": "https://en.wikipedia.org/?curid=2411518",
+   "query": "Bad Michael Jackson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Death of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=23404081",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jackson family",
+   "url": "https://en.wikipedia.org/?curid=3337457",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Michael (2026 film)",
+   "url": "https://en.wikipedia.org/?curid=70014183",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Health and appearance of Michael Jackson",
+   "url": "https://en.wikipedia.org/?curid=18546298",
+   "query": "Michael Jackson",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quincy Jones",
+   "url": "https://en.wikipedia.org/?curid=205508",
+   "query": "Quincy Jones",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quincy Jones III",
+   "url": "https://en.wikipedia.org/?curid=2458265",
+   "query": "Quincy Jones",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Kidada Jones",
+   "url": "https://en.wikipedia.org/?curid=5485830",
+   "query": "Quincy Jones",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quincy Jones production discography",
+   "url": "https://en.wikipedia.org/?curid=17372209",
+   "query": "Quincy Jones",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Quincy Jones (disambiguation)",
+   "url": "https://en.wikipedia.org/?curid=35925980",
+   "query": "Quincy Jones",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of songs subject to plagiarism disputes",
+   "url": "https://en.wikipedia.org/?curid=62184398",
+   "query": "Man in the Mirror copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Man Who Can't Be Moved",
+   "url": "https://en.wikipedia.org/?curid=18215120",
+   "query": "Man in the Mirror copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Christopher Knight (filmmaker)",
+   "url": "https://en.wikipedia.org/?curid=15132968",
+   "query": "Man in the Mirror copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Blue Moon Rendering Tools",
+   "url": "https://en.wikipedia.org/?curid=2682716",
+   "query": "Man in the Mirror copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Anticipation (advertisement)",
+   "url": "https://en.wikipedia.org/?curid=13940989",
+   "query": "Man in the Mirror copyright lawsuit",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-1777",
+   "title": "Man in the Mirror by Michael Jackson — Genius 곡 설명",
+   "url": "https://genius.com/Michael-jackson-man-in-the-mirror-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Man in the Mirror” is the fourth single from Michael Jackson’s album, Bad. The track is one of Jackson’s most critically acclaimed songs, being nominated for Record of the Year at the 31st Grammy Awards.\n\nThe song is one of self-reflection and change, both big and small. Michael Jackson speaks about the sufferings he has seen in the world, but then looks deeper within himself. With this song, Jackson makes a powerful statement that widespread change can only start when you take a deep look within and change yourself first. “Man In the Mirror” empathetically persuades the listener to take a look in the mirror, to look within themselves, and make a change within first so they can then make the world “a better place”.\n\nThe song topped the Billboard Hot 100 for two weeks. The song peaked at #21 in the UK Singles Charts in 1988, but in 2009, following the news of Jackson’s death, the song peaked at #2. It also became the #1 single in iTunes downloads in the U.S. and the U.K., having sold over 1.3 million digital copies in the former alone.",
+   "collected_at": "2026-10-22T04:23:18+00:00"
+  },
+  {
+   "doc_id": "musicbrainz-a7bb396b-8819-4843-b4d7-c9bee8a7910a",
+   "title": "Man in the Mirror by Michael Jackson — MusicBrainz 샘플링 관계 교차 확인",
+   "url": "https://musicbrainz.org/recording/a7bb396b-8819-4843-b4d7-c9bee8a7910a",
+   "source_type": "musicbrainz",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "CC0 (MusicBrainz 핵심 데이터)",
+   "text": "MusicBrainz 녹음 기록에서 Man in the Mirror (Michael Jackson)의 샘플링 관계를 확인한 결과.\n- 샘플링: Fucked - Fucked: Genius에만 기록, MusicBrainz에는 없음 (원곡 아티스트 장르: metal)",
+   "collected_at": "2026-10-22T04:23:18+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3178146",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3178146",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this case, the “man in the mirror” is Michael Jackson himself.\n\nTo change the world and make it better, he realizes that the place to start is himself: He has to put his own house in order first. It’s all he can do and eventually everything that is in his power.\n\nHe switches from self-reflection, using himself as a model to get the “message” across, to the invitation: Every person needs to make a change individually. People seldom realize the power of one, but when all of the like-minded individuals come together, they have a lot of influence.\n\nUltimately, the “man in the mirror” is each one of us: If you want the world to be different, YOU have to change – it starts with YOU.\n\nIn an interview with Songwriter Universe, Siedah Garrett, who co-wrote the song had this to say about the song,\n\nThe song was deeper than just the visual of a man looking at himself in the mirror. It was that, juxtaposed with the idea of a man going deeper inside himself to change from within. To make a difference on the outside, you have to first start from within.\n\nShe also revealed that the “man in the mirror” concept came from her random moment of inspiration two years before the song was written. She was writing with Jazz Pianist Jeff Beasley when he said the words “man in the mirror” on the phone during their session. When Garrett’s partner Glen Ballard was playing the piano, she remembered the phrase and started writing the song.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1041207",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1041207",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This is a comparison between the way Michael lives and the way poor people live. He realizes their struggle and doesn’t want to be naive to it anymore.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4302220",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4302220",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Michael is starting with himself and looking deep into his flaws to make a change for the better.\n\nJackson is possessing a reflective tone and mood which could, in turn, inspire people to make a change.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3026638",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3026638",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Here Michael is saying that although he can remove himself physically from the problems he sees all around him (Using his winter coat as a physical barrier) he can’t escape the torment of his own mind, knowing that there is more he can do to change the world.\n\nThere is also a usage of hyperbole: the wind is so cold that it is blowing his mind and he can’t imagine how other people are living through it without a winter coat.\n\nThis could also be a connection to the next line, suggesting he is literally putting on his coat to go outside, seeing the kids in the street. Also, it evokes the colloquialism “winds of change” as if this new wind is blowing him in a new direction\n\nImagery enlightens this segment. Jackson is feeling the nature and it’s his time.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-3472728",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/3472728",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Summers are usually a very carefree time of year for most people. No one cares about what’s going on if it doesn’t affect them.\n\nIn connection to this exaggeration and its lyrics, Michael is indicating that summer’s disregard is just like him and others ignoring the helpless children on the streets.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1041212",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1041212",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "People go through the same cycle of hoping for a change, but never thinking to BE that change in the world they want to see. Michael is saying he’s going to break that cycle and change the world.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-128016",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/128016",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Many people believe that they’re not great enough to change the world. Michael is saying that if you believe in yourself, your mind will do great things.\n\nMother Theresa once said, “Give the best you have, and it will never be enough. Give your best anyway. In the final analysis, it is between you and God. It was never between you and them anyway.”",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-13811542",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/13811542",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The outro of the track seems logical and perfectly fits with the end the music video, in which we can see a view of the Earth from the surface of the Moon. Michael incites the Earth, or rather its inhabitants, to change themselves in order to make a world a better place.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1642353",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1642353",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "It’s kind of like having a bottle with its top left uncapped; as you start walking with it, you notice you got water all over you. This means metaphorically that those in need are starting to leak out hope from their bodies.\n\nWhat is the use of a broken bottle top? A bottle top is to keep the substance in the bottle but with a broken bottle top it will only hold in some of the substance. This is just like all the people in need losing hope on someone helping them from the freezing cold or saving them from starvation or dehydration.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8656784",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8656784",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "People tend to go with the flow of life without questioning much of anything. Over time this proves to be an insecure flaw. Here Mike finds himself at a crossroads in life: he comes to terms with his reality but also realizes the power of a focused mind. He wants you to recognize this as well.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-22986308",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/22986308",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A deliberate mispronunciation of “come on” that Michael also used in “Bad” earlier in the album. The term was his nod to the soul singer Mavis Staples who used it in a live version of “I’ll Take You There” in 1975.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-14836090",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/14836090",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In the year that this song came out, children were the poorest group of people in the United States, with approximately 20% falling below the poverty line.\n\nMichael questions how someone that has accumulated as much wealth as he had at that point could not go out of his way to lend a helping hand to those impoverished children. Michael is nudging us all to reflect on the same question\n\nThis the sad scenario that exemplifies this song’s theme and justifies why this song’s theme is not less important.\nHe again becomes reflective so that his reflection would help people know that there’s someone starting and they can, too.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-8656802",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/8656802",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "For one to even state that they are “ Gonna Make a difference, Gonna make it right.” Is to assume that there is a “proper” way for things to be. Here Michael relates that he believes there is indeed a certain way for him to exist, that way being a life lead on his own terms.\n\nThese lines imply that he wasn’t doing what was right, wasn’t feeling good about himself and wasn’t making a difference.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-105726",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/105726",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Referring to one of these (which usually signals an unwanted pregnancy of yesteryear)\n\n\n\nSiedah Garrett thought of these lyrics whilst she was walking down a street in New York and saw a brownstone torn down, fenced off and with broken glass, and caught sight of a tree that had been carved into with broken glass.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4799757",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4799757",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Change starts within. Don’t try to change others until you change yourself first.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4722858",
+   "title": "Man in the Mirror by Michael Jackson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4722858",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "MJ is saying that we live a short life if you don’t do anything with it, so you’ve gotta do something beneficial and “make that change” “while you got the time.”\nDon’t wait to take action. Make a difference while you can.",
+   "collected_at": "2026-10-22T04:23:19+00:00"
+  },
+  {
+   "doc_id": "wiki-en-2501479",
+   "title": "Man in the Mirror",
+   "url": "https://en.wikipedia.org/wiki/Man_in_the_Mirror",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Man in the Mirror\" is a song by American singer Michael Jackson. It was written by Glen Ballard and Siedah Garrett and produced by Jackson and Quincy Jones. It was released in January 1988 as the fourth single from Jackson's seventh solo album, Bad (1987). The video consists of a montage of historical events and figures.\nIn the US, \"Man in the Mirror\" became Jackson's ninth number-one single on the Billboard Hot 100 and was certified triple platinum. It was nominated for Record of the Year at the 31st Grammy Awards. It reached number 21 on the UK singles chart in 1988, and reached number 2 there following Jackson's death in 2009. An instrumental version was played at Jackson's memorial service.\n\n## Writing and recording\n\"Man in the Mirror\" was written by Glen Ballard and Siedah Garrett. Jackson's producer, Quincy Jones, invited Garrett to his home with a group of other songwriters and asked them to write material for Jackson's next album. Garrett recalled that Jones told the group: \"I just want hits, that's all I want.\"\nGarrett took the brief to Ballard, her writing partner, who began playing a keyboard figure; Garrett wrote the lyrics. The two recorded a demo over the course of a week, with Garrett on vocals. Garrett delivered the tape to Jones, who called back a few hours later to tell her he approved. At Jackson's request, Garrett and Ballard wrote a longer middle eight and modified the lyrics. Jones enlisted the Andraé Crouch Choir to record gospel vocals.\nThe song runs for 5 minutes and 19 seconds and the sheet music for the song shows the key of G major. After 2 minutes and 53 seconds, the key goes up a semitone, changing to A-flat major.\n\n## Critical response\nEd Hogan of AllMusic called it \"gentle\". Rolling Stone's Davitt Sigerson thought it was one of Jackson's greatest works: \"On 'Man in the Mirror,' a song he did not write, Jackson goes a step further and offers a straightforward homily of personal commitment\". Jon Pareles of The New York Times called it a \"catchy, uplifting piece of pop-gospel\". He that it was \"pseudopolitical  ...  an old phenomenon that has gone big time in the 1980s. Performers now love the moral high ground, and their listeners like to think they're filled with high-minded compassion.\"\nIn 2009, Josh Tyrangiel from Time named \"Man in the Mirror\" among Jackson's ten best songs and \"one of Jackson's most powerful vocals and accessible social statements, not to mention the best-ever use of a gospel choir in a pop song\". In 2017, ShortList's Dave Fawbert said it contained \"one of the greatest key changes in music history\".\n\n## Music video\nThe music video was conceived, directed, produced and edited by Don Wilson. It consists of a montage of historical events and figures, including African famines, Adolf Hitler, the American Nazi Party, the Ku Klux Klan, the assassinations of John F. Kennedy and Robert F. Kennedy, Martin Luther King Jr., the Kent State shootings, Mother Teresa, Mahatma Gandhi, the Iran hostage crisis, Muammar Gaddafi, Desmond Tutu, Mikhail Gorbachev, John Lennon, Nelson Mandela, Pieter Botha, Lech Wałęsa, the June Democratic Struggle, the Camp David Accords, INF Treaty and the rescue of Jessica McClure. Wilson said:\n\nI soon understood that much of the [archival] footage had been seen on news programs, and I needed to present it in a way that made it compelling and watchable. I decided to make the video \"reversible\". What I mean is if one were to play the video in reverse they'd notice that it begins with purity and innocence, and man's inaction and injustices create chaos, hopelessness and war. I wanted people to feel tearful and affected, and maybe for a second they'd think about doing something to change things.\nIn The New York Times, Jon Pareles wrote that \"Man in the Mirror\" was \"the most offensive music video clip ever\", arguing that it repurposed suffering for commercial gain.\n\n## Chart performance\n\"Man in the Mirror\" was the fourth consecutive U.S. number-one single from Bad. It debuted on the Billboard Hot 100 on February 6, 1988. It reached number 1 on March 26, 1988, remaining there for two weeks. \"Man in the Mirror\" reached number 21 on the UK singles chart in 1988; following Jackson's death on June 25, 2009, it reached number 2. In Australia, it charted at number 39; after Jackson's death, it reached number 8. It was also the top single in iTunes downloads in the US and the UK following Jackson's death. An instrumental version was played at Jackson's memorial service. \"Man in the Mirror\" had sold 567,280 copies in the UK as of January 2016.\n\n## Personnel\nWritten and composed by Siedah Garrett and Glen Ballard\nProduced by Quincy Jones and Michael Jackson\nMichael Jackson: lead and background vocals\nFeaturing Siedah Garrett, the Winans and the Andraé Crouch Choir\nOllie E. Brown: clap and cymbals\nDann Huff: guitar\nGreg Phillinganes: piano\nGlen Ballard, Randy Kerber: synthesizers\nGlen Ballard: drum programming\nSiedah Garrett: background vocals\nThe Winans: Carvin, Marvin, Michael and Ronald Winans\nAndraé Crouch and his Choir: Sandra Crouch, Maxi Anderson, Rose Banks, Geary Faggett, Vonciele Faggett, Andrew Gouche, Linda Green, Pattie Howard, Jean Johnson, Perry Morgan, Alfie Silas, Roberto Noriega\nRhythm arrangement by Glen Ballard and Quincy Jones\nSynthesizer arrangement by Glen Ballard, Quincy Jones and Jerry Hey\nVocal arrangement by Andraé Crouch",
+   "collected_at": "2026-10-22T04:23:20+00:00"
+  },
+  {
+   "doc_id": "wiki-en-586840",
+   "title": "Bad (album)",
+   "url": "https://en.wikipedia.org/wiki/Bad_(album)",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Bad is the seventh studio album by the American singer Michael Jackson. It was released on August 31, 1987, by Epic Records. Highly anticipated, the album took two years to produce between 1985 and 1987, and was Jackson's third and final collaboration with producer Quincy Jones. A dance-pop and R&B album, it captures Jackson with greater artistic freedom, as he composed and co-produced all but two of its tracks, discussing celebrity, romance, world peace, and self-improvement. The album features appearances from Siedah Garrett and Stevie Wonder.\nFollowing the enormous success of his previous album, Thriller (1982), Jackson faced greater expectations than ever before. He adopted an edgier sound, incorporating new digital synthesizer technology and elements of hard rock and funk, among other styles. He reinvented his look to evoke a tougher image, but his lighter complexion and plastic surgery sparked controversy in the US. The Bad tour, Jackson's first solo world tour, grossed $125 million to become one of the highest-grossing concert tours at the time. Nine commercial singles were released along with a promotional single.\nBad received acclaim from critics, particularly for Jackson's vocals and its musical arrangements, though some felt it failed to match Thriller. It remained atop the Billboard Top Pop Albums chart for six consecutive weeks and produced a record five number-one hits on the Billboard Hot 100: \"I Just Can't Stop Loving You\", \"Bad\", \"The Way You Make Me Feel\", \"Man in the Mirror\" and \"Dirty Diana\", while \"Smooth Criminal\" was a Top 10 hit. Worldwide, it became the fastest-selling album in its first week, topped the charts in twenty-four other countries, and was the best-selling album of both 1987 and 1988.\nBad is one of the best-selling albums of all time, with official sales of over 35 million copies worldwide, and is certified 11× platinum in the US. The album earned Grammy Awards for Best Engineered Recording – Non Classical and Best Music Video (for \"Leave Me Alone\"), and was nominated for Album of the Year. Jackson received the special Award of Achievement at the 1989 American Music Awards for the album's commercial successes. It has been included in numerous lists of the greatest albums of all time and is praised as part of Jackson's influence on contemporary music.\nBad was Jackson's final collaboration with producer Quincy Jones, who had also worked on Off the Wall (1979) and Thriller. While Jackson had contributed a few songs to those albums, Jones encouraged him to write more for his next project. Reflecting on Jackson's growing personal struggles, Jones recalled: \"All the turmoil [in Jackson's life] was starting to mount up, so I said I thought it was time for him to do a very honest album.\" Jackson wanted to pursue a new direction, aiming for a harder-edged and more aggressive sound. Guitarist Steve Stevens recalled him expressing interest in rock bands like Mötley Crüe. Jackson was eager to find innovative sounds and was interested in new music technology. As a result, the production team used digital synthesizers, including FM synthesis, the Fairlight CMI, and the Synclavier PSMT, often layering synthesizers to create new sounds. The sessions also incorporated guitars, organs, drums, bass, percussion, saxophones, washboards and digital guitars. In Lily Rothman of Time's view, Jackson was more involved than ever in the artistic process of Bad.\nProgress was interrupted in July 1984 when Jackson joined his brothers on the Victory Tour. Recording resumed in January 1985 following his work on the charity single \"We Are the World\". Later that year, production paused again as Jackson worked on Disney's 4D film Captain EO (1986), which included an early version of the track \"Another Part of Me\". Recording began with Jones and the \"A team\" at Westlake in August 1986, which continued through to November, pausing while Jackson filmed the \"Bad\" music video. After the video was completed, recording at Westlake resumed in January 1987 and was completed by July. Jackson reportedly wrote around sixty songs and recorded thirty-three, wanting to release them all on a three-disc set. However, Jones encouraged him to narrow it to an eleven-track album. Jackson wrote all but two tracks: \"Just Good Friends\" was written by Terry Britten and Graham Lyle, and \"Man in the Mirror\" by Siedah Garrett and Glen Ballard.\nTo represent Jackson's shift from a youthful image to a tougher, streetwise persona, the title Bad was chosen, evoking the street slang meaning \"great\", as well as \"tough\" and \"courageous\". Jackson reinvented his look with black clothing, buckles, and metal-studded belts, projecting an edgier style. However, his changed appearance—including a lighter complexion and plastic surgery—sparked significant controversy, especially among American audiences. Jackson's skin had begun lightening as a result of vitiligo (which occurs in patches but was obscured by makeup) in the early 1980s, but the album w",
+   "collected_at": "2026-10-22T04:23:21+00:00"
+  },
+  {
+   "doc_id": "wiki-en-6393703",
+   "title": "Man in the Mirror: The Michael Jackson Story",
+   "url": "https://en.wikipedia.org/wiki/Man_in_the_Mirror:_The_Michael_Jackson_Story",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Man in the Mirror Michael Jackson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Man in the Mirror: The Michael Jackson Story is a 2004 biographical drama television film directed by Allan Moyle and written by Claudia Salter. It stars Flex Alexander as American pop star Michael Jackson, and follows his rise to fame and subsequent events. The film takes its title from one of Jackson's songs, \"Man in the Mirror\". Essentially a spiritual sequel to The Jacksons: An American Dream, which discussed the Jackson family as children and young adults, the film was primarily shot in Calgary, Alberta, Canada, and aired on VH1 on August 6, 2004, six months before Jackson's criminal trial was scheduled to begin.\n\n## Plot\nA depressing look at the life of Michael Jackson, following the success of his sixth album, Thriller, his broken relationship with his father Joseph, his sexual abuse allegations, his marriage and divorce to Lisa Marie Presley, the birth of his children and his eventual trial.\n\n## Award nominations\n2005 – Nominated NAACP Image Award Outstanding Actor in a Television Movie, Mini-Series or Dramatic Special – Flex Alexander.\n\n## Reception\nThe film originally aired on August 6, 2004, receiving a TV rating of TV-PG for language. The telefilm went on to receive generally negative reviews from both fans and critics alike as the film presented Michael Jackson in a very unflattering manner and did not represent most of the true story alongside criticizing the dialogue. Unlike The Jacksons: An American Dream, none of Jackson's songs are heard, only mentioned in the telefilm. Additionally, criticism was aimed at Flex's portrayal of Jackson due to their contrasting appearances.\nTelelvision critic Melaine Mcfarland of the Seattle Post-Intelligencer called the \"biopoem\" (as described by the director Allan Moyle) \"one of those tastelessly timed works meant to coax forth any sympathy we might have for Jackson's situation\".\nOn Rotten Tomatoes, the film holds a rating of 7% from 15 reviews with the consensus: \"Undone by its plodding sense of chronology and shallow storytelling, Man in the Mirror: The Michael Jackson Story never finds a compelling way to tell its subject's story.\"\n\n## Home media\nIt is available on DVD on February 8, 2005, where it is distributed by Paramount Home Entertainment and is rated PG-13 for some brief language and thematic elements by the MPAA.",
+   "collected_at": "2026-10-22T04:23:22+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T04:23:22+00:00"
+}
