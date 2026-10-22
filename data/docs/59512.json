@@ -1,0 +1,314 @@
+{
+ "song_id": 59512,
+ "full_title": "21st Century Schizoid Man by King Crimson",
+ "queries": [
+  "21st Century Schizoid Man King Crimson song",
+  "In the Court of the Crimson King King Crimson album",
+  "King Crimson band",
+  "King Crimson discography"
+ ],
+ "candidates": [
+  {
+   "title": "21st Century Schizoid Man",
+   "url": "https://en.wikipedia.org/?curid=4094632",
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "21st Century Schizoid Band",
+   "url": "https://en.wikipedia.org/?curid=3404556",
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Condensed 21st Century Guide to King Crimson",
+   "url": "https://en.wikipedia.org/?curid=13724836",
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "In the Court of the Crimson King",
+   "url": "https://en.wikipedia.org/?curid=822255",
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "USA (King Crimson album)",
+   "url": "https://en.wikipedia.org/?curid=993725",
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "The Court of the Crimson King",
+   "url": "https://en.wikipedia.org/?curid=8967450",
+   "query": "In the Court of the Crimson King King Crimson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Red (King Crimson album)",
+   "url": "https://en.wikipedia.org/?curid=977199",
+   "query": "In the Court of the Crimson King King Crimson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Discipline (King Crimson album)",
+   "url": "https://en.wikipedia.org/?curid=976132",
+   "query": "In the Court of the Crimson King King Crimson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "King Crimson discography",
+   "url": "https://en.wikipedia.org/?curid=4010370",
+   "query": "In the Court of the Crimson King King Crimson album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of King Crimson members",
+   "url": "https://en.wikipedia.org/?curid=60509297",
+   "query": "King Crimson band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Ian McDonald (musician)",
+   "url": "https://en.wikipedia.org/?curid=1605709",
+   "query": "King Crimson band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "King Crimson",
+   "url": "https://en.wikipedia.org/?curid=16616",
+   "query": "King Crimson band",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Islands (King Crimson album)",
+   "url": "https://en.wikipedia.org/?curid=974779",
+   "query": "King Crimson discography",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-59512",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 곡 설명",
+   "url": "https://genius.com/King-crimson-21st-century-schizoid-man-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This song is a commentary on the Vietnam War and a criticism of the politicians who were running it.\n\nSchizoid personality disorder is a personality disorder that renders the subject somewhat detached, apathetic, recluse in a fantasy world rather than tied to real connections.\n\nThe song acts as a kind of prophecy, predicting that men of the 21st century will all grow schizoid because of how conflicts like the Vietnam war destroy the innocence of entire generations.\n\nThe song was famously sampled in Kanye West’s “Power”.",
+   "collected_at": "2026-10-22T00:02:14+00:00"
+  },
+  {
+   "doc_id": "genius-song-510",
+   "title": "POWER by Kanye West — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-power-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Produced by Kanye and S1, “POWER” samples “21st Century Schizoid Man” by progressive British rock band King Crimson, the drums from the Cold Grits' rendition of “It’s Your Thing” (not the first time), and “Afroamerica” by Continent Number 6.\n\nDuring an interview with New York radio station Power 105.1, West said he spent thousands of hours working on this carefully-crafted song. “A song like ‘Power’ took 5,000 hours, like literally 5,000 man-hours to do this one record. That’s the amount of time I was putting into every song on the album,” West revealed.\n\nThe accompanying music video has received critical acclaim. Russian supermodel Irina Shayk, who sits in a chair in the video, has called it “a moving painting”.\n\nhttps://www.youtube.com/watch?v=L53gjP-TtGE\n\nGeorge Condo designed the cover art for the single. Condo also designed all five artworks for the album. The rolling head had been West’s Twitter profile picture since its release until 2018.",
+   "collected_at": "2026-10-22T00:02:18+00:00"
+  },
+  {
+   "doc_id": "genius-song-104944",
+   "title": "4D by Ateyaba — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Ateyaba-4d-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Intro du projet, remplie de punchlines subtiles et égotrips maîtrisés !\n\nLe sample de début : http://www.youtube.com/watch?v=8Ubc5_owhl0\n\nKanye West avait déjà utilisé cette instru sur le morceau Power",
+   "collected_at": "2026-10-22T00:02:18+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2336307",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2336307",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Someone who suffers from a Schizoid personality disorder is often apathetic, emotionally cold and tends to live in a fantasy world. A cause for this disorder could be “ unloving, neglectful[…] parenting[…]”. That being said the 21st century man will be severely damaged due to the horrible war in Vietnam in the 1960s, as result of the the events in the previous century and their result on their parent’s generation.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1544545",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1544545",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The imagery begins become more explicitly descriptive of war. Blood, barbed wire, rape of innocents (literally and metaphorically), and napalm are used to conjure images of the Vietnam War.\n\nThe “politician’s funeral pyre” is not a pyre for the politicians, but one they have set up for (a) the innocent Vietnamese or (b) the young men fighting the politician’s war. The image of a funeral pyre and the dignity it conveys (analagous to a Christian burial) is then mutated into the image of napalm being used on innocents.\n\non a side note, the word “innocents” sounds like “innocence”, implying that not only were literal innocent people raped, but also the innocence of both the soldiers, who returned with PTSD, and the American public, who watched the grueling horrors of the war on television.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1885381",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1885381",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The contrasting of the Cat’s foot, being small, and weak, with the strong brute force of the Iron Claw sets up the theme for this song which is talking about the Vietnamese Conflict.\n\nThe Vietnamese people are the Cat’s Foot, the weaker force and America, the Iron Claw is coming in and dominating.\n\nMay also be talking about the low-lying herb called Cat’s Foot being trodden on by the Iron Claw of the Americans",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4771832",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4771832",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As the song moves into the outro, the music becomes gradually faster and more chaotic, culminating in a screaming crescendo from the saxophone and guitar (played by Robert Fripp).\n\nThis is perhaps a musical representation of the chaos and fear pervading the Vietnam War, and the disorder it brewed in American society.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2340400",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2340400",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "A commentary on growing consumerism; after World War II, the populace of many Western nations were able to buy things that they didn’t need, such as faster cars or television sets. This line predicts this trend continuing, until people find that essentially all of their possessions do not actually add any value to their lives.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1544512",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1544512",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Possibly a reference to the Post Traumatic Stress Disorder that was suffered by many American soldiers returning from Vietnam.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1544584",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1544584",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The oxymoron of “death seed” is used to describe the “blind man’s greed” the greed of the politicians. The cause (seed) of the Vietnam War (the resultant death tree, if you will) is the greed of blind men, politicians. They have a blind fear of communism, and they are also blind to the futility and cost of the war that they are waging.\n\nAmerica’s greed comes into play in that they wanted to exploit Vietnam’s resources and manpower. They were STILL on their imperialist tip.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-1544516",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/1544516",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Tying the preceding and succeeding lines together: PTSD patients have severe paranoia, as do some schizoid personality disorder patients.\n\nParanoia’s poison door is also a metaphor for the evils unleashed by the paranoia of state leaders. The Vietnam War was a result of the U.S.A.’s attempts to contain the spread of communism during the Cold War– an exemplary case of paranoia.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-2340392",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/2340392",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Poets starving” is in reference to a perceived growing de-emphasis on arts, particularly the death of spoken word poetry that came out of the Beatnik movement. The fact that society no longer values the poets' contributions leave them starving.\n\n“Children bleed” is another reference to Vietnam (or military conflict in general), as it’s generally young men who are on the front lines of war.\n\nFurthermore, the fact that, in the late ‘60s, poets are starving (and bound to extinction) and children are bleeding is an omen of how, 30+ years later, 21st century grown men will all likely be schizoids.",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "genius-ann-4413862",
+   "title": "21st Century Schizoid Man by King Crimson — Genius 커뮤니티 주석",
+   "url": "https://genius.com/4413862",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In this verse, the “twenty-first century schizoid man” refers to vice president Spiro Agnew under President Richard Nixon.\n\nHe was considered a political joke at first. He became the voice of the silent majority.\n\nFond of verbiage such as “pusillanimous pussyfooters,” “nattering nabobs of negativism” (written by Safire) and “hopeless, hysterical hypochondriacs of history.”\n\nA man without an identity?",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "wiki-en-4094632",
+   "title": "21st Century Schizoid Man",
+   "url": "https://en.wikipedia.org/wiki/21st_Century_Schizoid_Man",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"21st Century Schizoid Man\" is a song by the progressive rock band King Crimson, released in October 1969 as the opening track on their debut album In the Court of the Crimson King. Often regarded as the group's signature song, it was described by Rolling Stone as \"a seven-and-a-half-minute statement of purpose: rock power, jazz spontaneity, and classical precision harnessed in the service of a common aim\" and as an early example of heavy metal.\n\n## Lyrical content\nThe lyrics of \"21st Century Schizoid Man\" were written by Peter Sinfield and consist chiefly of disconnected phrases which present a series of images in a fixed pattern. The first line of each verse consists of two short phrases, while the second line is a single, more specific image, and the third is a longer phrase or a full sentence. The fourth and last line of each verse is the song's title.\nThe song criticizes the Vietnam War with the lyrics \"Politicians' funeral pyre/Innocents raped with napalm fire\" and \"death seed\", which according to Sinfield refers to a \"harvest of bad things\" created by the use of Agent Orange. The line \"Cat's foot, iron claw\" refers to the French fable \"The Monkey and the Cat\".\nBefore a live performance of the song on 14 December 1969 (later included on the live album Epitaph), guitarist Robert Fripp sarcastically remarked that the song was dedicated to then-Vice President of the United States Spiro Agnew, \"an American political personality whom we all know and love dearly.\"\n\n## Musical structure\nThe eerie intro sound was created by woodwind and keyboard player Ian McDonald pressing his forearm onto the keys of the studio's bellows-driven reed organ, causing the instrument to malfunction and \"wheeze\" unpredictably.\nThe song proper begins with a heavy adagio C minor hexatonic riff in 4/4 played in unison by McDonald on alto saxophone and Robert Fripp on overdriven electric guitar, over a pedal point bass from Greg Lake, until the last three notes, which the bass follows. The first six notes were composed by Lake and the final three longer ones – mostly played as power chords – were added by McDonald. The riff is interspersed with heavily distorted vocals, sung by Lake, accompanied only by staccato C minor seventh chords from Fripp. After two verses the song transitions, via an accelerando on six repeats of the final three power chords of the riff, into a lengthy allegro instrumental middle section in 6/8 called \"Mirrors\".\n\"Mirrors\" begins with an alternately rising and falling syncopated theme written by Fripp, with saxophone and guitar still playing in unison, before moving into a second section written by McDonald during his army band days called \"Three Score and Four\", which features an upbeat jazz saxophone riff overlaid with long, sustained guitar notes. \nNext comes Robert Fripp's dissonant and almost atonal guitar solo, which was rated number 82 in Guitar World's list of the \"Top 100 Greatest Guitar Solos\" in 2008. Louder Sound ranked the solo at No. 56 in its \"100 greatest guitar solos in rock\" poll in 2018. Fripp recorded his solo on 4 August 1969 as an overdub with an alternating down-up fingerpicking technique. It is followed by a double tracked alto saxophone solo from Ian McDonald. McDonald believed that his earlier attempts at the solo were unsatisfactory, so he recorded the solo in a crouching position, believing that it would add a sense of \"angst\" to his playing. \nAfter a reprise of \"Three Score and Four\", the song transitions immediately into a \"start-stop\" section written by Fripp consisting of sixteenth-note lines played by the guitar and saxophone in unison once again, accompanied by snare drum and pedal point bass guitar. Fripp explained to Guitar Player magazine in 1974: \"It's all picked down-up. The basis of the picking technique is to strike down on the on-beat and up on the off-beat. Then one must learn to reverse that. I'll generally use a downstroke on the down-beat except where I wish to accent a phrase in a particular way or create a certain kind of tension by confusing accents, in which case I might begin a run on the upstroke.\"\nAfter a reprise of the main riff and a final verse, the song concludes with an abstract chaotic outro with no discernible meter, inspired by the Duke Ellington Orchestra.\n\n## Reception and legacy\nMelody Maker wrote in a 1969 review that the song was \"brutally exciting\" and contributed to the \"tremendous impact\" of In the Court of the Crimson King. In 2006, Pitchfork ranked \"21st Century Schizoid Man\" at number 104 on its list of \"The 200 Greatest Songs of the 1960s\", with Joe Tangari calling it a \"seven-minute hellstorm of gonzo guitar, shifting meters, and nasty sax\".\nThe song has been described as heavy metal, jazz-rock and progressive rock, and is considered to be an influence on the later development of progressive metal and industrial music.\nBad Religion's 1990 song \"21st Century (Digital Boy)\" pays homage to \"21st Century Schizoid Man\", both in the title and by incorporating some words from the original song.\n\n## Sampling lawsuit\nAmerican rapper Kanye West sampled \"21st Century Schizoid Man\" on the song \"Power\" from his 2010 album My Beautiful Dark Twisted Fantasy. Declan Colgan Music Ltd, the owners of the mechanical licence for \"21st Century Schizoid Man\", sued Universal Music Group in 2022, alleging that West had originally sampled the song without a licence and that Universal thus owed them unpaid royalties. The case was settled in May 2024.\n\n## Personnel\nRobert Fripp – electric guitar\nIan McDonald – alto saxophone, reed organ\nGreg Lake – bass guitar, vocals\nMichael Giles – drums\nPeter Sinfield – lyrics",
+   "collected_at": "2026-10-22T00:02:19+00:00"
+  },
+  {
+   "doc_id": "wiki-en-822255",
+   "title": "In the Court of the Crimson King",
+   "url": "https://en.wikipedia.org/wiki/In_the_Court_of_the_Crimson_King",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "21st Century Schizoid Man King Crimson song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "In the Court of the Crimson King (subtitled An Observation by King Crimson) is the debut studio album by English progressive rock band King Crimson, released on 10 October 1969, by Island Records. Often regarded as the first true progressive rock album, it combined rock music influences with elements of jazz, classical, and symphonic music while describing the devastating effects of war and conflict, societal alienation and disillusionment, the perceived futility of human efforts against powerful, corrupt forces, unchecked authority and corrupt leadership.\nIn the Court of the Crimson King was King Crimson's most commercially successful album, and is widely lauded as one of the greatest progressive rock albums ever released. It reached number five on the UK Albums Chart and number 28 on the US Billboard 200, where it was certified Gold by the Recording Industry Association of America (RIAA). In 2015, the album was ranked number 2 on Rolling Stone's list of the \"50 Greatest Prog Rock Albums of All Time\", behind 1973's The Dark Side of the Moon by Pink Floyd.\nThe music on In the Court of the Crimson King is considered by critics to be stylistically diverse and rhythmically complex. John Cunningham of WhatCulture said the album \"threw the bluesy sound of rock at the time out the window. In its place, the group displayed a psychedelic hybrid style composed of acid rock, jazz and classical overtones.\" Sean Murphy of PopMatters assessed: \"This was not a pose, and it was not reactionary; it still manages to seem somehow ahead of its time as well as—it must be said—out of time. Of course, it came out of an era and the minds from which it was conceived, a dark, sensitive, and undeniably psychedelic space.\" He said that musically, the album \"speaks from the underground, but is grounded in history and looks forward, not backward\". According to music historian Jeff Gold, \"King Crimson abandoned most of rock's R&B roots to embrace a kind of guitar and Mellotron-based, crypto-classical style that went well beyond what Procol Harum and the Moody Blues had previously attempted.\" The album contains what music critic Jim DeRogatis describes as \"symphonic arrangements,\" with flute and saxophone sections performed by Ian McDonald. His Mellotron is said to be the \"dominant\" instrument on the album, and is described as \"fierce and overpowering\". Robert Fripp's guitar work has been characterized as \"strangely [fusing] elegant classical, Hendrix-like rock explosions, and jazz noodling.\" Lake's voice has been described as \"plaintive.\" The album's lyrics have been described as \"portentous,\" and explore socially conscious themes like war, societal collapse and alienation. They have been characterized as being \"filled with dark and doom-laden visions\". Gold also noted that the lyrics consist of \"oblique wordplay\".\n\"21st Century Schizoid Man\" has been called \"perhaps the first alternative anthem\" by Manish Agarwal of Time Out, and DeRogatis said Fripp \"never rocked harder\" than he did on the track, likening the stylings to heavy metal. The song \"I Talk to the Wind\" was written for King Crimson predecessor group Giles, Giles and Fripp (the only song on the album for which this was the case), but was retained by King Crimson in order to show the group's soft side. According to lyricist Peter Sinfield, the song was influenced by Joni Mitchell; in a 1997 interview, he said it is still his favourite lyric that he ever wrote. Agarwal described \"Epitaph\" as a ballad. He described \"Moonchild\" as a \"spooky pastoral love song\". The song contains what is described as an \"improvised ambient-jazz interlude.\" The album's title track is said to invoke a \"medieval\" atmosphere, and contains what has been characterized as \"folky arabesques, bombastic drum rolls, and baroque flute.\" The track was written by keyboardist/woodwinds player Ian McDonald and Sinfield for their earlier group The Creation, and started as a country and western song before its final progressive rock configuration.\nIn the Court of the Crimson King was released on 10 October 1969. The album reached No. 5 on the UK Albums Chart and No. 28 on the US Billboard 200, where it was certified Gold by the Recording Industry Association of America (RIAA) for equivalent sales of 500,000 units in the United States. The album also charted within the top 10 of the Australian Album Chart, and charted within Canada and Japan.\nIn the Court of the Crimson King was reissued several times in the 1980s and 1990s through Polydor and E.G. Records, with pressings made from copies that were several generations removed from the stereo sub-master tape. This resulted in sub-par audio quality and audible tape hiss. While supervising a mastering cut, Ian McDonald discovered that the copy master had a problem on the right track, and because the first generation master tapes were missing since 1969, this problem was compensated for by EQ until 2002. Fripp speculated that the problem was caused by incompetent master",
+   "collected_at": "2026-10-22T00:02:20+00:00"
+  }
+ ],
+ "collected_at": "2026-10-22T00:02:20+00:00"
+}

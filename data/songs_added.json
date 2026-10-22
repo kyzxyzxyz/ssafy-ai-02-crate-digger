@@ -601,5 +601,98 @@
     "source": "genius (화면에서 추가)",
     "collected_at": "2026-10-21T13:17:23+00:00",
     "youtube_url": "https://www.youtube.com/watch?v=zdiLkIvdS0c"
+  },
+  {
+    "id": 59512,
+    "title": "21st Century Schizoid Man",
+    "artist": "King Crimson",
+    "featured_artists": [],
+    "full_title": "21st Century Schizoid Man by King Crimson",
+    "url": "https://genius.com/King-crimson-21st-century-schizoid-man-lyrics",
+    "youtube_url": "https://www.youtube.com/watch?v=7OvW8Z7kiws",
+    "album": "In the Court of the Crimson King",
+    "release_date": "1969-10-10",
+    "release_year": 1969,
+    "genre": "미지정",
+    "seed_artist": "King Crimson",
+    "language": "en",
+    "producers": [
+      "King Crimson"
+    ],
+    "writers": [
+      "Robert Fripp",
+      "Michael Giles",
+      "Greg Lake",
+      "Ian McDonald",
+      "Peter Sinfield"
+    ],
+    "credits": {
+      "Mixed At": [
+        "Wessex Studios, London, UK"
+      ],
+      "Lyricist": [
+        "Peter Sinfield"
+      ],
+      "Graphic Design": [
+        "Barry Godber"
+      ],
+      "Assistant Engineer": [
+        "Tony Page"
+      ],
+      "Recording Engineer": [
+        "Robin Thompson"
+      ],
+      "Electric Guitar": [
+        "Robert Fripp"
+      ],
+      "Bass Guitar": [
+        "Greg Lake"
+      ],
+      "Alto Saxophone": [
+        "Ian McDonald"
+      ],
+      "Vocals": [
+        "Greg Lake"
+      ],
+      "Label": [
+        "Island Records"
+      ],
+      "Drums": [
+        "Michael Giles"
+      ]
+    },
+    "recording_location": "Wessex Sound Studios, Highbury, Islington, Inner London, England, United Kingdom",
+    "pageviews": 391594,
+    "art_url": "https://images.genius.com/5ab3d7c714b424e30f9f2a592d257298.932x932x1.png",
+    "art_thumb": "https://images.genius.com/5ab3d7c714b424e30f9f2a592d257298.300x300x1.png",
+    "art_colors": [
+      "#7f7f7f",
+      "#424242"
+    ],
+    "description": "This song is a commentary on the Vietnam War and a criticism of the politicians who were running it.\n\nSchizoid personality disorder is a personality disorder that renders the subject somewhat detached, apathetic, recluse in a fantasy world rather than tied to real connections.\n\nThe song acts as a kind of prophecy, predicting that men of the 21st century will all grow schizoid because of how conflicts like the Vietnam war destroy the innocence of entire generations.\n\nThe song was famously sampled in Kanye West’s “Power”.",
+    "samples": [],
+    "interpolates": [],
+    "sampled_in": [
+      {
+        "id": 510,
+        "title": "POWER",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-power-lyrics",
+        "release_year": 2010,
+        "pageviews": 2841282,
+        "art_url": "https://images.genius.com/76b41f6929cad58bc1f1da986acb6dd3.300x300x1.jpg"
+      },
+      {
+        "id": 104944,
+        "title": "4D",
+        "artist": "Ateyaba",
+        "url": "https://genius.com/Ateyaba-4d-lyrics",
+        "release_year": 2012,
+        "pageviews": 11797,
+        "art_url": "https://images.genius.com/1583e47415c17c007f18416d1d5ff2e0.300x300x1.jpg"
+      }
+    ],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-22T00:02:08+00:00"
   }
 ]
