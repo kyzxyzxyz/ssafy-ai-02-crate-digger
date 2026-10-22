@@ -1,6 +1,6 @@
 """Crate Digger — 샘플링 원곡 탐색 RAG 서비스 (Streamlit 진입점).
 
-화면: 💬 대화(F2009) / 🌳 샘플 트리(F2010), 사이드바 🔎 조건 탐색(F2011), 진행 상태·안내(F2012)
+화면: 💬 대화(F2009) / 🌳 샘플 트리(F2010) / 🎬 제작 비하인드 · 크레딧, 사이드바 🔎 조건 탐색(F2011), 진행 상태·안내(F2012)
 """
 import logging
 import os
@@ -17,7 +17,7 @@ from src.store.chroma_store import StoreError
 from src.ui import theme
 
 ROOT = Path(__file__).resolve().parent
-VIEWS = ["💬 대화", "🌳 샘플 트리"]  # 조건 탐색은 사이드바
+VIEWS = ["💬 대화", "🌳 샘플 트리", "🎬 제작 비하인드 · 크레딧"]  # 조건 탐색은 사이드바
 EXAMPLES = ["이 곡이 샘플링한 원곡은 뭐야?", "이 곡 프로듀서는 누구고 어떻게 만들어졌어?", "원곡의 어느 부분을 어떻게 가져다 썼어?"]
 
 st.set_page_config(page_title="Crate Digger", page_icon="💿", layout="wide")
@@ -123,6 +123,37 @@ def song_header(rec):
     c3.link_button("Genius", rec["url"], width="stretch")
     if play and yt:
         st.video(yt)
+
+
+def _md(text):
+    return text.replace("$", "\\$")  # Streamlit 마크다운은 $…$를 수식으로 바꾼다
+
+
+def behind_panel(rec):
+    """이미 수집한 Genius 곡 설명·아티스트 검증 주석과 크레딧 (새로 수집하지 않는다)."""
+    from src.service.behind import load_behind
+    b = load_behind(rec)
+    left, right = st.columns([3, 2], gap="large")
+    with left:
+        with st.container(border=True):
+            st.markdown("**곡 설명** · Genius")
+            if b["about"]:
+                st.markdown(_md(b["about"]))
+            else:
+                st.caption("Genius 곡 설명이 없습니다.")
+        for v in b["verified"]:
+            with st.container(border=True):
+                link = f" · [원문]({v['url']})" if v.get("url") else ""
+                st.markdown(f"**✔ {v['author']}** · 아티스트가 직접 쓴 설명 (Genius 검증){link}")
+                st.markdown(_md(v["text"]))
+        st.caption("Genius 원문을 그대로 보여 줍니다.")
+    with right, st.container(border=True):
+        st.markdown("**크레딧**")
+        if not b["credits"]:
+            st.caption("크레딧 정보가 없습니다.")
+        for group, rows in b["credits"]:
+            st.markdown(f"**{group}**")
+            st.markdown("\n".join(f"- {role}: {_md(', '.join(names))}" for role, names in rows))
 
 
 def run_collect(rec, add_id=None):
@@ -269,13 +300,7 @@ if view == VIEWS[0]:
             else:
                 st.markdown(msg["content"])
 
-    question = st.chat_input(f"{rec['title']}에 대해 물어보세요")
-    if not history and not question:
-        st.caption("예시 질문")
-        cols = st.columns(len(EXAMPLES))
-        for col, ex in zip(cols, EXAMPLES):
-            if col.button(ex, width="stretch"):
-                question = ex
+    question = st.chat_input(f"{rec['title']}에 대해 물어보세요") or ss.pop("example_q", None)
 
     if question:
         with st.chat_message("user"):
@@ -283,38 +308,49 @@ if view == VIEWS[0]:
         with st.chat_message("assistant"):
             pairs = [(history[i]["content"], history[i + 1]["content"]) for i in range(0, len(history) - 1, 2)]
             result = {}
-            with st.status("근거 검색 중…", expanded=False) as status:
+            slot = st.empty()  # 성공하면 진행 표시를 지우고, 실패할 때만 남긴다
+            with slot.status("근거 검색 중…", expanded=False) as status:
                 try:
                     for node, update in rag.stream(rec["id"], question, history=pairs):
                         result.update(update)
                         if node == "retrieve":
                             status.update(label=f"근거 {len(update['evidences'])}개 검색 완료 · 답변 생성 중…")
-                    status.update(label=f"답변 완료 · 검색된 근거 {len(result['evidences'])}개", state="complete")
                 except Exception as e:  # noqa: BLE001
                     status.update(label="답변 생성 실패", state="error")
                     friendly_error(e)
             if result.get("answer"):
+                slot.empty()
                 st.markdown(result["answer"])
                 render_evidence(result["cited"])
                 history += [{"role": "user", "content": question, "cited": []},
                             {"role": "assistant", "content": result["answer"], "cited": result["cited"]}]
 
+    # 예시 질문은 화면을 오가도 계속 보이게 하고, 이 곡에서 이미 물어본 질문만 뺀다
+    asked = {m["content"] for m in history if m["role"] == "user"}
+    remaining = [ex for ex in EXAMPLES if ex not in asked]
+    if remaining:
+        st.caption("예시 질문")
+        for col, ex in zip(st.columns(len(remaining)), remaining):
+            col.button(ex, width="stretch", on_click=ss.__setitem__, args=("example_q", ex))
+
 # ---------------- 🌳 샘플 트리 (F2010) ----------------
 
-else:
+elif view == VIEWS[1]:
     from src.service.lineage import build_lineage
     from src.service.media import fill_youtube
 
     if rec["id"] not in ss.lineages:
-        with st.status("샘플 트리 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
+        slot = st.empty()  # 성공하면 진행 표시를 지우고, 실패할 때만 남긴다
+        with slot.status("샘플 트리 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
             try:
                 tree = build_lineage(rag, rec, songs)
                 fill_youtube(tree["up"] + tree["down"], rag.cfg)  # 듣기 링크가 아직 없는 관계 곡만 Genius로 채운다
                 ss.lineages[rec["id"]] = tree
-                status.update(label="샘플 트리 완성", state="complete")
             except Exception as e:  # noqa: BLE001
                 status.update(label="샘플 트리 생성 실패", state="error")
                 friendly_error(e)
+        if rec["id"] in ss.lineages:
+            slot.empty()
     lineage = ss.lineages.get(rec["id"])
 
     def relation_card(r):
@@ -367,3 +403,8 @@ else:
                     relation_card(r)
         else:
             st.caption("Genius에 기록된, 이 곡을 샘플링한 주요 곡이 없습니다.")
+
+# ---------------- 🎬 제작 비하인드 · 크레딧 ----------------
+
+else:
+    behind_panel(rec)

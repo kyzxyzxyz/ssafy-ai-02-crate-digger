@@ -98,12 +98,12 @@ div[data-testid="stVerticalBlock"][class*="Border"] {
 [data-testid="stForm"] { background: var(--glass); backdrop-filter: blur(14px); border:1px solid var(--line); border-radius: 18px; }
 [data-testid="stStatusWidget"], [data-testid="stStatus"] details { border-radius: 12px; }
 
-/* 버튼 */
-.stButton > button p, .stLinkButton > a p { white-space: nowrap; }
-.stButton > button, .stFormSubmitButton > button, .stLinkButton > a {
+/* 버튼 (help 툴팁이 있으면 버튼이 한 겹 더 감싸져 '>'로는 안 잡혀서 자손 선택자로) */
+.stButton button p, .stLinkButton a p { white-space: nowrap; }
+.stButton button, .stFormSubmitButton button, .stLinkButton a {
   border-radius: 999px !important; border:1px solid var(--line) !important; background: rgba(255,255,255,.06) !important; }
-.stButton > button:hover, .stLinkButton > a:hover { border-color: var(--accent) !important; color: var(--accent) !important; }
-.stButton > button[kind="primary"], .stFormSubmitButton > button { background: var(--accent) !important; color:#111 !important;
+.stButton button:hover, .stLinkButton a:hover { border-color: var(--accent) !important; color: var(--accent) !important; }
+.stButton button[kind="primary"], .stFormSubmitButton button { background: var(--accent) !important; color:#111 !important;
   border-color: var(--accent) !important; font-weight:700; }
 
 /* 섹션 제목·관계 카드 */
@@ -133,6 +133,8 @@ div[data-testid="stVerticalBlock"][class*="Border"] {
   background: color-mix(in srgb, var(--accent) 14%%, var(--glass)); border:1px solid color-mix(in srgb, var(--accent) 45%%, transparent); }
 .sl-center img { width:56px; height:56px; border-radius:12px; object-fit:cover; }
 .sl-center b { font-size:1.05rem; }
+/* 한글 라벨은 넓은 자간이 어색하고, 제목과 붙어 보여서 간격을 둔다 */
+.sl-center .sl-eyebrow { letter-spacing:.04em; margin-right:.6rem; vertical-align: middle; }
 .sl-genres { font-size:.76rem; color: var(--muted); margin:.15rem 0 .25rem; }
 """
 
