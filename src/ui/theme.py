@@ -56,7 +56,8 @@ html, body { background: #08080c; }
 [data-testid="stSidebarHeader"] { position: absolute; top: .55rem; right: .6rem; height: auto; min-height: 0;
   padding: 0; margin: 0; z-index: 2; }
 [data-testid="stSidebarUserContent"] { padding-top: 1.1rem; }
-.sl-brand { display:flex; align-items:center; gap:.55rem; font-weight:800; font-size:1.25rem; letter-spacing:-.02em; margin-bottom:.75rem; }
+.sl-brand { display:flex; align-items:center; gap:.7rem; font-weight:850; font-size:1.75rem; letter-spacing:-.03em;
+  line-height:1.1; margin-bottom:.85rem; }
 .sl-side-now { display:flex; gap:.7rem; align-items:center; padding:.6rem; margin:.4rem 0 .2rem;
   border:1px solid var(--line); border-radius:14px; background: rgba(255,255,255,.04); }
 .sl-side-now img { width:52px; height:52px; border-radius:10px; object-fit:cover; }
@@ -106,6 +107,16 @@ div[data-testid="stVerticalBlock"][class*="Border"] {
 .stButton button[kind="primary"], .stFormSubmitButton button { background: var(--accent) !important; color:#111 !important;
   border-color: var(--accent) !important; font-weight:700; }
 
+/* 화면 전환(대화·샘플 트리·비하인드): 다른 버튼과 같은 둥근 알약 모양, 선택된 것은 강조색 */
+[data-testid="stButtonGroup"] [role="radiogroup"] { gap: .5rem; flex-wrap: wrap; }
+[data-testid="stButtonGroup"] button[data-variant="segmented_control"] { border-radius: 999px !important;
+  border: 1px solid var(--line) !important; background: rgba(255,255,255,.06) !important; color: #fff !important;
+  padding: .45rem 1.1rem !important; margin: 0 !important; box-shadow: none !important; }
+[data-testid="stButtonGroup"] button[data-variant="segmented_control"]:hover { border-color: var(--accent) !important;
+  color: var(--accent) !important; }
+[data-testid="stButtonGroup"] button[data-variant="segmented_control"][data-selected="true"] {
+  background: var(--accent) !important; border-color: var(--accent) !important; color: #111 !important; font-weight: 700; }
+
 /* 섹션 제목·관계 카드 */
 /* 섹션 제목: 배경 블러와 겹쳐도 읽히게 어두운 띠 + 큰 흰 글씨 + 강조색 배지 (h3는 Streamlit이 크기를 덮어써 div로) */
 .sl-section { display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; margin: 2rem 0 1rem; padding: .8rem 1.1rem;
@@ -129,6 +140,7 @@ div[data-testid="stVerticalBlock"][class*="Border"] {
   border:1px solid var(--line); color: var(--muted); }
 .sl-tag.ok { color:#fff; border-color: color-mix(in srgb, var(--accent) 65%%, transparent);
   background: color-mix(in srgb, var(--accent) 18%%, transparent); }
+.sl-tag.warn { color:#ffd08a; border-color: rgba(255, 176, 64, .55); background: rgba(255, 176, 64, .14); }
 .sl-center { display:flex; align-items:center; gap:1rem; padding:.9rem 1.1rem; margin:.6rem 0; border-radius:18px;
   background: color-mix(in srgb, var(--accent) 14%%, var(--glass)); border:1px solid color-mix(in srgb, var(--accent) 45%%, transparent); }
 .sl-center img { width:56px; height:56px; border-radius:12px; object-fit:cover; }
@@ -145,19 +157,17 @@ def inject(art_url, colors):
     return f"<style>{style}</style>"
 
 
-def _chip(text, ok=False, img=None):
+def _chip(text, img=None):
     pic = f"<img src='{escape(img, quote=True)}' alt=''>" if img else ""
-    return f"<span class='sl-chip{' ok' if ok else ''}'>{pic}{escape(text)}{' ✔' if ok else ''}</span>"
+    return f"<span class='sl-chip'>{pic}{escape(text)}</span>"
 
 
 def hero(rec):
     year = rec.get("release_year") or "연도 미상"
     sub = " · ".join(escape(str(x)) for x in (rec.get("album") or "앨범 정보 없음", year, rec.get("genre")) if x)
     producers = "".join(_chip(p) for p in rec.get("producers", [])[:6]) or _chip("정보 없음")
-    samples = "".join(_chip(f"{s['title']} — {s['artist']}", ok=bool(s.get("mb_verified")), img=s.get("art_url"))
+    samples = "".join(_chip(f"{s['title']} — {s['artist']}", img=s.get("art_url"))
                       for s in rec.get("samples", [])[:6]) or _chip("없음")
-    note = ("<div class='sl-note'>✔ Genius와 MusicBrainz 모두에 기록된 샘플링</div>"
-            if any(s.get("mb_verified") for s in rec.get("samples", [])) else "")
     cover = rec.get("art_url") or ""
     return f"""
 <div class='sl-hero'>
@@ -169,9 +179,173 @@ def hero(rec):
     <div class='sl-sub'>{sub}</div>
     <div class='sl-row'><span class='sl-label'>PRODUCED BY</span>{producers}</div>
     <div class='sl-row'><span class='sl-label'>SAMPLES</span>{samples}</div>
-    {note}
   </div>
 </div>"""
+
+
+HOME_CSS = """
+<style>
+.sl-home { margin: .4rem 0 1.4rem; }
+.sl-home-top { display:flex; gap:2.5rem; align-items:center; flex-wrap:wrap; }
+.sl-home-text { flex: 1 1 420px; min-width:0; }
+/* 턴테이블: 홈 꼭대기에서 LP판이 천천히 돈다. 판(홈·라벨)만 돌고 빛 반사·톤암은 고정이라 실제로 도는 것처럼 보인다 */
+.sl-deck { position:relative; flex:none; width: clamp(200px, 25vw, 300px); aspect-ratio:1; margin: 1rem 2.6rem 0 0; }
+.sl-vinyl { position:absolute; inset:0; border-radius:50%;
+  background: repeating-radial-gradient(circle at 50% 50%, #0c0c10 0 1.6px, #19191f 1.6px 3.2px);
+  box-shadow: 0 30px 60px -20px rgba(0,0,0,.9), 0 0 0 2px rgba(255,255,255,.05), inset 0 0 0 6px #08080b;
+  animation: sl-lp-spin 5.5s linear infinite; }
+.sl-vinyl .label { position:absolute; inset:32%; border-radius:50%; background:#222 center / cover no-repeat;
+  box-shadow: 0 0 0 3px #0c0c10, 0 0 0 5px color-mix(in srgb, var(--accent) 70%, transparent); }
+.sl-vinyl .label::after { content:""; position:absolute; inset:46%; border-radius:50%; background:#08080c;
+  box-shadow: 0 0 0 2px rgba(255,255,255,.25); }
+.sl-deck::after { content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none;
+  background: conic-gradient(from 20deg, transparent 0 8%, rgba(255,255,255,.13) 13%, transparent 20% 58%,
+    rgba(255,255,255,.09) 63%, transparent 70% 100%); mix-blend-mode: screen; }
+.sl-arm { position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.6)); }
+@keyframes sl-lp-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .sl-vinyl { animation: none; } }
+@media (max-width: 640px) { .sl-deck { width: 180px; margin: 0 auto; } }
+.sl-home .sl-title { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+.sl-home .lead { font-size: 1.08rem; color: rgba(255,255,255,.86); max-width: 46rem; line-height: 1.6; margin-top: .3rem;
+  text-shadow: 0 2px 14px rgba(0,0,0,.65); }
+.sl-stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap:.7rem; margin-top: 1.3rem; }
+.sl-stat { padding:.85rem 1rem; border-radius:16px; background: var(--glass); backdrop-filter: blur(14px); border:1px solid var(--line); }
+.sl-stat b { display:block; font-size:1.7rem; font-weight:850; color:#fff; letter-spacing:-.02em; }
+.sl-stat span { font-size:.8rem; color: var(--muted); }
+.sl-how { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:.7rem; margin-top:.9rem; }
+.sl-how div { padding:.8rem 1rem; border-radius:14px; background: rgba(255,255,255,.04); border:1px solid var(--line);
+  font-size:.88rem; color: rgba(255,255,255,.82); line-height:1.5; }
+.sl-how b { color: var(--accent); }
+/* 둘러보기 카드: 카드 전체가 버튼 (투명 st.button을 카드 위에 덮는다) */
+.sl-feat { padding:.7rem; border-radius:18px; background: var(--glass); backdrop-filter: blur(14px); border:1px solid var(--line);
+  transition: border-color .15s, transform .15s; }
+.sl-feat img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:12px; display:block;
+  box-shadow: 0 14px 30px -14px rgba(0,0,0,.85); }
+.sl-feat b { display:block; margin-top:.6rem; font-size:1rem; color:#fff; line-height:1.25;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sl-feat small { display:block; font-size:.8rem; color: var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sl-feat .m { display:flex; gap:.3rem; flex-wrap:wrap; margin-top:.45rem; }
+[class*="st-key-feat-"] { position: relative; }
+[class*="st-key-feat-"] [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
+[class*="st-key-feat-"]:hover .sl-feat { border-color: var(--accent); transform: translateY(-2px); }
+[class*="st-key-feat-"] [class*="st-key-open-"] { position:absolute; inset:0; margin:0; z-index:2;
+  width:100% !important; height:100% !important; max-width:none !important; }
+[class*="st-key-feat-"] [class*="st-key-open-"] .stButton, [class*="st-key-feat-"] [class*="st-key-open-"] button {
+  width:100% !important; height:100% !important; opacity:0; cursor:pointer; }
+.sl-orig { display:flex; gap:.8rem; align-items:center; }
+.sl-orig img, .sl-orig .ph { width:58px; height:58px; border-radius:10px; object-fit:cover; flex:none; }
+.sl-orig .ph { background: rgba(255,255,255,.06); display:grid; place-items:center; font-size:1.3rem; }
+.sl-orig b { display:block; font-size:.95rem; color:#fff; line-height:1.25; }
+.sl-orig small { color: var(--muted); font-size:.78rem; }
+.sl-orig .cnt { display:inline-block; margin-top:.25rem; font-size:.72rem; font-weight:700; padding:.1rem .5rem;
+  border-radius:999px; color:#111; background: var(--accent); }
+.sl-by-h { font-size:.7rem; font-weight:700; letter-spacing:.12em; color: var(--muted); margin:.7rem 0 .15rem;
+  padding-top:.6rem; border-top:1px solid var(--line); }
+/* 이 원곡을 샘플링한 곡 한 줄: 줄 전체가 버튼 (사이드바 검색 결과와 같은 방식) */
+.sl-by { display:flex; gap:.6rem; align-items:center; padding:.35rem .4rem; border-radius:10px; transition: background .15s; }
+.sl-by img, .sl-by .ph { width:34px; height:34px; border-radius:7px; object-fit:cover; flex:none; }
+.sl-by .ph { background: rgba(255,255,255,.08); display:grid; place-items:center; font-size:.9rem; }
+.sl-by .tx { min-width:0; flex:1; }
+.sl-by b { display:block; font-size:.86rem; color:#fff; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sl-by small { display:block; font-size:.72rem; color: var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sl-by .go { flex:none; color: var(--muted); font-size:1.1rem; }
+[class*="st-key-by-"] { position: relative; gap: 0 !important; }
+[class*="st-key-by-"] [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
+[class*="st-key-by-"]:hover .sl-by { background: rgba(255,255,255,.07); }
+[class*="st-key-by-"]:hover .sl-by .go { color: var(--accent); }
+[class*="st-key-by-"] [class*="st-key-bygo-"] { position:absolute; inset:0; margin:0; z-index:2;
+  width:100% !important; height:100% !important; max-width:none !important; }
+[class*="st-key-by-"] [class*="st-key-bygo-"] .stButton, [class*="st-key-by-"] [class*="st-key-bygo-"] button {
+  width:100% !important; height:100% !important; opacity:0; cursor:pointer; }
+.sl-album img, .sl-album .ph { width:72px; height:72px; border-radius:12px; }
+.sl-album b { font-size:1.05rem; }
+/* 원곡 카드들이 같은 줄에서 높이가 달라 보이지 않게 */
+[class*="st-key-orig-"] { height: 100%; }
+</style>
+"""
+
+
+def _turntable(art):
+    """홈 오른쪽의 LP판: 라벨 자리에 대표 곡 앨범아트, 위에 고정된 톤암."""
+    label = f" style=\"background-image:url('{escape(art, quote=True)}')\"" if art else ""
+    # 판과 같은 좌표(0~100, 중심 50,50)로 그린다. 축은 판 밖 오른쪽 위, 바늘(헤드셸 끝)은 라벨(반지름 18) 밖
+    # 홈이 있는 곳(중심에서 약 32)에 닿는다
+    arm = ("<svg class='sl-arm' viewBox='0 0 100 100' aria-hidden='true'>"
+           "<circle cx='104' cy='6' r='8' fill='#2a2a31' stroke='rgba(255,255,255,.25)' stroke-width='.8'/>"
+           "<circle cx='104' cy='6' r='3' fill='#c9c9d1'/>"
+           "<rect x='106' y='-6' width='6' height='7' rx='1.5' transform='rotate(20 109 -2.5)' fill='#8d8d96'/>"
+           "<path d='M104 6 L98 38 L86 50' fill='none' stroke='#d6d6de' stroke-width='1.8' stroke-linecap='round'"
+           " stroke-linejoin='round'/>"
+           "<rect x='79.5' y='49' width='9' height='5.5' rx='1.2' transform='rotate(-42 84 51.7)' fill='#d6d6de'/>"
+           "<circle cx='81.6' cy='54.2' r='.9' fill='#ffcf7a'/>"
+           "</svg>")
+    return f"<div class='sl-deck'><div class='sl-vinyl'><div class='label'{label}></div></div>{arm}</div>"
+
+
+def home_hero(st_, art=None):
+    stats ="".join(f"<div class='sl-stat'><b>{v:,}</b><span>{escape(k)}</span></div>" for k, v in (
+        ("곡", st_["songs"]), ("아티스트", st_["artists"]), ("샘플링·인터폴레이션 관계", st_["relations"]),
+        ("샘플링 원곡", st_["originals"])))
+    how = ("<div><b>💬 대화</b><br>곡을 고르고 샘플링 원곡과 제작 과정을 물어보면 근거 문서와 함께 답합니다.</div>"
+           "<div><b>🌳 샘플 트리</b><br>원곡과 이 곡을 샘플링한 곡을 한 화면에 펼치고, 번갈아 들어 볼 수 있습니다.</div>"
+           "<div><b>🔎 조건으로 찾기</b><br>왼쪽에서 'Daft Punk를 샘플링한 곡'처럼 조건으로 곡을 찾습니다.</div>")
+    return (HOME_CSS + "<div class='sl-home'><div class='sl-home-top'><div class='sl-home-text'>"
+            "<div class='sl-eyebrow'>Dig the samples</div><div class='sl-title'>Crate Digger</div>"
+            "<div class='lead'>좋아하는 곡이 어떤 원곡을 샘플링했는지, 그 원곡은 또 어디에 쓰였는지 따라가 보세요. "
+            "Genius·MusicBrainz·위키백과 자료를 근거로 보여 줍니다.</div></div>"
+            f"{_turntable(art)}</div>"
+            f"<div class='sl-stats'>{stats}</div><div class='sl-how'>{how}</div></div>")
+
+
+def feat_card(f):
+    year = f" · {f['year']}" if f.get("year") else ""
+    tags = [f"원곡 {f['up']}", f"샘플링한 곡 {f['down']}"] + ([f"아티스트 설명 {f['notes']}"] if f["notes"] else [])
+    return (f"<div class='sl-feat'><img src='{escape(f['art'] or '', quote=True)}' alt=''>"
+            f"<b>{escape(f['title'])}</b><small>{escape(f['artist'])}{year}</small>"
+            f"<div class='m'>{''.join(f'<span class=sl-tag>{escape(t)}</span>' for t in tags)}</div></div>")
+
+
+def orig_card(o):
+    pic = f"<img src='{escape(o['art'], quote=True)}' alt=''>" if o.get("art") else "<div class='ph'>♪</div>"
+    year = f" · {o['year']}" if o.get("year") else ""
+    return (f"<div class='sl-orig'>{pic}<div><b>{escape(o['title'])}</b><small>{escape(o['artist'])}{year}</small><br>"
+            f"<span class='cnt'>{len(o['by'])}곡이 샘플링</span></div></div><div class='sl-by-h'>샘플링한 곡</div>")
+
+
+def artist_hero(page, art=None):
+    st_ = page["stats"]
+    stats = "".join(f"<div class='sl-stat'><b>{escape(str(v))}</b><span>{escape(k)}</span></div>" for k, v in (
+        ("곡", st_["songs"]), ("앨범", st_["albums"]), ("샘플링·인터폴레이션 관계", st_["relations"]),
+        ("발매 연도", st_["years"])))
+    return (HOME_CSS + "<div class='sl-home'><div class='sl-home-top'><div class='sl-home-text'>"
+            f"<div class='sl-eyebrow'>Artist</div><div class='sl-title'>{escape(page['name'])}</div>"
+            "<div class='lead'>이 앱에 수집된 곡을 앨범별로 모았습니다. 샘플링 관계가 있는 인기 곡 위주라 "
+            "전체 디스코그래피는 아닙니다. 곡을 누르면 그 곡으로 이동합니다.</div></div>"
+            f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
+
+
+def album_head(a):
+    pic = f"<img src='{escape(a['art'], quote=True)}' alt=''>" if a.get("art") else "<div class='ph'>♪</div>"
+    year = f"{a['year']} · " if a.get("year") else ""
+    return (f"<div class='sl-orig sl-album'>{pic}<div><b>{escape(a['name'])}</b>"
+            f"<small>{year}{len(a['songs'])}곡</small></div></div><div class='sl-by-h'>수록곡</div>")
+
+
+def song_row(s):
+    """아티스트 화면의 곡 한 줄: 표지 + 곡명 + 연도·관계 수 + ›."""
+    pic = f"<img src='{escape(s['art'], quote=True)}' alt=''>" if s.get("art") else "<div class='ph'>♪</div>"
+    meta = " · ".join(x for x in (str(s["year"]) if s.get("year") else "", f"원곡 {s['up']}",
+                                  f"샘플링한 곡 {s['down']}" if s["down"] else "") if x)
+    return (f"<div class='sl-by'>{pic}<div class='tx'><b>{escape(s['title'])}</b>"
+            f"<small>{escape(meta)}</small></div><span class='go'>›</span></div>")
+
+
+def by_row(s):
+    pic = f"<img src='{escape(s['art'], quote=True)}' alt=''>" if s.get("art") else "<div class='ph'>♪</div>"
+    year = f" · {s['year']}" if s.get("year") else ""
+    return (f"<div class='sl-by'>{pic}<div class='tx'><b>{escape(s['title'])}</b>"
+            f"<small>{escape(s['artist'])}{year}</small></div><span class='go'>›</span></div>")
 
 
 def side_now(rec):
@@ -181,30 +355,63 @@ def side_now(rec):
 
 def brand():
     # LP판 아이콘: 검은 판 + 홈(groove) + 강조색 라벨 + 가운데 구멍 (움직이지 않는 정적 아이콘)
-    lp = ("<svg class='sl-lp' width='26' height='26' viewBox='0 0 32 32' aria-hidden='true'>"
+    lp = ("<svg class='sl-lp' width='38' height='38' viewBox='0 0 32 32' aria-hidden='true'>"
           "<circle cx='16' cy='16' r='15' fill='#0d0d12' stroke='rgba(255,255,255,.28)' stroke-width='1'/>"
           "<circle cx='16' cy='16' r='12.2' fill='none' stroke='rgba(255,255,255,.13)' stroke-width='.8'/>"
           "<circle cx='16' cy='16' r='9.8' fill='none' stroke='rgba(255,255,255,.13)' stroke-width='.8'/>"
           "<path d='M6.5 9.5 A12 12 0 0 1 13 4.6' fill='none' stroke='rgba(255,255,255,.35)' stroke-width='1.2' stroke-linecap='round'/>"
           "<circle cx='16' cy='16' r='5.6' style='fill: var(--accent)'/>"
           "<circle cx='16' cy='16' r='1.4' fill='#0d0d12'/></svg>")
-    return f"<div class='sl-brand'>{lp}Crate Digger</div>"
+    # 아이콘 위에 투명 '홈' 버튼을 덮는다 (app.py의 brand 컨테이너). 마우스를 올리면 아이콘이 살짝 돈다
+    css = ("<style>.st-key-brand { position: relative; gap: 0 !important; }"
+           ".st-key-brand [data-testid='stMarkdownContainer'] { margin-bottom: 0 !important; }"
+           ".st-key-brand .st-key-brand-home { position: absolute; left: 0; top: 0; width: 40px !important;"
+           " height: 40px; margin: 0; z-index: 2; }"
+           ".st-key-brand .st-key-brand-home button { width: 40px !important; height: 40px !important;"
+           " min-height: 0 !important; padding: 0 !important; opacity: 0; cursor: pointer; }"
+           ".sl-lp { transition: transform .5s ease; }"
+           ".st-key-brand:has(.st-key-brand-home:hover) .sl-lp { transform: rotate(200deg) scale(1.06); }</style>")
+    return f"{css}<div class='sl-brand'>{lp}Crate Digger</div>"
+
+
+# 섹션 머리 동그라미 안의 그림 아이콘 (글자 아이콘 ↑·↓ 대신 이름으로 고른다)
+_ICON_SVG = ("<svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='#111' stroke-width='2'"
+             " stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'>{}</svg>")
+SECTION_ICONS = {
+    # LP판: 둘러보기 좋은 곡
+    "record": _ICON_SVG.format("<circle cx='12' cy='12' r='9'/><circle cx='12' cy='12' r='5.2' stroke-width='1.2'"
+                               " opacity='.55'/><circle cx='12' cy='12' r='1.6' fill='#111'/>"),
+    # 원곡 하나가 여러 곡으로 갈라짐: 여러 곡이 가져다 쓴 원곡
+    "branch": _ICON_SVG.format("<circle cx='5' cy='12' r='2.2' fill='#111'/><path d='M7.2 12H10'/>"
+                               "<path d='M10 12c3 0 3-6 6.5-6M10 12h6.5M10 12c3 0 3 6 6.5 6'/>"
+                               "<circle cx='18.6' cy='6' r='1.8'/><circle cx='18.6' cy='12' r='1.8'/>"
+                               "<circle cx='18.6' cy='18' r='1.8'/>"),
+}
 
 
 def section(title, note="", icon=None, count=None):
-    ic = f"<span class='ic'>{escape(icon)}</span>" if icon else ""
+    ic = f"<span class='ic'>{SECTION_ICONS.get(icon) or escape(icon)}</span>" if icon else ""
     cnt = f"<span class='cnt'>{count}곡</span>" if count is not None else ""
     n = f"<div class='n'>{escape(note)}</div>" if note else ""
     return f"<div class='sl-section{'' if icon else ' plain'}'>{ic}<span class='t'>{escape(title)}</span>{cnt}{n}</div>"
 
 
-def relation_header(r):
+# 관계 종류 태그에 마우스를 올리면 보이는 설명 (샘플 트리 '원곡' 머리의 설명과 같은 문구)
+KIND_HELP = {
+    "샘플링": "원곡 녹음을 직접 잘라 쓰는 것",
+    "인터폴레이션": "원곡의 멜로디나 구절을 새로 연주하거나 다시 부르는 것",
+    "이 곡을 샘플링": "선택한 곡을 샘플링하거나 인터폴레이션한 곡",
+}
+
+
+def relation_header(r, reversed_=False):
     year = f" · {r['release_year']}" if r.get("release_year") else ""
     pic = (f"<img src='{escape(r['art_url'], quote=True)}' alt=''>" if r.get("art_url")
            else "<div class='ph'>♪</div>")
-    tags = [f"<span class='sl-tag'>{escape(r['kind'])}</span>"]
-    if r.get("mb_verified") and r.get("id"):
-        tags.append("<span class='sl-tag ok'>✔ Genius·MusicBrainz</span>")
+    tags = [f"<span class='sl-tag' title='{escape(KIND_HELP.get(k, ''), quote=True)}'>{escape(k)}</span>"
+            for k in r.get("kinds") or [r["kind"]]]
+    if reversed_:
+        tags.append("<span class='sl-tag warn'>⚠ 발매일 역전</span>")
     genres = (f"<div class='sl-genres'>원곡 장르 · {escape(', '.join(r['genres']))}</div>" if r.get("genres") else "")
     return (f"<div class='sl-rel'>{pic}<div><b>{escape(r['title'])}</b>"
             f"<small>{escape(r['artist'])}{year}</small><div class='sl-tags'>{''.join(tags)}</div></div></div>{genres}")

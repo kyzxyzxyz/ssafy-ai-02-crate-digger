@@ -15,18 +15,41 @@ RELATION_ONLY = "관계만 확인되며"  # 프롬프트가 쓰임새 근거가 
 
 def relations(rec):
     out = []
-    # 같은 원곡이 samples와 interpolates에 함께 있을 수 있어(예: Gold Digger ← I've Got a Woman) key에 종류를 넣는다
-    for code, kind, items, direction in (("s", "샘플링", rec["samples"], "up"),
-                                         ("i", "인터폴레이션", rec["interpolates"], "up"),
-                                         ("d", "이 곡을 샘플링", rec["sampled_in"], "down")):
+    # 같은 원곡이 samples와 interpolates에 함께 있으면(예: Gold Digger ← I've Got a Woman, POWER ← Afromerica)
+    # 카드가 두 번 나오지 않게 한 관계로 합치고 종류를 둘 다 남긴다 (kinds: 화면 태그, kind: 프롬프트·안내 문구)
+    up = {}
+    for code, kind, items in (("s", "샘플링", rec["samples"]), ("i", "인터폴레이션", rec["interpolates"])):
         for s in items:
-            out.append({**s, "key": f"{direction}-{code}-{s['id']}", "direction": direction, "kind": kind})
+            if s["id"] in up:
+                prev = up[s["id"]]
+                prev["kinds"].append(kind)
+                prev["kind"] = " · ".join(prev["kinds"])
+                prev["key"] = f"up-si-{s['id']}"
+                prev["mb_verified"] = bool(prev.get("mb_verified") or s.get("mb_verified"))
+            else:
+                up[s["id"]] = {**s, "key": f"up-{code}-{s['id']}", "direction": "up", "kind": kind, "kinds": [kind]}
+    out += up.values()
+    for s in rec["sampled_in"]:
+        out.append({**s, "key": f"down-d-{s['id']}", "direction": "down", "kind": "이 곡을 샘플링",
+                    "kinds": ["이 곡을 샘플링"]})
     # Genius에는 없고 MusicBrainz에만 기록된 샘플링 (Genius 곡 id가 없어 탐색 버튼은 없다)
     for i, m in enumerate(rec.get("mb_only_samples", [])):
         out.append({"id": None, "title": m["title"], "artist": m["artist"], "url": m["url"], "release_year": None,
                     "key": f"up-m-{i}", "direction": "up", "kind": "샘플링 (MusicBrainz에만 기록)",
-                    "mb_verified": True})
+                    "kinds": ["샘플링 (MusicBrainz에만 기록)"], "mb_verified": True})
     return out
+
+
+def date_reversed(rec, rel):
+    """발매 연도가 관계 방향과 맞지 않으면 True: 원곡(↑)이 이 곡보다 늦게, 또는 이 곡을 샘플링한 곡(↓)이 이 곡보다 먼저 나온 경우.
+
+    미발표 녹음이 나중에 공식 발매된 경우(Bad ← Sunset Driver)도 있어 관계를 지우지 않고 화면에 표시만 한다.
+    연도만 비교하므로 같은 해는 역전으로 보지 않는다.
+    """
+    mine, theirs = rec.get("release_year"), rel.get("release_year")
+    if not (mine and theirs):
+        return False
+    return theirs > mine if rel["direction"] == "up" else theirs < mine
 
 
 def _query(rec, rel):

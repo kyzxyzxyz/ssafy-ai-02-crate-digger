@@ -4,10 +4,12 @@
 """
 import logging
 import os
+import random
 import time
 from pathlib import Path
 
 import streamlit as st
+from chromadb.errors import InternalError as ChromaInternalError
 from dotenv import load_dotenv
 
 from src.collect.http_cache import ApiError
@@ -41,9 +43,19 @@ def songs_snapshot(mtimes):
     return load_songs()
 
 
+def _mtimes():
+    return tuple(p.stat().st_mtime if p.exists() else 0 for p in (SONGS, ADDED))
+
+
 def catalog():
-    mtimes = tuple(p.stat().st_mtime if p.exists() else 0 for p in (SONGS, ADDED))
-    return songs_snapshot(mtimes)
+    return songs_snapshot(_mtimes())
+
+
+@st.cache_data
+def home_snapshot(mtimes):
+    from src.service.home import featured, most_sampled, stats
+    songs = load_songs()
+    return {"stats": stats(songs), "featured": featured(songs), "originals": most_sampled(songs)}
 
 
 log = logging.getLogger("crate_digger")
@@ -56,6 +68,22 @@ def friendly_error(e):
         st.error(f"⚠️ {e}")
     else:
         st.error("⚠️ 처리 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.")
+
+
+def with_fresh_index(fn):
+    """fn(rag)를 실행하되, 앱을 켜 둔 채 색인 스크립트가 색인을 바꿔 메모리의 Chroma 색인이 낡았으면
+    (InternalError: Error finding id) 검색 엔진을 다시 열고 한 번 더 시도한다.
+    Chroma는 같은 폴더의 클라이언트를 프로세스 안에서 공유하므로, 새로 열기 전에 그 캐시부터 비워야 한다."""
+    global rag
+    try:
+        return fn(rag)
+    except ChromaInternalError as e:
+        log.warning("색인이 바뀌어 검색 엔진을 다시 엽니다", exc_info=e)
+        from chromadb.api.shared_system_client import SharedSystemClient
+        get_rag.clear()
+        SharedSystemClient.clear_system_cache()
+        rag = get_rag()
+        return fn(rag)
 
 
 keys = missing_keys()
@@ -79,7 +107,8 @@ except Exception as e:  # noqa: BLE001
 can_collect = not (keys["GENIUS_ACCESS_TOKEN"] or keys["CONTACT_EMAIL"])
 songs = catalog()
 ss = st.session_state
-ss.setdefault("song_id", 525 if 525 in songs else next(iter(songs)))
+ss.setdefault("song_id", None)     # None이면 메인(홈) 화면
+ss.setdefault("artist", None)      # 곡 대신 아티스트를 고르면 아티스트 화면 (곡을 고르면 지운다)
 ss.setdefault("view", VIEWS[0])
 ss.setdefault("chats", {})          # song_id → [{"role", "content", "cited"}]  (곡별 대화 분리, F2009)
 ss.setdefault("lineages", {})       # song_id → 샘플 트리 결과
@@ -92,6 +121,11 @@ def go_song(song_id, view=None):
     ss.song_id = song_id
     if view:
         ss.view = view
+
+
+def go_home():
+    ss.song_id = None
+    ss.artist = None
 
 
 def request_add(song_id, title, artist, art=None):
@@ -131,29 +165,41 @@ def _md(text):
 
 def behind_panel(rec):
     """이미 수집한 Genius 곡 설명·아티스트 검증 주석과 크레딧 (새로 수집하지 않는다)."""
-    from src.service.behind import load_behind
+    from src.service.behind import load_behind, role_ko, translate
     b = load_behind(rec)
+    ko = st.toggle("한국어로 보기", value=True, key="behind-ko",
+                   help="Genius 영어 원문을 번역해 보여 줍니다. 한 번 번역한 글은 저장해 두고 다시 씁니다.")
+    about, notes = b["about"], [v["text"] for v in b["verified"]]
+    if ko and (about or notes):
+        try:
+            with st.spinner("번역 중…"):
+                about, *notes = translate([about] + notes, rag.cfg)
+        except Exception as e:  # noqa: BLE001
+            friendly_error(e)
+            st.caption("번역에 실패해 원문을 보여 줍니다.")
+            about, notes = b["about"], [v["text"] for v in b["verified"]]
     left, right = st.columns([3, 2], gap="large")
     with left:
         with st.container(border=True):
             st.markdown("**곡 설명** · Genius")
-            if b["about"]:
-                st.markdown(_md(b["about"]))
+            if about:
+                st.markdown(_md(about))
             else:
                 st.caption("Genius 곡 설명이 없습니다.")
-        for v in b["verified"]:
+        for v, text in zip(b["verified"], notes):
             with st.container(border=True):
                 link = f" · [원문]({v['url']})" if v.get("url") else ""
                 st.markdown(f"**✔ {v['author']}** · 아티스트가 직접 쓴 설명 (Genius 검증){link}")
-                st.markdown(_md(v["text"]))
-        st.caption("Genius 원문을 그대로 보여 줍니다.")
+                st.markdown(_md(text))
+        st.caption("Genius 원문을 기계 번역했습니다. 이름·곡명과 인용된 가사는 원문 그대로 둡니다." if ko
+                   else "Genius 원문을 그대로 보여 줍니다.")
     with right, st.container(border=True):
         st.markdown("**크레딧**")
         if not b["credits"]:
             st.caption("크레딧 정보가 없습니다.")
         for group, rows in b["credits"]:
             st.markdown(f"**{group}**")
-            st.markdown("\n".join(f"- {role}: {_md(', '.join(names))}" for role, names in rows))
+            st.markdown("\n".join(f"- {role_ko(role) if ko else role}: {_md(', '.join(names))}" for role, names in rows))
 
 
 def run_collect(rec, add_id=None):
@@ -196,7 +242,7 @@ def show_collect_log():
 if ss.pending_add:
     # 샘플 트리 카드는 페이지 아래쪽에 있어서, 맨 위로 올리고 로딩 배너·알림을 띄워 진행 중임을 바로 알 수 있게 한다
     target, ss.pending_add = ss.pending_add, None
-    _cur = songs[ss.song_id]
+    _cur = songs.get(ss.song_id) or {}
     st.markdown(theme.inject(target.get("art") or _cur.get("art_url"), _cur.get("art_colors")), unsafe_allow_html=True)
     theme.scroll_top()
     st.toast(f"‘{target['title']}’ 문서 수집을 시작했습니다. 화면 맨 위에서 진행 상황을 볼 수 있어요.", icon="⏳")
@@ -213,16 +259,51 @@ if ss.pending_add:
 
 # ---------------- 사이드바: 곡 선택 (F2009) ----------------
 
-# 선택 곡 앨범아트를 블러 처리한 배경과 강조색 (곡을 바꾸면 함께 바뀐다)
-_now = songs[ss.song_id]
-st.markdown(theme.inject(_now.get("art_url"), _now.get("art_colors")), unsafe_allow_html=True)
+# 선택 곡 앨범아트를 블러 처리한 배경과 강조색 (곡을 바꾸면 함께 바뀐다). 홈에서는 첫 추천 곡의 앨범아트
+if ss.song_id not in songs:
+    ss.song_id = None
+_now = songs.get(ss.song_id)
+from src.service.artist import artist_names, artist_page
+_artists = artist_names(songs)
+if _now:
+    # 곡이 열려 있으면 아티스트 선택은 그 곡의 아티스트 (홈·검색·샘플 트리에서 연 곡도 곡 목록이 맞게)
+    ss.artist = _now["seed_artist"]
+elif ss.artist not in _artists:
+    ss.artist = None
+artist = artist_page(songs, ss.artist) if ss.artist else None
+home = None if (_now or artist) else home_snapshot(_mtimes())
+if home:
+    # 홈에 들어올 때마다 추천 곡 중 하나를 골라 LP판 라벨·배경에 쓴다. 홈에 머무는 동안은 그대로 두고
+    # (사이드바 검색 등으로 다시 그려질 때 바뀌지 않게), 곡을 열면 지워서 다음에 홈에 오면 새로 고른다
+    picks = [f["id"] for f in home["featured"]]
+    if picks and ss.get("home_pick") not in picks:
+        ss.home_pick = random.choice(picks)
+else:
+    ss.pop("home_pick", None)
+# 아티스트 화면은 첫(가장 이른) 앨범에서 표지가 있는 곡
+_artist_first = next((s["id"] for a in artist["albums"] for s in a["songs"] if s.get("art")), None) if artist else None
+_bg = _now or songs.get(_artist_first) or songs.get(ss.get("home_pick")) or {}
+st.markdown(theme.inject(_bg.get("art_url"), _bg.get("art_colors")), unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown(theme.brand(), unsafe_allow_html=True)
+    # 로고 왼쪽 LP 아이콘이 홈 버튼: 투명 버튼을 아이콘 위에만 덮는다 (theme.brand의 CSS)
+    with st.container(key="brand"):
+        st.markdown(theme.brand(), unsafe_allow_html=True)
+        st.button("홈", key="brand-home", on_click=go_home, help="홈으로")
     st.caption("곡을 고르면 그 곡이 샘플링한 원곡과 제작 비하인드를 근거와 함께 보여 줍니다.")
-    ids = sorted(songs, key=lambda i: (songs[i]["seed_artist"].lower(), songs[i]["title"].lower()))
-    st.selectbox("곡 선택", ids, key="song_id", format_func=lambda i: label(songs[i]))
-    st.markdown(theme.side_now(_now), unsafe_allow_html=True)
+    # 아티스트를 먼저 고르면 곡 선택에는 그 아티스트 곡만 (발매 연도 순). 아티스트를 바꾸면 그 아티스트 화면으로
+    st.selectbox("아티스트 선택", _artists, key="artist", index=None, placeholder="아티스트를 고르세요",
+                 on_change=lambda: ss.update(song_id=None))
+    if ss.artist:
+        ids = sorted((i for i in songs if songs[i]["seed_artist"] == ss.artist),
+                     key=lambda i: (songs[i].get("release_year") or 9999, songs[i]["title"].lower()))
+    else:
+        ids = sorted(songs, key=lambda i: (songs[i]["seed_artist"].lower(), songs[i]["title"].lower()))
+    st.selectbox("곡 선택", ids, key="song_id", index=None,
+                 placeholder=f"{ss.artist}의 곡을 고르세요" if ss.artist else "곡을 고르세요",
+                 format_func=lambda i: label(songs[i]))
+    if _now:
+        st.markdown(theme.side_now(_now), unsafe_allow_html=True)
     st.divider()
 
     # ---- 🔎 조건 탐색 (F2011): 곡을 "고르는" 기능이라 곡 선택 옆에 둔다 ----
@@ -238,7 +319,7 @@ with st.sidebar:
         # 진행 표시는 검색하는 동안만 (끝난 뒤 상태 상자가 남으면 결과 머리와 같은 정보가 두 번 보인다)
         with st.spinner("조건에 맞는 곡을 고르는 중…"):
             try:
-                results, n_cands = find_songs(rag, condition.strip())
+                results, n_cands = with_fresh_index(lambda r: find_songs(r, condition.strip()))
                 ss.search_result = {"condition": condition.strip(), "results": results, "n_cands": n_cands}
             except Exception as e:  # noqa: BLE001
                 friendly_error(e)
@@ -263,14 +344,68 @@ with st.sidebar:
                "MusicBrainz(CC0). 가사는 수집하지 않습니다.")
     # 일반 사용자는 쓸 일이 거의 없는 관리 기능이라 접어 둔다 (설정·프롬프트를 바꾼 뒤 한 곡만 다시 반영할 때)
     with st.expander("⚙️ 관리"):
-        if st.button("문서 새로고침 (관리용)", disabled=not can_collect, width="stretch",
+        if st.button("문서 새로고침 (관리용)", disabled=not can_collect or _now is None, width="stretch",
                      help="이 곡의 위키백과·Genius·MusicBrainz 문서를 다시 수집해 색인합니다. "
                           "이미 수집한 검색어와 응답은 캐시를 써서 외부 호출이 다시 일어나지 않습니다."):
             ss.collect_now = True
         if not can_collect:
             st.caption("`.env`에 `GENIUS_ACCESS_TOKEN`, `CONTACT_EMAIL`이 없어 문서 수집 기능은 꺼져 있습니다.")
 
-rec = songs[ss.song_id]
+
+# ---------------- 🏠 메인(홈): 곡을 고르기 전 첫 화면 ----------------
+
+def home_screen(home):
+    # LP판 라벨은 배경과 같은 첫 추천 곡 앨범아트
+    st.markdown(theme.home_hero(home["stats"], art=_bg.get("art_url")), unsafe_allow_html=True)
+    st.markdown(theme.section("둘러보기 좋은 곡", "샘플 트리와 제작 비하인드 자료가 풍부한 곡 · 아티스트별 1곡",
+                              icon="record", count=len(home["featured"])), unsafe_allow_html=True)
+    cols = st.columns(4)
+    # LP판에 올린 곡을 맨 앞에 두어 화면 위아래가 어울리게
+    featured = sorted(home["featured"], key=lambda f: f["id"] != ss.get("home_pick"))
+    for i, f in enumerate(featured):
+        # 카드 전체가 버튼: 컨테이너 key로 CSS를 걸어 투명 버튼을 카드 위에 덮는다 (theme.HOME_CSS)
+        with cols[i % 4], st.container(key=f"feat-{f['id']}"):
+            st.markdown(theme.feat_card(f), unsafe_allow_html=True)
+            st.button("열기", key=f"open-{f['id']}", on_click=go_song, args=(f["id"], VIEWS[0]))
+    if home["originals"]:
+        st.markdown(theme.section("여러 곡이 가져다 쓴 원곡", "목록의 곡 2개 이상이 샘플링한 원곡 · 곡을 누르면 이동",
+                                  icon="branch", count=len(home["originals"])), unsafe_allow_html=True)
+        cols = st.columns(3)
+        for i, o in enumerate(home["originals"]):
+            with cols[i % 3], st.container(border=True, key=f"orig-{i}"):
+                st.markdown(theme.orig_card(o), unsafe_allow_html=True)
+                for s in o["by"]:
+                    # 줄 전체가 버튼: 컨테이너 key로 CSS를 걸어 투명 버튼을 줄 위에 덮는다 (theme.HOME_CSS)
+                    with st.container(key=f"by-{i}-{s['id']}"):
+                        st.markdown(theme.by_row(s), unsafe_allow_html=True)
+                        st.button("열기", key=f"bygo-{i}-{s['id']}", on_click=go_song, args=(s["id"], VIEWS[0]))
+
+
+# ---------------- 🎤 아티스트: 수집된 곡을 앨범별로 ----------------
+
+def artist_screen(page):
+    st.markdown(theme.artist_hero(page, art=_bg.get("art_url")), unsafe_allow_html=True)
+    st.markdown(theme.section("앨범별 곡", "발매 연도 순 · 곡을 누르면 이동", icon="record",
+                              count=page["stats"]["songs"]), unsafe_allow_html=True)
+    cols = st.columns(2)
+    for i, a in enumerate(page["albums"]):
+        with cols[i % 2], st.container(border=True, key=f"orig-a{i}"):
+            st.markdown(theme.album_head(a), unsafe_allow_html=True)
+            for s in a["songs"]:
+                # 줄 전체가 버튼 (홈의 '여러 곡이 가져다 쓴 원곡'과 같은 방식, theme.HOME_CSS)
+                with st.container(key=f"by-a{i}-{s['id']}"):
+                    st.markdown(theme.song_row(s), unsafe_allow_html=True)
+                    st.button("열기", key=f"bygo-a{i}-{s['id']}", on_click=go_song, args=(s["id"], VIEWS[0]))
+
+
+if _now is None:
+    if artist:
+        artist_screen(artist)
+    else:
+        home_screen(home)
+    st.stop()
+
+rec = _now
 
 if ss.pop("collect_now", False):  # 사이드바 관리 메뉴의 문서 새로고침
     theme.scroll_top()
@@ -310,11 +445,15 @@ if view == VIEWS[0]:
             result = {}
             slot = st.empty()  # 성공하면 진행 표시를 지우고, 실패할 때만 남긴다
             with slot.status("근거 검색 중…", expanded=False) as status:
-                try:
-                    for node, update in rag.stream(rec["id"], question, history=pairs):
+                def answer(r):
+                    result.clear()
+                    for node, update in r.stream(rec["id"], question, history=pairs):
                         result.update(update)
                         if node == "retrieve":
                             status.update(label=f"근거 {len(update['evidences'])}개 검색 완료 · 답변 생성 중…")
+
+                try:
+                    with_fresh_index(answer)
                 except Exception as e:  # noqa: BLE001
                     status.update(label="답변 생성 실패", state="error")
                     friendly_error(e)
@@ -336,14 +475,14 @@ if view == VIEWS[0]:
 # ---------------- 🌳 샘플 트리 (F2010) ----------------
 
 elif view == VIEWS[1]:
-    from src.service.lineage import build_lineage
+    from src.service.lineage import build_lineage, date_reversed
     from src.service.media import fill_youtube
 
     if rec["id"] not in ss.lineages:
         slot = st.empty()  # 성공하면 진행 표시를 지우고, 실패할 때만 남긴다
         with slot.status("샘플 트리 근거를 찾고 관계별 설명을 만드는 중…", expanded=False) as status:
             try:
-                tree = build_lineage(rag, rec, songs)
+                tree = with_fresh_index(lambda r: build_lineage(r, rec, songs))
                 fill_youtube(tree["up"] + tree["down"], rag.cfg)  # 듣기 링크가 아직 없는 관계 곡만 Genius로 채운다
                 ss.lineages[rec["id"]] = tree
             except Exception as e:  # noqa: BLE001
@@ -355,7 +494,13 @@ elif view == VIEWS[1]:
 
     def relation_card(r):
         with st.container(border=True):
-            st.markdown(theme.relation_header(r), unsafe_allow_html=True)
+            flipped = date_reversed(rec, r)
+            st.markdown(theme.relation_header(r, reversed_=flipped), unsafe_allow_html=True)
+            if flipped:
+                # Genius 관계를 그대로 쓰므로 지우지 않고 알려만 준다 (미발표 녹음이 나중에 발매된 경우도 있다)
+                which = "이 원곡이 선택한 곡보다 늦게" if r["direction"] == "up" else "이 곡이 선택한 곡보다 먼저"
+                st.caption(f"⚠️ {which} 발매됐습니다. 미발표 녹음이 나중에 공식 발매됐거나, "
+                           "Genius에 관계 방향이 잘못 입력됐을 수 있습니다.")
             st.markdown(r["how"])
             render_evidence(r["cited"], empty_note="이 관계를 설명하는 근거가 없습니다.")
             if r.get("youtube_url"):  # 원곡과 선택 곡을 번갈아 들으며 어디를 가져다 썼는지 비교
@@ -384,6 +529,7 @@ elif view == VIEWS[1]:
     if lineage:
         st.markdown(theme.section("원곡", "이 곡이 샘플링·인터폴레이션한 곡", icon="↑", count=len(lineage["up"])),
                     unsafe_allow_html=True)
+        st.caption(f"**샘플링** {theme.KIND_HELP['샘플링']} · **인터폴레이션** {theme.KIND_HELP['인터폴레이션']}")
         if lineage["up"]:
             cols = st.columns(min(3, len(lineage["up"])))
             for i, r in enumerate(lineage["up"]):
