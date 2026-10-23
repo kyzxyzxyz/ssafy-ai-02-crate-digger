@@ -31,6 +31,6 @@ def label(rec):
 def related_titles(rec):
     """따옴표로 써도 되는 이름: 곡명, 앨범명, 샘플링·인터폴레이션·이 곡을 샘플링한 곡 제목."""
     titles = [rec["title"], rec["full_title"], rec.get("album") or ""]
-    for key in ("samples", "interpolates", "sampled_in"):
+    for key in ("samples", "interpolates", "sampled_in", "interpolated_by"):
         titles += [s["title"] for s in rec.get(key, [])]
     return [t for t in titles if t]

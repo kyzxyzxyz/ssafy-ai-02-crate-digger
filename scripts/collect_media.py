@@ -32,7 +32,7 @@ def main():
     for p in files:
         for rec in tables[p]:
             items.append(rec)
-            for key in ("samples", "interpolates", "sampled_in"):
+            for key in ("samples", "interpolates", "sampled_in", "interpolated_by"):
                 items += rec.get(key, [])
     todo = [x for x in items if args.force or "youtube_url" not in x]
 

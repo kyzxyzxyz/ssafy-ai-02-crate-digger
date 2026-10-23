@@ -181,6 +181,28 @@ HERO_LINK_CSS = """
 .st-key-hero-sub [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
 .st-key-hero-sub [data-testid="stMarkdownContainer"] p { margin: 0; }
 .st-key-hero-sub .sl-sub, .st-key-hero-album button p { margin: 0 !important; font-size: .93rem; line-height: 1.5 !important; }
+/* PRODUCED BY·SAMPLES 줄: 칩마다 투명 버튼을 덮는다
+   (프로듀서는 프로듀서 화면, 샘플은 목록에 있으면 열기·없으면 수집 후 열기) */
+.st-key-hero-producers, .st-key-hero-samples { gap: .4rem !important; align-items: center; flex-wrap: wrap; margin-top: .75rem; }
+.st-key-hero-producers [data-testid="stMarkdownContainer"], .st-key-hero-samples [data-testid="stMarkdownContainer"] {
+  margin-bottom: 0 !important; }
+.st-key-hero-producers [data-testid="stMarkdownContainer"] p, .st-key-hero-samples [data-testid="stMarkdownContainer"] p {
+  margin: 0; }
+[class*="st-key-smp-"], [class*="st-key-prd-"] { position: relative; gap: 0 !important; width: auto !important; flex: 0 0 auto; }
+[class*="st-key-smp-"] .sl-chip.go, [class*="st-key-prd-"] .sl-chip.go { cursor: pointer; transition: border-color .15s, color .15s; }
+[class*="st-key-smp-"]:hover .sl-chip.go, [class*="st-key-prd-"]:hover .sl-chip.go { border-color: var(--accent); color: var(--accent); }
+[class*="st-key-smp-"] [class*="st-key-smpgo-"], [class*="st-key-prd-"] [class*="st-key-prdgo-"] {
+  position: absolute; inset: 0; margin: 0; z-index: 2; width: 100% !important; height: 100% !important; max-width: none !important; }
+[class*="st-key-smp-"] [class*="st-key-smpgo-"] .stButton,
+[class*="st-key-smp-"] [class*="st-key-smpgo-"] .stButton div,
+[class*="st-key-smp-"] [class*="st-key-smpgo-"] .stButton span,
+[class*="st-key-smp-"] [class*="st-key-smpgo-"] button,
+[class*="st-key-prd-"] [class*="st-key-prdgo-"] .stButton,
+[class*="st-key-prd-"] [class*="st-key-prdgo-"] .stButton div,
+[class*="st-key-prd-"] [class*="st-key-prdgo-"] .stButton span,
+[class*="st-key-prd-"] [class*="st-key-prdgo-"] button {
+  display: block !important; width: 100% !important; height: 100% !important; min-height: 0 !important;
+  padding: 0 !important; opacity: 0; cursor: pointer; }
 /* 듣기 토글·YouTube·Genius 줄: 머리와 간격을 두고 세로 가운데 정렬 */
 .st-key-hero-controls { margin-top: 1.1rem; }
 </style>
@@ -204,12 +226,27 @@ def hero_tail(rec, with_album=True):
     return f"<div class='sl-sub'>{'· ' if with_album else ''}{text}</div>"
 
 
-def hero_rows(rec):
+def hero_producers(rec):
     producers = "".join(_chip(p) for p in rec.get("producers", [])[:6]) or _chip("정보 없음")
-    samples = "".join(_chip(f"{s['title']} — {s['artist']}", img=s.get("art_url"))
-                      for s in rec.get("samples", [])[:6]) or _chip("없음")
-    return (f"<div class='sl-row'><span class='sl-label'>PRODUCED BY</span>{producers}</div>"
-            f"<div class='sl-row'><span class='sl-label'>SAMPLES</span>{samples}</div>")
+    return f"<div class='sl-row'><span class='sl-label'>PRODUCED BY</span>{producers}</div>"
+
+
+SAMPLES_LABEL = "<span class='sl-label'>SAMPLES</span>"
+PRODUCED_LABEL = "<span class='sl-label'>PRODUCED BY</span>"
+
+
+def producer_chip(name):
+    """곡 머리 PRODUCED BY 칩. app.py가 투명 버튼을 덮어 누르면 프로듀서 화면으로 간다."""
+    return f"<span class='sl-chip go' title='누르면 이 프로듀서가 참여한 곡 보기'>{escape(name)}</span>"
+
+
+def sample_chip(s, in_catalog, can_collect=True):
+    """곡 머리 SAMPLES 칩. app.py가 칩 위에 투명 버튼을 덮어, 목록에 있는 곡은 바로 열고 없는 곡은 수집한 뒤 연다."""
+    pic = f"<img src='{escape(s['art_url'], quote=True)}' alt=''>" if s.get("art_url") else ""
+    tip = ("누르면 이 곡으로 이동" if in_catalog else
+           "누르면 자료를 모은 뒤 열립니다 (보통 20~40초)" if can_collect and s.get("id") else "")
+    return (f"<span class='sl-chip{' go' if tip else ''}' title='{escape(tip, quote=True)}'>{pic}"
+            f"{escape(s['title'])} — {escape(s['artist'])}</span>")
 
 
 HOME_CSS = """
@@ -368,6 +405,18 @@ def artist_hero(page, art=None):
             f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
 
 
+def producer_hero(page, art=None):
+    st_ = page["stats"]
+    stats = "".join(f"<div class='sl-stat'><b>{escape(str(v))}</b><span>{escape(k)}</span></div>" for k, v in (
+        ("프로듀싱한 곡", st_["songs"]), ("발매 아티스트", st_["artists"]), ("샘플링·인터폴레이션 관계", st_["relations"]),
+        ("발매 연도", st_["years"])))
+    return (HOME_CSS + "<div class='sl-home'><div class='sl-home-top'><div class='sl-home-text'>"
+            f"<div class='sl-eyebrow'>Producer</div><div class='sl-title'>{escape(page['name'])}</div>"
+            "<div class='lead'>이 앱에 수집된 곡 가운데 이 프로듀서가 참여한 곡을 발매 아티스트별로 모았습니다. "
+            "전체 작업 목록은 아닙니다.</div></div>"
+            f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
+
+
 def album_hero(album, artist, art=None):
     songs_ = album["songs"]
     stats = "".join(f"<div class='sl-stat'><b>{escape(str(v))}</b><span>{escape(k)}</span></div>" for k, v in (
@@ -460,7 +509,8 @@ def section(title, note="", icon=None, count=None):
 KIND_HELP = {
     "샘플링": "원곡 녹음을 직접 잘라 쓰는 것",
     "인터폴레이션": "원곡의 멜로디나 구절을 새로 연주하거나 다시 부르는 것",
-    "이 곡을 샘플링": "선택한 곡을 샘플링하거나 인터폴레이션한 곡",
+    "이 곡을 샘플링": "선택한 곡의 녹음을 잘라 쓴 곡",
+    "이 곡을 인터폴레이션": "선택한 곡의 멜로디나 구절을 새로 연주하거나 다시 부른 곡",
 }
 
 

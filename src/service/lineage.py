@@ -29,9 +29,19 @@ def relations(rec):
             else:
                 up[s["id"]] = {**s, "key": f"up-{code}-{s['id']}", "direction": "up", "kind": kind, "kinds": [kind]}
     out += up.values()
-    for s in rec["sampled_in"]:
-        out.append({**s, "key": f"down-d-{s['id']}", "direction": "down", "kind": "이 곡을 샘플링",
-                    "kinds": ["이 곡을 샘플링"]})
+    # ↓도 같은 곡이 샘플링·인터폴레이션에 모두 있으면 한 카드로 합친다
+    down = {}
+    for code, kind, items in (("d", "이 곡을 샘플링", rec.get("sampled_in", [])),
+                              ("j", "이 곡을 인터폴레이션", rec.get("interpolated_by", []))):
+        for s in items:
+            if s["id"] in down:
+                prev = down[s["id"]]
+                prev["kinds"].append(kind)
+                prev["kind"] = " · ".join(prev["kinds"])
+                prev["key"] = f"down-dj-{s['id']}"
+            else:
+                down[s["id"]] = {**s, "key": f"down-{code}-{s['id']}", "direction": "down", "kind": kind, "kinds": [kind]}
+    out += down.values()
     # Genius에는 없고 MusicBrainz에만 기록된 샘플링 (Genius 곡 id가 없어 탐색 버튼은 없다)
     for i, m in enumerate(rec.get("mb_only_samples", [])):
         out.append({"id": None, "title": m["title"], "artist": m["artist"], "url": m["url"], "release_year": None,

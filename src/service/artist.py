@@ -39,7 +39,7 @@ def artist_names(songs):
 def _song(r):
     return {"id": r["id"], "title": r["title"], "artist": r["artist"], "year": r.get("release_year"),
             "art": r.get("art_url") or r.get("art_thumb"),
-            "up": len(r.get("samples", [])) + len(r.get("interpolates", [])), "down": len(r.get("sampled_in", []))}
+            "up": len(r.get("samples", [])) + len(r.get("interpolates", [])), "down": len(r.get("sampled_in", [])) + len(r.get("interpolated_by", []))}
 
 
 def _album_year(years):
@@ -75,3 +75,27 @@ def artist_page(songs, name):
              "relations": sum(s["up"] for a in albums for s in a["songs"]),
              "years": f"{min(years)}–{max(years)}" if years else "연도 미상"}
     return {"name": name, "stats": stats, "albums": albums}
+
+
+def producer_page(songs, name):
+    """프로듀서 화면: 수집된 곡 중 그 사람이 프로듀싱한 곡을 발매 아티스트별로 묶는다.
+    {"name", "stats", "groups": [{"name": 발매 아티스트, "art", "songs": [...]}]} — 곡이 많은 아티스트부터."""
+    owner = song_artists(songs)
+    key = _norm(name)
+    rows = [r for r in songs.values() if any(_norm(p) == key for p in r.get("producers", []))]
+    by_artist = defaultdict(list)
+    for r in rows:
+        by_artist[owner[r["id"]]].append(r)
+    groups = []
+    for artist, items in by_artist.items():
+        items.sort(key=lambda r: (r.get("release_year") or 9999, r["title"].lower()))
+        groups.append({"name": artist, "year": None,
+                       "art": next((r.get("album_art_url") or r.get("art_url") for r in items
+                                    if r.get("album_art_url") or r.get("art_url")), None),
+                       "songs": [_song(r) for r in items]})
+    groups.sort(key=lambda g: (-len(g["songs"]), g["name"].lower()))
+    years = [r["release_year"] for r in rows if r.get("release_year")]
+    stats = {"songs": len(rows), "artists": len(groups),
+             "relations": sum(s["up"] for g in groups for s in g["songs"]),
+             "years": f"{min(years)}–{max(years)}" if years else "연도 미상"}
+    return {"name": name, "stats": stats, "groups": groups}

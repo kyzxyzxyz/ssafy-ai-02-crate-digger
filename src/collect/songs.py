@@ -116,6 +116,18 @@ def _is_self_version(song, rel):
     return bool(own & rel_ids) and norm(rel["title"]).startswith(norm(song["title"]))
 
 
+def downstream(song, rtype, cfg):
+    """이 곡을 가져다 쓴 곡 (rtype: sampled_in / interpolated_by). 조회수 순 상위 sampled_in_top개.
+    sampled_in은 조회수가 낮은 곡을 잡음으로 보고 버린다. interpolated_by는 몇 곡 안 되면(상위 개수 이하)
+    조회수 정보가 없어도 모두 남긴다 (예: Lost in the Fire ← Splash, Timeline은 Genius 조회수가 비어 있다)."""
+    items = [s for s in _relations(song, rtype) if not is_variant(s["title"]) and not _is_self_version(song, s)]
+    if not (rtype == "interpolated_by" and len(items) <= cfg["sampled_in_top"]):
+        items = [s for s in items if ((s.get("stats") or {}).get("pageviews") or 0) >= cfg["sampled_in_min_pageviews"]]
+    out = [_rel_item(s) for s in items]
+    out.sort(key=lambda x: x["pageviews"] or 0, reverse=True)
+    return out[: cfg["sampled_in_top"]]
+
+
 def clean_description(song):
     text = ((song.get("description") or {}).get("plain") or "").strip()
     return "" if text == "?" else text
@@ -127,10 +139,6 @@ def build_record(song, seed, cfg, require_samples=True):
     if not samples and require_samples:
         return None
     interpolates = [_rel_item(s) for s in _relations(song, "interpolates") if not _is_self_version(song, s)]
-    sampled_in = [_rel_item(s) for s in _relations(song, "sampled_in")
-                  if not is_variant(s["title"]) and not _is_self_version(song, s)
-                  and (s.get("stats") or {}).get("pageviews", 0) >= cfg["sampled_in_min_pageviews"]]
-    sampled_in.sort(key=lambda x: x["pageviews"] or 0, reverse=True)
 
     album = song.get("album") or {}
     credits = {p["label"]: [a["name"] for a in p["artists"]] for p in song.get("custom_performances", [])}
@@ -162,7 +170,8 @@ def build_record(song, seed, cfg, require_samples=True):
         "description": clean_description(song),
         "samples": samples,
         "interpolates": interpolates,
-        "sampled_in": sampled_in[: cfg["sampled_in_top"]],
+        "sampled_in": downstream(song, "sampled_in", cfg),
+        "interpolated_by": downstream(song, "interpolated_by", cfg),
         "source": "genius",
         "collected_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }

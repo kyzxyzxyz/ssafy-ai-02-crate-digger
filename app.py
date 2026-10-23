@@ -110,6 +110,7 @@ ss = st.session_state
 ss.setdefault("song_id", None)     # None이면 메인(홈) 화면
 ss.setdefault("artist", None)      # 곡 대신 아티스트를 고르면 아티스트 화면 (곡을 고르면 지운다)
 ss.setdefault("album", None)       # 아티스트 화면 대신 그 아티스트의 앨범 화면 (곡 머리의 앨범 제목을 누를 때)
+ss.setdefault("producer", None)    # 곡 머리 PRODUCED BY 칩을 누르면 그 프로듀서 화면
 ss.setdefault("history", [])       # 지나온 화면들 {"home"} / {"song": id} / {"artist", "album"} → 맨 위 '← 돌아가기'
 ss.setdefault("view", VIEWS[0])
 ss.setdefault("chats", {})          # song_id → [{"role", "content", "cited"}]  (곡별 대화 분리, F2009)
@@ -129,6 +130,7 @@ def go_song(song_id, view=None, back=None):
     back은 곡을 연 화면 — {"home": True} / {"song": id} / {"artist", "album"} — 기록에 쌓여 '← 돌아가기'가 된다."""
     push_history(back)
     ss.song_id = song_id
+    ss.producer = None
     if view:
         ss.view = view
 
@@ -141,6 +143,8 @@ def go_back(back):
         go_home()
     elif back.get("song"):
         go_song(back["song"], VIEWS[0])
+    elif back.get("producer"):
+        go_producer(back["producer"])
     else:
         go_artist(back["artist"], back.get("album"))
 
@@ -150,6 +154,8 @@ def back_label(back):
         return "홈"
     if back.get("song"):
         return (songs.get(back["song"]) or {}).get("title")
+    if back.get("producer"):
+        return back["producer"]
     return back.get("album") or back.get("artist")
 
 
@@ -157,6 +163,7 @@ def go_home():
     ss.song_id = None
     ss.artist = None
     ss.album = None
+    ss.producer = None
     ss.history = []  # 홈은 출발점이라 기록을 비운다
 
 
@@ -166,6 +173,16 @@ def go_artist(name, album=None, back=None):
     ss.song_id = None
     ss.artist = name
     ss.album = album
+    ss.producer = None
+
+
+def go_producer(name, back=None):
+    """프로듀서 화면: 수집된 곡 중 이 사람이 프로듀싱한 곡 (곡 머리 PRODUCED BY 칩)."""
+    push_history(back)
+    ss.song_id = None
+    ss.artist = None
+    ss.album = None
+    ss.producer = name
 
 
 def render_back(default=None):
@@ -211,7 +228,30 @@ def song_header(rec):
                 st.button(album, key="hero-album", type="tertiary", on_click=go_artist, args=(owner, album, here),
                           help=f"앨범 ‘{album}’ 화면으로")
             st.markdown(theme.hero_tail(rec, with_album=bool(album)), unsafe_allow_html=True)
-        st.markdown(theme.hero_rows(rec), unsafe_allow_html=True)
+        # PRODUCED BY 칩: 누르면 그 프로듀서가 참여한 곡 화면 (돌아가기는 이 곡으로)
+        producers = rec.get("producers", [])[:6]
+        with st.container(horizontal=True, key="hero-producers"):
+            st.markdown(theme.PRODUCED_LABEL, unsafe_allow_html=True)
+            if not producers:
+                st.markdown(theme._chip("정보 없음"), unsafe_allow_html=True)
+            for i, p in enumerate(producers):
+                with st.container(key=f"prd-{i}", width="content"):
+                    st.markdown(theme.producer_chip(p), unsafe_allow_html=True)
+                    st.button("프로듀서", key=f"prdgo-{i}", on_click=go_producer, args=(p, here))
+        # SAMPLES 칩: 목록에 있는 원곡은 바로 열고, 없는 원곡은 샘플 트리처럼 자료를 모은 뒤 연다 (돌아가기는 이 곡으로)
+        samples = rec.get("samples", [])[:6]
+        with st.container(horizontal=True, key="hero-samples"):
+            st.markdown(theme.SAMPLES_LABEL, unsafe_allow_html=True)
+            if not samples:
+                st.markdown(theme._chip("없음"), unsafe_allow_html=True)
+            for i, s in enumerate(samples):
+                with st.container(key=f"smp-{i}", width="content"):  # 칩 길이만큼 (고정 폭이면 칩이 겹친다)
+                    st.markdown(theme.sample_chip(s, s.get("id") in songs, can_collect), unsafe_allow_html=True)
+                    if s.get("id") in songs:
+                        st.button("열기", key=f"smpgo-{i}", on_click=go_song, args=(s["id"], VIEWS[0], here))
+                    elif s.get("id") and can_collect:
+                        st.button("수집", key=f"smpgo-{i}", on_click=request_add,
+                                  args=(s["id"], s["title"], s["artist"], s.get("art_url")))
     yt = rec.get("youtube_url")
     with st.container(key="hero-controls"):
         c1, c2, c3, _ = st.columns([1.4, 1, 1, 3], vertical_alignment="center")
@@ -343,8 +383,15 @@ album = next((a for a in artist["albums"] if a["name"] == ss.album), None) if ar
 if not album:
     ss.album = None
 # 지금 보고 있는 화면: 여기서 곡을 열면 곡 머리의 '← 돌아가기'가 이 화면으로 돌아온다
-_here = ({"song": _now["id"]} if _now else {"artist": ss.artist, "album": ss.album} if artist else {"home": True})
-home = None if (_now or artist) else home_snapshot(_mtimes())
+from src.service.artist import producer_page
+producer = producer_page(songs, ss.producer) if ss.producer and not _now and not artist else None
+if producer is not None and not producer["groups"]:
+    producer = None
+if not producer:
+    ss.producer = None
+_here = ({"song": _now["id"]} if _now else {"producer": ss.producer} if producer
+         else {"artist": ss.artist, "album": ss.album} if artist else {"home": True})
+home = None if (_now or artist or producer) else home_snapshot(_mtimes())
 if home:
     # 홈에 들어올 때마다 추천 곡 중 하나를 골라 LP판 라벨·배경에 쓴다. 홈에 머무는 동안은 그대로 두고
     # (사이드바 검색 등으로 다시 그려질 때 바뀌지 않게), 곡을 열면 지워서 다음에 홈에 오면 새로 고른다
@@ -356,7 +403,8 @@ else:
 # 아티스트 화면은 첫(가장 이른) 앨범에서 표지가 있는 곡
 _artist_first = next((s["id"] for a in ([album] if album else artist["albums"]) for s in a["songs"] if s.get("art")),
                      None) if artist else None
-_bg = _now or songs.get(_artist_first) or songs.get(ss.get("home_pick")) or {}
+_producer_first = next((s["id"] for g in producer["groups"] for s in g["songs"]), None) if producer else None
+_bg = _now or songs.get(_artist_first) or songs.get(_producer_first) or songs.get(ss.get("home_pick")) or {}
 st.markdown(theme.inject(_bg.get("art_url"), _bg.get("art_colors")), unsafe_allow_html=True)
 
 with st.sidebar:
@@ -367,7 +415,7 @@ with st.sidebar:
     st.caption("곡을 고르면 그 곡이 샘플링한 원곡과 제작 비하인드를 근거와 함께 보여 줍니다.")
     # 아티스트를 먼저 고르면 곡 선택에는 그 아티스트 곡만 (발매 연도 순). 아티스트를 바꾸면 그 아티스트 화면으로
     st.selectbox("아티스트 선택", _artists, key="artist", index=None, placeholder="아티스트를 고르세요",
-                 on_change=lambda b=_here: (push_history(b), ss.update(song_id=None, album=None)))  # 직전 화면을 기록
+                 on_change=lambda b=_here: (push_history(b), ss.update(song_id=None, album=None, producer=None)))
     if ss.artist:
         ids = sorted((i for i in songs if _owner[i] == ss.artist),
                      key=lambda i: (songs[i].get("release_year") or 9999, songs[i]["title"].lower()))
@@ -501,8 +549,30 @@ def album_screen(page, a):
                           args=(s["id"], VIEWS[0], {"artist": page["name"], "album": a["name"]}))
 
 
+def producer_screen(page):
+    render_back()  # 이 화면을 연 곡으로
+    st.markdown(theme.producer_hero(page, art=_bg.get("album_art_url") or _bg.get("art_url")), unsafe_allow_html=True)
+    st.markdown(theme.section("아티스트별 곡", "곡이 많은 아티스트부터 · 아티스트나 곡을 누르면 이동", icon="record",
+                              count=page["stats"]["songs"]), unsafe_allow_html=True)
+    here = {"producer": page["name"]}
+    cols = st.columns(2)
+    for i, g in enumerate(page["groups"]):
+        with cols[i % 2], st.container(border=True, key=f"orig-p{i}"):
+            # 머리(발매 아티스트)를 누르면 그 아티스트 화면 (theme의 albhead CSS로 투명 버튼을 덮는다)
+            with st.container(key=f"albhead-p{i}"):
+                st.markdown(theme.album_head(g, label=False), unsafe_allow_html=True)
+                st.button("아티스트 열기", key=f"albgo-p{i}", on_click=go_artist, args=(g["name"], None, here))
+            st.markdown(theme.BY_LABEL, unsafe_allow_html=True)
+            for s in g["songs"]:
+                with st.container(key=f"by-p{i}-{s['id']}"):
+                    st.markdown(theme.song_row(s), unsafe_allow_html=True)
+                    st.button("열기", key=f"bygo-p{i}-{s['id']}", on_click=go_song, args=(s["id"], VIEWS[0], here))
+
+
 if _now is None:
-    if album:
+    if producer:
+        producer_screen(producer)
+    elif album:
         album_screen(artist, album)
     elif artist:
         artist_screen(artist)
@@ -645,8 +715,8 @@ elif view == VIEWS[1]:
 
         st.markdown(theme.center_card(rec), unsafe_allow_html=True)
 
-        st.markdown(theme.section("이 곡을 샘플링한 곡", "쓰임새 설명이 있는 곡 먼저, 그다음 조회수 순", icon="↓",
-                                  count=len(lineage["down"])), unsafe_allow_html=True)
+        st.markdown(theme.section("이 곡을 가져다 쓴 곡", "이 곡을 샘플링·인터폴레이션한 곡 · 쓰임새 설명이 있는 곡 먼저, 그다음 조회수 순",
+                                  icon="↓", count=len(lineage["down"])), unsafe_allow_html=True)
         if lineage["down"]:
             cols = st.columns(min(3, len(lineage["down"])))
             for i, r in enumerate(lineage["down"]):

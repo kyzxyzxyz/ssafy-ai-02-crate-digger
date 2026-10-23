@@ -22,7 +22,7 @@ def featured(songs, n=8):
     rows = []
     for r in songs.values():
         up = len(r.get("samples", [])) + len(r.get("interpolates", []))
-        down = len(r.get("sampled_in", []))
+        down = len(r.get("sampled_in", [])) + len(r.get("interpolated_by", []))
         if not up or not r.get("art_url"):
             continue
         notes = _verified_notes(r["id"])
