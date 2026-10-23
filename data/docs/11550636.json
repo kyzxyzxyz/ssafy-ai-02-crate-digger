@@ -1,0 +1,39 @@
+{
+ "song_id": 11550636,
+ "full_title": "Red velvet by Easy409 (Ft. ms foxc)",
+ "queries": [
+  "Red velvet Easy409 song",
+  "Black to the Future pt1 Easy409 album",
+  "Mikka030 producer"
+ ],
+ "candidates": [],
+ "docs": [
+  {
+   "doc_id": "genius-song-11550636",
+   "title": "Red velvet by Easy409 (Ft. ms foxc) — Genius 곡 설명",
+   "url": "https://genius.com/Easy409-red-velvet-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "I written it in the love of my grandmother Beverly semian I used the drake and jayz sample to create the song I gave raw emotion as a made it with the pain I felt of my loss",
+   "collected_at": "2026-10-23T03:20:16+00:00"
+  },
+  {
+   "doc_id": "genius-song-218330",
+   "title": "Pound Cake / Paris Morton Music 2 by Drake (Ft. JAŸ-Z) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Drake-pound-cake-paris-morton-music-2-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "One of the most anticipated songs off Nothing Was The Same, which was originally a loose Magna Carta… Holy Grail track, features El Padrino himself. This marks the third time they’ve collaborated on each other’s albums, following 2009’s “Off That” and 2010’s “Light Up.”\n\nThe track peaked at #65 on the Billboard Hot 100 and #24 on the Hot R&B/Hip-Hop Songs chart.\n\nThis track serves as the outro track to NWTS. The second half also serves as a long-awaited follow-up to Drake’s “Paris Morton Music.”",
+   "collected_at": "2026-10-23T03:20:16+00:00"
+  }
+ ],
+ "collected_at": "2026-10-23T03:20:17+00:00"
+}

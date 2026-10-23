@@ -1,0 +1,268 @@
+{
+ "song_id": 260535,
+ "full_title": "Long Red (Live at Woodstock, Bethel, NY - August 1969) by Mountain",
+ "queries": [
+  "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+  "Long Red Mountain song",
+  "Live: The Road Goes Ever On Mountain album",
+  "Felix Pappalardi"
+ ],
+ "candidates": [
+  {
+   "title": "Woodstock",
+   "url": "https://en.wikipedia.org/?curid=33884",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of performances and events at Woodstock Festival",
+   "url": "https://en.wikipedia.org/?curid=23972861",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "1969 in music",
+   "url": "https://en.wikipedia.org/?curid=160403",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "History of the hippie movement",
+   "url": "https://en.wikipedia.org/?curid=13802159",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Jefferson Airplane",
+   "url": "https://en.wikipedia.org/?curid=72806",
+   "query": "Long Red (Live at Woodstock, Bethel, NY - August 1969) Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Long Red",
+   "url": "https://en.wikipedia.org/?curid=33748541",
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "selected": true,
+   "relation": "self"
+  },
+  {
+   "title": "Mountain (band)",
+   "url": "https://en.wikipedia.org/?curid=358018",
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "Wild Mountain Thyme",
+   "url": "https://en.wikipedia.org/?curid=7567437",
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Higher Ground (Stevie Wonder song)",
+   "url": "https://en.wikipedia.org/?curid=3454671",
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Lords of the Three Mountains",
+   "url": "https://en.wikipedia.org/?curid=34867771",
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Live: The Road Goes Ever On",
+   "url": "https://en.wikipedia.org/?curid=12895087",
+   "query": "Live: The Road Goes Ever On Mountain album",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Twin Peaks (album)",
+   "url": "https://en.wikipedia.org/?curid=12895670",
+   "query": "Live: The Road Goes Ever On Mountain album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Avalanche (Mountain album)",
+   "url": "https://en.wikipedia.org/?curid=23823960",
+   "query": "Live: The Road Goes Ever On Mountain album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Felix Pappalardi",
+   "url": "https://en.wikipedia.org/?curid=299412",
+   "query": "Felix Pappalardi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Gail Collins Pappalardi",
+   "url": "https://en.wikipedia.org/?curid=1181295",
+   "query": "Felix Pappalardi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Corky Laing",
+   "url": "https://en.wikipedia.org/?curid=5813021",
+   "query": "Felix Pappalardi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Felix (name)",
+   "url": "https://en.wikipedia.org/?curid=24045114",
+   "query": "Felix Pappalardi",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-260535",
+   "title": "Long Red (Live at Woodstock, Bethel, NY - August 1969) by Mountain — Genius 곡 설명",
+   "url": "https://genius.com/Mountain-long-red-live-at-woodstock-bethel-ny-august-1969-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This live version of Leslie West’s “Long Red,” played with Mountain live at Woodstock, is given new life again and again—and not from being streamed. This live version is a crack hit for countless producers and DJs for one reason: West’s introductory intro, which is not in the studio recording, along with the drums.\n\nSince 2017, the intro has been sampled over 600 times.",
+   "collected_at": "2026-10-23T04:29:34+00:00"
+  },
+  {
+   "doc_id": "genius-song-599451",
+   "title": "Love Yourz by J. Cole — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/J-cole-love-yourz-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "Cole draws back to the intro and its main themes as he comes full circle back to present day. A much wiser Cole reflects on the most important things in life, such as love and happiness.\n\nHe personalizes this theme and touches on his experiences with the glamorous life that he has seemingly become disillusioned with.\n\nThink being broke was better",
+   "collected_at": "2026-10-23T04:29:36+00:00"
+  },
+  {
+   "doc_id": "genius-song-599417",
+   "title": "Fire Squad by J. Cole — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/J-cole-fire-squad-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "J. Cole attempts to restore the balance in hip hop as he criticizes white privilege and white appropriation of the culture—namely, Macklemore’s The Heist winning the 2013 Grammy Award for Best Rap Album over Kendrick Lamar’s good kid m.A.A.d city, Drake’s Nothing was the Same, Kanye West’s Yeezus, and Magna Carta… Holy Grail by JAY-Z. He also touches on Iggy Azalea’s confounding popularity.\n\nAt this point in the arc of 2014 Forest Hills Drive, Cole is on the come up, flexing his pen game and asserting his dominance.",
+   "collected_at": "2026-10-23T04:29:38+00:00"
+  },
+  {
+   "doc_id": "genius-song-497",
+   "title": "99 Problems by JAŸ-Z — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jay-z-99-problems-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "In Decoded, Jay states he used “99 Problems” to confuse critics and point out their own ignorance by hiding a deeper story behind a superficial chorus.\n\nThe chorus hook “I got 99 problems, but a bitch ain’t one” is taken from the Ice-T single “99 Problems” from the album Home Invasion (1993). The hook was coined during a conversation between Ice-T & Brother Marquis of Miami-based 2 Live Crew.\n\nJay went old-school for the beat—he linked with Def Jam Recordings co-founder Rick Rubin, who was a key producer of seminal, hard-hitting beats for the Beastie Boys, Run-DMC and other early rap icons. This song samples the classic breakbeat from Billy Squire’s “Big Beat,” popular with many tunes from that era.\n\nThe video became controversial for its ending, where Jay gets shot in a metaphorical end to his rap career. The clip was only aired with a disclaimer in which MTV’s head of programming defended its artistic value.\n\nIf you have time to read it, here’s a 20 page analysis of the second verse by a law professor, discussing its legal accuracy.",
+   "collected_at": "2026-10-23T04:29:38+00:00"
+  },
+  {
+   "doc_id": "genius-song-61458",
+   "title": "Born to Die by Lana Del Rey — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Lana-del-rey-born-to-die-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Born to Die” is described by Lana Del Rey as a “homage to true love and a tribute to living life on the wild side.” To quote Chelsea Hodson from New York Times, “In [Lana’s] melancholy world, to love is to live, so to love the wrong person is to be “born to die.”\n\nIt is the opening track from her studio album of the same name, released as the second single from the LP.\n\nThe music video was released on December 14th, 2011, receiving generally positive reviews. She spoke with MTV about its background:\n\nFor “Born To Die,” I wrote a treatment for it called “The Lonely Queen,” so that I would be in a setting that represented Heaven, sort of in like a remote castle in Romania. Walking through the halls flanked by tigers. And then she’d be flashing back to happier times in the arms of her love. And then Yoann Lemoine adapted that treatment and made it more doable. But I love that video. I really do. I can’t believe it turned out so beautifully. I spent a lot of time thinking about where I wanted it to go.",
+   "collected_at": "2026-10-23T04:29:40+00:00"
+  },
+  {
+   "doc_id": "genius-song-167",
+   "title": "Gin and Juice by Snoop Dogg (Ft. Daz Dillinger) — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Snoop-dogg-gin-and-juice-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Gin and Juice” is Snoop Dogg’s depiction of the more laid back side of the streets. It has arguably one of the catchiest hooks in all of hip-hop and is symbolic of what the G-funk is all about.\n\nIt is considered a classic in the mainstream media. It was nominated for “Best Rap Solo Performance” at the 1995 Grammy Awards In 2011, and listed #8 on VH1’s 100 Greatest Hip-Hop Songs.",
+   "collected_at": "2026-10-23T04:29:44+00:00"
+  },
+  {
+   "doc_id": "wiki-en-33748541",
+   "title": "Long Red",
+   "url": "https://en.wikipedia.org/wiki/Long_Red",
+   "source_type": "wikipedia",
+   "relation": "self",
+   "verified": false,
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "\"Long Red\" is a song recorded by Leslie West for his first solo album Mountain (1969). He performed it with his band Mountain at Woodstock in 1969, which was later included on Live: The Road Goes Ever On (1972). The drum break from this version is one of the most sampled in the history of hip hop music.  In 2013, West re-recorded the song for his solo album, Still Climbing.\n\n## Use in sampling\nThe 24-second drum intro from Mountain's performance of the song at Woodstock in 1969 has been sampled over 700 times, particularly the clips of West shouting \"You out there?\", \"Louder!\" and \"Yeah!\". West's energetic ad-libs and drummer N. D. Smart's improvised beat have been used by countless producers such as Pete Rock, Kanye West, Rick Rubin, and J Dilla, with Dilla creating the track \"Stepson of the Clapper\" off his 2006 album Donuts exclusively from samples of the intro.\n\"Long Red\" was first sampled by either Eric B. or Marley Marl on Eric B. & Rakim's 1986 debut track \"Eric B. is President\". Use of the sample seemed to grow exponentially after this, with it being used three times in 1986, 10 times in 1987, and 20 times in 1988.\nWhen asked about the song's popularity in sampling in a 2014 interview with Glide Magazine, West said, \"we have great publisher at Universal who gives the OK when people call for clearance to use it. So all these different groups sampling the song, why shouldn’t I do it? I wanted to do it more representative of the how I do it now. It’s much heavier now than when I wrote it back in 1969.\"\nPitchfork listed the sample as one of the \"well-used building block  [sic] that every sample-based producer should know their way around\", mentioning it alongside other famous samples such as Malcolm McLaren and the World's Famous Supreme Team's \"Buffalo Gals\" and Beastie Boys' \"The New Style\".",
+   "collected_at": "2026-10-23T04:29:44+00:00"
+  },
+  {
+   "doc_id": "wiki-en-12895087",
+   "title": "Live: The Road Goes Ever On",
+   "url": "https://en.wikipedia.org/wiki/Live:_The_Road_Goes_Ever_On",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Live: The Road Goes Ever On Mountain album",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Live: The Road Goes Ever On is the first live album by American hard rock band Mountain, released on 24 April 1972 by Windfall Records. It contains four songs recorded at three shows in August 1969, December 1971, and January 1972. The album was produced by the band's bassist and second vocalist Felix Pappalardi, while the artwork was created by his wife and collaborator Gail Collins. The Road Goes Ever On takes its name from J. R. R. Tolkien's 1937 novel The Hobbit.\nFollowing Mountain's breakup in early 1972, Windfall compiled a number of recordings from various shows to issue as the band's first live release. Mountain Live: The Road Goes Ever On was a minor commercial success, reaching number 63 on the US Billboard 200 and number 21 on the UK Albums Chart (the latter of which was the highest position the band achieved on the chart). The album spawned one single, \"Waiting to Take You Away\", which was released in July 1972.\nThe group's label Windfall Records compiled a number of recordings for a live release – \"Long Red\" and \"Waiting to Take You Away\" from the August 16, 1969, performance at Woodstock, \"Nantucket Sleighride\" from the December 14, 1971, show at the Academy of Music in New York City, and \"Crossroader\" from the January 29, 1972, appearance at the Rainbow Theatre in London. The album was released on April 24, 1972, by Windfall and Bell Records. \"Waiting to Take You Away\" was released as the only single from the album. Live: The Road Goes Ever On has been reissued since its initial release; on July 13, 2018, Iconoclassic Records released a copy of the album with a bonus live recording of T-Bone Walker's \"Stormy Monday\" from the Atlanta International Pop Festival in 1970.\nUpon its release, Live: The Road Goes Ever On debuted at number 190 on the US Billboard 200 albums chart in the week of May 13, 1972. The album spent a total of 18 weeks on the chart, peaking at number 63 in the week of July 22, 1972. The release also registered on the UK Albums Chart, spending three weeks on the chart in July and peaking at number 23, the highest position achieved by the band in the UK. Aside from the Billboard chart, Live: The Road Goes Ever On also peaked at number 37 on the US Cash Box magazine albums chart and number 47 on the US Record World magazine albums chart, both in June 1972.\nLive: The Road Goes Ever On received mixed reviews. Upon its release, Billboard magazine published a review outlining that \"Mountain rocks on and on with seventeen minutes and thirty-eight seconds of a \"Nantucket Sleighride\" plus three others that will pull every emotion from you and turn into knockout enthusiasm previously undiscovered.\" The writer went on to praise drummer Corky Laing's \"thrump-ing pace\", guitarist Leslie West and bassist Felix Pappalardi's \"superb guitar work\", and keyboardist Steve Knight's \"tantalizing organ\". James Chrispell of the website AllMusic described The Road Goes Ever On as \"a fair example of Mountain live,\" but criticized \"Nantucket Sleighride\" for \"show[ing] signs of the excess that would plague the band for the rest of its career\". Fellow AllMusic contributor Bruce Eder claimed that \"Hardcore fans appreciated the record as an extension of [the band's] recordings, but many listeners and most critics found it lacking musical cohesion.\"",
+   "collected_at": "2026-10-23T04:29:45+00:00"
+  },
+  {
+   "doc_id": "wiki-en-358018",
+   "title": "Mountain (band)",
+   "url": "https://en.wikipedia.org/wiki/Mountain_(band)",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Long Red Mountain song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Mountain was an American rock band formed on Long Island, New York, in 1969. Originally consisting of vocalist-guitarist Leslie West, bassist-vocalist Felix Pappalardi, keyboardist Steve Knight, and drummer N. D. Smart (soon replaced by Corky Laing), the group disbanded in 1972, but reunited on several occasions prior to West's death in 2020. They are best known for their 1970 smash hit song \"Mississippi Queen\", which remains a staple of classic rock radio, as well as the heavily sampled song \"Long Red\", and their performance at Woodstock Festival in 1969. Mountain is one of many bands commonly credited with influencing the development of heavy metal music during the 1970s. The group's musical style primarily consisted of hard rock, blues rock, and heavy metal.\nMountain disbanded in February 1972 after a tour of the UK. West has since cited a combination of drug abuse within the band and Pappalardi's road weariness and burgeoning hearing impairment as primary factors. A live album, Mountain Live: The Road Goes Ever On, was issued in April 1972.",
+   "collected_at": "2026-10-23T04:29:46+00:00"
+  }
+ ],
+ "collected_at": "2026-10-23T04:29:46+00:00"
+}

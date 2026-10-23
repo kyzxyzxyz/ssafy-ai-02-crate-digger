@@ -1,0 +1,219 @@
+{
+ "song_id": 159014,
+ "full_title": "Bound by Ponderosa Twins Plus One",
+ "queries": [
+  "Bound Ponderosa Twins Plus One song",
+  "Bound by Ponderosa Twins Plus One song",
+  "2+2+1 = Ponderosa Twins Plus One album",
+  "Michael Burton music producer",
+  "Bobby Massey music producer"
+ ],
+ "candidates": [
+  {
+   "title": "Ponderosa Twins Plus One",
+   "url": "https://en.wikipedia.org/?curid=42647815",
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "selected": true,
+   "relation": "artist"
+  },
+  {
+   "title": "2 + 2 + 1 = Ponderosa Twins Plus One",
+   "url": "https://en.wikipedia.org/?curid=42653911",
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "selected": true,
+   "relation": "album"
+  },
+  {
+   "title": "Bound",
+   "url": "https://en.wikipedia.org/?curid=548228",
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bound 2",
+   "url": "https://en.wikipedia.org/?curid=39798511",
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "A Boy Is a Gun",
+   "url": "https://en.wikipedia.org/?curid=60781357",
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Igor (album)",
+   "url": "https://en.wikipedia.org/?curid=60680295",
+   "query": "2+2+1 = Ponderosa Twins Plus One album",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Hilarie Burton",
+   "url": "https://en.wikipedia.org/?curid=965968",
+   "query": "Michael Burton music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "List of frequent Tim Burton collaborators",
+   "url": "https://en.wikipedia.org/?curid=37394933",
+   "query": "Michael Burton music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Richard Burton",
+   "url": "https://en.wikipedia.org/?curid=45967",
+   "query": "Michael Burton music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Tim Burton filmography",
+   "url": "https://en.wikipedia.org/?curid=37395728",
+   "query": "Michael Burton music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "LeVar Burton",
+   "url": "https://en.wikipedia.org/?curid=87219",
+   "query": "Michael Burton music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Bobby J",
+   "url": "https://en.wikipedia.org/?curid=53184426",
+   "query": "Bobby Massey music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Robin Millar (producer)",
+   "url": "https://en.wikipedia.org/?curid=8318024",
+   "query": "Bobby Massey music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  },
+  {
+   "title": "Cousin Skeeter",
+   "url": "https://en.wikipedia.org/?curid=2086845",
+   "query": "Bobby Massey music producer",
+   "lang": "en",
+   "selected": false,
+   "relation": null
+  }
+ ],
+ "docs": [
+  {
+   "doc_id": "genius-song-159014",
+   "title": "Bound by Ponderosa Twins Plus One — Genius 곡 설명",
+   "url": "https://genius.com/Ponderosa-twins-plus-one-bound-lyrics",
+   "source_type": "genius_song",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "The 6th track on the Ponderosa Twins Plus One’s sole album release,  2 + 2 + 1 = Ponderosa Twins Plus One, the 1971 song is most famous for being sampled for Kanye West’s “Bound 2”, which helped this song gain much of its popularity.\n\n“Bound” was sampled by Tyler, the Creator (who was heavily involved in producing “Bound 1”) for his song “A BOY IS A GUN*”. The lyric,  “You started with a mere hello” can even be heard throughout background of the song.",
+   "collected_at": "2026-10-23T04:21:30+00:00"
+  },
+  {
+   "doc_id": "genius-song-158615",
+   "title": "Bound 2 by Kanye West — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Kanye-west-bound-2-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "As opposed to the industrial, electronic influences found throughout Yeezus, this warm soulful track sees Kanye “Bound 2” his partner, Kim Kardashian.  Reminiscent of West’s earlier work, the soul instrumental and background vocals are sampled from the Ponderosa Twins Plus One’s 1971 song “Bound,” whereas the memorable ‘uh-huh, honey’ comes from the intro to Brenda Lee’s 1959 record “Sweet Nothin’s.”\n\nKanye first shared a short snippet of this song on his website together with the album cover casing for Yeezus. Along with “New Slaves” and “Black Skinhead,” “Bound 2” was one of three singles to be previewed before the album’s release. However, it was one of the last tracks to be finished—three weeks before the album’s last possible delivery date, Kanye enlisted Rick Rubin to help finish the song. In an interview with Rolling Stone, Rubin recalled:\n\nThe whole song was written without that main sample; it was a last-minute thing. The song had kind of a lot of R&B music in it. […] So we started by getting the sample to work in the song, and then taking out as much stuff as we could, and then in the chorus reducing what was this whole musical thing, just this sort of one ugly, distorted bass note. I was thinking like Alan Vega and Suicide, that kind of noise-synth minimal vibe.\n\n“Bound 2” peaked at #12 on the Billboard Hot 100. The original, pre-Rick Rubin version of “Bound,” titled “Bound 1,” was premiered by producer Hudson Mohawke at a concert in 2014.",
+   "collected_at": "2026-10-23T04:21:30+00:00"
+  },
+  {
+   "doc_id": "genius-song-4544029",
+   "title": "A BOY IS A GUN by Tyler, The Creator — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Tyler-the-creator-a-boy-is-a-gun-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“A BOY IS A GUN*” is one of the more Kanye-esque tracks out of IGOR, as seen by Tyler’s delivery of the chorus and the clear use of “Bound” by the Ponderosa Twins, which was also sampled by West in his 2013 album, Yeezus. The song was first teased in a 28-second snippet posted by Tyler on May 13, 2019. It is one of the softer cuts on the album with the chorus featuring prominent use of a soul sample, with glittery synths and keys littered throughout the background.\n\nTyler seems to be alluding to his possible bisexuality, with the lyrical similes of his lover being like a gun and the title of the track being “A BOY IS A GUN*.” Throughout the song, Tyler compares being with his love interest with gun ownership in several ways.\n\nThe title “A BOY IS A GUN*” was inspired by the 1971 French western movie A Girl Is a Gun which Tyler confirmed at the IGOR Apple Music concert.\n\nThe song’s music video was released on September 16th, 2019.",
+   "collected_at": "2026-10-23T04:21:32+00:00"
+  },
+  {
+   "doc_id": "genius-song-8194786",
+   "title": "Tomioka by Jay Eazy — Genius 곡 설명 (이 곡을 샘플링한 곡)",
+   "url": "https://genius.com/Jay-eazy-tomioka-lyrics",
+   "source_type": "genius_song",
+   "relation": "sampled_in",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "“Tomioka” by American rapper Jay Eazy gained traction after heavy promotion in mid-2023 and was later remixed with Flo Milli on “Tomioka (Remix)”, with both versions included in Jay Eazy’s 2024 EP Eazy Peazy. Eazy Peazy includes tracks produced by names such as Hunna G & justxrolo, the sole producer of “Tomioka.”",
+   "collected_at": "2026-10-23T04:21:32+00:00"
+  },
+  {
+   "doc_id": "genius-ann-7856147",
+   "title": "Bound by Ponderosa Twins Plus One — Genius 커뮤니티 주석",
+   "url": "https://genius.com/7856147",
+   "source_type": "genius_annotation",
+   "relation": "self",
+   "verified": false,
+   "query": "",
+   "lang": "en",
+   "license": "Genius API 약관 (비상업적 교육 목적)",
+   "text": "This line will forever be immortalized in rap history as it is a part of Kanye West’s song “Bound 2”.",
+   "collected_at": "2026-10-23T04:21:34+00:00"
+  },
+  {
+   "doc_id": "wiki-en-42647815",
+   "title": "Ponderosa Twins Plus One",
+   "url": "https://en.wikipedia.org/wiki/Ponderosa_Twins_Plus_One",
+   "source_type": "wikipedia",
+   "relation": "artist",
+   "verified": false,
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "Ponderosa Twins Plus One was an American soul vocal group formed in 1970 in Cleveland, Ohio. The group featured two sets of identical twins, Alfred and Alvin Pelham, and Keith and Kirk Gardner, along with Ricky Spicer. The group released one studio album, 2 + 2 + 1 = Ponderosa Twins Plus One, in 1971, before disbanding in 1975.\nThe group came into prominence after their track, \"Bound\" was sampled by rapper Kanye West in his 2013 song, \"Bound 2\". This was followed by a copyright lawsuit by Ricky Spicer. \"Bound\" was also sampled by rapper Tyler, the Creator in his 2019 song \"A Boy Is a Gun\".\nIn 1971, the group released their only album, 2 + 2 + 1 = Ponderosa Twins Plus One. \"Bound\" became their second single and peaked at number 47 on Best Selling Soul Singles chart. The second single off the album, a cover of Frankie Lymon's \"Why Do Fools Fall in Love\", was also released in 1971. It was produced by Calvin Simon of Parliament and Funkadelic.\nIn 2013, Ricky Spicer filed a lawsuit against rapper Kanye West, as well as Roc-A-Fella Records, the Island Def Jam Music Group, Rhino Entertainment and Universal Music Group, citing copyright infringement in West's track, \"Bound 2\", from his 2013 album, Yeezus. Spicer alleged that West didn't ask his permission to use the sample and it was audible in the record, seeking an injunction and damages for alleged violations. In 2015, Ricky Spicer's attorney, Brittany Weiner from the law firm Imbesi Law P.C. confirmed that both parties had entered into a confidential settlement agreement and that the case was resolved.\nIn 2014, Spicer sued Vogue magazine and its publisher Condé Nast, after \"Bound 2\" was used in the promotional behind the scenes video for the magazine's April edition cover, which featured Kanye West and Kim Kardashian.\n\"Bound\" (1971)",
+   "collected_at": "2026-10-23T04:21:34+00:00"
+  },
+  {
+   "doc_id": "wiki-en-42653911",
+   "title": "2 + 2 + 1 = Ponderosa Twins Plus One",
+   "url": "https://en.wikipedia.org/wiki/2_%2B_2_%2B_1_%3D_Ponderosa_Twins_Plus_One",
+   "source_type": "wikipedia",
+   "relation": "album",
+   "verified": false,
+   "query": "Bound Ponderosa Twins Plus One song",
+   "lang": "en",
+   "license": "CC BY-SA 4.0",
+   "text": "2 + 2 + 1 = Ponderosa Twins Plus One is the only album by American vocal group Ponderosa Twins Plus One, released in 1971 through Horoscope Records. The album was produced by Bobby Massey of the O'Jays and Michael Burton, a songwriter and producer of All Platinum Records.\nThe album spawned two singles, a cover of Sam Cooke's \"You Send Me\", and \"Bound\". \"You Send Me\" became the band's most successful single release, and both songs charted on Billboard's Best Selling Soul Singles. The track \"Bound\" was sampled by Kanye West in his 2013 song, \"Bound 2\". This was followed by a set of copyright infringement lawsuits by the ex-Ponderosa Twins Plus One member Ricky Spicer, directed at West and related parties. The same track was sampled in 2019 by Tyler, the Creator’s \"A Boy Is a Gun\", for which Bobby Massey received sample credits on.\nAllMusic reviewer Andrew Hamilton compared the production work of Bobby Massey and Michael Burton, stating that \"Massey's sides were the most interesting\"; \"He knew how to record them, Burton saddled them with a tinny, kiddie sound, and a couple of his productions/compositions are far too strident for ears.\" Hamilton also noted \"You Send Me,\" \"Bound,\" \"I Remember You,\" and \"Dad I Love Her\" as \"album highlights.\"",
+   "collected_at": "2026-10-23T04:21:36+00:00"
+  }
+ ],
+ "collected_at": "2026-10-23T04:21:36+00:00"
+}

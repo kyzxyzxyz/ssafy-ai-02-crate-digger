@@ -79,7 +79,8 @@
     },
     "mb_only_samples": [],
     "youtube_url": "https://www.youtube.com/watch?v=fiD39jo5Yo4",
-    "album_art_url": "https://images.genius.com/882794a13f0b7beb755e89d9bdfc3463.580x580x1.png"
+    "album_art_url": "https://images.genius.com/882794a13f0b7beb755e89d9bdfc3463.580x580x1.png",
+    "interpolated_by": []
   },
   {
     "id": 3796301,
@@ -180,7 +181,8 @@
     },
     "mb_only_samples": [],
     "youtube_url": "https://www.youtube.com/watch?v=cozD75RcSRM",
-    "album_art_url": null
+    "album_art_url": null,
+    "interpolated_by": []
   },
   {
     "id": 90483,
@@ -259,7 +261,18 @@
     },
     "mb_only_samples": [],
     "youtube_url": "https://www.youtube.com/watch?v=uISmA_o9i8Y",
-    "album_art_url": "https://images.genius.com/1efc5de2af228d2e49d91bd0dac4dc49.1000x1000x1.jpg"
+    "album_art_url": "https://images.genius.com/1efc5de2af228d2e49d91bd0dac4dc49.1000x1000x1.jpg",
+    "interpolated_by": [
+      {
+        "id": 10497524,
+        "title": "Scars",
+        "artist": "Don Luta",
+        "url": "https://genius.com/Don-luta-scars-lyrics",
+        "release_year": 2024,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/20c596079aaedf5901734c6132582ac1.300x300x1.jpg"
+      }
+    ]
   },
   {
     "id": 32771,
@@ -423,7 +436,54 @@
     },
     "mb_only_samples": [],
     "youtube_url": "https://www.youtube.com/watch?v=3gOHvDP_vCs",
-    "album_art_url": "https://images.genius.com/1ee02078a8de24fe33f6725848c7c925.1000x1000x1.png"
+    "album_art_url": "https://images.genius.com/1ee02078a8de24fe33f6725848c7c925.1000x1000x1.png",
+    "interpolated_by": [
+      {
+        "id": 525,
+        "title": "Stronger",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-stronger-lyrics",
+        "release_year": 2007,
+        "pageviews": 1937282,
+        "art_url": "https://images.genius.com/79d34441798a5651085d9e50410b8e30.300x300x1.png"
+      },
+      {
+        "id": 4544031,
+        "title": "I THINK",
+        "artist": "Tyler, The Creator",
+        "url": "https://genius.com/Tyler-the-creator-i-think-lyrics",
+        "release_year": 2019,
+        "pageviews": 1203827,
+        "art_url": "https://images.genius.com/99d79385685ab3a4b7a7ccbc6fd27310.300x300x1.png"
+      },
+      {
+        "id": 3797161,
+        "title": "Boys",
+        "artist": "Lizzo",
+        "url": "https://genius.com/Lizzo-boys-lyrics",
+        "release_year": 2018,
+        "pageviews": 335805,
+        "art_url": "https://images.genius.com/91c735bc3cb0bfe91c4d5da8dc4ac47f.300x300x1.png"
+      },
+      {
+        "id": 486409,
+        "title": "Pop 101",
+        "artist": "Marianas Trench",
+        "url": "https://genius.com/Marianas-trench-pop-101-lyrics",
+        "release_year": 2014,
+        "pageviews": 43727,
+        "art_url": "https://images.genius.com/24a2e36dd1e19f7698c9f3b8054481eb.300x300x1.png"
+      },
+      {
+        "id": 12108203,
+        "title": "KEEP FOLLOWING",
+        "artist": "Odetari",
+        "url": "https://genius.com/Odetari-keep-following-lyrics",
+        "release_year": 2025,
+        "pageviews": 25648,
+        "art_url": "https://images.genius.com/ad17e3b6ffad67f8dcf5e0dd235c051f.300x300x1.png"
+      }
+    ]
   },
   {
     "id": 25762,
@@ -511,7 +571,27 @@
     },
     "mb_only_samples": [],
     "youtube_url": "https://www.youtube.com/watch?v=WQRr51LmrR4",
-    "album_art_url": "https://images.genius.com/0cade5cbdf7c04be8dcd2e8b4d9b4c52.592x592x1.jpg"
+    "album_art_url": "https://images.genius.com/0cade5cbdf7c04be8dcd2e8b4d9b4c52.592x592x1.jpg",
+    "interpolated_by": [
+      {
+        "id": 525,
+        "title": "Stronger",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-stronger-lyrics",
+        "release_year": 2007,
+        "pageviews": 1937282,
+        "art_url": "https://images.genius.com/79d34441798a5651085d9e50410b8e30.300x300x1.png"
+      },
+      {
+        "id": 1083,
+        "title": "Get Em High",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-get-em-high-lyrics",
+        "release_year": 2004,
+        "pageviews": 534830,
+        "art_url": "https://images.genius.com/d697f5a902a45e2a6afd5bbfeb19c510.300x300x1.png"
+      }
+    ]
   },
   {
     "id": 7822216,
@@ -619,7 +699,8 @@
       "checked": 1
     },
     "mb_only_samples": [],
-    "album_art_url": "https://images.genius.com/de71e81329a1cb306dbe94e163e2fb75.1000x1000x1.png"
+    "album_art_url": "https://images.genius.com/de71e81329a1cb306dbe94e163e2fb75.1000x1000x1.png",
+    "interpolated_by": []
   },
   {
     "id": 59512,
@@ -722,7 +803,36 @@
       "checked": 3
     },
     "mb_only_samples": [],
-    "album_art_url": "https://images.genius.com/5d326c38495d1898ea8417fca6ac27a1.1000x1000x1.png"
+    "album_art_url": "https://images.genius.com/5d326c38495d1898ea8417fca6ac27a1.1000x1000x1.png",
+    "interpolated_by": [
+      {
+        "id": 118308,
+        "title": "21st Century (Digital Boy)",
+        "artist": "Bad Religion",
+        "url": "https://genius.com/Bad-religion-21st-century-digital-boy-lyrics",
+        "release_year": 1990,
+        "pageviews": 46052,
+        "art_url": "https://images.genius.com/423bc34293430762e1f0c44ae5323d35.220x193x1.jpg"
+      },
+      {
+        "id": 2375738,
+        "title": "The Future",
+        "artist": "CFO$",
+        "url": "https://genius.com/Cfo-the-future-lyrics",
+        "release_year": 2015,
+        "pageviews": 19828,
+        "art_url": "https://images.genius.com/169424ad836b715745d0e3a828ddb698.300x300x1.png"
+      },
+      {
+        "id": 8361338,
+        "title": "Big Crack Trinity",
+        "artist": "YUNG LIXO",
+        "url": "https://genius.com/Yung-lixo-big-crack-trinity-lyrics",
+        "release_year": 2022,
+        "pageviews": 7174,
+        "art_url": "https://images.genius.com/e0b8b9e5f4484e107e0e339233f23dfe.300x300x1.png"
+      }
+    ]
   },
   {
     "id": 3122236,
@@ -769,6 +879,343 @@
     "sampled_in": [],
     "source": "genius (화면에서 추가)",
     "collected_at": "2026-10-22T04:24:54+00:00",
-    "album_art_url": "https://images.genius.com/9587b06c594235ce075a0ab6f42a9ab4.900x900x1.jpg"
+    "album_art_url": "https://images.genius.com/9587b06c594235ce075a0ab6f42a9ab4.900x900x1.jpg",
+    "interpolated_by": []
+  },
+  {
+    "id": 11550636,
+    "title": "Red velvet",
+    "artist": "Easy409",
+    "featured_artists": [
+      "ms foxc"
+    ],
+    "full_title": "Red velvet by Easy409 (Ft. ms foxc)",
+    "url": "https://genius.com/Easy409-red-velvet-lyrics",
+    "youtube_url": null,
+    "album": "Black to the Future pt1",
+    "release_date": "2025-02-23",
+    "release_year": 2025,
+    "genre": "미지정",
+    "seed_artist": "Easy409",
+    "language": "en",
+    "producers": [
+      "Mikka030"
+    ],
+    "writers": [
+      "Marcelius kyles"
+    ],
+    "credits": {},
+    "recording_location": "Home section 8",
+    "pageviews": null,
+    "art_url": "https://www.youtube.com/@Ezy409jet",
+    "art_thumb": "https://www.youtube.com/@Ezy409jet",
+    "album_art_url": "https://assets.genius.com/images/default_cover_image.png",
+    "art_colors": [
+      "#e9e9e9",
+      "#e9e9e9"
+    ],
+    "description": "I written it in the love of my grandmother Beverly semian I used the drake and jayz sample to create the song I gave raw emotion as a made it with the pain I felt of my loss",
+    "samples": [],
+    "interpolates": [],
+    "sampled_in": [
+      {
+        "id": 218330,
+        "title": "Pound Cake / Paris Morton Music 2",
+        "artist": "Drake",
+        "url": "https://genius.com/Drake-pound-cake-paris-morton-music-2-lyrics",
+        "release_year": 2013,
+        "pageviews": 3937189,
+        "art_url": "https://images.genius.com/b55953177013ca20466401280f855a08.300x300x1.png"
+      }
+    ],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-23T03:20:12+00:00",
+    "interpolated_by": []
+  },
+  {
+    "id": 159014,
+    "title": "Bound",
+    "artist": "Ponderosa Twins Plus One",
+    "featured_artists": [],
+    "full_title": "Bound by Ponderosa Twins Plus One",
+    "url": "https://genius.com/Ponderosa-twins-plus-one-bound-lyrics",
+    "youtube_url": "https://www.youtube.com/watch?v=-E8ZU_sNGrM",
+    "album": "2+2+1 = Ponderosa Twins Plus One",
+    "release_date": null,
+    "release_year": 1971,
+    "genre": "미지정",
+    "seed_artist": "Ponderosa Twins Plus One",
+    "language": "en",
+    "producers": [
+      "Michael Burton",
+      "Bobby Massey"
+    ],
+    "writers": [
+      "Robert Dukes",
+      "Bobby Massey",
+      "Lester Allen McKenzie"
+    ],
+    "credits": {
+      "Label": [
+        "Horoscope Records"
+      ],
+      "Orchestration": [
+        "Sammy Lowe"
+      ],
+      "Vocals": [
+        "Alvin Pelham",
+        "Alfred Pelham",
+        "Keith Gardner",
+        "Kirk Gardner",
+        "Ricky Spicer"
+      ]
+    },
+    "recording_location": null,
+    "pageviews": 94987,
+    "art_url": "https://images.genius.com/0052b51c6f98c2881e4038f70849dbc9.600x600x1.jpg",
+    "art_thumb": "https://images.genius.com/0052b51c6f98c2881e4038f70849dbc9.300x300x1.jpg",
+    "album_art_url": "https://images.genius.com/0052b51c6f98c2881e4038f70849dbc9.600x600x1.jpg",
+    "art_colors": [
+      "#9c5c40",
+      "#2e1d13"
+    ],
+    "description": "The 6th track on the Ponderosa Twins Plus One’s sole album release,  2 + 2 + 1 = Ponderosa Twins Plus One, the 1971 song is most famous for being sampled for Kanye West’s “Bound 2”, which helped this song gain much of its popularity.\n\n“Bound” was sampled by Tyler, the Creator (who was heavily involved in producing “Bound 1”) for his song “A BOY IS A GUN*”. The lyric,  “You started with a mere hello” can even be heard throughout background of the song.",
+    "samples": [],
+    "interpolates": [],
+    "sampled_in": [
+      {
+        "id": 158615,
+        "title": "Bound 2",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-bound-2-lyrics",
+        "release_year": 2013,
+        "pageviews": 4885742,
+        "art_url": "https://images.genius.com/f4daff29a000bf818c5e53355c12d672.300x300x1.png"
+      },
+      {
+        "id": 4544029,
+        "title": "A BOY IS A GUN",
+        "artist": "Tyler, The Creator",
+        "url": "https://genius.com/Tyler-the-creator-a-boy-is-a-gun-lyrics",
+        "release_year": 2019,
+        "pageviews": 990531,
+        "art_url": "https://images.genius.com/99d79385685ab3a4b7a7ccbc6fd27310.300x300x1.png"
+      },
+      {
+        "id": 8194786,
+        "title": "Tomioka",
+        "artist": "Jay Eazy",
+        "url": "https://genius.com/Jay-eazy-tomioka-lyrics",
+        "release_year": 2022,
+        "pageviews": 82916,
+        "art_url": "https://images.genius.com/222a1512b63692712b2a6146c99f871e.300x300x1.png"
+      },
+      {
+        "id": 8285750,
+        "title": "Big Moves",
+        "artist": "Oscar",
+        "url": "https://genius.com/Oscar-big-moves-lyrics",
+        "release_year": 2022,
+        "pageviews": 11296,
+        "art_url": "https://images.genius.com/184d77ab9d705b7d254c42536e2ad8a5.300x300x1.png"
+      },
+      {
+        "id": 13513777,
+        "title": "Gemini Dramatics",
+        "artist": "LUCKI",
+        "url": "https://genius.com/Lucki-gemini-dramatics-lyrics",
+        "release_year": 2026,
+        "pageviews": 8558,
+        "art_url": "https://images.genius.com/4694527d4c98ccb418a3ae613769231b.300x300x1.png"
+      }
+    ],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-23T04:21:22+00:00",
+    "interpolated_by": [
+      {
+        "id": 10074631,
+        "title": "Bound 2",
+        "artist": "Spectre (Rapper)",
+        "url": "https://genius.com/Spectre-rapper-bound-2-lyrics",
+        "release_year": 2024,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/475031e6c5a6d944c9f16f52c9ad3933.300x300x1.jpg"
+      }
+    ]
+  },
+  {
+    "id": 3576655,
+    "title": "You Can Fly On My Aeroplane",
+    "artist": "Wee",
+    "featured_artists": [],
+    "full_title": "You Can Fly On My Aeroplane by Wee",
+    "url": "https://genius.com/Wee-you-can-fly-on-my-aeroplane-lyrics",
+    "youtube_url": "https://www.youtube.com/watch?v=Gvbbjjt6LC8",
+    "album": "You Can Fly On My Aeroplane",
+    "release_date": null,
+    "release_year": 1977,
+    "genre": "미지정",
+    "seed_artist": "Wee",
+    "language": "en",
+    "producers": [
+      "William Muller",
+      "Norman Whiteside"
+    ],
+    "writers": [
+      "Norman Whiteside"
+    ],
+    "credits": {
+      "Engineer": [
+        "Robin Jenney"
+      ]
+    },
+    "recording_location": "Owl Recording Studios, Columbus, Ohio",
+    "pageviews": 6454,
+    "art_url": "https://images.genius.com/f222864d7768522bffdf3746822f4e13.1000x1000x1.png",
+    "art_thumb": "https://images.genius.com/f222864d7768522bffdf3746822f4e13.300x300x1.png",
+    "album_art_url": "https://images.genius.com/f222864d7768522bffdf3746822f4e13.1000x1000x1.png",
+    "art_colors": [
+      "#d9a644",
+      "#e8ca90"
+    ],
+    "description": "“You Can Fly On My Aeroplane” is the first song and title track of You Can Fly On My Aeroplane, written by Norman Whiteside, and most notably sampled in Kanye West’s “Bound 2” (2013) and Jay Electronica’s “Life on Mars” (2010).\n\n\n\n\nYou Can Fly On My Aeroplane – Original artwork from the 1977 LP release.",
+    "samples": [],
+    "interpolates": [],
+    "sampled_in": [
+      {
+        "id": 158615,
+        "title": "Bound 2",
+        "artist": "Kanye West",
+        "url": "https://genius.com/Kanye-west-bound-2-lyrics",
+        "release_year": 2013,
+        "pageviews": 4885742,
+        "art_url": "https://images.genius.com/f4daff29a000bf818c5e53355c12d672.300x300x1.png"
+      },
+      {
+        "id": 547851,
+        "title": "Aeroplane (Reprise)",
+        "artist": "Wee",
+        "url": "https://genius.com/Wee-aeroplane-reprise-lyrics",
+        "release_year": 1977,
+        "pageviews": 5826,
+        "art_url": "https://images.genius.com/f222864d7768522bffdf3746822f4e13.300x300x1.png"
+      }
+    ],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-23T04:21:47+00:00",
+    "interpolated_by": [
+      {
+        "id": 10074631,
+        "title": "Bound 2",
+        "artist": "Spectre (Rapper)",
+        "url": "https://genius.com/Spectre-rapper-bound-2-lyrics",
+        "release_year": 2024,
+        "pageviews": null,
+        "art_url": "https://images.genius.com/475031e6c5a6d944c9f16f52c9ad3933.300x300x1.jpg"
+      }
+    ]
+  },
+  {
+    "id": 260535,
+    "title": "Long Red (Live at Woodstock, Bethel, NY - August 1969)",
+    "artist": "Mountain",
+    "featured_artists": [],
+    "full_title": "Long Red (Live at Woodstock, Bethel, NY - August 1969) by Mountain",
+    "url": "https://genius.com/Mountain-long-red-live-at-woodstock-bethel-ny-august-1969-lyrics",
+    "youtube_url": "https://www.youtube.com/watch?v=xRtZ0GFuFG8",
+    "album": "Live: The Road Goes Ever On",
+    "release_date": null,
+    "release_year": 1972,
+    "genre": "미지정",
+    "seed_artist": "Mountain",
+    "language": "en",
+    "producers": [
+      "Felix Pappalardi"
+    ],
+    "writers": [
+      "Felix Pappalardi",
+      "John Ventura",
+      "Norman Landsberg",
+      "Leslie West"
+    ],
+    "credits": {
+      "Vocals": [
+        "Leslie West"
+      ],
+      "Electric Guitar": [
+        "Leslie West"
+      ],
+      "Hammond Organ": [
+        "Stephen Sanders “Steve” Knight"
+      ],
+      "Bass Guitar": [
+        "Felix Pappalardi"
+      ],
+      "Drums": [
+        "N.D. Smart II"
+      ]
+    },
+    "recording_location": "Woodstock Music & Art Fair / New York, USA",
+    "pageviews": 12121,
+    "art_url": "https://images.genius.com/ba87d5a94275cfaf5991ec873e2cf704.1000x1000x1.jpg",
+    "art_thumb": "https://images.genius.com/ba87d5a94275cfaf5991ec873e2cf704.300x300x1.jpg",
+    "album_art_url": "https://images.genius.com/ba87d5a94275cfaf5991ec873e2cf704.1000x1000x1.jpg",
+    "art_colors": [
+      "#f5a61b",
+      "#dc93a4"
+    ],
+    "description": "This live version of Leslie West’s “Long Red,” played with Mountain live at Woodstock, is given new life again and again—and not from being streamed. This live version is a crack hit for countless producers and DJs for one reason: West’s introductory intro, which is not in the studio recording, along with the drums.\n\nSince 2017, the intro has been sampled over 600 times.",
+    "samples": [],
+    "interpolates": [],
+    "sampled_in": [
+      {
+        "id": 599451,
+        "title": "Love Yourz",
+        "artist": "J. Cole",
+        "url": "https://genius.com/J-cole-love-yourz-lyrics",
+        "release_year": 2014,
+        "pageviews": 3186066,
+        "art_url": "https://images.genius.com/3b02f41397586e2b3c8bd3fbbc586928.300x300x1.png"
+      },
+      {
+        "id": 599417,
+        "title": "Fire Squad",
+        "artist": "J. Cole",
+        "url": "https://genius.com/J-cole-fire-squad-lyrics",
+        "release_year": 2014,
+        "pageviews": 1895064,
+        "art_url": "https://images.genius.com/3b02f41397586e2b3c8bd3fbbc586928.300x300x1.png"
+      },
+      {
+        "id": 497,
+        "title": "99 Problems",
+        "artist": "JAŸ-Z",
+        "url": "https://genius.com/Jay-z-99-problems-lyrics",
+        "release_year": 2003,
+        "pageviews": 1476289,
+        "art_url": "https://images.genius.com/967ec3057fb11f30ba46529eafbf0a09.300x300x1.jpg"
+      },
+      {
+        "id": 61458,
+        "title": "Born to Die",
+        "artist": "Lana Del Rey",
+        "url": "https://genius.com/Lana-del-rey-born-to-die-lyrics",
+        "release_year": 2011,
+        "pageviews": 1428854,
+        "art_url": "https://images.genius.com/f9bbc194a5ec11e64b0e051771268385.300x300x1.png"
+      },
+      {
+        "id": 167,
+        "title": "Gin and Juice",
+        "artist": "Snoop Dogg",
+        "url": "https://genius.com/Snoop-dogg-gin-and-juice-lyrics",
+        "release_year": 1993,
+        "pageviews": 1330236,
+        "art_url": "https://images.genius.com/5ce5ab266f128ac63a49285afcac6e3b.300x300x1.png"
+      }
+    ],
+    "source": "genius (화면에서 추가)",
+    "collected_at": "2026-10-23T04:29:27+00:00",
+    "interpolated_by": []
   }
 ]
