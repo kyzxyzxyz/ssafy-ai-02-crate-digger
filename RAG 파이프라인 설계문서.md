@@ -1,8 +1,8 @@
 # RAG 파이프라인 설계문서 — Crate Digger
 
-관련 문서: [요구사항 정의서](요구사항%20정의서.md) · [검증 결과](검증%20결과.md) · [README](../README.md)
+관련 문서: [요구사항 정의서](요구사항%20정의서.md) · [검증 결과](검증%20결과.md) · [README](README.md)
 
-단계별 작업 기록(측정값·시행착오 원자료): [데이터 수집](data_collection.md) · [song_meta 색인](song_meta_index.md) · [song_docs 색인](song_docs_index.md) · [LangGraph](rag_graph.md) · [UI·특화 기능](ui_services.md) · [MusicBrainz 교차 확인](musicbrainz_lineage.md)
+단계별 작업 기록(측정값·시행착오 원자료): [데이터 수집](docs/data_collection.md) · [song_meta 색인](docs/song_meta_index.md) · [song_docs 색인](docs/song_docs_index.md) · [LangGraph](docs/rag_graph.md) · [UI·특화 기능](docs/ui_services.md) · [MusicBrainz 교차 확인](docs/musicbrainz_lineage.md)
 
 ---
 
