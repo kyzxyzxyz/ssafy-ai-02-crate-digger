@@ -162,25 +162,52 @@ def _chip(text, img=None):
     return f"<span class='sl-chip'>{pic}{escape(text)}</span>"
 
 
-def hero(rec):
-    year = rec.get("release_year") or "연도 미상"
-    sub = " · ".join(escape(str(x)) for x in (rec.get("album") or "앨범 정보 없음", year, rec.get("genre")) if x)
+# 곡 머리는 표지 / 제목 / (아티스트·앨범 버튼) / 연도·장르 / 프로듀서·샘플로 나눠 그린다.
+# 아티스트 이름과 앨범 제목은 app.py에서 글자처럼 보이는 버튼으로 넣는다 (누르면 아티스트·앨범 화면)
+HERO_LINK_CSS = """
+<style>
+.sl-cover-only { width: 100%; max-width: 260px; aspect-ratio:1; object-fit:cover; border-radius:18px; display:block;
+  box-shadow: 0 30px 60px -18px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.08); }
+.st-key-hero-artist button, .st-key-hero-album button { background: transparent !important; border: none !important;
+  padding: 0 !important; min-height: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.st-key-hero-artist button p { font-size: 1.15rem; font-weight: 650; color: #fff;
+  text-shadow: 0 2px 14px rgba(0,0,0,.65), 0 1px 3px rgba(0,0,0,.5); }
+.st-key-hero-album button p { font-size: .93rem; color: var(--muted); text-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.st-key-hero-artist button:hover p, .st-key-hero-album button:hover p { color: var(--accent); text-decoration: underline;
+  text-underline-offset: 3px; }
+/* 앨범 이름 버튼 뒤에 ' · 1993 · 힙합'을 붙여 한 줄로 */
+.st-key-hero-sub { gap: .35rem !important; align-items: center; }
+.st-key-hero-sub [data-testid="stMarkdownContainer"] p { margin: 0; }
+.st-key-hero-sub .sl-sub { margin-top: 0; }
+/* 듣기 토글·YouTube·Genius 줄: 머리와 간격을 두고 세로 가운데 정렬 */
+.st-key-hero-controls { margin-top: 1.1rem; }
+</style>
+"""
+
+
+def hero_cover(rec):
+    # 곡 이미지는 싱글 표지인 경우가 많아 앨범 표지를 먼저 쓴다 (scripts/collect_album_art.py)
+    art = rec.get("album_art_url") or rec.get("art_url") or ""
+    return HERO_LINK_CSS + f"<img class='sl-cover-only' src='{escape(art, quote=True)}' alt='앨범아트'>"
+
+
+def hero_title(rec):
+    return f"<div class='sl-eyebrow'>Now exploring</div><div class='sl-title'>{escape(rec['title'])}</div>"
+
+
+def hero_tail(rec, with_album=True):
+    """앨범 이름 버튼 뒤에 이어지는 '· 1993 · 힙합' (앨범이 없으면 '앨범 정보 없음'부터)."""
+    parts = ([] if with_album else ["앨범 정보 없음"]) + [str(rec.get("release_year") or "연도 미상"), rec.get("genre")]
+    text = " · ".join(escape(p) for p in parts if p)
+    return f"<div class='sl-sub'>{'· ' if with_album else ''}{text}</div>"
+
+
+def hero_rows(rec):
     producers = "".join(_chip(p) for p in rec.get("producers", [])[:6]) or _chip("정보 없음")
     samples = "".join(_chip(f"{s['title']} — {s['artist']}", img=s.get("art_url"))
                       for s in rec.get("samples", [])[:6]) or _chip("없음")
-    cover = rec.get("art_url") or ""
-    return f"""
-<div class='sl-hero'>
-  <img class='sl-cover' src='{escape(cover, quote=True)}' alt='앨범아트'>
-  <div class='sl-meta'>
-    <div class='sl-eyebrow'>Now exploring</div>
-    <div class='sl-title'>{escape(rec['title'])}</div>
-    <div class='sl-artist'>{escape(rec['artist'])}</div>
-    <div class='sl-sub'>{sub}</div>
-    <div class='sl-row'><span class='sl-label'>PRODUCED BY</span>{producers}</div>
-    <div class='sl-row'><span class='sl-label'>SAMPLES</span>{samples}</div>
-  </div>
-</div>"""
+    return (f"<div class='sl-row'><span class='sl-label'>PRODUCED BY</span>{producers}</div>"
+            f"<div class='sl-row'><span class='sl-label'>SAMPLES</span>{samples}</div>")
 
 
 HOME_CSS = """
@@ -260,6 +287,7 @@ HOME_CSS = """
   width:100% !important; height:100% !important; opacity:0; cursor:pointer; }
 .sl-album img, .sl-album .ph { width:72px; height:72px; border-radius:12px; }
 .sl-album b { font-size:1.05rem; }
+.sl-album small.owner { color: var(--accent); font-weight:600; }
 /* 원곡 카드들이 같은 줄에서 높이가 달라 보이지 않게 */
 [class*="st-key-orig-"] { height: 100%; }
 </style>
@@ -320,15 +348,29 @@ def artist_hero(page, art=None):
         ("발매 연도", st_["years"])))
     return (HOME_CSS + "<div class='sl-home'><div class='sl-home-top'><div class='sl-home-text'>"
             f"<div class='sl-eyebrow'>Artist</div><div class='sl-title'>{escape(page['name'])}</div>"
-            "<div class='lead'>이 앱에 수집된 곡을 앨범별로 모았습니다. 샘플링 관계가 있는 인기 곡 위주라 "
-            "전체 디스코그래피는 아닙니다. 곡을 누르면 그 곡으로 이동합니다.</div></div>"
+            "<div class='lead'>이 아티스트가 직접 발매한 곡을 앨범별로 모았습니다. 이 앱에 수집된 곡 중 "
+            "샘플링 관계가 있는 인기 곡 위주라 전체 디스코그래피는 아닙니다.</div></div>"
+            f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
+
+
+def album_hero(album, artist, art=None):
+    songs_ = album["songs"]
+    stats = "".join(f"<div class='sl-stat'><b>{escape(str(v))}</b><span>{escape(k)}</span></div>" for k, v in (
+        ("수록곡 (수집된 곡)", len(songs_)), ("발매 연도", album.get("year") or "연도 미상"),
+        ("샘플링·인터폴레이션 관계", sum(s["up"] for s in songs_))))
+    return (HOME_CSS + "<div class='sl-home'><div class='sl-home-top'><div class='sl-home-text'>"
+            f"<div class='sl-eyebrow'>Album</div><div class='sl-title'>{escape(album['name'])}</div>"
+            f"<div class='lead'>{escape(artist)}의 앨범에서 이 앱에 수집된 곡입니다. "
+            "샘플링 관계가 있는 곡 위주라 전체 수록곡은 아닙니다.</div></div>"
             f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
 
 
 def album_head(a):
     pic = f"<img src='{escape(a['art'], quote=True)}' alt=''>" if a.get("art") else "<div class='ph'>♪</div>"
     year = f"{a['year']} · " if a.get("year") else ""
-    return (f"<div class='sl-orig sl-album'>{pic}<div><b>{escape(a['name'])}</b>"
+    # 참여·공동 작업 곡 묶음은 누구의 앨범인지 밝힌다 (예: Drake의 앨범)
+    owner = f"<small class='owner'>{escape(a['owner'])}의 앨범</small>" if a.get("owner") else ""
+    return (f"<div class='sl-orig sl-album'>{pic}<div><b>{escape(a['name'])}</b>{owner}"
             f"<small>{year}{len(a['songs'])}곡</small></div></div><div class='sl-by-h'>수록곡</div>")
 
 

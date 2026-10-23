@@ -156,6 +156,8 @@ def build_record(song, seed, cfg, require_samples=True):
         # 화면용 앨범아트와 Genius가 뽑아 둔 대표 색 (배경 블러·강조색)
         "art_url": song.get("song_art_image_url"),
         "art_thumb": song.get("song_art_image_thumbnail_url"),
+        # 곡 이미지는 싱글 표지인 경우가 많아, 곡 머리·앨범 화면에는 앨범 표지를 쓴다 (없으면 곡 이미지)
+        "album_art_url": album.get("cover_art_url"),
         "art_colors": [c for c in (song.get("song_art_primary_color"), song.get("song_art_secondary_color")) if c],
         "description": clean_description(song),
         "samples": samples,
