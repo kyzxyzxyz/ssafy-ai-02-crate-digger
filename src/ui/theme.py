@@ -175,10 +175,12 @@ HERO_LINK_CSS = """
 .st-key-hero-album button p { font-size: .93rem; color: var(--muted); text-shadow: 0 1px 3px rgba(0,0,0,.5); }
 .st-key-hero-artist button:hover p, .st-key-hero-album button:hover p { color: var(--accent); text-decoration: underline;
   text-underline-offset: 3px; }
-/* 앨범 이름 버튼 뒤에 ' · 1993 · 힙합'을 붙여 한 줄로 */
-.st-key-hero-sub { gap: .35rem !important; align-items: center; }
+/* 앨범 이름 버튼 뒤에 ' · 1993 · 힙합'을 붙여 한 줄로: 줄 높이를 맞추고 글자 기준선으로 정렬
+   (가운데 정렬은 Streamlit 마크다운의 음수 아래 여백 때문에 앨범 이름이 위로 떠 보인다) */
+.st-key-hero-sub { gap: .35rem !important; align-items: baseline !important; }
+.st-key-hero-sub [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
 .st-key-hero-sub [data-testid="stMarkdownContainer"] p { margin: 0; }
-.st-key-hero-sub .sl-sub { margin-top: 0; }
+.st-key-hero-sub .sl-sub, .st-key-hero-album button p { margin: 0 !important; font-size: .93rem; line-height: 1.5 !important; }
 /* 듣기 토글·YouTube·Genius 줄: 머리와 간격을 두고 세로 가운데 정렬 */
 .st-key-hero-controls { margin-top: 1.1rem; }
 </style>
@@ -287,7 +289,20 @@ HOME_CSS = """
   width:100% !important; height:100% !important; opacity:0; cursor:pointer; }
 .sl-album img, .sl-album .ph { width:72px; height:72px; border-radius:12px; }
 .sl-album b { font-size:1.05rem; }
-.sl-album small.owner { color: var(--accent); font-weight:600; }
+/* 아티스트 화면 앨범 카드 머리: 누르면 앨범 화면 (투명 버튼을 머리 위에 덮는다) */
+[class*="st-key-albhead-"] { position: relative; gap: 0 !important; }
+[class*="st-key-albhead-"] [data-testid="stMarkdownContainer"] { margin-bottom: 0 !important; }
+[class*="st-key-albhead-"] .sl-album { border-radius: 12px; transition: background .15s; }
+[class*="st-key-albhead-"]:hover .sl-album { background: rgba(255,255,255,.06); }
+[class*="st-key-albhead-"]:hover .sl-album b { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+[class*="st-key-albhead-"] [class*="st-key-albgo-"] { position:absolute; inset:0; margin:0; z-index:2;
+  width:100% !important; height:100% !important; max-width:none !important; }
+/* 버튼과 그 사이의 감싸는 요소(툴팁 등)까지 모두 늘려야 머리 전체가 눌린다 */
+[class*="st-key-albhead-"] [class*="st-key-albgo-"] .stButton,
+[class*="st-key-albhead-"] [class*="st-key-albgo-"] .stButton div,
+[class*="st-key-albhead-"] [class*="st-key-albgo-"] .stButton span,
+[class*="st-key-albhead-"] [class*="st-key-albgo-"] button {
+  display:block !important; width:100% !important; height:100% !important; opacity:0; cursor:pointer; }
 /* 원곡 카드들이 같은 줄에서 높이가 달라 보이지 않게 */
 [class*="st-key-orig-"] { height: 100%; }
 </style>
@@ -365,13 +380,16 @@ def album_hero(album, artist, art=None):
             f"{_turntable(art)}</div><div class='sl-stats'>{stats}</div></div>")
 
 
-def album_head(a):
+def album_head(a, label=True):
+    """앨범 카드 머리: 표지·이름·연도·곡 수. label=False면 '수록곡' 소제목은 따로 그린다 (머리만 버튼으로 덮을 때)."""
     pic = f"<img src='{escape(a['art'], quote=True)}' alt=''>" if a.get("art") else "<div class='ph'>♪</div>"
     year = f"{a['year']} · " if a.get("year") else ""
-    # 참여·공동 작업 곡 묶음은 누구의 앨범인지 밝힌다 (예: Drake의 앨범)
-    owner = f"<small class='owner'>{escape(a['owner'])}의 앨범</small>" if a.get("owner") else ""
-    return (f"<div class='sl-orig sl-album'>{pic}<div><b>{escape(a['name'])}</b>{owner}"
-            f"<small>{year}{len(a['songs'])}곡</small></div></div><div class='sl-by-h'>수록곡</div>")
+    head = (f"<div class='sl-orig sl-album'>{pic}<div><b>{escape(a['name'])}</b>"
+            f"<small>{year}{len(a['songs'])}곡</small></div></div>")
+    return head + (BY_LABEL if label else "")
+
+
+BY_LABEL = "<div class='sl-by-h'>수록곡</div>"
 
 
 def song_row(s):
