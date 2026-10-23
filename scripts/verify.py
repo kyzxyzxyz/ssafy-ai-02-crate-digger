@@ -229,15 +229,24 @@ def check_services(rag, songs):
         ("소울 아티스트의 곡을 샘플링한 한국 힙합",
          truth(lambda r: r["genre"] == "한국 힙합" and any("soul" in s.get("genres", []) for s in r["samples"]))),
     ]
-    rows, all_ok = [], True
+    rows, notes, all_ok = [], [], True
     for cond, gold in cases:
         got, n = find_songs(rag, cond)
         got_ids = {g["id"] for g in got}
         wrong, miss = got_ids - gold, gold - got_ids
         all_ok &= not wrong
         rows.append(f"「{cond}」 정답 {len(gold)} / 선별 {len(got_ids)} / 오답 {len(wrong)} / 누락 {len(miss)}")
+        for sid in sorted(wrong):
+            # 정답 기준표는 샘플링 원곡 아티스트의 MusicBrainz 장르 태그로 만든다. 태그가 빠진 원곡이면
+            # 앱의 선별이 맞아도 기준표로는 확인할 수 없어 오답으로 세어진다 (기준 데이터 한계)
+            r = songs[sid]
+            untagged = sorted({s["artist"] for s in r["samples"] if not s.get("genres")})
+            genre_cond = any(g in cond.lower() for g in ("소울", "soul"))
+            why = (f"샘플링 원곡 아티스트({', '.join(untagged)})에 MusicBrainz 장르 태그가 없어 기준표로 확인할 수 없음 "
+                   "— 기준 데이터 한계" if genre_cond and untagged else "조건과 맞지 않음")
+            notes.append(f"「{cond}」 오답 처리: {r['title']} — {r['artist']} ({r.get('release_year')}): {why}")
     record("T16", "4.4", "조건 탐색 결과에 조건과 맞지 않는 곡이 없음", "오답 0 (데이터 기준 정답과 대조)",
-           " · ".join(rows), all_ok)
+           " · ".join(rows), all_ok, note=" / ".join(notes))
 
     rel_total = rel_with_how = rel_cited = 0
     redacted = 0
