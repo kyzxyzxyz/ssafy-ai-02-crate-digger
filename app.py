@@ -118,18 +118,31 @@ ss.setdefault("search_result", None)       # {"condition", "results", "n_cands"}
 ss.setdefault("pending_add", None)  # 샘플 트리에서 고른, 목록 밖 곡 id
 
 
-def go_song(song_id, view=None):
-    """on_click 콜백: 위젯이 그려지기 전에 상태를 바꿔야 해서 콜백으로 처리한다."""
+def go_song(song_id, view=None, back=None):
+    """on_click 콜백: 위젯이 그려지기 전에 상태를 바꿔야 해서 콜백으로 처리한다.
+    back은 곡을 연 화면 — {"home": True} / {"song": id} / {"artist", "album"} — 곡 머리의 '← 돌아가기'가 된다."""
     ss.song_id = song_id
-    ss.back = None
+    ss.back = back
     if view:
         ss.view = view
 
 
-def go_song_from(song_id, artist, album=None):
-    """아티스트·앨범 화면에서 곡을 열 때: 곡 화면에 그 화면으로 돌아가는 버튼을 단다."""
-    go_song(song_id, VIEWS[0])
-    ss.back = {"artist": artist, "album": album}
+def go_back(back):
+    """곡 머리의 '← 돌아가기': 곡을 연 화면으로 (이전 곡으로 돌아가면 그 곡의 돌아가기는 없다)."""
+    if back.get("home"):
+        go_home()
+    elif back.get("song"):
+        go_song(back["song"], VIEWS[0])
+    else:
+        go_artist(back["artist"], back.get("album"))
+
+
+def back_label(back):
+    if back.get("home"):
+        return "홈"
+    if back.get("song"):
+        return (songs.get(back["song"]) or {}).get("title")
+    return back.get("album") or back.get("artist")
 
 
 def go_home():
@@ -168,9 +181,8 @@ def render_evidence(cited, empty_note="답변에 인용된 근거가 없습니�
 def song_header(rec):
     owner = _owner[rec["id"]]
     back = ss.back
-    if back:  # 아티스트·앨범 화면에서 들어온 곡이면 그 화면으로 돌아가는 버튼
-        st.button(f"← {back['album'] or back['artist']}", key="back-from-song", on_click=go_artist,
-                  args=(back["artist"], back["album"]))
+    if back and back_label(back):  # 곡을 연 화면(홈·이전 곡·아티스트·앨범)으로 돌아가는 버튼
+        st.button(f"← {back_label(back)}", key="back-from-song", on_click=go_back, args=(back,))
     c_cover, c_meta = st.columns([1, 2.6], gap="large", vertical_alignment="bottom")
     c_cover.markdown(theme.hero_cover(rec), unsafe_allow_html=True)
     with c_meta:
@@ -290,7 +302,9 @@ if ss.pending_add:
     new_rec = run_collect(None, add_id=target["id"])
     banner.empty()
     if new_rec:
+        prev = ss.song_id  # 샘플 트리에서 즉석 수집해 연 곡은 원래 곡으로 돌아갈 수 있게
         ss.song_id = new_rec["id"]
+        ss.back = {"song": prev} if prev else {"home": True}
         ss.view = VIEWS[0]
         st.rerun()
     st.stop()
@@ -314,6 +328,8 @@ artist = artist_page(songs, ss.artist) if ss.artist else None
 album = next((a for a in artist["albums"] if a["name"] == ss.album), None) if artist and not _now else None
 if not album:
     ss.album = None
+# 지금 보고 있는 화면: 여기서 곡을 열면 곡 머리의 '← 돌아가기'가 이 화면으로 돌아온다
+_here = ({"song": _now["id"]} if _now else {"artist": ss.artist, "album": ss.album} if artist else {"home": True})
 home = None if (_now or artist) else home_snapshot(_mtimes())
 if home:
     # 홈에 들어올 때마다 추천 곡 중 하나를 골라 LP판 라벨·배경에 쓴다. 홈에 머무는 동안은 그대로 두고
@@ -347,7 +363,7 @@ with st.sidebar:
     st.selectbox("곡 선택", ids, key="song_id", index=None,
                  placeholder=f"{ss.artist}의 곡을 고르세요" if ss.artist else "곡을 고르세요",
                  format_func=lambda i: label(songs[i]),
-                 on_change=lambda: ss.update(back={"artist": ss.artist, "album": ss.album} if ss.artist else None))
+                 on_change=lambda b=_here: ss.update(back=b))  # 곡을 고르기 직전 화면으로 돌아가기
     if _now:
         st.markdown(theme.side_now(_now), unsafe_allow_html=True)
     st.divider()
@@ -381,7 +397,7 @@ with st.sidebar:
             with st.container(key=f"res-{r['id']}"):
                 st.markdown(theme.mini_result(r, (songs.get(r["id"]) or {}).get("art_thumb"),
                                               current=r["id"] == ss.song_id), unsafe_allow_html=True)
-                st.button("열기", key=f"pick-{r['id']}", on_click=go_song, args=(r["id"], VIEWS[0]),
+                st.button("열기", key=f"pick-{r['id']}", on_click=go_song, args=(r["id"], VIEWS[0], _here),
                           disabled=r["id"] not in songs, help=f"{r['title']} 대화로 이동")
 
     # ---- 맨 아래: 출처·관리 (자주 볼 일이 없다) ----
@@ -412,7 +428,7 @@ def home_screen(home):
         # 카드 전체가 버튼: 컨테이너 key로 CSS를 걸어 투명 버튼을 카드 위에 덮는다 (theme.HOME_CSS)
         with cols[i % 4], st.container(key=f"feat-{f['id']}"):
             st.markdown(theme.feat_card(f), unsafe_allow_html=True)
-            st.button("열기", key=f"open-{f['id']}", on_click=go_song, args=(f["id"], VIEWS[0]))
+            st.button("열기", key=f"open-{f['id']}", on_click=go_song, args=(f["id"], VIEWS[0], {"home": True}))
     if home["originals"]:
         st.markdown(theme.section("여러 곡이 가져다 쓴 원곡", "목록의 곡 2개 이상이 샘플링한 원곡 · 곡을 누르면 이동",
                                   icon="branch", count=len(home["originals"])), unsafe_allow_html=True)
@@ -424,7 +440,8 @@ def home_screen(home):
                     # 줄 전체가 버튼: 컨테이너 key로 CSS를 걸어 투명 버튼을 줄 위에 덮는다 (theme.HOME_CSS)
                     with st.container(key=f"by-{i}-{s['id']}"):
                         st.markdown(theme.by_row(s), unsafe_allow_html=True)
-                        st.button("열기", key=f"bygo-{i}-{s['id']}", on_click=go_song, args=(s["id"], VIEWS[0]))
+                        st.button("열기", key=f"bygo-{i}-{s['id']}", on_click=go_song,
+                                  args=(s["id"], VIEWS[0], {"home": True}))
 
 
 # ---------------- 🎤 아티스트: 수집된 곡을 앨범별로 ----------------
@@ -446,8 +463,8 @@ def artist_screen(page):
                     # 줄 전체가 버튼 (홈의 '여러 곡이 가져다 쓴 원곡'과 같은 방식, theme.HOME_CSS)
                     with st.container(key=f"by-{prefix}{i}-{s['id']}"):
                         st.markdown(theme.song_row(s), unsafe_allow_html=True)
-                        st.button("열기", key=f"bygo-{prefix}{i}-{s['id']}", on_click=go_song_from,
-                                  args=(s["id"], page["name"]))
+                        st.button("열기", key=f"bygo-{prefix}{i}-{s['id']}", on_click=go_song,
+                                  args=(s["id"], VIEWS[0], {"artist": page["name"], "album": None}))
 
     st.markdown(theme.section("앨범별 곡", "발매 연도 순 · 곡을 누르면 이동", icon="record",
                               count=page["stats"]["songs"]), unsafe_allow_html=True)
@@ -465,7 +482,8 @@ def album_screen(page, a):
         for s in a["songs"]:
             with st.container(key=f"by-al-{s['id']}"):
                 st.markdown(theme.song_row(s), unsafe_allow_html=True)
-                st.button("열기", key=f"bygo-al-{s['id']}", on_click=go_song_from, args=(s["id"], page["name"], a["name"]))
+                st.button("열기", key=f"bygo-al-{s['id']}", on_click=go_song,
+                          args=(s["id"], VIEWS[0], {"artist": page["name"], "album": a["name"]}))
 
 
 if _now is None:
@@ -589,7 +607,7 @@ elif view == VIEWS[1]:
                 c2.link_button("MusicBrainz", r["url"], width="stretch")
                 return
             if r["in_catalog"]:
-                c1.button("이 곡 살펴보기 →", key=f"go-{r['key']}", on_click=go_song, args=(r["id"],),
+                c1.button("이 곡 살펴보기 →", key=f"go-{r['key']}", on_click=go_song, args=(r["id"], None, {"song": rec["id"]}),
                           width="stretch")
             else:
                 c1.button("이 곡 살펴보기 →", key=f"add-{r['key']}", on_click=request_add,
