@@ -299,18 +299,27 @@ def check_ui():
     record("T19", "4.4", "색인 없음 안내", "색인 스크립트 실행 안내", " / ".join(warn)[:80],
            any("색인이 없습니다" in w for w in warn) and not at.exception)
 
-    at = AppTest.from_file(app, default_timeout=180).run()
+    # 앱은 메인(홈) 화면에서 시작하므로 Stronger를 연 상태로 시작한다. 곡 선택은 아티스트 선택 다음이라 key로 찾는다
+    at = AppTest.from_file(app, default_timeout=180)
+    at.session_state["song_id"] = STRONGER
+    at.run()
     at.chat_input[0].set_value("이 곡 프로듀서는 누구야?").run()
     status_labels = [s.label for s in at.get("status")]
     a = len(at.session_state["chats"].get(STRONGER, []))
-    at.sidebar.selectbox[0].set_value(GOLD_DIGGER).run()
+    at.selectbox(key="song_id").set_value(GOLD_DIGGER).run()
     b = len(at.chat_message)
-    at.sidebar.selectbox[0].set_value(STRONGER).run()
+    at.selectbox(key="song_id").set_value(STRONGER).run()
     c = len(at.chat_message)
     record("T20", "4.4", "곡을 바꿔도 대화가 섞이지 않음", "다른 곡 0개, 돌아오면 원래 대화 유지",
            f"Stronger {a}개 → Gold Digger 화면 {b}개 → Stronger 화면 {c}개", a == 2 and b == 0 and c == 2)
-    record("T21", "4.4", "답변 생성 중 진행 상태 표시", "st.status 진행 표시",
-           " / ".join(status_labels)[:80], any("답변 완료" in s or "근거" in s for s in status_labels))
+    # 진행 상자는 생성 중에만 보이고 답변이 나오면 지운다(실패하면 남김). AppTest는 끝난 화면만 보므로
+    # 진행 표시 코드가 있는지와, 답변이 나온 뒤 실패 상자가 남지 않았는지를 함께 본다
+    src = (ROOT / "app.py").read_text(encoding="utf-8")
+    progress = 'slot.status("근거 검색 중' in src and "답변 생성 중" in src
+    failed = any("실패" in s for s in status_labels)
+    record("T21", "4.4", "답변 생성 중 진행 상태 표시", "생성 중 st.status 진행 표시, 완료 후 숨김",
+           f"진행 표시 코드 {'있음' if progress else '없음'} · 완료 후 남은 상자 {len(status_labels)}개"
+           f"{' (실패)' if failed else ''} · 답변 {a // 2}개", progress and not failed and a == 2)
 
 
 # ---------------- 4.7 비기능 ----------------
