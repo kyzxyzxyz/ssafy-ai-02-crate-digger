@@ -464,7 +464,12 @@ with st.sidebar:
 
     # ---- 맨 아래: 출처·관리 (자주 볼 일이 없다) ----
     st.divider()
-    st.caption(f"곡 {len(songs)}개 · 출처: Genius API(비상업적 교육 목적), 위키백과(CC BY-SA 4.0), "
+    # 현재 색인 건수 (F2002): 곡 메타데이터 컬렉션과 외부 문서 컬렉션의 청크 수
+    try:
+        _idx = f"색인 song_meta {rag.meta_store._collection.count():,}청크 · song_docs {rag.docs_store._collection.count():,}청크 · "
+    except Exception:  # noqa: BLE001 — 건수 표시는 부가 정보라 실패해도 화면은 그대로
+        _idx = ""
+    st.caption(f"곡 {len(songs)}개 · {_idx}출처: Genius API(비상업적 교육 목적), 위키백과(CC BY-SA 4.0), "
                "MusicBrainz(CC0). 가사는 수집하지 않습니다.")
     # 일반 사용자는 쓸 일이 거의 없는 관리 기능이라 접어 둔다 (설정·프롬프트를 바꾼 뒤 한 곡만 다시 반영할 때)
     with st.expander("⚙️ 관리"):

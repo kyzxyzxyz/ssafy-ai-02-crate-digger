@@ -177,6 +177,21 @@ def check_answers(rag):
            len(lists[3]) < len(lists[5]) < len(lists[10]),
            note="k=10에서 추가된 근거: " + ", ".join(e["title"] for e in lists[10][len(lists[5]):]))
 
+    # F2014: 같은 질문에 유사도 검색과 MMR(후보 30 → 10)을 적용해 근거 목록이 어떻게 달라지는지
+    rows, notes, ok = [], [], True
+    for sid, name in ((GOLD_DIGGER, "Gold Digger"), (STRONGER, "Stronger")):
+        sim = rag.retrieve({"song_id": sid, "question": q, "top_k": 10, "use_mmr": False})["evidences"]
+        mmr = rag.retrieve({"song_id": sid, "question": q, "use_mmr": True})["evidences"]
+        docs = lambda ev: {e["title"] for e in ev if e["kind"] != KIND_META}  # noqa: E731
+        same = len({e["chunk_id"] for e in sim} & {e["chunk_id"] for e in mmr})
+        rows.append(f"{name}: 유사도 근거 {len(sim)}개·문서 {len(docs(sim))}종 / MMR 근거 {len(mmr)}개·문서 {len(docs(mmr))}종 "
+                    f"/ 겹친 청크 {same}")
+        notes.append(f"{name} MMR에만: " + ", ".join(sorted(docs(mmr) - docs(sim))) +
+                     " | 유사도에만: " + ", ".join(sorted(docs(sim) - docs(mmr))))
+        ok &= len(docs(mmr)) >= len(docs(sim)) and {e["chunk_id"] for e in sim} != {e["chunk_id"] for e in mmr}
+    record("T29", "4.5", "F2014 유사도 vs MMR 근거 목록 비교", "MMR이 더 다양한 문서에서 근거를 고름 (같은 질문)",
+           " · ".join(rows), ok, note=" / ".join(notes))
+
     nodes = [n for n in rag.graph.get_graph().nodes if not n.startswith("__")]
     record("T11", "4.3", "LangGraph 노드 구성", "retrieve, generate 2노드", ", ".join(nodes),
            nodes == ["retrieve", "generate"])
